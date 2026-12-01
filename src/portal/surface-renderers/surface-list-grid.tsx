@@ -11,7 +11,7 @@ import type {
 } from "@/src/portal/derivation/surface-render-models";
 import type { SurfaceCapabilitySnapshot } from "@/src/portal/surfaces/types";
 
-import surfaceEntranceModes from "@/src/portal/derivation/surface-entrance-modes.json";
+import surfaceEntranceModes from "@/src/portal/derivation/s4/surface-entrance-modes.json";
 
 import { SurfaceInviteModal } from "./surface-invite-modal";
 import { SurfaceWizard } from "./surface-wizard";

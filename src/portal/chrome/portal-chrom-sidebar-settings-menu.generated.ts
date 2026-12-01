@@ -6,12 +6,12 @@ export const generatedSidebarSettingsMenu: readonly PortalSidebarMenuNode[] = [
     "title": "Definitions",
     "items": [
       {
-        "title": "Customers",
-        "href": "/definitions/customers"
-      },
-      {
         "title": "CVOs",
         "href": "/definitions/cvos"
+      },
+      {
+        "title": "Customers",
+        "href": "/definitions/customers"
       },
       {
         "title": "Distributors",
@@ -37,10 +37,6 @@ export const generatedSidebarSettingsMenu: readonly PortalSidebarMenuNode[] = [
             "href": "/definitions/access/entities"
           },
           {
-            "title": "Scenarios",
-            "href": "/definitions/access/scenarios"
-          },
-          {
             "title": "Users",
             "href": "/definitions/access/users"
           }
@@ -54,6 +50,15 @@ export const generatedSidebarSettingsMenu: readonly PortalSidebarMenuNode[] = [
             "href": "/definitions/requests"
           }
         ]
+      },
+      {
+        "title": "Catalog",
+        "items": [
+          {
+            "title": "Transport Zone Bases",
+            "href": "/definitions/catalog/transport-zone-bases"
+          }
+        ]
       }
     ]
   },
@@ -61,45 +66,45 @@ export const generatedSidebarSettingsMenu: readonly PortalSidebarMenuNode[] = [
     "title": "System",
     "items": [
       {
-        "title": "Configurations",
+        "title": "CFG",
         "items": [
           {
             "title": "Action Config Bases",
-            "href": "/system/configurations/action-config-bases"
-          },
-          {
-            "title": "Actor Configs",
-            "href": "/system/configurations/actor-configs"
-          },
-          {
-            "title": "Entity Configs",
-            "href": "/system/configurations/entity-configs"
-          },
-          {
-            "title": "Global Configs",
-            "href": "/system/configurations/global-configs"
+            "href": "/system/cfg/action-config-bases"
           }
         ]
       },
       {
-        "title": "App Registration",
+        "title": "AAA",
         "items": [
           {
-            "title": "App Clients",
-            "href": "/system/app-registration/app-clients"
+            "title": "App Permissions",
+            "href": "/system/aaa/app-permissions"
           },
           {
             "title": "App Types",
-            "href": "/system/app-registration/app-types"
+            "href": "/system/aaa/app-types"
+          },
+          {
+            "title": "Entity Roles",
+            "href": "/system/aaa/entity-roles"
+          },
+          {
+            "title": "Permissions",
+            "href": "/system/aaa/permissions"
+          },
+          {
+            "title": "Scenarios",
+            "href": "/system/aaa/scenarios"
           }
         ]
       },
       {
-        "title": "Notification Definitions",
+        "title": "FIN",
         "items": [
           {
-            "title": "Notification Templates",
-            "href": "/system/notification-definitions/templates"
+            "title": "Payment Accounts",
+            "href": "/system/fin/payment-accounts"
           }
         ]
       },
@@ -113,44 +118,6 @@ export const generatedSidebarSettingsMenu: readonly PortalSidebarMenuNode[] = [
           {
             "title": "Permit Types",
             "href": "/system/permit-management/permit-types"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "title": "Transport",
-    "items": [
-      {
-        "title": "Setup",
-        "items": [
-          {
-            "title": "Contact Locations",
-            "href": "/transport/setup/contact-locations"
-          },
-          {
-            "title": "Fare Base Inclutions",
-            "href": "/transport/setup/fare-base-inclutions"
-          },
-          {
-            "title": "Fare By Geo Fence",
-            "href": "/transport/setup/fare-by-geo-fence"
-          },
-          {
-            "title": "Fare By Zone",
-            "href": "/transport/setup/fare-by-zone"
-          },
-          {
-            "title": "Fare Calculations",
-            "href": "/transport/setup/fare-calculations"
-          },
-          {
-            "title": "Geo Fence Bases",
-            "href": "/transport/setup/geo-fence-bases"
-          },
-          {
-            "title": "Locations",
-            "href": "/transport/setup/locations"
           }
         ]
       }

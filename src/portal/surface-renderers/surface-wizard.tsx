@@ -4,8 +4,8 @@ import { TMSWizardDialog } from "@conitdev/tms-ui-kit";
 import { useRouter } from "next/navigation";
 import { useMemo, useState } from "react";
 
-import relationContracts from "@/src/portal/derivation/spc-relation-contracts.json";
-import { surfaceContracts } from "@/src/portal/derivation/surface-contracts";
+import relationContracts from "@/src/portal/derivation/s4/spc-relation-contracts.json";
+import { surfaceContracts } from "@/src/portal/derivation/s4/surface-contracts";
 import type { SurfaceFormContract } from "@/src/portal/derivation/surface-form-contracts";
 import type { SurfaceCapabilitySnapshot } from "@/src/portal/surfaces/types";
 

@@ -19,7 +19,7 @@
         "Phone_fsx",
         "FaxNumber_fsx",
         "Email_fsx",
-        "Discriminator",
+        "BusinessReferenceNo",
         "RecordKey",
         "CreatedAt_UTC",
         "CreatedBy",
@@ -100,8 +100,8 @@
         "sortable": true
       },
       {
-        "field": "Discriminator",
-        "title": "Discriminator",
+        "field": "BusinessReferenceNo",
+        "title": "Business Reference No",
         "type": "text",
         "sortable": true
       }
@@ -130,86 +130,10 @@
       "manage": "User.AaaEntityProfile.Update"
     }
   },
-  "definitions.access.scenarios": {
-    "surfaceKey": "definitions.access.scenarios",
-    "archetype": "managed-list",
-    "backend": "core",
-    "description": "PLACEHOLDER — description for \"definitions.access.scenarios\". Set it in src/portal/derivation/surface-descriptions.json and re-run the builder.",
-    "readModel": {
-      "dataSourceType": "view",
-      "dataSourceValue": "Vi_SPC_ScenarioListSummary",
-      "select": [
-        "Id",
-        "Description",
-        "ActivityClassENUM",
-        "ClientEntityId",
-        "CreatedAt_UTC",
-        "CreatedBy",
-        "ModifiedAt_UTC",
-        "ModifiedBy",
-        "RecordDeleted",
-        "ClientEntityTitle"
-      ],
-      "defaultSortKey": "Id",
-      "defaultPageSize": 10,
-      "pageSizeOptions": [
-        5,
-        10,
-        25,
-        50
-      ],
-      "pendingViewOrder": null,
-      "processing": "backend"
-    },
-    "columns": [
-      {
-        "field": "Description",
-        "title": "Description",
-        "type": "text",
-        "sortable": true
-      },
-      {
-        "field": "ActivityClassENUM",
-        "title": "Activity Class ENUM",
-        "type": "text",
-        "sortable": true,
-        "enumTable": "H_ENUM_ActivityClasses"
-      },
-      {
-        "field": "ClientEntityTitle",
-        "title": "Client Entity Title",
-        "type": "text",
-        "sortable": true
-      }
-    ],
-    "rowActions": [
-      {
-        "id": "manage",
-        "title": "Manage"
-      },
-      {
-        "id": "delete",
-        "title": "Delete",
-        "treatment": "delete"
-      }
-    ],
-    "headerActions": [
-      {
-        "id": "new",
-        "title": "New"
-      }
-    ],
-    "capability": {
-      "create": "User.AaaScenarios.Create",
-      "delete": "User.AaaScenarios.Delete",
-      "view": "User.AaaScenarios.Get",
-      "manage": "User.AaaScenarios.Update"
-    }
-  },
   "definitions.access.users": {
     "surfaceKey": "definitions.access.users",
-    "archetype": "managed-list",
-    "backend": null,
+    "archetype": "read-only-list",
+    "backend": "core",
     "description": "PLACEHOLDER — description for \"definitions.access.users\". Set it in src/portal/derivation/surface-descriptions.json and re-run the builder.",
     "readModel": {
       "dataSourceType": "table",
@@ -224,6 +148,7 @@
         "CellPhone_fsx",
         "CellPhoneConfirmed",
         "IssuedBy",
+        "IssuedVia",
         "RecordKey",
         "CreatedAt_UTC",
         "CreatedBy",
@@ -284,6 +209,12 @@
         "title": "Cell Phone Confirmed",
         "type": "text",
         "sortable": true
+      },
+      {
+        "field": "IssuedVia",
+        "title": "Issued Via",
+        "type": "text",
+        "sortable": true
       }
     ],
     "rowActions": [
@@ -298,6 +229,82 @@
       "view": "User.AaaUserInfo.Get",
       "invite": "User.AaaUserInfo.Invite"
     }
+  },
+  "definitions.catalog.transport-zone-bases": {
+    "surfaceKey": "definitions.catalog.transport-zone-bases",
+    "archetype": "compact-catalog",
+    "backend": "core",
+    "description": "PLACEHOLDER — description for \"definitions.catalog.transport-zone-bases\". Set it in src/portal/derivation/surface-descriptions.json and re-run the builder.",
+    "readModel": {
+      "dataSourceType": "table",
+      "dataSourceValue": "H_TransportZoneBases",
+      "select": [
+        "Id",
+        "Code",
+        "Title",
+        "Description",
+        "ZoneType",
+        "CreatedAt_UTC",
+        "CreatedBy",
+        "ModifiedAt_UTC",
+        "ModifiedBy",
+        "RecordDeleted"
+      ],
+      "defaultSortKey": "Id",
+      "defaultPageSize": 10,
+      "pageSizeOptions": [
+        5,
+        10,
+        25,
+        50
+      ],
+      "pendingViewOrder": null,
+      "processing": "backend"
+    },
+    "columns": [
+      {
+        "field": "Code",
+        "title": "Code",
+        "type": "text",
+        "sortable": true
+      },
+      {
+        "field": "Title",
+        "title": "Title",
+        "type": "text",
+        "sortable": true
+      },
+      {
+        "field": "Description",
+        "title": "Description",
+        "type": "text",
+        "sortable": true
+      },
+      {
+        "field": "ZoneType",
+        "title": "Zone Type",
+        "type": "text",
+        "sortable": true
+      }
+    ],
+    "rowActions": [
+      {
+        "id": "manage",
+        "title": "Manage"
+      },
+      {
+        "id": "delete",
+        "title": "Delete",
+        "treatment": "delete"
+      }
+    ],
+    "headerActions": [
+      {
+        "id": "new",
+        "title": "New"
+      }
+    ],
+    "capability": {}
   },
   "definitions.customers": {
     "surfaceKey": "definitions.customers",
@@ -316,12 +323,12 @@
         "ModifiedAt_UTC",
         "ModifiedBy",
         "RecordDeleted",
+        "EntityTitle",
         "Firstname_fsx",
         "Lastname_fsx",
         "Username",
         "Email_fsx",
-        "CellPhone_fsx",
-        "EntityTitle"
+        "CellPhone_fsx"
       ],
       "defaultSortKey": "Id",
       "defaultPageSize": 10,
@@ -335,6 +342,12 @@
       "processing": "backend"
     },
     "columns": [
+      {
+        "field": "EntityTitle",
+        "title": "Entity Title",
+        "type": "text",
+        "sortable": true
+      },
       {
         "field": "Firstname_fsx",
         "title": "Firstname",
@@ -362,12 +375,6 @@
       {
         "field": "CellPhone_fsx",
         "title": "Cell Phone",
-        "type": "text",
-        "sortable": true
-      },
-      {
-        "field": "EntityTitle",
-        "title": "Entity Title",
         "type": "text",
         "sortable": true
       }
@@ -407,13 +414,19 @@
       "select": [
         "Id",
         "EntityId",
+        "UserId",
         "RecordKey",
         "CreatedAt_UTC",
         "CreatedBy",
         "ModifiedAt_UTC",
         "ModifiedBy",
         "RecordDeleted",
-        "EntityTitle"
+        "EntityTitle",
+        "Firstname_fsx",
+        "Lastname_fsx",
+        "Username",
+        "Email_fsx",
+        "CellPhone_fsx"
       ],
       "defaultSortKey": "Id",
       "defaultPageSize": 10,
@@ -430,6 +443,36 @@
       {
         "field": "EntityTitle",
         "title": "Entity Title",
+        "type": "text",
+        "sortable": true
+      },
+      {
+        "field": "Firstname_fsx",
+        "title": "Firstname",
+        "type": "text",
+        "sortable": true
+      },
+      {
+        "field": "Lastname_fsx",
+        "title": "Lastname",
+        "type": "text",
+        "sortable": true
+      },
+      {
+        "field": "Username",
+        "title": "Username",
+        "type": "text",
+        "sortable": true
+      },
+      {
+        "field": "Email_fsx",
+        "title": "Email",
+        "type": "text",
+        "sortable": true
+      },
+      {
+        "field": "CellPhone_fsx",
+        "title": "Cell Phone",
         "type": "text",
         "sortable": true
       }
@@ -453,8 +496,8 @@
     ],
     "capability": {
       "create": "User.Cvos.Create",
-      "view": "User.Cvos.Get",
       "delete": "User.Cvos.Delete",
+      "view": "User.Cvos.Get",
       "manage": "User.Cvos.Update"
     }
   },
@@ -515,8 +558,8 @@
     ],
     "capability": {
       "create": "User.Distributors.Create",
-      "view": "User.Distributors.Get",
       "delete": "User.Distributors.Delete",
+      "view": "User.Distributors.Get",
       "manage": "User.Distributors.Update"
     }
   },
@@ -531,7 +574,6 @@
       "select": [
         "Id",
         "UserId",
-        "PersonCVOId",
         "RecordKey",
         "CreatedAt_UTC",
         "CreatedBy",
@@ -542,14 +584,7 @@
         "Lastname_fsx",
         "Username",
         "Email_fsx",
-        "CellPhone_fsx",
-        "PersonCVOTitle",
-        "DriverLicense",
-        "DriverLicenseExpiry",
-        "DriverLicenseStatus",
-        "PermitStatus",
-        "NextValidPermitExpiry",
-        "LicensedVehicleTypeBadges"
+        "CellPhone_fsx"
       ],
       "defaultSortKey": "Id",
       "defaultPageSize": 10,
@@ -592,48 +627,6 @@
         "title": "Cell Phone",
         "type": "text",
         "sortable": true
-      },
-      {
-        "field": "PersonCVOTitle",
-        "title": "Person CVOTitle",
-        "type": "text",
-        "sortable": true
-      },
-      {
-        "field": "DriverLicense",
-        "title": "Driver License",
-        "type": "text",
-        "sortable": true
-      },
-      {
-        "field": "DriverLicenseExpiry",
-        "title": "Driver License Expiry",
-        "type": "date",
-        "sortable": true
-      },
-      {
-        "field": "DriverLicenseStatus",
-        "title": "Driver License Status",
-        "type": "text",
-        "sortable": true
-      },
-      {
-        "field": "PermitStatus",
-        "title": "Permit Status",
-        "type": "text",
-        "sortable": true
-      },
-      {
-        "field": "NextValidPermitExpiry",
-        "title": "Next Valid Permit Expiry",
-        "type": "date",
-        "sortable": true
-      },
-      {
-        "field": "LicensedVehicleTypeBadges",
-        "title": "Licensed Vehicle Type Badges",
-        "type": "text",
-        "sortable": true
       }
     ],
     "rowActions": [
@@ -655,8 +648,8 @@
     ],
     "capability": {
       "create": "User.Drivers.Create",
-      "view": "User.Drivers.Get",
       "delete": "User.Drivers.Delete",
+      "view": "User.Drivers.Get",
       "manage": "User.Drivers.Update"
     }
   },
@@ -717,8 +710,8 @@
     ],
     "capability": {
       "create": "User.Hubs.Create",
-      "view": "User.Hubs.Get",
       "delete": "User.Hubs.Delete",
+      "view": "User.Hubs.Get",
       "manage": "User.Hubs.Update"
     }
   },
@@ -729,13 +722,12 @@
     "description": "PLACEHOLDER — description for \"definitions.requests\". Set it in src/portal/derivation/surface-descriptions.json and re-run the builder.",
     "readModel": {
       "dataSourceType": "view",
-      "dataSourceValue": "Vi_SPC_RequestsApprovalListSummary",
+      "dataSourceValue": "Vi_SPC_RequestStatusListSummary",
       "select": [
         "Id",
         "RequestId",
         "RequesteeUserId",
         "RequesteeEntityId",
-        "RequesteeActENUM",
         "Status",
         "StatusReason",
         "CreatedAt_UTC",
@@ -743,13 +735,13 @@
         "ModifiedAt_UTC",
         "ModifiedBy",
         "RecordDeleted",
+        "RequestTitle",
         "RequesteeEntityTitle",
         "Firstname_fsx",
         "Lastname_fsx",
         "Username",
         "Email_fsx",
-        "CellPhone_fsx",
-        "RequestTitle"
+        "CellPhone_fsx"
       ],
       "defaultSortKey": "Id",
       "defaultPageSize": 10,
@@ -764,13 +756,6 @@
     },
     "columns": [
       {
-        "field": "RequesteeActENUM",
-        "title": "Requestee Act ENUM",
-        "type": "text",
-        "sortable": true,
-        "enumTable": "H_ENUM_Actors"
-      },
-      {
         "field": "Status",
         "title": "Status",
         "type": "status",
@@ -780,6 +765,12 @@
       {
         "field": "StatusReason",
         "title": "Status Reason",
+        "type": "text",
+        "sortable": true
+      },
+      {
+        "field": "RequestTitle",
+        "title": "Request Title",
         "type": "text",
         "sortable": true
       },
@@ -816,12 +807,6 @@
       {
         "field": "CellPhone_fsx",
         "title": "Cell Phone",
-        "type": "text",
-        "sortable": true
-      },
-      {
-        "field": "RequestTitle",
-        "title": "Request Title",
         "type": "text",
         "sortable": true
       }
@@ -1006,89 +991,25 @@
     ],
     "capability": {
       "create": "User.VehicleProfile.Create",
-      "view": "User.VehicleProfile.Get",
       "delete": "User.VehicleProfile.Delete",
+      "view": "User.VehicleProfile.Get",
       "manage": "User.VehicleProfile.Update"
     }
   },
-  "system.app-registration.app-clients": {
-    "surfaceKey": "system.app-registration.app-clients",
+  "system.aaa.entity-roles": {
+    "surfaceKey": "system.aaa.entity-roles",
     "archetype": "managed-list",
     "backend": "core",
-    "description": "PLACEHOLDER — description for \"system.app-registration.app-clients\". Set it in src/portal/derivation/surface-descriptions.json and re-run the builder.",
-    "readModel": {
-      "dataSourceType": "view",
-      "dataSourceValue": "Vi_SPC_AppClientListSummary",
-      "select": [
-        "Id",
-        "Title",
-        "ClientId",
-        "AppTypeId",
-        "IsInactive",
-        "CreatedAt_UTC",
-        "CreatedBy",
-        "ModifiedAt_UTC",
-        "ModifiedBy",
-        "RecordDeleted",
-        "AppTypeTitle"
-      ],
-      "defaultSortKey": "Id",
-      "defaultPageSize": 10,
-      "pageSizeOptions": [
-        5,
-        10,
-        25,
-        50
-      ],
-      "pendingViewOrder": null,
-      "processing": "backend"
-    },
-    "columns": [
-      {
-        "field": "Title",
-        "title": "Title",
-        "type": "text",
-        "sortable": true
-      },
-      {
-        "field": "IsInactive",
-        "title": "Is Inactive",
-        "type": "text",
-        "sortable": true
-      },
-      {
-        "field": "AppTypeTitle",
-        "title": "App Type Title",
-        "type": "text",
-        "sortable": true
-      }
-    ],
-    "rowActions": [
-      {
-        "id": "view",
-        "title": "View"
-      }
-    ],
-    "headerActions": [],
-    "capability": {
-      "create": "User.AaaAppClients.Create",
-      "delete": "User.AaaAppClients.Delete",
-      "view": "User.AaaAppClients.Get",
-      "manage": "User.AaaAppClients.Update"
-    }
-  },
-  "system.app-registration.app-types": {
-    "surfaceKey": "system.app-registration.app-types",
-    "archetype": "managed-list",
-    "backend": "core",
-    "description": "PLACEHOLDER — description for \"system.app-registration.app-types\". Set it in src/portal/derivation/surface-descriptions.json and re-run the builder.",
+    "description": "PLACEHOLDER — description for \"system.aaa.entity-roles\". Set it in src/portal/derivation/surface-descriptions.json and re-run the builder.",
     "readModel": {
       "dataSourceType": "table",
-      "dataSourceValue": "H_AAA_AppTypes",
+      "dataSourceValue": "H_AAA_EntityRoles",
       "select": [
         "Id",
-        "Code",
         "Title",
+        "EntityId",
+        "ActENUM",
+        "IsDefault",
         "CreatedAt_UTC",
         "CreatedBy",
         "ModifiedAt_UTC",
@@ -1108,14 +1029,88 @@
     },
     "columns": [
       {
-        "field": "Code",
-        "title": "Code",
+        "field": "Title",
+        "title": "Title",
         "type": "text",
         "sortable": true
       },
       {
+        "field": "ActENUM",
+        "title": "Act ENUM",
+        "type": "text",
+        "sortable": true,
+        "enumTable": "H_ENUM_Actors"
+      },
+      {
+        "field": "IsDefault",
+        "title": "Is Default",
+        "type": "text",
+        "sortable": true
+      }
+    ],
+    "rowActions": [
+      {
+        "id": "manage",
+        "title": "Manage"
+      },
+      {
+        "id": "delete",
+        "title": "Delete",
+        "treatment": "delete"
+      }
+    ],
+    "headerActions": [
+      {
+        "id": "new",
+        "title": "New"
+      }
+    ],
+    "capability": {
+      "create": "User.AaaEntityRoles.Create",
+      "delete": "User.AaaEntityRoles.Delete",
+      "view": "User.AaaEntityRoles.Get",
+      "manage": "User.AaaEntityRoles.Update"
+    }
+  },
+  "system.aaa.permissions": {
+    "surfaceKey": "system.aaa.permissions",
+    "archetype": "read-only-list",
+    "backend": "core",
+    "description": "PLACEHOLDER — description for \"system.aaa.permissions\". Set it in src/portal/derivation/surface-descriptions.json and re-run the builder.",
+    "readModel": {
+      "dataSourceType": "table",
+      "dataSourceValue": "H_AAA_Permissions",
+      "select": [
+        "Id",
+        "Title",
+        "CodeUri",
+        "CreatedAt_UTC",
+        "CreatedBy",
+        "ModifiedAt_UTC",
+        "ModifiedBy",
+        "RecordDeleted"
+      ],
+      "defaultSortKey": "Id",
+      "defaultPageSize": 10,
+      "pageSizeOptions": [
+        5,
+        10,
+        25,
+        50
+      ],
+      "pendingViewOrder": null,
+      "processing": "backend"
+    },
+    "columns": [
+      {
         "field": "Title",
         "title": "Title",
+        "type": "text",
+        "sortable": true
+      },
+      {
+        "field": "CodeUri",
+        "title": "Code Uri",
         "type": "text",
         "sortable": true
       }
@@ -1128,17 +1123,94 @@
     ],
     "headerActions": [],
     "capability": {
-      "create": "User.AaaAppTypes.Create",
-      "delete": "User.AaaAppTypes.Delete",
-      "view": "User.AaaAppTypes.Get",
-      "manage": "User.AaaAppTypes.Update"
+      "create": "User.AaaPermissions.Create",
+      "delete": "User.AaaPermissions.Delete",
+      "view": "User.AaaPermissions.Get",
+      "manage": "User.AaaPermissions.Update"
     }
   },
-  "system.configurations.action-config-bases": {
-    "surfaceKey": "system.configurations.action-config-bases",
+  "system.aaa.scenarios": {
+    "surfaceKey": "system.aaa.scenarios",
     "archetype": "managed-list",
     "backend": "core",
-    "description": "PLACEHOLDER — description for \"system.configurations.action-config-bases\". Set it in src/portal/derivation/surface-descriptions.json and re-run the builder.",
+    "description": "PLACEHOLDER — description for \"system.aaa.scenarios\". Set it in src/portal/derivation/surface-descriptions.json and re-run the builder.",
+    "readModel": {
+      "dataSourceType": "view",
+      "dataSourceValue": "Vi_SPC_ScenarioListSummary",
+      "select": [
+        "Id",
+        "Description",
+        "ActivityClassENUM",
+        "ClientEntityId",
+        "RecordKey",
+        "CreatedAt_UTC",
+        "CreatedBy",
+        "ModifiedAt_UTC",
+        "ModifiedBy",
+        "RecordDeleted",
+        "ClientEntityTitle"
+      ],
+      "defaultSortKey": "Id",
+      "defaultPageSize": 10,
+      "pageSizeOptions": [
+        5,
+        10,
+        25,
+        50
+      ],
+      "pendingViewOrder": null,
+      "processing": "backend"
+    },
+    "columns": [
+      {
+        "field": "Description",
+        "title": "Description",
+        "type": "text",
+        "sortable": true
+      },
+      {
+        "field": "ActivityClassENUM",
+        "title": "Activity Class ENUM",
+        "type": "text",
+        "sortable": true,
+        "enumTable": "H_ENUM_ActivityClasses"
+      },
+      {
+        "field": "ClientEntityTitle",
+        "title": "Client Entity Title",
+        "type": "text",
+        "sortable": true
+      }
+    ],
+    "rowActions": [
+      {
+        "id": "manage",
+        "title": "Manage"
+      },
+      {
+        "id": "delete",
+        "title": "Delete",
+        "treatment": "delete"
+      }
+    ],
+    "headerActions": [
+      {
+        "id": "new",
+        "title": "New"
+      }
+    ],
+    "capability": {
+      "create": "User.AaaScenarios.Create",
+      "delete": "User.AaaScenarios.Delete",
+      "view": "User.AaaScenarios.Get",
+      "manage": "User.AaaScenarios.Update"
+    }
+  },
+  "system.cfg.action-config-bases": {
+    "surfaceKey": "system.cfg.action-config-bases",
+    "archetype": "managed-list",
+    "backend": "core",
+    "description": "PLACEHOLDER — description for \"system.cfg.action-config-bases\". Set it in src/portal/derivation/surface-descriptions.json and re-run the builder.",
     "readModel": {
       "dataSourceType": "table",
       "dataSourceValue": "H_CFG_ActionConfigBases",
@@ -1146,7 +1218,9 @@
         "Id",
         "Code",
         "Description",
-        "RecordKey",
+        "DefaultSkipsRowScoping",
+        "IsInheritable",
+        "IsSystemManaged",
         "CreatedAt_UTC",
         "CreatedBy",
         "ModifiedAt_UTC",
@@ -1176,6 +1250,24 @@
         "title": "Description",
         "type": "text",
         "sortable": true
+      },
+      {
+        "field": "DefaultSkipsRowScoping",
+        "title": "Default Skips Row Scoping",
+        "type": "text",
+        "sortable": true
+      },
+      {
+        "field": "IsInheritable",
+        "title": "Is Inheritable",
+        "type": "text",
+        "sortable": true
+      },
+      {
+        "field": "IsSystemManaged",
+        "title": "Is System Managed",
+        "type": "text",
+        "sortable": true
       }
     ],
     "rowActions": [
@@ -1202,37 +1294,26 @@
       "manage": "User.CfgActionConfigBases.Update"
     }
   },
-  "system.configurations.actor-configs": {
-    "surfaceKey": "system.configurations.actor-configs",
-    "archetype": "managed-list",
+  "system.fin.payment-accounts": {
+    "surfaceKey": "system.fin.payment-accounts",
+    "archetype": "read-only-list",
     "backend": "core",
-    "description": "PLACEHOLDER — description for \"system.configurations.actor-configs\". Set it in src/portal/derivation/surface-descriptions.json and re-run the builder.",
+    "description": "PLACEHOLDER — description for \"system.fin.payment-accounts\". Set it in src/portal/derivation/surface-descriptions.json and re-run the builder.",
     "readModel": {
       "dataSourceType": "view",
-      "dataSourceValue": "Vi_SPC_ActorConfigListSummary",
+      "dataSourceValue": "Vi_SPC_PaymentAccountListSummary",
       "select": [
         "Id",
-        "EntityId",
-        "VehicleId",
-        "UserId",
-        "ActENUM",
-        "ScenarioId",
-        "ConfigBaseId",
-        "Value",
-        "IsOverridable",
+        "OwnerEntityId",
+        "Description",
+        "ProviderENUM",
+        "NonCredentialData_fsx",
         "Signature",
         "CreatedAt_UTC",
         "CreatedBy",
         "ModifiedAt_UTC",
         "ModifiedBy",
-        "RecordDeleted",
-        "ScenarioTitle",
-        "ConfigBaseCode",
-        "Firstname_fsx",
-        "Lastname_fsx",
-        "Username",
-        "Email_fsx",
-        "CellPhone_fsx"
+        "OwnerEntityTitle"
       ],
       "defaultSortKey": "Id",
       "defaultPageSize": 10,
@@ -1247,21 +1328,20 @@
     },
     "columns": [
       {
-        "field": "ActENUM",
-        "title": "Act ENUM",
-        "type": "text",
-        "sortable": true,
-        "enumTable": "H_ENUM_Actors"
-      },
-      {
-        "field": "Value",
-        "title": "Value",
+        "field": "Description",
+        "title": "Description",
         "type": "text",
         "sortable": true
       },
       {
-        "field": "IsOverridable",
-        "title": "Is Overridable",
+        "field": "ProviderENUM",
+        "title": "Provider ENUM",
+        "type": "text",
+        "sortable": true
+      },
+      {
+        "field": "NonCredentialData_fsx",
+        "title": "Non Credential Data",
         "type": "text",
         "sortable": true
       },
@@ -1272,368 +1352,20 @@
         "sortable": true
       },
       {
-        "field": "ScenarioTitle",
-        "title": "Scenario Title",
-        "type": "text",
-        "sortable": true
-      },
-      {
-        "field": "ConfigBaseCode",
-        "title": "Config Base Code",
-        "type": "text",
-        "sortable": true
-      },
-      {
-        "field": "Firstname_fsx",
-        "title": "Firstname",
-        "type": "text",
-        "sortable": true
-      },
-      {
-        "field": "Lastname_fsx",
-        "title": "Lastname",
-        "type": "text",
-        "sortable": true
-      },
-      {
-        "field": "Username",
-        "title": "Username",
-        "type": "text",
-        "sortable": true
-      },
-      {
-        "field": "Email_fsx",
-        "title": "Email",
-        "type": "text",
-        "sortable": true
-      },
-      {
-        "field": "CellPhone_fsx",
-        "title": "Cell Phone",
+        "field": "OwnerEntityTitle",
+        "title": "Owner Entity Title",
         "type": "text",
         "sortable": true
       }
     ],
     "rowActions": [
       {
-        "id": "manage",
-        "title": "Manage"
-      },
-      {
-        "id": "delete",
-        "title": "Delete",
-        "treatment": "delete"
+        "id": "view",
+        "title": "View"
       }
     ],
-    "headerActions": [
-      {
-        "id": "new",
-        "title": "New"
-      }
-    ],
-    "capability": {
-      "create": "User.CfgActorConfigs.Create",
-      "delete": "User.CfgActorConfigs.Delete",
-      "view": "User.CfgActorConfigs.Get",
-      "manage": "User.CfgActorConfigs.Update"
-    }
-  },
-  "system.configurations.entity-configs": {
-    "surfaceKey": "system.configurations.entity-configs",
-    "archetype": "managed-list",
-    "backend": "gd",
-    "description": "PLACEHOLDER — description for \"system.configurations.entity-configs\". Set it in src/portal/derivation/surface-descriptions.json and re-run the builder.",
-    "readModel": {
-      "dataSourceType": "view",
-      "dataSourceValue": "Vi_SPC_EntityConfigListSummary",
-      "select": [
-        "Id",
-        "PermitIssuerId",
-        "HUBId",
-        "DistributorId",
-        "CVOId",
-        "VehicleId",
-        "DriverId",
-        "ActENUM",
-        "ScenarioId",
-        "ConfigBaseId",
-        "Value",
-        "IsOverridable",
-        "Signature",
-        "CreatedAt_UTC",
-        "CreatedBy",
-        "ModifiedAt_UTC",
-        "ModifiedBy",
-        "RecordDeleted",
-        "PermitIssuerTitle",
-        "ConfigBaseCode",
-        "DistributorTitle",
-        "ScenarioTitle",
-        "CVOTitle",
-        "HUBTitle"
-      ],
-      "defaultSortKey": "Id",
-      "defaultPageSize": 10,
-      "pageSizeOptions": [
-        5,
-        10,
-        25,
-        50
-      ],
-      "pendingViewOrder": null,
-      "processing": "backend"
-    },
-    "columns": [
-      {
-        "field": "ActENUM",
-        "title": "Act ENUM",
-        "type": "text",
-        "sortable": true,
-        "enumTable": "H_ENUM_Actors"
-      },
-      {
-        "field": "Value",
-        "title": "Value",
-        "type": "text",
-        "sortable": true
-      },
-      {
-        "field": "IsOverridable",
-        "title": "Is Overridable",
-        "type": "text",
-        "sortable": true
-      },
-      {
-        "field": "Signature",
-        "title": "Signature",
-        "type": "text",
-        "sortable": true
-      },
-      {
-        "field": "PermitIssuerTitle",
-        "title": "Permit Issuer Title",
-        "type": "text",
-        "sortable": true
-      },
-      {
-        "field": "ConfigBaseCode",
-        "title": "Config Base Code",
-        "type": "text",
-        "sortable": true
-      },
-      {
-        "field": "DistributorTitle",
-        "title": "Distributor Title",
-        "type": "text",
-        "sortable": true
-      },
-      {
-        "field": "ScenarioTitle",
-        "title": "Scenario Title",
-        "type": "text",
-        "sortable": true
-      },
-      {
-        "field": "CVOTitle",
-        "title": "CVOTitle",
-        "type": "text",
-        "sortable": true
-      },
-      {
-        "field": "HUBTitle",
-        "title": "HUBTitle",
-        "type": "text",
-        "sortable": true
-      }
-    ],
-    "rowActions": [
-      {
-        "id": "manage",
-        "title": "Manage"
-      },
-      {
-        "id": "delete",
-        "title": "Delete",
-        "treatment": "delete"
-      }
-    ],
-    "headerActions": [
-      {
-        "id": "new",
-        "title": "New"
-      }
-    ],
-    "capability": {
-      "create": "User.CfgEntityConfigs.Create",
-      "delete": "User.CfgEntityConfigs.Delete",
-      "view": "User.CfgEntityConfigs.Get",
-      "manage": "User.CfgEntityConfigs.Update"
-    }
-  },
-  "system.configurations.global-configs": {
-    "surfaceKey": "system.configurations.global-configs",
-    "archetype": "managed-list",
-    "backend": "core",
-    "description": "PLACEHOLDER — description for \"system.configurations.global-configs\". Set it in src/portal/derivation/surface-descriptions.json and re-run the builder.",
-    "readModel": {
-      "dataSourceType": "view",
-      "dataSourceValue": "Vi_SPC_GlobalConfigListSummary",
-      "select": [
-        "Id",
-        "ConfigBaseId",
-        "Value",
-        "IsOverridable",
-        "Signature",
-        "CreatedAt_UTC",
-        "CreatedBy",
-        "ModifiedAt_UTC",
-        "ModifiedBy",
-        "RecordDeleted",
-        "ConfigBaseCode"
-      ],
-      "defaultSortKey": "Id",
-      "defaultPageSize": 10,
-      "pageSizeOptions": [
-        5,
-        10,
-        25,
-        50
-      ],
-      "pendingViewOrder": null,
-      "processing": "backend"
-    },
-    "columns": [
-      {
-        "field": "Value",
-        "title": "Value",
-        "type": "text",
-        "sortable": true
-      },
-      {
-        "field": "IsOverridable",
-        "title": "Is Overridable",
-        "type": "text",
-        "sortable": true
-      },
-      {
-        "field": "Signature",
-        "title": "Signature",
-        "type": "text",
-        "sortable": true
-      },
-      {
-        "field": "ConfigBaseCode",
-        "title": "Config Base Code",
-        "type": "text",
-        "sortable": true
-      }
-    ],
-    "rowActions": [
-      {
-        "id": "manage",
-        "title": "Manage"
-      },
-      {
-        "id": "delete",
-        "title": "Delete",
-        "treatment": "delete"
-      }
-    ],
-    "headerActions": [
-      {
-        "id": "new",
-        "title": "New"
-      }
-    ],
-    "capability": {
-      "create": "User.CfgGlobalConfigs.Create",
-      "delete": "User.CfgGlobalConfigs.Delete",
-      "view": "User.CfgGlobalConfigs.Get",
-      "manage": "User.CfgGlobalConfigs.Update"
-    }
-  },
-  "system.notification-definitions.templates": {
-    "surfaceKey": "system.notification-definitions.templates",
-    "archetype": "managed-list",
-    "backend": "ntf",
-    "description": "PLACEHOLDER — description for \"system.notification-definitions.templates\". Set it in src/portal/derivation/surface-descriptions.json and re-run the builder.",
-    "readModel": {
-      "dataSourceType": "table",
-      "dataSourceValue": "H_NotificationTemplateSettings",
-      "select": [
-        "Id",
-        "NotificationTypeENUM",
-        "NotificationTemplateENUM",
-        "NotificationPlatformENUM",
-        "Settings",
-        "CreatedAt_UTC",
-        "CreatedBy",
-        "ModifiedAt_UTC",
-        "ModifiedBy",
-        "RecordDeleted"
-      ],
-      "defaultSortKey": "Id",
-      "defaultPageSize": 10,
-      "pageSizeOptions": [
-        5,
-        10,
-        25,
-        50
-      ],
-      "pendingViewOrder": null,
-      "processing": "backend"
-    },
-    "columns": [
-      {
-        "field": "NotificationTypeENUM",
-        "title": "Notification Type ENUM",
-        "type": "text",
-        "sortable": true
-      },
-      {
-        "field": "NotificationTemplateENUM",
-        "title": "Notification Template ENUM",
-        "type": "text",
-        "sortable": true,
-        "enumTable": "H_ENUM_NotificationTemplates"
-      },
-      {
-        "field": "NotificationPlatformENUM",
-        "title": "Notification Platform ENUM",
-        "type": "text",
-        "sortable": true,
-        "enumTable": "H_ENUM_NotificationPlatforms"
-      },
-      {
-        "field": "Settings",
-        "title": "Settings",
-        "type": "text",
-        "sortable": true
-      }
-    ],
-    "rowActions": [
-      {
-        "id": "manage",
-        "title": "Manage"
-      },
-      {
-        "id": "delete",
-        "title": "Delete",
-        "treatment": "delete"
-      }
-    ],
-    "headerActions": [
-      {
-        "id": "new",
-        "title": "New"
-      }
-    ],
-    "capability": {
-      "create": "User.NotificationTemplateSettings.Create",
-      "delete": "User.NotificationTemplateSettings.Delete",
-      "view": "User.NotificationTemplateSettings.Get",
-      "manage": "User.NotificationTemplateSettings.Update"
-    }
+    "headerActions": [],
+    "capability": {}
   },
   "system.permit-management.permit-issuers": {
     "surfaceKey": "system.permit-management.permit-issuers",
@@ -1692,8 +1424,8 @@
     ],
     "capability": {
       "create": "User.PermitIssuers.Create",
-      "view": "User.PermitIssuers.Get",
       "delete": "User.PermitIssuers.Delete",
+      "view": "User.PermitIssuers.Get",
       "manage": "User.PermitIssuers.Update"
     }
   },
@@ -1707,12 +1439,21 @@
       "dataSourceValue": "H_PermitTypes",
       "select": [
         "Id",
-        "ActENUM",
+        "PromotionActENUM",
+        "CounterpartActENUM",
         "ActivityClassENUM",
         "Title",
         "AllowedServiceCategories",
         "Extendable",
         "ProfileDependant",
+        "RequiredByIncorporation",
+        "RequiredByOwnership",
+        "RequiredByAct",
+        "RequiredByRelation",
+        "MultiHolderAllowed",
+        "Promotee",
+        "PresentedAtSignup",
+        "VerificationRequired",
         "RecordKey",
         "CreatedAt_UTC",
         "CreatedBy",
@@ -1733,11 +1474,16 @@
     },
     "columns": [
       {
-        "field": "ActENUM",
-        "title": "Act ENUM",
+        "field": "PromotionActENUM",
+        "title": "Promotion Act ENUM",
         "type": "text",
-        "sortable": true,
-        "enumTable": "H_ENUM_Actors"
+        "sortable": true
+      },
+      {
+        "field": "CounterpartActENUM",
+        "title": "Counterpart Act ENUM",
+        "type": "text",
+        "sortable": true
       },
       {
         "field": "ActivityClassENUM",
@@ -1769,6 +1515,54 @@
         "title": "Profile Dependant",
         "type": "text",
         "sortable": true
+      },
+      {
+        "field": "RequiredByIncorporation",
+        "title": "Required By Incorporation",
+        "type": "text",
+        "sortable": true
+      },
+      {
+        "field": "RequiredByOwnership",
+        "title": "Required By Ownership",
+        "type": "text",
+        "sortable": true
+      },
+      {
+        "field": "RequiredByAct",
+        "title": "Required By Act",
+        "type": "text",
+        "sortable": true
+      },
+      {
+        "field": "RequiredByRelation",
+        "title": "Required By Relation",
+        "type": "text",
+        "sortable": true
+      },
+      {
+        "field": "MultiHolderAllowed",
+        "title": "Multi Holder Allowed",
+        "type": "text",
+        "sortable": true
+      },
+      {
+        "field": "Promotee",
+        "title": "Promotee",
+        "type": "text",
+        "sortable": true
+      },
+      {
+        "field": "PresentedAtSignup",
+        "title": "Presented At Signup",
+        "type": "text",
+        "sortable": true
+      },
+      {
+        "field": "VerificationRequired",
+        "title": "Verification Required",
+        "type": "text",
+        "sortable": true
       }
     ],
     "rowActions": [
@@ -1795,11 +1589,11 @@
       "manage": "User.PermitTypes.Update"
     }
   },
-  "transport.batches": {
-    "surfaceKey": "transport.batches",
+  "transport.transport-batches": {
+    "surfaceKey": "transport.transport-batches",
     "archetype": "production-workbench",
     "backend": "core",
-    "description": "PLACEHOLDER — description for \"transport.batches\". Set it in src/portal/derivation/surface-descriptions.json and re-run the builder.",
+    "description": "PLACEHOLDER — description for \"transport.transport-batches\". Set it in src/portal/derivation/surface-descriptions.json and re-run the builder.",
     "readModel": {
       "dataSourceType": "view",
       "dataSourceValue": "Vi_SPC_BatchListSummary",
@@ -1814,7 +1608,6 @@
         "AllowedDiscountPercent",
         "IsEditable",
         "IsChargePerItem",
-        "RecordKey",
         "CreatedAt_UTC",
         "CreatedBy",
         "ModifiedAt_UTC",
@@ -1907,20 +1700,133 @@
       "manage": "User.TransportBatches.Update"
     }
   },
-  "transport.deliveries": {
-    "surfaceKey": "transport.deliveries",
+  "transport.transport-fare-authorities": {
+    "surfaceKey": "transport.transport-fare-authorities",
     "archetype": "production-workbench",
     "backend": "core",
-    "description": "PLACEHOLDER — description for \"transport.deliveries\". Set it in src/portal/derivation/surface-descriptions.json and re-run the builder.",
+    "description": "PLACEHOLDER — description for \"transport.transport-fare-authorities\". Set it in src/portal/derivation/surface-descriptions.json and re-run the builder.",
     "readModel": {
       "dataSourceType": "view",
-      "dataSourceValue": "Vi_SPC_DeliveryListSummary",
+      "dataSourceValue": "Vi_SPC_FareAuthorityListSummary",
+      "select": [
+        "Id",
+        "HUBId",
+        "DistributorId",
+        "CVOId",
+        "TransportCategory",
+        "ServiceCategory",
+        "VehicleType",
+        "ServiceClass",
+        "CreatedAt_UTC",
+        "CreatedBy",
+        "ModifiedAt_UTC",
+        "ModifiedBy",
+        "RecordActive",
+        "CVOTitle",
+        "DistributorTitle",
+        "HUBTitle"
+      ],
+      "defaultSortKey": "Id",
+      "defaultPageSize": 10,
+      "pageSizeOptions": [
+        5,
+        10,
+        25,
+        50
+      ],
+      "pendingViewOrder": null,
+      "processing": "backend"
+    },
+    "columns": [
+      {
+        "field": "TransportCategory",
+        "title": "Transport Category",
+        "type": "text",
+        "sortable": true,
+        "enumTable": "H_ENUM_TransportCategories"
+      },
+      {
+        "field": "ServiceCategory",
+        "title": "Service Category",
+        "type": "text",
+        "sortable": true,
+        "enumTable": "H_ENUM_ServiceCategories"
+      },
+      {
+        "field": "VehicleType",
+        "title": "Vehicle Type",
+        "type": "text",
+        "sortable": true,
+        "enumTable": "H_ENUM_VehicleTypes"
+      },
+      {
+        "field": "ServiceClass",
+        "title": "Service Class",
+        "type": "text",
+        "sortable": true,
+        "enumTable": "H_ENUM_ServiceClasses"
+      },
+      {
+        "field": "RecordActive",
+        "title": "Record Active",
+        "type": "text",
+        "sortable": true
+      },
+      {
+        "field": "CVOTitle",
+        "title": "CVOTitle",
+        "type": "text",
+        "sortable": true
+      },
+      {
+        "field": "DistributorTitle",
+        "title": "Distributor Title",
+        "type": "text",
+        "sortable": true
+      },
+      {
+        "field": "HUBTitle",
+        "title": "HUBTitle",
+        "type": "text",
+        "sortable": true
+      }
+    ],
+    "rowActions": [
+      {
+        "id": "manage",
+        "title": "Manage"
+      },
+      {
+        "id": "delete",
+        "title": "Delete",
+        "treatment": "delete"
+      }
+    ],
+    "headerActions": [
+      {
+        "id": "new",
+        "title": "New"
+      }
+    ],
+    "capability": {}
+  },
+  "transport.transport-req-deliveries": {
+    "surfaceKey": "transport.transport-req-deliveries",
+    "archetype": "production-workbench",
+    "backend": "core",
+    "description": "PLACEHOLDER — description for \"transport.transport-req-deliveries\". Set it in src/portal/derivation/surface-descriptions.json and re-run the builder.",
+    "readModel": {
+      "dataSourceType": "view",
+      "dataSourceValue": "Vi_SPC_ReqDeliveryListSummary",
       "select": [
         "Id",
         "IsEditable",
         "CustomerId",
+        "HUBId",
         "DistributorId",
         "CVOId",
+        "VehicleId",
+        "DriverId",
         "FromContactLocationId",
         "ToContactLocationId",
         "PickupAfterDateTime",
@@ -1937,6 +1843,8 @@
         "ActionOnAbsentReceiver",
         "Comments",
         "FareAtSubmission",
+        "Currency",
+        "BaseFareCalculationId",
         "PromoCode",
         "PaymentCategory",
         "PaymentMethod",
@@ -1947,9 +1855,10 @@
         "ModifiedAt_UTC",
         "ModifiedBy",
         "RecordDeleted",
-        "DistributorTitle",
         "CVOTitle",
-        "CustomerTitle"
+        "CustomerTitle",
+        "DistributorTitle",
+        "HUBTitle"
       ],
       "defaultSortKey": "Id",
       "defaultPageSize": 10,
@@ -2056,6 +1965,12 @@
         "sortable": true
       },
       {
+        "field": "Currency",
+        "title": "Currency",
+        "type": "text",
+        "sortable": true
+      },
+      {
         "field": "PromoCode",
         "title": "Promo Code",
         "type": "text",
@@ -2081,12 +1996,6 @@
         "enumTable": "H_ENUM_TransportRequestStatuses"
       },
       {
-        "field": "DistributorTitle",
-        "title": "Distributor Title",
-        "type": "text",
-        "sortable": true
-      },
-      {
         "field": "CVOTitle",
         "title": "CVOTitle",
         "type": "text",
@@ -2095,6 +2004,18 @@
       {
         "field": "CustomerTitle",
         "title": "Customer Title",
+        "type": "text",
+        "sortable": true
+      },
+      {
+        "field": "DistributorTitle",
+        "title": "Distributor Title",
+        "type": "text",
+        "sortable": true
+      },
+      {
+        "field": "HUBTitle",
+        "title": "HUBTitle",
         "type": "text",
         "sortable": true
       }
@@ -2123,179 +2044,23 @@
       "manage": "User.TransportReqDeliveries.Update"
     }
   },
-  "transport.dispatch": {
-    "surfaceKey": "transport.dispatch",
+  "transport.transport-req-rides": {
+    "surfaceKey": "transport.transport-req-rides",
     "archetype": "production-workbench",
     "backend": "core",
-    "description": "PLACEHOLDER — description for \"transport.dispatch\". Set it in src/portal/derivation/surface-descriptions.json and re-run the builder.",
+    "description": "PLACEHOLDER — description for \"transport.transport-req-rides\". Set it in src/portal/derivation/surface-descriptions.json and re-run the builder.",
     "readModel": {
       "dataSourceType": "view",
-      "dataSourceValue": "Vi_SPC_DispatchListSummary",
-      "select": [
-        "Id",
-        "FMS_OvId",
-        "BatchId",
-        "PickupZoneId",
-        "CVOId",
-        "VehicleId",
-        "DriverId",
-        "CurrentStatus",
-        "OfferType",
-        "PaidTripFare",
-        "PaidAddonFee",
-        "AppliedDiscount",
-        "PaidTip",
-        "PaidToll",
-        "ActualTotalFareAtTripEnd",
-        "DriverAgreedFareAmount",
-        "EnforceItemsCreationSequense",
-        "PaymentTransactionNumber",
-        "ExtraData",
-        "CreatedAt_UTC",
-        "CreatedBy",
-        "ModifiedAt_UTC",
-        "ModifiedBy",
-        "RecordDeleted",
-        "CVOTitle",
-        "PickupZoneTitle"
-      ],
-      "defaultSortKey": "Id",
-      "defaultPageSize": 10,
-      "pageSizeOptions": [
-        5,
-        10,
-        25,
-        50
-      ],
-      "pendingViewOrder": null,
-      "processing": "backend"
-    },
-    "columns": [
-      {
-        "field": "CurrentStatus",
-        "title": "Current Status",
-        "type": "status",
-        "sortable": true,
-        "enumTable": "H_ENUM_TransportTransactStatuses"
-      },
-      {
-        "field": "OfferType",
-        "title": "Offer Type",
-        "type": "text",
-        "sortable": true,
-        "enumTable": "H_ENUM_TransportTransactOfferTypes"
-      },
-      {
-        "field": "PaidTripFare",
-        "title": "Paid Trip Fare",
-        "type": "amount",
-        "sortable": true
-      },
-      {
-        "field": "PaidAddonFee",
-        "title": "Paid Addon Fee",
-        "type": "amount",
-        "sortable": true
-      },
-      {
-        "field": "AppliedDiscount",
-        "title": "Applied Discount",
-        "type": "number",
-        "sortable": true
-      },
-      {
-        "field": "PaidTip",
-        "title": "Paid Tip",
-        "type": "amount",
-        "sortable": true
-      },
-      {
-        "field": "PaidToll",
-        "title": "Paid Toll",
-        "type": "amount",
-        "sortable": true
-      },
-      {
-        "field": "ActualTotalFareAtTripEnd",
-        "title": "Actual Total Fare At Trip End",
-        "type": "amount",
-        "sortable": true
-      },
-      {
-        "field": "DriverAgreedFareAmount",
-        "title": "Driver Agreed Fare Amount",
-        "type": "amount",
-        "sortable": true
-      },
-      {
-        "field": "EnforceItemsCreationSequense",
-        "title": "Enforce Items Creation Sequense",
-        "type": "text",
-        "sortable": true
-      },
-      {
-        "field": "PaymentTransactionNumber",
-        "title": "Payment Transaction Number",
-        "type": "text",
-        "sortable": true
-      },
-      {
-        "field": "ExtraData",
-        "title": "Extra Data",
-        "type": "text",
-        "sortable": true
-      },
-      {
-        "field": "CVOTitle",
-        "title": "CVOTitle",
-        "type": "text",
-        "sortable": true
-      },
-      {
-        "field": "PickupZoneTitle",
-        "title": "Pickup Zone Title",
-        "type": "text",
-        "sortable": true
-      }
-    ],
-    "rowActions": [
-      {
-        "id": "manage",
-        "title": "Manage"
-      },
-      {
-        "id": "delete",
-        "title": "Delete",
-        "treatment": "delete"
-      }
-    ],
-    "headerActions": [
-      {
-        "id": "new",
-        "title": "New"
-      }
-    ],
-    "capability": {
-      "create": "User.TransportTransacts.Create",
-      "delete": "User.TransportTransacts.Delete",
-      "view": "User.TransportTransacts.Get",
-      "manage": "User.TransportTransacts.Update"
-    }
-  },
-  "transport.rides": {
-    "surfaceKey": "transport.rides",
-    "archetype": "production-workbench",
-    "backend": "core",
-    "description": "PLACEHOLDER — description for \"transport.rides\". Set it in src/portal/derivation/surface-descriptions.json and re-run the builder.",
-    "readModel": {
-      "dataSourceType": "view",
-      "dataSourceValue": "Vi_SPC_RideListSummary",
+      "dataSourceValue": "Vi_SPC_ReqRideListSummary",
       "select": [
         "Id",
         "IsEditable",
         "CustomerId",
+        "HUBId",
         "DistributorId",
         "CVOId",
+        "VehicleId",
+        "DriverId",
         "FromContactLocationId",
         "ToContactLocationId",
         "PickupAfterDateTime",
@@ -2315,6 +2080,8 @@
         "FeaturesJSON",
         "Comments",
         "FareAtSubmission",
+        "Currency",
+        "BaseFareCalculationId",
         "PromoCode",
         "PaymentCategory",
         "PaymentMethod",
@@ -2328,7 +2095,8 @@
         "RecordDeleted",
         "CVOTitle",
         "CustomerTitle",
-        "DistributorTitle"
+        "DistributorTitle",
+        "HUBTitle"
       ],
       "defaultSortKey": "Id",
       "defaultPageSize": 10,
@@ -2454,6 +2222,12 @@
         "sortable": true
       },
       {
+        "field": "Currency",
+        "title": "Currency",
+        "type": "text",
+        "sortable": true
+      },
+      {
         "field": "PromoCode",
         "title": "Promo Code",
         "type": "text",
@@ -2501,6 +2275,12 @@
         "title": "Distributor Title",
         "type": "text",
         "sortable": true
+      },
+      {
+        "field": "HUBTitle",
+        "title": "HUBTitle",
+        "type": "text",
+        "sortable": true
       }
     ],
     "rowActions": [
@@ -2527,110 +2307,42 @@
       "manage": "User.TransportReqRides.Update"
     }
   },
-  "transport.setup.contact-locations": {
-    "surfaceKey": "transport.setup.contact-locations",
-    "archetype": "managed-list",
+  "transport.transport-transacts": {
+    "surfaceKey": "transport.transport-transacts",
+    "archetype": "production-workbench",
     "backend": "core",
-    "description": "PLACEHOLDER — description for \"transport.setup.contact-locations\". Set it in src/portal/derivation/surface-descriptions.json and re-run the builder.",
+    "description": "PLACEHOLDER — description for \"transport.transport-transacts\". Set it in src/portal/derivation/surface-descriptions.json and re-run the builder.",
     "readModel": {
       "dataSourceType": "view",
-      "dataSourceValue": "Vi_SPC_ContactLocationListSummary",
+      "dataSourceValue": "Vi_SPC_TransactListSummary",
       "select": [
         "Id",
-        "ContactId",
-        "FavAdrLabel",
-        "LocationId",
-        "CreatedAt_UTC",
-        "CreatedBy",
-        "ModifiedAt_UTC",
-        "ModifiedBy",
-        "RecordDeleted",
-        "LocationTitle",
-        "ContactTitle"
-      ],
-      "defaultSortKey": "Id",
-      "defaultPageSize": 10,
-      "pageSizeOptions": [
-        5,
-        10,
-        25,
-        50
-      ],
-      "pendingViewOrder": null,
-      "processing": "backend"
-    },
-    "columns": [
-      {
-        "field": "FavAdrLabel",
-        "title": "Fav Adr Label",
-        "type": "text",
-        "sortable": true
-      },
-      {
-        "field": "LocationTitle",
-        "title": "Location Title",
-        "type": "text",
-        "sortable": true
-      },
-      {
-        "field": "ContactTitle",
-        "title": "Contact Title",
-        "type": "text",
-        "sortable": true
-      }
-    ],
-    "rowActions": [
-      {
-        "id": "manage",
-        "title": "Manage"
-      },
-      {
-        "id": "delete",
-        "title": "Delete",
-        "treatment": "delete"
-      }
-    ],
-    "headerActions": [
-      {
-        "id": "new",
-        "title": "New"
-      }
-    ],
-    "capability": {
-      "create": "User.TransportContactLocations.Create",
-      "delete": "User.TransportContactLocations.Delete",
-      "view": "User.TransportContactLocations.Get",
-      "manage": "User.TransportContactLocations.Update"
-    }
-  },
-  "transport.setup.fare-base-inclutions": {
-    "surfaceKey": "transport.setup.fare-base-inclutions",
-    "archetype": "managed-list",
-    "backend": "core",
-    "description": "PLACEHOLDER — description for \"transport.setup.fare-base-inclutions\". Set it in src/portal/derivation/surface-descriptions.json and re-run the builder.",
-    "readModel": {
-      "dataSourceType": "view",
-      "dataSourceValue": "Vi_SPC_FareBaseInclutionListSummary",
-      "select": [
-        "Id",
-        "DistributorId",
+        "FMS_OvId",
+        "BatchId",
+        "PickupZoneId",
         "CVOId",
-        "TransportCategory",
-        "ServiceCategory",
-        "VehicleType",
-        "ServiceClass",
-        "IncludedSeatCounts",
-        "IncludedLuggageCounts",
-        "IncludedParcelCounts",
-        "IncludedWeightKg",
-        "IncludedVolumeCubicM",
+        "VehicleId",
+        "DriverId",
+        "CurrentStatus",
+        "OfferType",
+        "PaidTripFare",
+        "PaidAddonFee",
+        "AppliedDiscount",
+        "PaidTip",
+        "PaidToll",
+        "ActualTotalFareAtTripEnd",
+        "Currency",
+        "DriverAgreedFareAmount",
+        "EnforceItemsCreationSequence",
+        "PaymentTransactionNumber",
+        "ExtraData",
         "CreatedAt_UTC",
         "CreatedBy",
         "ModifiedAt_UTC",
         "ModifiedBy",
         "RecordDeleted",
         "CVOTitle",
-        "DistributorTitle"
+        "PickupZoneTitle"
       ],
       "defaultSortKey": "Id",
       "defaultPageSize": 10,
@@ -2645,60 +2357,82 @@
     },
     "columns": [
       {
-        "field": "TransportCategory",
-        "title": "Transport Category",
-        "type": "text",
+        "field": "CurrentStatus",
+        "title": "Current Status",
+        "type": "status",
         "sortable": true,
-        "enumTable": "H_ENUM_TransportCategories"
+        "enumTable": "H_ENUM_TransportTransactStatuses"
       },
       {
-        "field": "ServiceCategory",
-        "title": "Service Category",
+        "field": "OfferType",
+        "title": "Offer Type",
         "type": "text",
         "sortable": true,
-        "enumTable": "H_ENUM_ServiceCategories"
+        "enumTable": "H_ENUM_TransportTransactOfferTypes"
       },
       {
-        "field": "VehicleType",
-        "title": "Vehicle Type",
-        "type": "text",
-        "sortable": true,
-        "enumTable": "H_ENUM_VehicleTypes"
+        "field": "PaidTripFare",
+        "title": "Paid Trip Fare",
+        "type": "amount",
+        "sortable": true
       },
       {
-        "field": "ServiceClass",
-        "title": "Service Class",
-        "type": "text",
-        "sortable": true,
-        "enumTable": "H_ENUM_ServiceClasses"
+        "field": "PaidAddonFee",
+        "title": "Paid Addon Fee",
+        "type": "amount",
+        "sortable": true
       },
       {
-        "field": "IncludedSeatCounts",
-        "title": "Included Seat Counts",
+        "field": "AppliedDiscount",
+        "title": "Applied Discount",
+        "type": "number",
+        "sortable": true
+      },
+      {
+        "field": "PaidTip",
+        "title": "Paid Tip",
+        "type": "amount",
+        "sortable": true
+      },
+      {
+        "field": "PaidToll",
+        "title": "Paid Toll",
+        "type": "amount",
+        "sortable": true
+      },
+      {
+        "field": "ActualTotalFareAtTripEnd",
+        "title": "Actual Total Fare At Trip End",
+        "type": "amount",
+        "sortable": true
+      },
+      {
+        "field": "Currency",
+        "title": "Currency",
         "type": "text",
         "sortable": true
       },
       {
-        "field": "IncludedLuggageCounts",
-        "title": "Included Luggage Counts",
+        "field": "DriverAgreedFareAmount",
+        "title": "Driver Agreed Fare Amount",
+        "type": "amount",
+        "sortable": true
+      },
+      {
+        "field": "EnforceItemsCreationSequence",
+        "title": "Enforce Items Creation Sequence",
         "type": "text",
         "sortable": true
       },
       {
-        "field": "IncludedParcelCounts",
-        "title": "Included Parcel Counts",
+        "field": "PaymentTransactionNumber",
+        "title": "Payment Transaction Number",
         "type": "text",
         "sortable": true
       },
       {
-        "field": "IncludedWeightKg",
-        "title": "Included Weight Kg",
-        "type": "text",
-        "sortable": true
-      },
-      {
-        "field": "IncludedVolumeCubicM",
-        "title": "Included Volume Cubic M",
+        "field": "ExtraData",
+        "title": "Extra Data",
         "type": "text",
         "sortable": true
       },
@@ -2709,8 +2443,8 @@
         "sortable": true
       },
       {
-        "field": "DistributorTitle",
-        "title": "Distributor Title",
+        "field": "PickupZoneTitle",
+        "title": "Pickup Zone Title",
         "type": "text",
         "sortable": true
       }
@@ -2733,496 +2467,10 @@
       }
     ],
     "capability": {
-      "create": "User.TransportFareBaseInclutions.Create",
-      "delete": "User.TransportFareBaseInclutions.Delete",
-      "view": "User.TransportFareBaseInclutions.Get",
-      "manage": "User.TransportFareBaseInclutions.Update"
-    }
-  },
-  "transport.setup.fare-by-geo-fence": {
-    "surfaceKey": "transport.setup.fare-by-geo-fence",
-    "archetype": "managed-list",
-    "backend": "core",
-    "description": "PLACEHOLDER — description for \"transport.setup.fare-by-geo-fence\". Set it in src/portal/derivation/surface-descriptions.json and re-run the builder.",
-    "readModel": {
-      "dataSourceType": "view",
-      "dataSourceValue": "Vi_SPC_FareByGeoFenceListSummary",
-      "select": [
-        "Id",
-        "TransportFareCalculationId",
-        "SourceGeoFenceBaseId",
-        "DestinationGeoFenceBaseId",
-        "BaseFare",
-        "DestinationGeoFenceBaseTitle",
-        "SourceGeoFenceBaseTitle"
-      ],
-      "defaultSortKey": "Id",
-      "defaultPageSize": 10,
-      "pageSizeOptions": [
-        5,
-        10,
-        25,
-        50
-      ],
-      "pendingViewOrder": null,
-      "processing": "backend"
-    },
-    "columns": [
-      {
-        "field": "BaseFare",
-        "title": "Base Fare",
-        "type": "amount",
-        "sortable": true
-      },
-      {
-        "field": "DestinationGeoFenceBaseTitle",
-        "title": "Destination Geo Fence Base Title",
-        "type": "text",
-        "sortable": true
-      },
-      {
-        "field": "SourceGeoFenceBaseTitle",
-        "title": "Source Geo Fence Base Title",
-        "type": "text",
-        "sortable": true
-      }
-    ],
-    "rowActions": [
-      {
-        "id": "manage",
-        "title": "Manage"
-      },
-      {
-        "id": "delete",
-        "title": "Delete",
-        "treatment": "delete"
-      }
-    ],
-    "headerActions": [
-      {
-        "id": "new",
-        "title": "New"
-      }
-    ],
-    "capability": {
-      "create": "User.TransportFareByGeoFence.Create",
-      "delete": "User.TransportFareByGeoFence.Delete",
-      "view": "User.TransportFareByGeoFence.Get",
-      "manage": "User.TransportFareByGeoFence.Update"
-    }
-  },
-  "transport.setup.fare-by-zone": {
-    "surfaceKey": "transport.setup.fare-by-zone",
-    "archetype": "managed-list",
-    "backend": "core",
-    "description": "PLACEHOLDER — description for \"transport.setup.fare-by-zone\". Set it in src/portal/derivation/surface-descriptions.json and re-run the builder.",
-    "readModel": {
-      "dataSourceType": "view",
-      "dataSourceValue": "Vi_SPC_FareByZoneListSummary",
-      "select": [
-        "Id",
-        "TransportFareCalculationId",
-        "SourceGeoFenceBaseId",
-        "DestinationGeoFenceBaseId",
-        "BaseFare",
-        "DestinationGeoFenceBaseTitle",
-        "SourceGeoFenceBaseTitle"
-      ],
-      "defaultSortKey": "Id",
-      "defaultPageSize": 10,
-      "pageSizeOptions": [
-        5,
-        10,
-        25,
-        50
-      ],
-      "pendingViewOrder": null,
-      "processing": "backend"
-    },
-    "columns": [
-      {
-        "field": "BaseFare",
-        "title": "Base Fare",
-        "type": "amount",
-        "sortable": true
-      },
-      {
-        "field": "DestinationGeoFenceBaseTitle",
-        "title": "Destination Geo Fence Base Title",
-        "type": "text",
-        "sortable": true
-      },
-      {
-        "field": "SourceGeoFenceBaseTitle",
-        "title": "Source Geo Fence Base Title",
-        "type": "text",
-        "sortable": true
-      }
-    ],
-    "rowActions": [
-      {
-        "id": "view",
-        "title": "View"
-      }
-    ],
-    "headerActions": [],
-    "capability": {
-      "create": "User.TransportFareByZone.Create",
-      "delete": "User.TransportFareByZone.Delete",
-      "view": "User.TransportFareByZone.Get",
-      "manage": "User.TransportFareByZone.Update"
-    }
-  },
-  "transport.setup.fare-calculations": {
-    "surfaceKey": "transport.setup.fare-calculations",
-    "archetype": "managed-list",
-    "backend": "core",
-    "description": "PLACEHOLDER — description for \"transport.setup.fare-calculations\". Set it in src/portal/derivation/surface-descriptions.json and re-run the builder.",
-    "readModel": {
-      "dataSourceType": "view",
-      "dataSourceValue": "Vi_SPC_FareCalculationListSummary",
-      "select": [
-        "Id",
-        "DistributorId",
-        "CVOId",
-        "TransportCategory",
-        "ServiceCategory",
-        "VehicleType",
-        "ServiceClass",
-        "CalculationItem",
-        "CalculationType",
-        "CalculateMethod",
-        "CalculationPriority",
-        "CalculationUnit",
-        "UnitAmount",
-        "Price",
-        "PriceTable",
-        "RecordKey",
-        "CreatedAt_UTC",
-        "CreatedBy",
-        "ModifiedAt_UTC",
-        "ModifiedBy",
-        "RecordDeleted",
-        "DistributorTitle",
-        "CVOTitle"
-      ],
-      "defaultSortKey": "Id",
-      "defaultPageSize": 10,
-      "pageSizeOptions": [
-        5,
-        10,
-        25,
-        50
-      ],
-      "pendingViewOrder": null,
-      "processing": "backend"
-    },
-    "columns": [
-      {
-        "field": "TransportCategory",
-        "title": "Transport Category",
-        "type": "text",
-        "sortable": true,
-        "enumTable": "H_ENUM_TransportCategories"
-      },
-      {
-        "field": "ServiceCategory",
-        "title": "Service Category",
-        "type": "text",
-        "sortable": true,
-        "enumTable": "H_ENUM_ServiceCategories"
-      },
-      {
-        "field": "VehicleType",
-        "title": "Vehicle Type",
-        "type": "text",
-        "sortable": true,
-        "enumTable": "H_ENUM_VehicleTypes"
-      },
-      {
-        "field": "ServiceClass",
-        "title": "Service Class",
-        "type": "text",
-        "sortable": true,
-        "enumTable": "H_ENUM_ServiceClasses"
-      },
-      {
-        "field": "CalculationItem",
-        "title": "Calculation Item",
-        "type": "text",
-        "sortable": true,
-        "enumTable": "H_ENUM_CalculationItems"
-      },
-      {
-        "field": "CalculationType",
-        "title": "Calculation Type",
-        "type": "text",
-        "sortable": true,
-        "enumTable": "H_ENUM_CalculationTypes"
-      },
-      {
-        "field": "CalculateMethod",
-        "title": "Calculate Method",
-        "type": "text",
-        "sortable": true,
-        "enumTable": "H_ENUM_CalculateMethods"
-      },
-      {
-        "field": "CalculationPriority",
-        "title": "Calculation Priority",
-        "type": "text",
-        "sortable": true
-      },
-      {
-        "field": "CalculationUnit",
-        "title": "Calculation Unit",
-        "type": "text",
-        "sortable": true,
-        "enumTable": "H_ENUM_CalculationUnits"
-      },
-      {
-        "field": "UnitAmount",
-        "title": "Unit Amount",
-        "type": "amount",
-        "sortable": true
-      },
-      {
-        "field": "Price",
-        "title": "Price",
-        "type": "amount",
-        "sortable": true
-      },
-      {
-        "field": "PriceTable",
-        "title": "Price Table",
-        "type": "amount",
-        "sortable": true
-      },
-      {
-        "field": "DistributorTitle",
-        "title": "Distributor Title",
-        "type": "text",
-        "sortable": true
-      },
-      {
-        "field": "CVOTitle",
-        "title": "CVOTitle",
-        "type": "text",
-        "sortable": true
-      }
-    ],
-    "rowActions": [
-      {
-        "id": "manage",
-        "title": "Manage"
-      },
-      {
-        "id": "delete",
-        "title": "Delete",
-        "treatment": "delete"
-      }
-    ],
-    "headerActions": [
-      {
-        "id": "new",
-        "title": "New"
-      }
-    ],
-    "capability": {
-      "create": "User.TransportFareCalculations.Create",
-      "delete": "User.TransportFareCalculations.Delete",
-      "view": "User.TransportFareCalculations.Get",
-      "manage": "User.TransportFareCalculations.Update"
-    }
-  },
-  "transport.setup.geo-fence-bases": {
-    "surfaceKey": "transport.setup.geo-fence-bases",
-    "archetype": "managed-list",
-    "backend": "core",
-    "description": "PLACEHOLDER — description for \"transport.setup.geo-fence-bases\". Set it in src/portal/derivation/surface-descriptions.json and re-run the builder.",
-    "readModel": {
-      "dataSourceType": "table",
-      "dataSourceValue": "H_TransportGeoFenceBases",
-      "select": [
-        "Id",
-        "Code",
-        "Title",
-        "Coordinates",
-        "Order",
-        "RecordKey",
-        "CreatedAt_UTC",
-        "CreatedBy",
-        "ModifiedAt_UTC",
-        "ModifiedBy",
-        "RecordDeleted"
-      ],
-      "defaultSortKey": "Id",
-      "defaultPageSize": 10,
-      "pageSizeOptions": [
-        5,
-        10,
-        25,
-        50
-      ],
-      "pendingViewOrder": null,
-      "processing": "backend"
-    },
-    "columns": [
-      {
-        "field": "Code",
-        "title": "Code",
-        "type": "text",
-        "sortable": true
-      },
-      {
-        "field": "Title",
-        "title": "Title",
-        "type": "text",
-        "sortable": true
-      },
-      {
-        "field": "Coordinates",
-        "title": "Coordinates",
-        "type": "text",
-        "sortable": true
-      },
-      {
-        "field": "Order",
-        "title": "Order",
-        "type": "text",
-        "sortable": true
-      }
-    ],
-    "rowActions": [
-      {
-        "id": "manage",
-        "title": "Manage"
-      },
-      {
-        "id": "delete",
-        "title": "Delete",
-        "treatment": "delete"
-      }
-    ],
-    "headerActions": [
-      {
-        "id": "new",
-        "title": "New"
-      }
-    ],
-    "capability": {
-      "create": "User.TransportGeoFenceBases.Create",
-      "delete": "User.TransportGeoFenceBases.Delete",
-      "view": "User.TransportGeoFenceBases.Get",
-      "manage": "User.TransportGeoFenceBases.Update"
-    }
-  },
-  "transport.setup.locations": {
-    "surfaceKey": "transport.setup.locations",
-    "archetype": "managed-list",
-    "backend": "core",
-    "description": "PLACEHOLDER — description for \"transport.setup.locations\". Set it in src/portal/derivation/surface-descriptions.json and re-run the builder.",
-    "readModel": {
-      "dataSourceType": "table",
-      "dataSourceValue": "H_TransportLocations",
-      "select": [
-        "Id",
-        "Title",
-        "Latitude",
-        "Longitude",
-        "Address",
-        "City",
-        "Province",
-        "PostalCode",
-        "PlaceId",
-        "GoogleFullAddress",
-        "CreatedAt_UTC",
-        "CreatedBy",
-        "RecordDeleted"
-      ],
-      "defaultSortKey": "Id",
-      "defaultPageSize": 10,
-      "pageSizeOptions": [
-        5,
-        10,
-        25,
-        50
-      ],
-      "pendingViewOrder": null,
-      "processing": "backend"
-    },
-    "columns": [
-      {
-        "field": "Title",
-        "title": "Title",
-        "type": "text",
-        "sortable": true
-      },
-      {
-        "field": "Latitude",
-        "title": "Latitude",
-        "type": "text",
-        "sortable": true
-      },
-      {
-        "field": "Longitude",
-        "title": "Longitude",
-        "type": "text",
-        "sortable": true
-      },
-      {
-        "field": "Address",
-        "title": "Address",
-        "type": "text",
-        "sortable": true
-      },
-      {
-        "field": "City",
-        "title": "City",
-        "type": "text",
-        "sortable": true
-      },
-      {
-        "field": "Province",
-        "title": "Province",
-        "type": "text",
-        "sortable": true
-      },
-      {
-        "field": "PostalCode",
-        "title": "Postal Code",
-        "type": "text",
-        "sortable": true
-      },
-      {
-        "field": "GoogleFullAddress",
-        "title": "Google Full Address",
-        "type": "text",
-        "sortable": true
-      }
-    ],
-    "rowActions": [
-      {
-        "id": "manage",
-        "title": "Manage"
-      },
-      {
-        "id": "delete",
-        "title": "Delete",
-        "treatment": "delete"
-      }
-    ],
-    "headerActions": [
-      {
-        "id": "new",
-        "title": "New"
-      }
-    ],
-    "capability": {
-      "create": "User.TransportLocations.Create",
-      "delete": "User.TransportLocations.Delete",
-      "view": "User.TransportLocations.Get",
-      "manage": "User.TransportLocations.Update"
+      "create": "User.TransportTransacts.Create",
+      "delete": "User.TransportTransacts.Delete",
+      "view": "User.TransportTransacts.Get",
+      "manage": "User.TransportTransacts.Update"
     }
   }
 }

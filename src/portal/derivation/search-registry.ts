@@ -10,6 +10,11 @@ export const searchRegistry: Record<string, SearchSubject> = {
     "datasource": "Vi_SPC_CustomerListSummary",
     "fields": [
       {
+        "label": "Entity Title",
+        "accessorKey": "EntityTitle",
+        "encrypted": false
+      },
+      {
         "label": "Firstname",
         "accessorKey": "Firstname_fsx",
         "encrypted": true
@@ -28,11 +33,6 @@ export const searchRegistry: Record<string, SearchSubject> = {
         "label": "Cell Phone",
         "accessorKey": "CellPhone_fsx",
         "encrypted": true
-      },
-      {
-        "label": "Entity Title",
-        "accessorKey": "EntityTitle",
-        "encrypted": false
       }
     ]
   },
@@ -46,6 +46,26 @@ export const searchRegistry: Record<string, SearchSubject> = {
         "label": "Entity Title",
         "accessorKey": "EntityTitle",
         "encrypted": false
+      },
+      {
+        "label": "Firstname",
+        "accessorKey": "Firstname_fsx",
+        "encrypted": true
+      },
+      {
+        "label": "Lastname",
+        "accessorKey": "Lastname_fsx",
+        "encrypted": true
+      },
+      {
+        "label": "Email",
+        "accessorKey": "Email_fsx",
+        "encrypted": true
+      },
+      {
+        "label": "Cell Phone",
+        "accessorKey": "CellPhone_fsx",
+        "encrypted": true
       }
     ]
   },
@@ -87,11 +107,6 @@ export const searchRegistry: Record<string, SearchSubject> = {
         "label": "Cell Phone",
         "accessorKey": "CellPhone_fsx",
         "encrypted": true
-      },
-      {
-        "label": "Person CVOTitle",
-        "accessorKey": "PersonCVOTitle",
-        "encrypted": false
       }
     ]
   },
@@ -146,25 +161,20 @@ export const searchRegistry: Record<string, SearchSubject> = {
       }
     ]
   },
-  "transport.deliveries": {
-    "key": "transport.deliveries",
-    "label": "Deliveries",
-    "route": "/transport/deliveries",
-    "datasource": "Vi_SPC_DeliveryListSummary",
+  "transport.transport-req-deliveries": {
+    "key": "transport.transport-req-deliveries",
+    "label": "Transport Req Deliveries",
+    "route": "/transport/transport-req-deliveries",
+    "datasource": "Vi_SPC_ReqDeliveryListSummary",
     "fields": [
       {
-        "label": "Comments",
-        "accessorKey": "Comments",
+        "label": "Currency",
+        "accessorKey": "Currency",
         "encrypted": false
       },
       {
         "label": "Promo Code",
         "accessorKey": "PromoCode",
-        "encrypted": false
-      },
-      {
-        "label": "Distributor Title",
-        "accessorKey": "DistributorTitle",
         "encrypted": false
       },
       {
@@ -176,18 +186,28 @@ export const searchRegistry: Record<string, SearchSubject> = {
         "label": "Customer Title",
         "accessorKey": "CustomerTitle",
         "encrypted": false
+      },
+      {
+        "label": "Distributor Title",
+        "accessorKey": "DistributorTitle",
+        "encrypted": false
+      },
+      {
+        "label": "HUBTitle",
+        "accessorKey": "HUBTitle",
+        "encrypted": false
       }
     ]
   },
-  "transport.rides": {
-    "key": "transport.rides",
-    "label": "Rides",
-    "route": "/transport/rides",
-    "datasource": "Vi_SPC_RideListSummary",
+  "transport.transport-req-rides": {
+    "key": "transport.transport-req-rides",
+    "label": "Transport Req Rides",
+    "route": "/transport/transport-req-rides",
+    "datasource": "Vi_SPC_ReqRideListSummary",
     "fields": [
       {
-        "label": "Comments",
-        "accessorKey": "Comments",
+        "label": "Currency",
+        "accessorKey": "Currency",
         "encrypted": false
       },
       {
@@ -213,6 +233,11 @@ export const searchRegistry: Record<string, SearchSubject> = {
       {
         "label": "Distributor Title",
         "accessorKey": "DistributorTitle",
+        "encrypted": false
+      },
+      {
+        "label": "HUBTitle",
+        "accessorKey": "HUBTitle",
         "encrypted": false
       }
     ]

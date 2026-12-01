@@ -1,8 +1,8 @@
 import 'server-only';
 
 import type { PortalSurfaceId } from '@/src/portal/chrome/portal-chrom-surface-registry.config';
-import relationContracts from '@/src/portal/derivation/spc-relation-contracts.json';
-import { surfaceContracts } from '@/src/portal/derivation/surface-contracts';
+import relationContracts from '@/src/portal/derivation/s4/spc-relation-contracts.json';
+import { surfaceContracts } from '@/src/portal/derivation/s4/surface-contracts';
 import type { SurfaceCapabilities, SurfaceCapabilitySnapshot } from '@/src/portal/surfaces/types';
 import type { AuthSession, BackendName } from '@/src/server/auth/types';
 import { getOrRefreshBackendPermissionCodeUris } from '@/src/server/permissions/backend-permissions';
@@ -50,7 +50,7 @@ export async function hydrateSurfaceCapabilities(
 
     // C4 — per-tab projection: hide a relation tab when the user lacks its read code (User.<Junction>.Get).
     const tabs: Record<string, boolean> = {};
-    for (const [rcKey, rc] of Object.entries(relationContracts as Record<string, { viewCode?: string }>)) {
+    for (const [rcKey, rc] of Object.entries(relationContracts as Record<string, { viewCode?: string | null }>)) {
       if (!rcKey.startsWith(`${surfaceId}::`)) continue;
       const area = rcKey.slice(surfaceId.length + 2);
       const code = rc.viewCode;

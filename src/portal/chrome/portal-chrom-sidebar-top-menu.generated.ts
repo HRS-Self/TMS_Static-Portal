@@ -27,28 +27,34 @@ export const generatedSidebarTopMenu: readonly PortalSidebarTopItem[] = [
     "icon": "lucide:calendar-check"
   },
   {
-    "id": "batches",
-    "title": "Batches",
-    "href": "/transport/batches",
-    "icon": "lucide:layers"
+    "id": "transport-batches",
+    "title": "Transport Batches",
+    "href": "/transport/transport-batches",
+    "icon": "lucide:square"
   },
   {
-    "id": "deliveries",
-    "title": "Deliveries",
-    "href": "/transport/deliveries",
-    "icon": "lucide:package"
+    "id": "transport-fare-authorities",
+    "title": "Transport Fare Authorities",
+    "href": "/transport/transport-fare-authorities",
+    "icon": "lucide:square"
   },
   {
-    "id": "dispatch",
-    "title": "Dispatch",
-    "href": "/transport/dispatch",
-    "icon": "lucide:send"
+    "id": "transport-req-deliveries",
+    "title": "Transport Req Deliveries",
+    "href": "/transport/transport-req-deliveries",
+    "icon": "lucide:square"
   },
   {
-    "id": "rides",
-    "title": "Rides",
-    "href": "/transport/rides",
-    "icon": "lucide:car-front"
+    "id": "transport-req-rides",
+    "title": "Transport Req Rides",
+    "href": "/transport/transport-req-rides",
+    "icon": "lucide:square"
+  },
+  {
+    "id": "transport-transacts",
+    "title": "Transport Transacts",
+    "href": "/transport/transport-transacts",
+    "icon": "lucide:square"
   },
   {
     "id": "reports",

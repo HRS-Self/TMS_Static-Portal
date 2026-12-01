@@ -1,15 +1,15 @@
 import { NextRequest, NextResponse } from 'next/server';
 
 import type { PortalSurfaceId } from '@/src/portal/chrome/portal-chrom-surface-registry.config';
-import relationContracts from '@/src/portal/derivation/spc-relation-contracts.json';
+import relationContracts from '@/src/portal/derivation/s4/spc-relation-contracts.json';
 import { getOptionalSession } from '@/src/server/auth/session';
 import { executeSurfaceWriter } from '@/src/server/portal/surface-data-writer';
-import { resolveSurfaceBackend } from '@/src/server/portal/surface-list-loader';
+import { resolveSurfaceBackend, toBackendName } from '@/src/server/portal/surface-list-loader';
 import { logger } from '@/src/server/logger';
 
 export const dynamic = 'force-dynamic';
 
-type RelationEndpoint = { action?: string; method?: string; path?: string; mode: string; note?: string };
+type RelationEndpoint = { action?: string; method?: string; path?: string; backend?: string; mode: string; note?: string };
 type RelationContract = {
   kind: 'bridge' | 'child';
   junctionTable: string;
@@ -84,7 +84,8 @@ export async function POST(request: NextRequest) {
     payload = { [pk]: body.parentId, [rk]: body.relatedId };
   }
 
-  const backend = resolveSurfaceBackend(surfaceId);
+  // the junction is written in its own write home (S4: the endpoint carries it), not always the surface's backend
+  const backend = endpoint.backend ? toBackendName(endpoint.backend) : resolveSurfaceBackend(surfaceId);
   try {
     const result = await executeSurfaceWriter<unknown>({
       session,

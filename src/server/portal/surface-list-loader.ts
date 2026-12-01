@@ -43,6 +43,13 @@ function normalizeFilter(value: unknown): Record<string, unknown> {
   return value as Record<string, unknown>;
 }
 
+/** A builder backend id (`core` | `gd` | `ntf`, as derivation artifacts carry it) → the runtime BackendName. */
+export function toBackendName(owner: string): BackendName {
+  if (owner === 'ntf' || owner === 'notification') return 'notification';
+  if (owner === 'core' || owner === 'gd') return owner;
+  throw new Error(`Unknown backend: ${owner}`);
+}
+
 export function resolveSurfaceBackend(surfaceId: PortalSurfaceId): BackendName {
   const surface = getPortalSurface(surfaceId);
   logger.debug('Resolve surface backend for list loader', {

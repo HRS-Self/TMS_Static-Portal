@@ -1,121 +1,52 @@
 {
+  "H_AAA_EntityRoles.ActENUM": {
+    "signal": "suffix",
+    "resolution": "approved-source",
+    "source": "H_ENUM_Actors"
+  },
   "H_AAA_Scenarios.ActivityClassENUM": {
     "signal": "suffix",
     "resolution": "h-enum-table",
     "source": "H_ENUM_ActivityClasses"
   },
-  "H_CFG_ActorConfigs.ActENUM": {
-    "signal": "suffix",
-    "resolution": "approved-source",
-    "source": "H_ENUM_Actors"
-  },
-  "H_CFG_EntityConfigs.ActENUM": {
-    "signal": "suffix",
-    "resolution": "approved-source",
-    "source": "H_ENUM_Actors"
-  },
-  "H_Drivers.DriverLicenseStatus": {
-    "signal": "status",
-    "resolution": "values-missing"
-  },
-  "H_Drivers.PermitStatus": {
-    "signal": "status",
-    "resolution": "values-missing"
-  },
-  "H_NotificationTemplateSettings.NotificationPlatformENUM": {
-    "signal": "suffix",
-    "resolution": "h-enum-table",
-    "source": "H_ENUM_NotificationPlatforms"
-  },
-  "H_NotificationTemplateSettings.NotificationTemplateENUM": {
-    "signal": "suffix",
-    "resolution": "h-enum-table",
-    "source": "H_ENUM_NotificationTemplates"
-  },
-  "H_NotificationTemplateSettings.NotificationTypeENUM": {
+  "H_FIN_PaymentAccounts.ProviderENUM": {
     "signal": "suffix",
     "resolution": "values-missing"
-  },
-  "H_PermitTypes.ActENUM": {
-    "signal": "suffix",
-    "resolution": "approved-source",
-    "source": "H_ENUM_Actors"
   },
   "H_PermitTypes.ActivityClassENUM": {
     "signal": "suffix",
     "resolution": "h-enum-table",
     "source": "H_ENUM_ActivityClasses"
   },
-  "H_PermitTypes.ProfileDependant": {
-    "signal": "tinyint",
-    "resolution": "needs-review"
-  },
-  "H_RequestStatuses.RequesteeActENUM": {
+  "H_PermitTypes.CounterpartActENUM": {
     "signal": "suffix",
-    "resolution": "approved-source",
-    "source": "H_ENUM_Actors"
+    "resolution": "values-missing"
+  },
+  "H_PermitTypes.PromotionActENUM": {
+    "signal": "suffix",
+    "resolution": "values-missing"
   },
   "H_RequestStatuses.Status": {
     "signal": "status",
     "resolution": "h-enum-table",
     "source": "H_ENUM_RequestStatuses"
   },
-  "H_TransportFareBaseInclutions.ServiceCategory": {
+  "H_TransportFareAuthorities.ServiceCategory": {
     "signal": "tinyint",
     "resolution": "h-enum-table",
     "source": "H_ENUM_ServiceCategories"
   },
-  "H_TransportFareBaseInclutions.ServiceClass": {
+  "H_TransportFareAuthorities.ServiceClass": {
     "signal": "tinyint",
     "resolution": "h-enum-table",
     "source": "H_ENUM_ServiceClasses"
   },
-  "H_TransportFareBaseInclutions.TransportCategory": {
+  "H_TransportFareAuthorities.TransportCategory": {
     "signal": "tinyint",
     "resolution": "h-enum-table",
     "source": "H_ENUM_TransportCategories"
   },
-  "H_TransportFareBaseInclutions.VehicleType": {
-    "signal": "tinyint",
-    "resolution": "h-enum-table",
-    "source": "H_ENUM_VehicleTypes"
-  },
-  "H_TransportFareCalculations.CalculateMethod": {
-    "signal": "tinyint",
-    "resolution": "h-enum-table",
-    "source": "H_ENUM_CalculateMethods"
-  },
-  "H_TransportFareCalculations.CalculationItem": {
-    "signal": "tinyint",
-    "resolution": "h-enum-table",
-    "source": "H_ENUM_CalculationItems"
-  },
-  "H_TransportFareCalculations.CalculationType": {
-    "signal": "tinyint",
-    "resolution": "h-enum-table",
-    "source": "H_ENUM_CalculationTypes"
-  },
-  "H_TransportFareCalculations.CalculationUnit": {
-    "signal": "tinyint",
-    "resolution": "h-enum-table",
-    "source": "H_ENUM_CalculationUnits"
-  },
-  "H_TransportFareCalculations.ServiceCategory": {
-    "signal": "tinyint",
-    "resolution": "h-enum-table",
-    "source": "H_ENUM_ServiceCategories"
-  },
-  "H_TransportFareCalculations.ServiceClass": {
-    "signal": "tinyint",
-    "resolution": "h-enum-table",
-    "source": "H_ENUM_ServiceClasses"
-  },
-  "H_TransportFareCalculations.TransportCategory": {
-    "signal": "tinyint",
-    "resolution": "h-enum-table",
-    "source": "H_ENUM_TransportCategories"
-  },
-  "H_TransportFareCalculations.VehicleType": {
+  "H_TransportFareAuthorities.VehicleType": {
     "signal": "tinyint",
     "resolution": "h-enum-table",
     "source": "H_ENUM_VehicleTypes"
@@ -184,6 +115,10 @@
     "signal": "approved",
     "resolution": "approved-source",
     "source": "H_ENUM_TransportTransactOfferTypes"
+  },
+  "H_TransportZoneBases.ZoneType": {
+    "signal": "tinyint",
+    "resolution": "needs-review"
   },
   "H_VehicleProfile.TransportCategory": {
     "signal": "tinyint",

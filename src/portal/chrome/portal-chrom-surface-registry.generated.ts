@@ -18,27 +18,28 @@ export const generatedPortalSurfaces: readonly PortalSurface[] = [
     "section": "definitions",
     "surfaceKind": "managed-list",
     "implementationStatus": "contract-only",
-    "backendOwner": "gd"
-  },
-  {
-    "id": "definitions.access.scenarios",
-    "route": "/definitions/access/scenarios",
-    "title": "Scenarios",
-    "section": "definitions",
-    "surfaceKind": "managed-list",
-    "implementationStatus": "contract-only",
-    "backendOwner": "core",
-    "readModel": "Vi_SPC_ScenarioListSummary"
+    "backendOwner": "gd",
+    "readModel": "H_AAA_EntityProfile"
   },
   {
     "id": "definitions.access.users",
     "route": "/definitions/access/users",
     "title": "Users",
     "section": "definitions",
-    "surfaceKind": "managed-list",
+    "surfaceKind": "read-only-list",
     "implementationStatus": "contract-only",
-    "backendOwner": "none",
-    "readModel": "Vi_SPC_UserListSummary"
+    "backendOwner": "core",
+    "readModel": "H_AAA_Synced_UserInfo"
+  },
+  {
+    "id": "definitions.catalog.transport-zone-bases",
+    "route": "/definitions/catalog/transport-zone-bases",
+    "title": "Transport Zone Bases",
+    "section": "definitions",
+    "surfaceKind": "compact-catalog",
+    "implementationStatus": "contract-only",
+    "backendOwner": "core",
+    "readModel": "H_TransportZoneBases"
   },
   {
     "id": "definitions.customers",
@@ -47,7 +48,8 @@ export const generatedPortalSurfaces: readonly PortalSurface[] = [
     "section": "definitions",
     "surfaceKind": "managed-list",
     "implementationStatus": "contract-only",
-    "backendOwner": "core"
+    "backendOwner": "core",
+    "readModel": "Vi_SPC_CustomerListSummary"
   },
   {
     "id": "definitions.cvos",
@@ -96,7 +98,8 @@ export const generatedPortalSurfaces: readonly PortalSurface[] = [
     "section": "definitions",
     "surfaceKind": "requests-control-plane",
     "implementationStatus": "contract-only",
-    "backendOwner": "gd"
+    "backendOwner": "gd",
+    "readModel": "Vi_SPC_RequestStatusListSummary"
   },
   {
     "id": "definitions.vehicles",
@@ -106,7 +109,7 @@ export const generatedPortalSurfaces: readonly PortalSurface[] = [
     "surfaceKind": "managed-list",
     "implementationStatus": "contract-only",
     "backendOwner": "gd",
-    "readModel": "Vi_SPC_VehicleListSummary"
+    "readModel": "H_VehicleProfile"
   },
   {
     "id": "reports",
@@ -118,69 +121,72 @@ export const generatedPortalSurfaces: readonly PortalSurface[] = [
     "backendOwner": "none"
   },
   {
-    "id": "system.app-registration.app-clients",
-    "route": "/system/app-registration/app-clients",
-    "title": "App Clients",
+    "id": "system.aaa.app-permissions",
+    "route": "/system/aaa/app-permissions",
+    "title": "App Permissions",
     "section": "system",
-    "surfaceKind": "managed-list",
+    "surfaceKind": "read-only-list",
     "implementationStatus": "contract-only",
-    "backendOwner": "core",
-    "readModel": "Vi_SPC_AppClientListSummary"
+    "backendOwner": "core"
   },
   {
-    "id": "system.app-registration.app-types",
-    "route": "/system/app-registration/app-types",
+    "id": "system.aaa.app-types",
+    "route": "/system/aaa/app-types",
     "title": "App Types",
     "section": "system",
+    "surfaceKind": "read-only-list",
+    "implementationStatus": "contract-only",
+    "backendOwner": "core"
+  },
+  {
+    "id": "system.aaa.entity-roles",
+    "route": "/system/aaa/entity-roles",
+    "title": "Entity Roles",
+    "section": "system",
     "surfaceKind": "managed-list",
     "implementationStatus": "contract-only",
     "backendOwner": "core",
-    "readModel": "Vi_SPC_AppTypeListSummary"
+    "readModel": "H_AAA_EntityRoles"
   },
   {
-    "id": "system.configurations.action-config-bases",
-    "route": "/system/configurations/action-config-bases",
+    "id": "system.aaa.permissions",
+    "route": "/system/aaa/permissions",
+    "title": "Permissions",
+    "section": "system",
+    "surfaceKind": "read-only-list",
+    "implementationStatus": "contract-only",
+    "backendOwner": "core",
+    "readModel": "H_AAA_Permissions"
+  },
+  {
+    "id": "system.aaa.scenarios",
+    "route": "/system/aaa/scenarios",
+    "title": "Scenarios",
+    "section": "system",
+    "surfaceKind": "managed-list",
+    "implementationStatus": "contract-only",
+    "backendOwner": "core",
+    "readModel": "Vi_SPC_ScenarioListSummary"
+  },
+  {
+    "id": "system.cfg.action-config-bases",
+    "route": "/system/cfg/action-config-bases",
     "title": "Action Config Bases",
     "section": "system",
     "surfaceKind": "managed-list",
     "implementationStatus": "contract-only",
-    "backendOwner": "core"
+    "backendOwner": "core",
+    "readModel": "H_CFG_ActionConfigBases"
   },
   {
-    "id": "system.configurations.actor-configs",
-    "route": "/system/configurations/actor-configs",
-    "title": "Actor Configs",
+    "id": "system.fin.payment-accounts",
+    "route": "/system/fin/payment-accounts",
+    "title": "Payment Accounts",
     "section": "system",
-    "surfaceKind": "managed-list",
+    "surfaceKind": "read-only-list",
     "implementationStatus": "contract-only",
-    "backendOwner": "core"
-  },
-  {
-    "id": "system.configurations.entity-configs",
-    "route": "/system/configurations/entity-configs",
-    "title": "Entity Configs",
-    "section": "system",
-    "surfaceKind": "managed-list",
-    "implementationStatus": "contract-only",
-    "backendOwner": "gd"
-  },
-  {
-    "id": "system.configurations.global-configs",
-    "route": "/system/configurations/global-configs",
-    "title": "Global Configs",
-    "section": "system",
-    "surfaceKind": "managed-list",
-    "implementationStatus": "contract-only",
-    "backendOwner": "core"
-  },
-  {
-    "id": "system.notification-definitions.templates",
-    "route": "/system/notification-definitions/templates",
-    "title": "Notification Templates",
-    "section": "system",
-    "surfaceKind": "managed-list",
-    "implementationStatus": "contract-only",
-    "backendOwner": "notification"
+    "backendOwner": "core",
+    "readModel": "Vi_SPC_PaymentAccountListSummary"
   },
   {
     "id": "system.permit-management.permit-issuers",
@@ -199,34 +205,8 @@ export const generatedPortalSurfaces: readonly PortalSurface[] = [
     "section": "system",
     "surfaceKind": "compact-catalog",
     "implementationStatus": "contract-only",
-    "backendOwner": "gd"
-  },
-  {
-    "id": "transport.batches",
-    "route": "/transport/batches",
-    "title": "Batches",
-    "section": "operational",
-    "surfaceKind": "production-workbench",
-    "implementationStatus": "contract-only",
-    "backendOwner": "core"
-  },
-  {
-    "id": "transport.deliveries",
-    "route": "/transport/deliveries",
-    "title": "Deliveries",
-    "section": "operational",
-    "surfaceKind": "production-workbench",
-    "implementationStatus": "contract-only",
-    "backendOwner": "core"
-  },
-  {
-    "id": "transport.dispatch",
-    "route": "/transport/dispatch",
-    "title": "Dispatch",
-    "section": "operational",
-    "surfaceKind": "production-workbench",
-    "implementationStatus": "contract-only",
-    "backendOwner": "core"
+    "backendOwner": "gd",
+    "readModel": "H_PermitTypes"
   },
   {
     "id": "transport.mapview",
@@ -247,78 +227,6 @@ export const generatedPortalSurfaces: readonly PortalSurface[] = [
     "backendOwner": "none"
   },
   {
-    "id": "transport.rides",
-    "route": "/transport/rides",
-    "title": "Rides",
-    "section": "operational",
-    "surfaceKind": "production-workbench",
-    "implementationStatus": "contract-only",
-    "backendOwner": "core"
-  },
-  {
-    "id": "transport.setup.contact-locations",
-    "route": "/transport/setup/contact-locations",
-    "title": "Contact Locations",
-    "section": "operational",
-    "surfaceKind": "managed-list",
-    "implementationStatus": "contract-only",
-    "backendOwner": "core"
-  },
-  {
-    "id": "transport.setup.fare-base-inclutions",
-    "route": "/transport/setup/fare-base-inclutions",
-    "title": "Fare Base Inclutions",
-    "section": "operational",
-    "surfaceKind": "managed-list",
-    "implementationStatus": "contract-only",
-    "backendOwner": "core"
-  },
-  {
-    "id": "transport.setup.fare-by-geo-fence",
-    "route": "/transport/setup/fare-by-geo-fence",
-    "title": "Fare By Geo Fence",
-    "section": "operational",
-    "surfaceKind": "managed-list",
-    "implementationStatus": "contract-only",
-    "backendOwner": "core"
-  },
-  {
-    "id": "transport.setup.fare-by-zone",
-    "route": "/transport/setup/fare-by-zone",
-    "title": "Fare By Zone",
-    "section": "operational",
-    "surfaceKind": "managed-list",
-    "implementationStatus": "contract-only",
-    "backendOwner": "core"
-  },
-  {
-    "id": "transport.setup.fare-calculations",
-    "route": "/transport/setup/fare-calculations",
-    "title": "Fare Calculations",
-    "section": "operational",
-    "surfaceKind": "managed-list",
-    "implementationStatus": "contract-only",
-    "backendOwner": "core"
-  },
-  {
-    "id": "transport.setup.geo-fence-bases",
-    "route": "/transport/setup/geo-fence-bases",
-    "title": "Geo Fence Bases",
-    "section": "operational",
-    "surfaceKind": "managed-list",
-    "implementationStatus": "contract-only",
-    "backendOwner": "core"
-  },
-  {
-    "id": "transport.setup.locations",
-    "route": "/transport/setup/locations",
-    "title": "Locations",
-    "section": "operational",
-    "surfaceKind": "managed-list",
-    "implementationStatus": "contract-only",
-    "backendOwner": "core"
-  },
-  {
     "id": "transport.tracking",
     "route": "/transport/tracking",
     "title": "Tracking",
@@ -326,5 +234,55 @@ export const generatedPortalSurfaces: readonly PortalSurface[] = [
     "surfaceKind": "production-workbench",
     "implementationStatus": "placeholder",
     "backendOwner": "none"
+  },
+  {
+    "id": "transport.transport-batches",
+    "route": "/transport/transport-batches",
+    "title": "Transport Batches",
+    "section": "operational",
+    "surfaceKind": "production-workbench",
+    "implementationStatus": "contract-only",
+    "backendOwner": "core",
+    "readModel": "Vi_SPC_BatchListSummary"
+  },
+  {
+    "id": "transport.transport-fare-authorities",
+    "route": "/transport/transport-fare-authorities",
+    "title": "Transport Fare Authorities",
+    "section": "operational",
+    "surfaceKind": "production-workbench",
+    "implementationStatus": "contract-only",
+    "backendOwner": "core",
+    "readModel": "Vi_SPC_FareAuthorityListSummary"
+  },
+  {
+    "id": "transport.transport-req-deliveries",
+    "route": "/transport/transport-req-deliveries",
+    "title": "Transport Req Deliveries",
+    "section": "operational",
+    "surfaceKind": "production-workbench",
+    "implementationStatus": "contract-only",
+    "backendOwner": "core",
+    "readModel": "Vi_SPC_ReqDeliveryListSummary"
+  },
+  {
+    "id": "transport.transport-req-rides",
+    "route": "/transport/transport-req-rides",
+    "title": "Transport Req Rides",
+    "section": "operational",
+    "surfaceKind": "production-workbench",
+    "implementationStatus": "contract-only",
+    "backendOwner": "core",
+    "readModel": "Vi_SPC_ReqRideListSummary"
+  },
+  {
+    "id": "transport.transport-transacts",
+    "route": "/transport/transport-transacts",
+    "title": "Transport Transacts",
+    "section": "operational",
+    "surfaceKind": "production-workbench",
+    "implementationStatus": "contract-only",
+    "backendOwner": "core",
+    "readModel": "Vi_SPC_TransactListSummary"
   }
 ];

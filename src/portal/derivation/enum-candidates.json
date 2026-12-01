@@ -1,17 +1,15 @@
 {
-  "total": 141,
-  "valuesMissing": 25,
-  "needsReview": 17,
+  "total": 128,
+  "valuesMissing": 34,
+  "needsReview": 22,
   "enumTables": {
-    "total": 34,
+    "total": 45,
     "matched": [
       "H_ENUM_ActivityClasses",
       "H_ENUM_Actors",
       "H_ENUM_CalculateMethods",
-      "H_ENUM_CalculationItems",
       "H_ENUM_CalculationTypes",
       "H_ENUM_CalculationUnits",
-      "H_ENUM_EventTypes",
       "H_ENUM_NotificationPlatforms",
       "H_ENUM_NotificationStatuses",
       "H_ENUM_NotificationTemplates",
@@ -20,6 +18,8 @@
       "H_ENUM_RequestTypes",
       "H_ENUM_ServiceCategories",
       "H_ENUM_ServiceClasses",
+      "H_ENUM_ServiceRequestStatuses",
+      "H_ENUM_ServiceTransactItemStatuses",
       "H_ENUM_ServiceTypes",
       "H_ENUM_TransportCategories",
       "H_ENUM_TransportRequestStatuses",
@@ -28,6 +28,7 @@
       "H_ENUM_TransportTransactOfferTypes",
       "H_ENUM_TransportTransactStatuses",
       "H_ENUM_VehicleTypes",
+      "H_ENUM_WalletProvisionState",
       "_ENUM_ActivityStatus",
       "_ENUM_AlivenessStatus",
       "_ENUM_AvailabilityStatus",
@@ -35,15 +36,48 @@
     ],
     "unmatched": [
       "H_ENUM_ActorsSorts",
+      "H_ENUM_BridgeDownModes",
+      "H_ENUM_CalculationItems",
       "H_ENUM_DataSourceTypes",
+      "H_ENUM_EventTypes",
+      "H_ENUM_FinHoldStatuses",
+      "H_ENUM_FinPaymentProviders",
       "H_ENUM_FinTransactionMethods",
       "H_ENUM_NotificationChannelTypes",
+      "H_ENUM_NotificationDigestStatuses",
       "H_ENUM_PermitConditions",
+      "H_ENUM_RequesterLevel",
       "H_ENUM_ScenarioDataMapCheckingTypes",
+      "H_ENUM_ServiceDeliveryFailureActions",
+      "H_ENUM_ServiceProviders",
+      "H_ENUM_TransportTransactTypes",
       "_ENUM_ViolationType"
     ]
   },
   "candidates": [
+    {
+      "table": "_ActivitySessions_TEMP",
+      "column": "CurrentStatus",
+      "signal": "status",
+      "resolution": "values-missing",
+      "suggestedSources": [
+        "_ENUM_ActivityStatus",
+        "_ENUM_AlivenessStatus",
+        "_ENUM_AvailabilityStatus"
+      ]
+    },
+    {
+      "table": "_ActivitySessions_TEMP",
+      "column": "ParticipationCategory",
+      "signal": "tinyint",
+      "resolution": "needs-review"
+    },
+    {
+      "table": "_ActivitySessions_TEMP",
+      "column": "ServiceCategory",
+      "signal": "tinyint",
+      "resolution": "needs-review"
+    },
     {
       "table": "_ActivitySessions",
       "column": "CurrentStatus",
@@ -88,6 +122,17 @@
     {
       "table": "_AlivenessSessionAvailabilityStatus",
       "column": "Status",
+      "signal": "status",
+      "resolution": "values-missing",
+      "suggestedSources": [
+        "_ENUM_ActivityStatus",
+        "_ENUM_AlivenessStatus",
+        "_ENUM_AvailabilityStatus"
+      ]
+    },
+    {
+      "table": "_AlivenessSessions_TEMP",
+      "column": "CurrentStatus",
       "signal": "status",
       "resolution": "values-missing",
       "suggestedSources": [
@@ -253,12 +298,28 @@
       ]
     },
     {
-      "table": "_ZoneBases",
-      "column": "ZoneType",
-      "signal": "tinyint",
-      "resolution": "needs-review",
+      "table": "H_AAA_Acts",
+      "column": "ActENUM",
+      "signal": "suffix",
+      "resolution": "approved-source",
+      "source": "H_ENUM_Actors"
+    },
+    {
+      "table": "H_AAA_Acts",
+      "column": "PromotedToPromotedBridgeDownModeENUM",
+      "signal": "suffix",
+      "resolution": "values-missing",
       "suggestedSources": [
-        "_ENUM_ViolationType"
+        "H_ENUM_BridgeDownModes"
+      ]
+    },
+    {
+      "table": "H_AAA_Acts",
+      "column": "PromotedToUnPromotedBridgeDownModeENUM",
+      "signal": "suffix",
+      "resolution": "values-missing",
+      "suggestedSources": [
+        "H_ENUM_BridgeDownModes"
       ]
     },
     {
@@ -311,6 +372,36 @@
       "valueCount": 3
     },
     {
+      "table": "H_ActorServices",
+      "column": "ActENUM",
+      "signal": "suffix",
+      "resolution": "approved-source",
+      "source": "H_ENUM_Actors"
+    },
+    {
+      "table": "H_ActorServices",
+      "column": "DeliveryFailureActionENUM",
+      "signal": "suffix",
+      "resolution": "values-missing",
+      "suggestedSources": [
+        "H_ENUM_ServiceDeliveryFailureActions"
+      ]
+    },
+    {
+      "table": "H_ActorServices",
+      "column": "ServiceCategory",
+      "signal": "tinyint",
+      "resolution": "h-enum-table",
+      "source": "H_ENUM_ServiceCategories"
+    },
+    {
+      "table": "H_ActorServices",
+      "column": "ServiceClass",
+      "signal": "tinyint",
+      "resolution": "h-enum-table",
+      "source": "H_ENUM_ServiceClasses"
+    },
+    {
       "table": "H_CFG_ActorConfigs",
       "column": "ActENUM",
       "signal": "suffix",
@@ -318,22 +409,15 @@
       "source": "H_ENUM_Actors"
     },
     {
-      "table": "H_CFG_EntityConfigs",
-      "column": "ActENUM",
-      "signal": "suffix",
-      "resolution": "approved-source",
-      "source": "H_ENUM_Actors"
-    },
-    {
-      "table": "H_CVOServices",
-      "column": "ServiceCategory",
-      "signal": "tinyint",
-      "resolution": "h-enum-table",
-      "source": "H_ENUM_ServiceCategories"
-    },
-    {
-      "table": "H_DP_ActorVersions",
+      "table": "H_DP_ActorComponents",
       "column": "ComponentType",
+      "signal": "mysql-enum",
+      "resolution": "mysql-enum",
+      "valueCount": 39
+    },
+    {
+      "table": "H_DP_ComponentBases",
+      "column": "Type",
       "signal": "mysql-enum",
       "resolution": "mysql-enum",
       "valueCount": 39
@@ -346,18 +430,11 @@
       "valueCount": 39
     },
     {
-      "table": "H_DP_ComponentsBases",
+      "table": "H_DP_Components",
       "column": "Type",
       "signal": "mysql-enum",
       "resolution": "mysql-enum",
       "valueCount": 39
-    },
-    {
-      "table": "H_DP_EventOutbox",
-      "column": "EventTypeENUM",
-      "signal": "suffix",
-      "resolution": "h-enum-table",
-      "source": "H_ENUM_EventTypes"
     },
     {
       "table": "H_DriverPermitVehicleTypes",
@@ -367,131 +444,73 @@
       "source": "H_ENUM_VehicleTypes"
     },
     {
-      "table": "H_EventHandlerListenersMap",
-      "column": "BoxTypeENUM",
-      "signal": "suffix",
-      "resolution": "values-missing",
-      "suggestedSources": [
-        "H_ENUM_CalculationTypes",
-        "H_ENUM_DataSourceTypes",
-        "H_ENUM_EventTypes"
-      ]
-    },
-    {
-      "table": "H_EventHandlerListenersMap",
-      "column": "EventTypeENUM",
-      "signal": "suffix",
-      "resolution": "h-enum-table",
-      "source": "H_ENUM_EventTypes"
-    },
-    {
-      "table": "H_EventHandlerListenersMap",
-      "column": "ServiceENUM",
-      "signal": "suffix",
-      "resolution": "values-missing",
-      "suggestedSources": [
-        "H_ENUM_ServiceCategories",
-        "H_ENUM_ServiceClasses",
-        "H_ENUM_ServiceTypes"
-      ]
-    },
-    {
-      "table": "H_EventHandlerProcessingQueue",
-      "column": "EventTypeENUM",
-      "signal": "suffix",
-      "resolution": "h-enum-table",
-      "source": "H_ENUM_EventTypes"
-    },
-    {
-      "table": "H_EventHandlerProcessingQueue",
-      "column": "RetryCount",
-      "signal": "tinyint",
-      "resolution": "needs-review"
-    },
-    {
-      "table": "H_EventHandlerProcessingQueue",
-      "column": "ServiceENUM",
-      "signal": "suffix",
-      "resolution": "values-missing",
-      "suggestedSources": [
-        "H_ENUM_ServiceCategories",
-        "H_ENUM_ServiceClasses",
-        "H_ENUM_ServiceTypes"
-      ]
-    },
-    {
-      "table": "H_EventHandlerProcessingQueue",
-      "column": "Status",
+      "table": "H_FIN_AccountHoldTransactions",
+      "column": "CurrentStatus",
       "signal": "status",
       "resolution": "values-missing"
     },
     {
-      "table": "H_EventInbox",
-      "column": "ActivityClassENUM",
-      "signal": "suffix",
-      "resolution": "h-enum-table",
-      "source": "H_ENUM_ActivityClasses"
-    },
-    {
-      "table": "H_EventInbox",
-      "column": "ActorActENUM",
-      "signal": "suffix",
-      "resolution": "approved-source",
-      "source": "H_ENUM_Actors"
-    },
-    {
-      "table": "H_EventInbox",
-      "column": "EventTypeENUM",
-      "signal": "suffix",
-      "resolution": "h-enum-table",
-      "source": "H_ENUM_EventTypes"
-    },
-    {
-      "table": "H_EventInbox",
-      "column": "Status",
-      "signal": "status",
-      "resolution": "values-missing"
-    },
-    {
-      "table": "H_EventOutbox",
-      "column": "ActivityClassENUM",
-      "signal": "suffix",
-      "resolution": "h-enum-table",
-      "source": "H_ENUM_ActivityClasses"
-    },
-    {
-      "table": "H_EventOutbox",
-      "column": "ActorActENUM",
-      "signal": "suffix",
-      "resolution": "approved-source",
-      "source": "H_ENUM_Actors"
-    },
-    {
-      "table": "H_EventOutbox",
-      "column": "EventTypeENUM",
-      "signal": "suffix",
-      "resolution": "h-enum-table",
-      "source": "H_ENUM_EventTypes"
-    },
-    {
-      "table": "H_EventOutbox",
-      "column": "Status",
-      "signal": "status",
-      "resolution": "values-missing"
-    },
-    {
-      "table": "H_FinTransactions",
+      "table": "H_FIN_AccountHoldTransactions",
       "column": "PerformedActENUM",
       "signal": "suffix",
       "resolution": "approved-source",
       "source": "H_ENUM_Actors"
     },
     {
-      "table": "H_HUBDistributorsLog",
-      "column": "ParticipationCategory",
+      "table": "H_FIN_AccountTransactionDetails",
+      "column": "PerformedActENUM",
+      "signal": "suffix",
+      "resolution": "approved-source",
+      "source": "H_ENUM_Actors"
+    },
+    {
+      "table": "H_FIN_AccountTransactionDetails",
+      "column": "ProviderENUM",
+      "signal": "suffix",
+      "resolution": "values-missing",
+      "suggestedSources": [
+        "H_ENUM_FinPaymentProviders",
+        "H_ENUM_ServiceProviders"
+      ]
+    },
+    {
+      "table": "H_FIN_AccountTransactions",
+      "column": "Direction",
       "signal": "tinyint",
-      "resolution": "h-enum-table",
-      "source": "H_ENUM_ParticipationCategories"
+      "resolution": "needs-review"
+    },
+    {
+      "table": "H_FIN_AccountTransactions",
+      "column": "PerformedActENUM",
+      "signal": "suffix",
+      "resolution": "approved-source",
+      "source": "H_ENUM_Actors"
+    },
+    {
+      "table": "H_FIN_GuestTransactionDetails",
+      "column": "ProviderENUM",
+      "signal": "suffix",
+      "resolution": "values-missing",
+      "suggestedSources": [
+        "H_ENUM_FinPaymentProviders",
+        "H_ENUM_ServiceProviders"
+      ]
+    },
+    {
+      "table": "H_FIN_GuestTransactions",
+      "column": "Direction",
+      "signal": "tinyint",
+      "resolution": "needs-review"
+    },
+    {
+      "table": "H_FIN_PaymentAccounts",
+      "column": "ProviderENUM",
+      "signal": "suffix",
+      "resolution": "values-missing",
+      "suggestedSources": [
+        "H_ENUM_FinPaymentProviders",
+        "H_ENUM_ServiceProviders"
+      ]
     },
     {
       "table": "H_HUBDistributors",
@@ -517,6 +536,15 @@
       "signal": "status",
       "resolution": "approved-source",
       "source": "H_ENUM_NotificationStatuses"
+    },
+    {
+      "table": "H_NotificationRequests",
+      "column": "DigestStatusENUM",
+      "signal": "suffix",
+      "resolution": "values-missing",
+      "suggestedSources": [
+        "H_ENUM_NotificationDigestStatuses"
+      ]
     },
     {
       "table": "H_NotificationRetryLog",
@@ -558,20 +586,6 @@
       "source": "H_ENUM_Actors"
     },
     {
-      "table": "H_PermitsBackup",
-      "column": "ActENUM",
-      "signal": "suffix",
-      "resolution": "approved-source",
-      "source": "H_ENUM_Actors"
-    },
-    {
-      "table": "H_PermitsBackup",
-      "column": "ServiceCategory",
-      "signal": "tinyint",
-      "resolution": "h-enum-table",
-      "source": "H_ENUM_ServiceCategories"
-    },
-    {
       "table": "H_PermitStatuses",
       "column": "ConditionENUM",
       "signal": "suffix",
@@ -582,13 +596,6 @@
     },
     {
       "table": "H_PermitTypes",
-      "column": "ActENUM",
-      "signal": "suffix",
-      "resolution": "approved-source",
-      "source": "H_ENUM_Actors"
-    },
-    {
-      "table": "H_PermitTypes",
       "column": "ActivityClassENUM",
       "signal": "suffix",
       "resolution": "h-enum-table",
@@ -596,9 +603,15 @@
     },
     {
       "table": "H_PermitTypes",
-      "column": "ProfileDependant",
-      "signal": "tinyint",
-      "resolution": "needs-review"
+      "column": "CounterpartActENUM",
+      "signal": "suffix",
+      "resolution": "values-missing"
+    },
+    {
+      "table": "H_PermitTypes",
+      "column": "PromotionActENUM",
+      "signal": "suffix",
+      "resolution": "values-missing"
     },
     {
       "table": "H_RequestBases",
@@ -615,39 +628,42 @@
       "source": "H_ENUM_RequestTypes"
     },
     {
-      "table": "H_RequestStatusesLog",
-      "column": "RequesteeActENUM",
-      "signal": "suffix",
-      "resolution": "approved-source",
-      "source": "H_ENUM_Actors"
-    },
-    {
-      "table": "H_RequestStatusesLog",
-      "column": "Status",
-      "signal": "status",
-      "resolution": "approved-source",
-      "source": "H_ENUM_RequestStatuses"
-    },
-    {
-      "table": "H_RequestStatuses",
-      "column": "RequesteeActENUM",
-      "signal": "suffix",
-      "resolution": "approved-source",
-      "source": "H_ENUM_Actors"
-    },
-    {
-      "table": "H_RequestStatuses",
-      "column": "Status",
-      "signal": "status",
-      "resolution": "h-enum-table",
-      "source": "H_ENUM_RequestStatuses"
-    },
-    {
-      "table": "H_ServiceBases",
-      "column": "ServiceClass",
+      "table": "H_RequestBases",
+      "column": "WalletProvisionState",
       "signal": "tinyint",
       "resolution": "h-enum-table",
-      "source": "H_ENUM_ServiceClasses"
+      "source": "H_ENUM_WalletProvisionState"
+    },
+    {
+      "table": "H_RequestStatuses",
+      "column": "Status",
+      "signal": "status",
+      "resolution": "h-enum-table",
+      "source": "H_ENUM_RequestStatuses"
+    },
+    {
+      "table": "H_ScheduleDetail",
+      "column": "DayOfTheWeekMask",
+      "signal": "tinyint",
+      "resolution": "needs-review"
+    },
+    {
+      "table": "H_ScheduleDetail",
+      "column": "Interval_month",
+      "signal": "tinyint",
+      "resolution": "needs-review"
+    },
+    {
+      "table": "H_ScheduleDetail",
+      "column": "Interval_week",
+      "signal": "tinyint",
+      "resolution": "needs-review"
+    },
+    {
+      "table": "H_ScheduleDetail",
+      "column": "WeekNumberOfMonth",
+      "signal": "tinyint",
+      "resolution": "needs-review"
     },
     {
       "table": "H_ServiceBases",
@@ -657,17 +673,65 @@
       "source": "H_ENUM_ServiceTypes"
     },
     {
-      "table": "H_SYNC_DataSyncSessions",
+      "table": "H_ServiceProviderAccounts",
+      "column": "ProviderENUM",
+      "signal": "suffix",
+      "resolution": "values-missing",
+      "suggestedSources": [
+        "H_ENUM_FinPaymentProviders",
+        "H_ENUM_ServiceProviders"
+      ]
+    },
+    {
+      "table": "H_ServiceRequestAddons",
+      "column": "CalculationUnit",
+      "signal": "tinyint",
+      "resolution": "h-enum-table",
+      "source": "H_ENUM_CalculationUnits"
+    },
+    {
+      "table": "H_ServiceRequestAddons",
+      "column": "ServiceClass",
+      "signal": "tinyint",
+      "resolution": "h-enum-table",
+      "source": "H_ENUM_ServiceClasses"
+    },
+    {
+      "table": "H_ServiceRequests",
+      "column": "Status",
+      "signal": "status",
+      "resolution": "h-enum-table",
+      "source": "H_ENUM_ServiceRequestStatuses"
+    },
+    {
+      "table": "H_ServiceTransactItems",
+      "column": "CurrentStatus",
+      "signal": "status",
+      "resolution": "h-enum-table",
+      "source": "H_ENUM_ServiceTransactItemStatuses"
+    },
+    {
+      "table": "H_ServiceTransactItems",
+      "column": "DeliveredServiceClass",
+      "signal": "tinyint",
+      "resolution": "needs-review",
+      "suggestedSources": [
+        "H_ENUM_ServiceCategories",
+        "H_ENUM_ServiceClasses",
+        "H_ENUM_ServiceDeliveryFailureActions"
+      ]
+    },
+    {
+      "table": "H_ServiceTransactItemStages",
       "column": "Status",
       "signal": "status",
       "resolution": "values-missing"
     },
     {
-      "table": "H_Synced_CVOServices",
-      "column": "ServiceCategory",
-      "signal": "tinyint",
-      "resolution": "h-enum-table",
-      "source": "H_ENUM_ServiceCategories"
+      "table": "H_SYNC_DataSyncSessions",
+      "column": "Status",
+      "signal": "status",
+      "resolution": "values-missing"
     },
     {
       "table": "H_Synced_DriverPermitVehicleTypes",
@@ -682,13 +746,6 @@
       "signal": "tinyint",
       "resolution": "h-enum-table",
       "source": "H_ENUM_ParticipationCategories"
-    },
-    {
-      "table": "H_Synced_Permits",
-      "column": "ActENUM",
-      "signal": "suffix",
-      "resolution": "approved-source",
-      "source": "H_ENUM_Actors"
     },
     {
       "table": "H_Synced_PermitStatuses",
@@ -706,20 +763,6 @@
       "resolution": "values-missing"
     },
     {
-      "table": "H_Synced_PermitStatusVerifications",
-      "column": "ApproverActENUM",
-      "signal": "suffix",
-      "resolution": "approved-source",
-      "source": "H_ENUM_Actors"
-    },
-    {
-      "table": "H_Synced_PermitTypes",
-      "column": "ActENUM",
-      "signal": "suffix",
-      "resolution": "approved-source",
-      "source": "H_ENUM_Actors"
-    },
-    {
       "table": "H_Synced_PermitTypes",
       "column": "ActivityClassENUM",
       "signal": "suffix",
@@ -728,23 +771,33 @@
     },
     {
       "table": "H_Synced_PermitTypes",
-      "column": "ProfileDependant",
+      "column": "PromotionActENUM",
+      "signal": "suffix",
+      "resolution": "values-missing"
+    },
+    {
+      "table": "H_Synced_ScheduleDetail",
+      "column": "DayOfTheWeekMask",
       "signal": "tinyint",
       "resolution": "needs-review"
     },
     {
-      "table": "H_Synced_ServiceBases",
-      "column": "ServiceClass",
+      "table": "H_Synced_ScheduleDetail",
+      "column": "Interval_month",
       "signal": "tinyint",
-      "resolution": "h-enum-table",
-      "source": "H_ENUM_ServiceClasses"
+      "resolution": "needs-review"
     },
     {
-      "table": "H_Synced_ServiceBases",
-      "column": "ServiceType",
+      "table": "H_Synced_ScheduleDetail",
+      "column": "Interval_week",
       "signal": "tinyint",
-      "resolution": "h-enum-table",
-      "source": "H_ENUM_ServiceTypes"
+      "resolution": "needs-review"
+    },
+    {
+      "table": "H_Synced_ScheduleDetail",
+      "column": "WeekNumberOfMonth",
+      "signal": "tinyint",
+      "resolution": "needs-review"
     },
     {
       "table": "H_Synced_VehicleProfile",
@@ -761,28 +814,28 @@
       "source": "H_ENUM_VehicleTypes"
     },
     {
-      "table": "H_TransportFareBaseInclutions",
+      "table": "H_TransportFareAuthorities",
       "column": "ServiceCategory",
       "signal": "tinyint",
       "resolution": "h-enum-table",
       "source": "H_ENUM_ServiceCategories"
     },
     {
-      "table": "H_TransportFareBaseInclutions",
+      "table": "H_TransportFareAuthorities",
       "column": "ServiceClass",
       "signal": "tinyint",
       "resolution": "h-enum-table",
       "source": "H_ENUM_ServiceClasses"
     },
     {
-      "table": "H_TransportFareBaseInclutions",
+      "table": "H_TransportFareAuthorities",
       "column": "TransportCategory",
       "signal": "tinyint",
       "resolution": "h-enum-table",
       "source": "H_ENUM_TransportCategories"
     },
     {
-      "table": "H_TransportFareBaseInclutions",
+      "table": "H_TransportFareAuthorities",
       "column": "VehicleType",
       "signal": "tinyint",
       "resolution": "h-enum-table",
@@ -794,13 +847,6 @@
       "signal": "tinyint",
       "resolution": "h-enum-table",
       "source": "H_ENUM_CalculateMethods"
-    },
-    {
-      "table": "H_TransportFareCalculations",
-      "column": "CalculationItem",
-      "signal": "tinyint",
-      "resolution": "h-enum-table",
-      "source": "H_ENUM_CalculationItems"
     },
     {
       "table": "H_TransportFareCalculations",
@@ -817,88 +863,22 @@
       "source": "H_ENUM_CalculationUnits"
     },
     {
-      "table": "H_TransportFareCalculations",
-      "column": "ServiceCategory",
-      "signal": "tinyint",
-      "resolution": "h-enum-table",
-      "source": "H_ENUM_ServiceCategories"
-    },
-    {
-      "table": "H_TransportFareCalculations",
-      "column": "ServiceClass",
-      "signal": "tinyint",
-      "resolution": "h-enum-table",
-      "source": "H_ENUM_ServiceClasses"
-    },
-    {
-      "table": "H_TransportFareCalculations",
-      "column": "TransportCategory",
-      "signal": "tinyint",
-      "resolution": "h-enum-table",
-      "source": "H_ENUM_TransportCategories"
-    },
-    {
-      "table": "H_TransportFareCalculations",
-      "column": "VehicleType",
-      "signal": "tinyint",
-      "resolution": "h-enum-table",
-      "source": "H_ENUM_VehicleTypes"
-    },
-    {
       "table": "H_TransportReqDeliveries",
       "column": "ActionOnAbsentReceiver",
-      "signal": "tinyint",
-      "resolution": "needs-review"
-    },
-    {
-      "table": "H_TransportReqDeliveriesLog",
-      "column": "ActionOnAbsentReceiver",
-      "signal": "tinyint",
-      "resolution": "needs-review"
-    },
-    {
-      "table": "H_TransportReqDeliveriesLog",
-      "column": "PaymentCategory",
-      "signal": "tinyint",
-      "resolution": "needs-review"
-    },
-    {
-      "table": "H_TransportReqDeliveriesLog",
-      "column": "ServiceClass",
-      "signal": "tinyint",
-      "resolution": "h-enum-table",
-      "source": "H_ENUM_ServiceClasses"
-    },
-    {
-      "table": "H_TransportReqDeliveriesLog",
-      "column": "Status",
-      "signal": "status",
-      "resolution": "approved-source",
-      "source": "H_ENUM_TransportRequestStatuses"
-    },
-    {
-      "table": "H_TransportReqDeliveriesLog",
-      "column": "VehicleProfileSubType",
       "signal": "tinyint",
       "resolution": "needs-review",
       "suggestedSources": [
-        "H_ENUM_VehicleTypes",
-        "H_ENUM_CalculationTypes",
-        "H_ENUM_DataSourceTypes"
+        "H_ENUM_ServiceDeliveryFailureActions"
       ]
-    },
-    {
-      "table": "H_TransportReqDeliveriesLog",
-      "column": "VehicleType",
-      "signal": "tinyint",
-      "resolution": "h-enum-table",
-      "source": "H_ENUM_VehicleTypes"
     },
     {
       "table": "H_TransportReqDeliveries",
       "column": "PaymentCategory",
       "signal": "tinyint",
-      "resolution": "needs-review"
+      "resolution": "needs-review",
+      "suggestedSources": [
+        "H_ENUM_FinPaymentProviders"
+      ]
     },
     {
       "table": "H_TransportReqDeliveries",
@@ -934,82 +914,40 @@
     },
     {
       "table": "H_TransportReqDeliveryAddons",
-      "column": "CalculationItem",
+      "column": "CalculationUnit",
       "signal": "tinyint",
       "resolution": "h-enum-table",
-      "source": "H_ENUM_CalculationItems"
+      "source": "H_ENUM_CalculationUnits"
     },
     {
       "table": "H_TransportReqDeliveryAddons",
-      "column": "CalculationUnit",
-      "signal": "tinyint",
-      "resolution": "h-enum-table",
-      "source": "H_ENUM_CalculationUnits"
-    },
-    {
-      "table": "H_TransportReqRideAddons",
-      "column": "CalculationItem",
-      "signal": "tinyint",
-      "resolution": "h-enum-table",
-      "source": "H_ENUM_CalculationItems"
-    },
-    {
-      "table": "H_TransportReqRideAddons",
-      "column": "CalculationUnit",
-      "signal": "tinyint",
-      "resolution": "h-enum-table",
-      "source": "H_ENUM_CalculationUnits"
-    },
-    {
-      "table": "H_TransportReqRidesLog",
-      "column": "PaymentCategory",
-      "signal": "tinyint",
-      "resolution": "needs-review"
-    },
-    {
-      "table": "H_TransportReqRidesLog",
-      "column": "ServiceCategory",
-      "signal": "tinyint",
-      "resolution": "h-enum-table",
-      "source": "H_ENUM_ServiceCategories"
-    },
-    {
-      "table": "H_TransportReqRidesLog",
       "column": "ServiceClass",
       "signal": "tinyint",
       "resolution": "h-enum-table",
       "source": "H_ENUM_ServiceClasses"
     },
     {
-      "table": "H_TransportReqRidesLog",
-      "column": "Status",
-      "signal": "status",
-      "resolution": "approved-source",
-      "source": "H_ENUM_TransportRequestStatuses"
-    },
-    {
-      "table": "H_TransportReqRidesLog",
-      "column": "VehicleProfileSubType",
-      "signal": "tinyint",
-      "resolution": "needs-review",
-      "suggestedSources": [
-        "H_ENUM_VehicleTypes",
-        "H_ENUM_CalculationTypes",
-        "H_ENUM_DataSourceTypes"
-      ]
-    },
-    {
-      "table": "H_TransportReqRidesLog",
-      "column": "VehicleType",
+      "table": "H_TransportReqRideAddons",
+      "column": "CalculationUnit",
       "signal": "tinyint",
       "resolution": "h-enum-table",
-      "source": "H_ENUM_VehicleTypes"
+      "source": "H_ENUM_CalculationUnits"
+    },
+    {
+      "table": "H_TransportReqRideAddons",
+      "column": "ServiceClass",
+      "signal": "tinyint",
+      "resolution": "h-enum-table",
+      "source": "H_ENUM_ServiceClasses"
     },
     {
       "table": "H_TransportReqRides",
       "column": "PaymentCategory",
       "signal": "tinyint",
-      "resolution": "needs-review"
+      "resolution": "needs-review",
+      "suggestedSources": [
+        "H_ENUM_FinPaymentProviders"
+      ]
     },
     {
       "table": "H_TransportReqRides",
@@ -1086,18 +1024,15 @@
       "source": "H_ENUM_TransportTransactStatuses"
     },
     {
-      "table": "H_VehicleProfileLog",
-      "column": "TransportCategory",
+      "table": "H_TransportZoneBases",
+      "column": "ZoneType",
       "signal": "tinyint",
-      "resolution": "h-enum-table",
-      "source": "H_ENUM_TransportCategories"
-    },
-    {
-      "table": "H_VehicleProfileLog",
-      "column": "VehicleType",
-      "signal": "tinyint",
-      "resolution": "h-enum-table",
-      "source": "H_ENUM_VehicleTypes"
+      "resolution": "needs-review",
+      "suggestedSources": [
+        "H_ENUM_CalculationTypes",
+        "H_ENUM_DataSourceTypes",
+        "H_ENUM_EventTypes"
+      ]
     },
     {
       "table": "H_VehicleProfile",

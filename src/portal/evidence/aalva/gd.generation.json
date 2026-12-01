@@ -297,64 +297,95 @@
    "columns": [
     {
      "name": "Id",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null,
+     "autoIncrement": true
     },
     {
      "name": "ActENUM",
      "nullable": false,
+     "rawType": "int unsigned",
+     "default": null,
      "keyword": "act"
     },
     {
      "name": "IsSystemAct",
-     "nullable": false
+     "nullable": false,
+     "rawType": "tinyint(1)",
+     "default": "0"
     },
     {
      "name": "HierarchyRank",
-     "nullable": true
+     "nullable": true,
+     "rawType": "int unsigned",
+     "default": null
     },
     {
      "name": "AssignableToUser",
-     "nullable": false
+     "nullable": false,
+     "rawType": "tinyint(1)",
+     "default": "0"
     },
     {
      "name": "AssignableToEntity",
-     "nullable": false
+     "nullable": false,
+     "rawType": "tinyint(1)",
+     "default": "0"
     },
     {
      "name": "PromotedToPromotedBridgeDownModeENUM",
-     "nullable": true
+     "nullable": true,
+     "rawType": "int unsigned",
+     "default": null
     },
     {
      "name": "PromotedToUnPromotedBridgeDownModeENUM",
-     "nullable": true
+     "nullable": true,
+     "rawType": "int unsigned",
+     "default": null
     },
     {
      "name": "Signature",
-     "nullable": true
+     "nullable": true,
+     "rawType": "varchar(256)",
+     "default": null
     },
     {
      "name": "RecordKey",
-     "nullable": false
+     "nullable": false,
+     "rawType": "char(36)",
+     "default": null
     },
     {
      "name": "CreatedAt_UTC",
-     "nullable": false
+     "nullable": false,
+     "rawType": "datetime",
+     "default": "CURRENT_TIMESTAMP"
     },
     {
      "name": "CreatedBy",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "ModifiedAt_UTC",
-     "nullable": true
+     "nullable": true,
+     "rawType": "datetime",
+     "default": "CURRENT_TIMESTAMP"
     },
     {
      "name": "ModifiedBy",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "RecordDeleted",
      "nullable": false,
+     "rawType": "tinyint(1)",
+     "default": "0",
      "keyword": "deleted"
     }
    ],
@@ -438,51 +469,76 @@
    "columns": [
     {
      "name": "Id",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null,
+     "autoIncrement": true
     },
     {
      "name": "Title",
-     "nullable": true
+     "nullable": true,
+     "rawType": "varchar(128)",
+     "default": null
     },
     {
      "name": "ClientId",
-     "nullable": false
+     "nullable": false,
+     "rawType": "varchar(128)",
+     "default": null
     },
     {
      "name": "ClientSecret",
-     "nullable": true
+     "nullable": true,
+     "rawType": "varchar(256)",
+     "default": null
     },
     {
      "name": "AppTypeId",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "IsActive",
-     "nullable": false
+     "nullable": false,
+     "rawType": "tinyint(1)",
+     "default": "1"
     },
     {
      "name": "TimeZone",
-     "nullable": true
+     "nullable": true,
+     "rawType": "varchar(32)",
+     "default": null
     },
     {
      "name": "CreatedAt_UTC",
-     "nullable": false
+     "nullable": false,
+     "rawType": "datetime",
+     "default": "CURRENT_TIMESTAMP"
     },
     {
      "name": "CreatedBy",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "ModifiedAt_UTC",
-     "nullable": true
+     "nullable": true,
+     "rawType": "datetime",
+     "default": "CURRENT_TIMESTAMP"
     },
     {
      "name": "ModifiedBy",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "RecordDeleted",
      "nullable": false,
+     "rawType": "tinyint(1)",
+     "default": "0",
      "keyword": "deleted"
     }
    ],
@@ -547,35 +603,52 @@
    "columns": [
     {
      "name": "Id",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null,
+     "autoIncrement": true
     },
     {
      "name": "Title",
-     "nullable": false
+     "nullable": false,
+     "rawType": "varchar(128)",
+     "default": null
     },
     {
      "name": "CodeUri",
-     "nullable": false
+     "nullable": false,
+     "rawType": "varchar(60)",
+     "default": null
     },
     {
      "name": "CreatedAt_UTC",
-     "nullable": false
+     "nullable": false,
+     "rawType": "datetime",
+     "default": "CURRENT_TIMESTAMP"
     },
     {
      "name": "CreatedBy",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "ModifiedAt_UTC",
-     "nullable": true
+     "nullable": true,
+     "rawType": "datetime",
+     "default": "CURRENT_TIMESTAMP"
     },
     {
      "name": "ModifiedBy",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "RecordDeleted",
      "nullable": false,
+     "rawType": "tinyint(1)",
+     "default": "0",
      "keyword": "deleted"
     }
    ],
@@ -621,39 +694,58 @@
    "columns": [
     {
      "name": "Id",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null,
+     "autoIncrement": true
     },
     {
      "name": "AppTypeId",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "AppPermissionCodeUri",
-     "nullable": false
+     "nullable": false,
+     "rawType": "varchar(60)",
+     "default": null
     },
     {
      "name": "Signature",
-     "nullable": true
+     "nullable": true,
+     "rawType": "varchar(256)",
+     "default": null
     },
     {
      "name": "CreatedAt_UTC",
-     "nullable": false
+     "nullable": false,
+     "rawType": "datetime",
+     "default": "CURRENT_TIMESTAMP"
     },
     {
      "name": "CreatedBy",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "ModifiedAt_UTC",
-     "nullable": true
+     "nullable": true,
+     "rawType": "datetime",
+     "default": "CURRENT_TIMESTAMP"
     },
     {
      "name": "ModifiedBy",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "RecordDeleted",
      "nullable": false,
+     "rawType": "tinyint(1)",
+     "default": "0",
      "keyword": "deleted"
     }
    ],
@@ -742,35 +834,52 @@
    "columns": [
     {
      "name": "Id",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null,
+     "autoIncrement": true
     },
     {
      "name": "Code",
-     "nullable": false
+     "nullable": false,
+     "rawType": "varchar(64)",
+     "default": null
     },
     {
      "name": "Title",
-     "nullable": true
+     "nullable": true,
+     "rawType": "varchar(128)",
+     "default": null
     },
     {
      "name": "CreatedAt_UTC",
-     "nullable": false
+     "nullable": false,
+     "rawType": "datetime",
+     "default": "CURRENT_TIMESTAMP"
     },
     {
      "name": "CreatedBy",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "ModifiedAt_UTC",
-     "nullable": true
+     "nullable": true,
+     "rawType": "datetime",
+     "default": "CURRENT_TIMESTAMP"
     },
     {
      "name": "ModifiedBy",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "RecordDeleted",
      "nullable": false,
+     "rawType": "tinyint(1)",
+     "default": "0",
      "keyword": "deleted"
     }
    ],
@@ -821,83 +930,124 @@
    "columns": [
     {
      "name": "Id",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null,
+     "autoIncrement": true
     },
     {
      "name": "PartyCode",
-     "nullable": true
+     "nullable": true,
+     "rawType": "varchar(48)",
+     "default": null
     },
     {
      "name": "Title",
-     "nullable": false
+     "nullable": false,
+     "rawType": "varchar(128)",
+     "default": null
     },
     {
      "name": "Address_fsx",
-     "nullable": true
+     "nullable": true,
+     "rawType": "varchar(256)",
+     "default": null
     },
     {
      "name": "City",
-     "nullable": true
+     "nullable": true,
+     "rawType": "varchar(64)",
+     "default": null
     },
     {
      "name": "Province",
-     "nullable": true
+     "nullable": true,
+     "rawType": "varchar(64)",
+     "default": null
     },
     {
      "name": "Country",
-     "nullable": true
+     "nullable": true,
+     "rawType": "varchar(64)",
+     "default": null
     },
     {
      "name": "PostalCode_fsx",
-     "nullable": true
+     "nullable": true,
+     "rawType": "varchar(128)",
+     "default": null
     },
     {
      "name": "Phone_fsx",
-     "nullable": true
+     "nullable": true,
+     "rawType": "varchar(128)",
+     "default": null
     },
     {
      "name": "Phone_hash",
-     "nullable": true
+     "nullable": true,
+     "rawType": "varchar(256)",
+     "default": null
     },
     {
      "name": "FaxNumber_fsx",
-     "nullable": true
+     "nullable": true,
+     "rawType": "varchar(128)",
+     "default": null
     },
     {
      "name": "Email_fsx",
-     "nullable": true
+     "nullable": true,
+     "rawType": "varchar(256)",
+     "default": null
     },
     {
      "name": "Email_hash",
-     "nullable": true
+     "nullable": true,
+     "rawType": "varchar(256)",
+     "default": null
     },
     {
      "name": "BusinessReferenceNo",
-     "nullable": true
+     "nullable": true,
+     "rawType": "varchar(64)",
+     "default": null
     },
     {
      "name": "RecordKey",
-     "nullable": false
+     "nullable": false,
+     "rawType": "char(36)",
+     "default": null
     },
     {
      "name": "CreatedAt_UTC",
-     "nullable": false
+     "nullable": false,
+     "rawType": "datetime",
+     "default": "CURRENT_TIMESTAMP"
     },
     {
      "name": "CreatedBy",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "ModifiedAt_UTC",
-     "nullable": true
+     "nullable": true,
+     "rawType": "datetime",
+     "default": "CURRENT_TIMESTAMP"
     },
     {
      "name": "ModifiedBy",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "RecordDeleted",
      "nullable": false,
+     "rawType": "tinyint(1)",
+     "default": "0",
      "keyword": "deleted"
     }
    ],
@@ -971,39 +1121,58 @@
    "columns": [
     {
      "name": "Id",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null,
+     "autoIncrement": true
     },
     {
      "name": "RoleId",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "PermissionCodeUri",
-     "nullable": false
+     "nullable": false,
+     "rawType": "varchar(60)",
+     "default": null
     },
     {
      "name": "Signature",
-     "nullable": true
+     "nullable": true,
+     "rawType": "varchar(256)",
+     "default": null
     },
     {
      "name": "CreatedAt_UTC",
-     "nullable": false
+     "nullable": false,
+     "rawType": "datetime",
+     "default": "CURRENT_TIMESTAMP"
     },
     {
      "name": "CreatedBy",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "ModifiedAt_UTC",
-     "nullable": true
+     "nullable": true,
+     "rawType": "datetime",
+     "default": "CURRENT_TIMESTAMP"
     },
     {
      "name": "ModifiedBy",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "RecordDeleted",
      "nullable": false,
+     "rawType": "tinyint(1)",
+     "default": "0",
      "keyword": "deleted"
     }
    ],
@@ -1093,45 +1262,66 @@
    "columns": [
     {
      "name": "Id",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null,
+     "autoIncrement": true
     },
     {
      "name": "Title",
-     "nullable": false
+     "nullable": false,
+     "rawType": "varchar(128)",
+     "default": null
     },
     {
      "name": "EntityId",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "ActENUM",
      "nullable": false,
+     "rawType": "int unsigned",
+     "default": null,
      "keyword": "act"
     },
     {
      "name": "IsDefault",
      "nullable": false,
+     "rawType": "tinyint(1)",
+     "default": "0",
      "keyword": "default"
     },
     {
      "name": "CreatedAt_UTC",
-     "nullable": false
+     "nullable": false,
+     "rawType": "datetime",
+     "default": "CURRENT_TIMESTAMP"
     },
     {
      "name": "CreatedBy",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "ModifiedAt_UTC",
-     "nullable": true
+     "nullable": true,
+     "rawType": "datetime",
+     "default": "CURRENT_TIMESTAMP"
     },
     {
      "name": "ModifiedBy",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "RecordDeleted",
      "nullable": false,
+     "rawType": "tinyint(1)",
+     "default": "0",
      "keyword": "deleted"
     }
    ],
@@ -1238,43 +1428,64 @@
    "columns": [
     {
      "name": "Id",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null,
+     "autoIncrement": true
     },
     {
      "name": "EntityId",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "PermittedActENUM",
-     "nullable": false
+     "nullable": false,
+     "rawType": "int unsigned",
+     "default": null
     },
     {
      "name": "ScenarioId",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "RecordKey",
-     "nullable": true
+     "nullable": true,
+     "rawType": "char(36)",
+     "default": null
     },
     {
      "name": "CreatedAt_UTC",
-     "nullable": false
+     "nullable": false,
+     "rawType": "datetime",
+     "default": "CURRENT_TIMESTAMP"
     },
     {
      "name": "CreatedBy",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "ModifiedAt_UTC",
-     "nullable": true
+     "nullable": true,
+     "rawType": "datetime",
+     "default": "CURRENT_TIMESTAMP"
     },
     {
      "name": "ModifiedBy",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "RecordDeleted",
      "nullable": false,
+     "rawType": "tinyint(1)",
+     "default": "0",
      "keyword": "deleted"
     }
    ],
@@ -1359,35 +1570,52 @@
    "columns": [
     {
      "name": "Id",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null,
+     "autoIncrement": true
     },
     {
      "name": "Title",
-     "nullable": false
+     "nullable": false,
+     "rawType": "varchar(128)",
+     "default": null
     },
     {
      "name": "CodeUri",
-     "nullable": false
+     "nullable": false,
+     "rawType": "varchar(60)",
+     "default": null
     },
     {
      "name": "CreatedAt_UTC",
-     "nullable": false
+     "nullable": false,
+     "rawType": "datetime",
+     "default": "CURRENT_TIMESTAMP"
     },
     {
      "name": "CreatedBy",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "ModifiedAt_UTC",
-     "nullable": true
+     "nullable": true,
+     "rawType": "datetime",
+     "default": "CURRENT_TIMESTAMP"
     },
     {
      "name": "ModifiedBy",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "RecordDeleted",
      "nullable": false,
+     "rawType": "tinyint(1)",
+     "default": "0",
      "keyword": "deleted"
     }
    ],
@@ -1434,91 +1662,136 @@
    "columns": [
     {
      "name": "Id",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null,
+     "autoIncrement": true
     },
     {
      "name": "ScenarioId",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "TargetActENUM",
-     "nullable": false
+     "nullable": false,
+     "rawType": "int unsigned",
+     "default": null
     },
     {
      "name": "PermitTableName",
-     "nullable": true
+     "nullable": true,
+     "rawType": "varchar(128)",
+     "default": null
     },
     {
      "name": "PermitEntityFieldName",
-     "nullable": true
+     "nullable": true,
+     "rawType": "varchar(64)",
+     "default": null
     },
     {
      "name": "IsPublicWithinScenario",
-     "nullable": false
+     "nullable": false,
+     "rawType": "tinyint(1)",
+     "default": "0"
     },
     {
      "name": "SourceDataType",
-     "nullable": true
+     "nullable": true,
+     "rawType": "enum('EntityId','BaseTable','Join')",
+     "default": null
     },
     {
      "name": "EntityId",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "BaseTableName",
-     "nullable": true
+     "nullable": true,
+     "rawType": "varchar(128)",
+     "default": null
     },
     {
      "name": "BaseTargetColumn",
-     "nullable": true
+     "nullable": true,
+     "rawType": "varchar(64)",
+     "default": null
     },
     {
      "name": "JoinerActENUM",
-     "nullable": true
+     "nullable": true,
+     "rawType": "int unsigned",
+     "default": null
     },
     {
      "name": "BridgeTableName",
-     "nullable": true
+     "nullable": true,
+     "rawType": "varchar(128)",
+     "default": null
     },
     {
      "name": "BridgeJoinerColumn",
-     "nullable": true
+     "nullable": true,
+     "rawType": "varchar(64)",
+     "default": null
     },
     {
      "name": "BridgeTargetColumn",
-     "nullable": true
+     "nullable": true,
+     "rawType": "varchar(64)",
+     "default": null
     },
     {
      "name": "CachedQuerySQL",
-     "nullable": true
+     "nullable": true,
+     "rawType": "mediumtext",
+     "default": null
     },
     {
      "name": "CachedQueryHash",
-     "nullable": true
+     "nullable": true,
+     "rawType": "varchar(64)",
+     "default": null
     },
     {
      "name": "Signature",
-     "nullable": true
+     "nullable": true,
+     "rawType": "varchar(256)",
+     "default": null
     },
     {
      "name": "CreatedAt_UTC",
-     "nullable": false
+     "nullable": false,
+     "rawType": "datetime",
+     "default": "CURRENT_TIMESTAMP"
     },
     {
      "name": "CreatedBy",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "ModifiedAt_UTC",
-     "nullable": true
+     "nullable": true,
+     "rawType": "datetime",
+     "default": "CURRENT_TIMESTAMP"
     },
     {
      "name": "ModifiedBy",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "RecordDeleted",
      "nullable": false,
+     "rawType": "tinyint(1)",
+     "default": "0",
      "keyword": "deleted"
     }
    ],
@@ -1626,43 +1899,64 @@
    "columns": [
     {
      "name": "Id",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null,
+     "autoIncrement": true
     },
     {
      "name": "Description",
-     "nullable": true
+     "nullable": true,
+     "rawType": "varchar(256)",
+     "default": null
     },
     {
      "name": "ActivityClassENUM",
-     "nullable": false
+     "nullable": false,
+     "rawType": "int unsigned",
+     "default": null
     },
     {
      "name": "ClientEntityId",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "RecordKey",
-     "nullable": false
+     "nullable": false,
+     "rawType": "char(36)",
+     "default": null
     },
     {
      "name": "CreatedAt_UTC",
-     "nullable": false
+     "nullable": false,
+     "rawType": "datetime",
+     "default": "CURRENT_TIMESTAMP"
     },
     {
      "name": "CreatedBy",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "ModifiedAt_UTC",
-     "nullable": true
+     "nullable": true,
+     "rawType": "datetime",
+     "default": "CURRENT_TIMESTAMP"
     },
     {
      "name": "ModifiedBy",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "RecordDeleted",
      "nullable": false,
+     "rawType": "tinyint(1)",
+     "default": "0",
      "keyword": "deleted"
     }
    ],
@@ -1744,27 +2038,39 @@
    "columns": [
     {
      "name": "UserId",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "PasswordHash",
-     "nullable": true
+     "nullable": true,
+     "rawType": "varchar(256)",
+     "default": null
     },
     {
      "name": "PasswordTemp",
-     "nullable": true
+     "nullable": true,
+     "rawType": "varchar(256)",
+     "default": null
     },
     {
      "name": "PasswordTempExpires",
-     "nullable": true
+     "nullable": true,
+     "rawType": "datetime",
+     "default": null
     },
     {
      "name": "PasswordTempFor",
-     "nullable": true
+     "nullable": true,
+     "rawType": "int",
+     "default": null
     },
     {
      "name": "PasswordSource",
-     "nullable": true
+     "nullable": true,
+     "rawType": "varchar(32)",
+     "default": null
     }
    ],
    "pk": [
@@ -1815,75 +2121,112 @@
    "columns": [
     {
      "name": "Id",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null,
+     "autoIncrement": true
     },
     {
      "name": "Firstname_fsx",
-     "nullable": true
+     "nullable": true,
+     "rawType": "varchar(128)",
+     "default": null
     },
     {
      "name": "Lastname_fsx",
-     "nullable": true
+     "nullable": true,
+     "rawType": "varchar(128)",
+     "default": null
     },
     {
      "name": "Username",
-     "nullable": true
+     "nullable": true,
+     "rawType": "varchar(128)",
+     "default": null
     },
     {
      "name": "Email_fsx",
-     "nullable": true
+     "nullable": true,
+     "rawType": "varchar(256)",
+     "default": null
     },
     {
      "name": "Email_hash",
-     "nullable": true
+     "nullable": true,
+     "rawType": "varchar(256)",
+     "default": null
     },
     {
      "name": "EmailConfirmed",
-     "nullable": false
+     "nullable": false,
+     "rawType": "tinyint(1)",
+     "default": "0"
     },
     {
      "name": "CellPhone_fsx",
-     "nullable": true
+     "nullable": true,
+     "rawType": "varchar(128)",
+     "default": null
     },
     {
      "name": "CellPhone_hash",
-     "nullable": true
+     "nullable": true,
+     "rawType": "varchar(256)",
+     "default": null
     },
     {
      "name": "CellPhoneConfirmed",
-     "nullable": false
+     "nullable": false,
+     "rawType": "tinyint(1)",
+     "default": "0"
     },
     {
      "name": "IssuedBy",
-     "nullable": true
+     "nullable": true,
+     "rawType": "varchar(256)",
+     "default": null
     },
     {
      "name": "IssuedVia",
-     "nullable": true
+     "nullable": true,
+     "rawType": "varchar(256)",
+     "default": null
     },
     {
      "name": "RecordKey",
-     "nullable": false
+     "nullable": false,
+     "rawType": "char(36)",
+     "default": null
     },
     {
      "name": "CreatedAt_UTC",
-     "nullable": false
+     "nullable": false,
+     "rawType": "datetime",
+     "default": "CURRENT_TIMESTAMP"
     },
     {
      "name": "CreatedBy",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "ModifiedAt_UTC",
-     "nullable": true
+     "nullable": true,
+     "rawType": "datetime",
+     "default": "CURRENT_TIMESTAMP"
     },
     {
      "name": "ModifiedBy",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "RecordDeleted",
      "nullable": false,
+     "rawType": "tinyint(1)",
+     "default": "0",
      "keyword": "deleted"
     }
    ],
@@ -1983,43 +2326,64 @@
    "columns": [
     {
      "name": "Id",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null,
+     "autoIncrement": true
     },
     {
      "name": "TableName",
-     "nullable": false
+     "nullable": false,
+     "rawType": "varchar(128)",
+     "default": null
     },
     {
      "name": "IsActive",
-     "nullable": false
+     "nullable": false,
+     "rawType": "tinyint(1)",
+     "default": "1"
     },
     {
      "name": "IsIndividualManaged",
-     "nullable": false
+     "nullable": false,
+     "rawType": "tinyint(1)",
+     "default": "0"
     },
     {
      "name": "Signature",
-     "nullable": true
+     "nullable": true,
+     "rawType": "varchar(256)",
+     "default": null
     },
     {
      "name": "CreatedAt_UTC",
-     "nullable": false
+     "nullable": false,
+     "rawType": "datetime",
+     "default": "CURRENT_TIMESTAMP"
     },
     {
      "name": "CreatedBy",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "ModifiedAt_UTC",
-     "nullable": true
+     "nullable": true,
+     "rawType": "datetime",
+     "default": "CURRENT_TIMESTAMP"
     },
     {
      "name": "ModifiedBy",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "RecordDeleted",
      "nullable": false,
+     "rawType": "tinyint(1)",
+     "default": "0",
      "keyword": "deleted"
     }
    ],
@@ -2067,35 +2431,52 @@
    "columns": [
     {
      "name": "Id",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null,
+     "autoIncrement": true
     },
     {
      "name": "TableName",
-     "nullable": false
+     "nullable": false,
+     "rawType": "varchar(128)",
+     "default": null
     },
     {
      "name": "TableRowId",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "Actor",
-     "nullable": true
+     "nullable": true,
+     "rawType": "varchar(128)",
+     "default": null
     },
     {
      "name": "Action",
-     "nullable": false
+     "nullable": false,
+     "rawType": "enum('Create','Update','Delete')",
+     "default": null
     },
     {
      "name": "PreviousData",
-     "nullable": true
+     "nullable": true,
+     "rawType": "json",
+     "default": null
     },
     {
      "name": "CurrentData",
-     "nullable": true
+     "nullable": true,
+     "rawType": "json",
+     "default": null
     },
     {
      "name": "CreatedAt_UTC",
-     "nullable": false
+     "nullable": false,
+     "rawType": "datetime",
+     "default": "CURRENT_TIMESTAMP"
     }
    ],
    "pk": [
@@ -2152,39 +2533,58 @@
    "columns": [
     {
      "name": "Id",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null,
+     "autoIncrement": true
     },
     {
      "name": "UserId",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "AppClientId",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "Setting_fsx",
-     "nullable": true
+     "nullable": true,
+     "rawType": "text",
+     "default": null
     },
     {
      "name": "CreatedAt_UTC",
-     "nullable": false
+     "nullable": false,
+     "rawType": "datetime",
+     "default": "CURRENT_TIMESTAMP"
     },
     {
      "name": "CreatedBy",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "ModifiedAt_UTC",
-     "nullable": true
+     "nullable": true,
+     "rawType": "datetime",
+     "default": "CURRENT_TIMESTAMP"
     },
     {
      "name": "ModifiedBy",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "RecordDeleted",
      "nullable": false,
+     "rawType": "tinyint(1)",
+     "default": "0",
      "keyword": "deleted"
     }
    ],
@@ -2273,35 +2673,52 @@
    "columns": [
     {
      "name": "Id",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null,
+     "autoIncrement": true
     },
     {
      "name": "UserId",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "EntityRoleId",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "CreatedAt_UTC",
-     "nullable": false
+     "nullable": false,
+     "rawType": "datetime",
+     "default": "CURRENT_TIMESTAMP"
     },
     {
      "name": "CreatedBy",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "ModifiedAt_UTC",
-     "nullable": true
+     "nullable": true,
+     "rawType": "datetime",
+     "default": "CURRENT_TIMESTAMP"
     },
     {
      "name": "ModifiedBy",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "RecordDeleted",
      "nullable": false,
+     "rawType": "tinyint(1)",
+     "default": "0",
      "keyword": "deleted"
     }
    ],
@@ -2400,127 +2817,190 @@
    "columns": [
     {
      "name": "Id",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null,
+     "autoIncrement": true
     },
     {
      "name": "UserId",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "Address_fsx",
-     "nullable": true
+     "nullable": true,
+     "rawType": "varchar(256)",
+     "default": null
     },
     {
      "name": "City",
-     "nullable": true
+     "nullable": true,
+     "rawType": "varchar(64)",
+     "default": null
     },
     {
      "name": "Province",
-     "nullable": true
+     "nullable": true,
+     "rawType": "varchar(64)",
+     "default": null
     },
     {
      "name": "Country",
-     "nullable": true
+     "nullable": true,
+     "rawType": "varchar(64)",
+     "default": null
     },
     {
      "name": "Language",
-     "nullable": true
+     "nullable": true,
+     "rawType": "varchar(32)",
+     "default": null
     },
     {
      "name": "TimeZone",
-     "nullable": true
+     "nullable": true,
+     "rawType": "varchar(32)",
+     "default": null
     },
     {
      "name": "Currency",
-     "nullable": true
+     "nullable": true,
+     "rawType": "char(3)",
+     "default": null
     },
     {
      "name": "SignatureUri",
-     "nullable": true
+     "nullable": true,
+     "rawType": "varchar(256)",
+     "default": null
     },
     {
      "name": "PhotoUri",
-     "nullable": true
+     "nullable": true,
+     "rawType": "varchar(256)",
+     "default": null
     },
     {
      "name": "PostalCode_fsx",
-     "nullable": true
+     "nullable": true,
+     "rawType": "varchar(128)",
+     "default": null
     },
     {
      "name": "BirthDate_fsx",
-     "nullable": true
+     "nullable": true,
+     "rawType": "varchar(128)",
+     "default": null
     },
     {
      "name": "Notification_SMS_fsx",
-     "nullable": true
+     "nullable": true,
+     "rawType": "varchar(128)",
+     "default": null
     },
     {
      "name": "Notification_SMS_hash",
-     "nullable": true
+     "nullable": true,
+     "rawType": "varchar(256)",
+     "default": null
     },
     {
      "name": "Notification_SMSConfirmed",
-     "nullable": false
+     "nullable": false,
+     "rawType": "tinyint(1)",
+     "default": "0"
     },
     {
      "name": "Notification_Phone_fsx",
-     "nullable": true
+     "nullable": true,
+     "rawType": "varchar(128)",
+     "default": null
     },
     {
      "name": "Notification_Phone_hash",
-     "nullable": true
+     "nullable": true,
+     "rawType": "varchar(256)",
+     "default": null
     },
     {
      "name": "Notification_PhoneConfirmed",
-     "nullable": false
+     "nullable": false,
+     "rawType": "tinyint(1)",
+     "default": "0"
     },
     {
      "name": "Notification_Email_fsx",
-     "nullable": true
+     "nullable": true,
+     "rawType": "varchar(256)",
+     "default": null
     },
     {
      "name": "Notification_Email_hash",
-     "nullable": true
+     "nullable": true,
+     "rawType": "varchar(256)",
+     "default": null
     },
     {
      "name": "Notification_EmailConfirmed",
-     "nullable": false
+     "nullable": false,
+     "rawType": "tinyint(1)",
+     "default": "0"
     },
     {
      "name": "Notification_WhatsApp_fsx",
-     "nullable": true
+     "nullable": true,
+     "rawType": "varchar(128)",
+     "default": null
     },
     {
      "name": "Notification_WhatsApp_hash",
-     "nullable": true
+     "nullable": true,
+     "rawType": "varchar(256)",
+     "default": null
     },
     {
      "name": "Notification_WhatsAppConfirmed",
-     "nullable": false
+     "nullable": false,
+     "rawType": "tinyint(1)",
+     "default": "0"
     },
     {
      "name": "RecordKey",
-     "nullable": false
+     "nullable": false,
+     "rawType": "char(36)",
+     "default": null
     },
     {
      "name": "CreatedAt_UTC",
-     "nullable": false
+     "nullable": false,
+     "rawType": "datetime",
+     "default": "CURRENT_TIMESTAMP"
     },
     {
      "name": "CreatedBy",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "ModifiedAt_UTC",
-     "nullable": true
+     "nullable": true,
+     "rawType": "datetime",
+     "default": "CURRENT_TIMESTAMP"
     },
     {
      "name": "ModifiedBy",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "RecordDeleted",
      "nullable": false,
+     "rawType": "tinyint(1)",
+     "default": "0",
      "keyword": "deleted"
     }
    ],
@@ -2618,63 +3098,94 @@
    "columns": [
     {
      "name": "Id",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null,
+     "autoIncrement": true
     },
     {
      "name": "APIId",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "Protocol",
-     "nullable": true
+     "nullable": true,
+     "rawType": "varchar(32)",
+     "default": null
     },
     {
      "name": "Host",
-     "nullable": true
+     "nullable": true,
+     "rawType": "varchar(256)",
+     "default": null
     },
     {
      "name": "Port",
-     "nullable": true
+     "nullable": true,
+     "rawType": "mediumint unsigned",
+     "default": null
     },
     {
      "name": "Version",
-     "nullable": true
+     "nullable": true,
+     "rawType": "varchar(32)",
+     "default": null
     },
     {
      "name": "ModuleId",
-     "nullable": true
+     "nullable": true,
+     "rawType": "varchar(32)",
+     "default": null
     },
     {
      "name": "Path",
-     "nullable": false
+     "nullable": false,
+     "rawType": "varchar(256)",
+     "default": null
     },
     {
      "name": "Name",
-     "nullable": false
+     "nullable": false,
+     "rawType": "varchar(256)",
+     "default": null
     },
     {
      "name": "Signature",
-     "nullable": true
+     "nullable": true,
+     "rawType": "varchar(256)",
+     "default": null
     },
     {
      "name": "CreatedAt_UTC",
-     "nullable": false
+     "nullable": false,
+     "rawType": "datetime",
+     "default": "CURRENT_TIMESTAMP"
     },
     {
      "name": "CreatedBy",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "ModifiedAt_UTC",
-     "nullable": true
+     "nullable": true,
+     "rawType": "datetime",
+     "default": "CURRENT_TIMESTAMP"
     },
     {
      "name": "ModifiedBy",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "RecordDeleted",
      "nullable": true,
+     "rawType": "tinyint(1)",
+     "default": null,
      "keyword": "deleted"
     }
    ],
@@ -2720,39 +3231,58 @@
    "columns": [
     {
      "name": "Id",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null,
+     "autoIncrement": true
     },
     {
      "name": "Item",
-     "nullable": false
+     "nullable": false,
+     "rawType": "varchar(128)",
+     "default": null
     },
     {
      "name": "Value",
-     "nullable": false
+     "nullable": false,
+     "rawType": "varchar(128)",
+     "default": null
     },
     {
      "name": "Signature",
-     "nullable": true
+     "nullable": true,
+     "rawType": "varchar(256)",
+     "default": null
     },
     {
      "name": "CreatedAt_UTC",
-     "nullable": false
+     "nullable": false,
+     "rawType": "datetime",
+     "default": "CURRENT_TIMESTAMP"
     },
     {
      "name": "CreatedBy",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "ModifiedAt_UTC",
-     "nullable": true
+     "nullable": true,
+     "rawType": "datetime",
+     "default": "CURRENT_TIMESTAMP"
     },
     {
      "name": "ModifiedBy",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "RecordDeleted",
      "nullable": false,
+     "rawType": "tinyint(1)",
+     "default": "0",
      "keyword": "deleted"
     }
    ],
@@ -2798,47 +3328,70 @@
    "columns": [
     {
      "name": "Id",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null,
+     "autoIncrement": true
     },
     {
      "name": "Code",
-     "nullable": false
+     "nullable": false,
+     "rawType": "varchar(64)",
+     "default": null
     },
     {
      "name": "Description",
-     "nullable": false
+     "nullable": false,
+     "rawType": "varchar(256)",
+     "default": null
     },
     {
      "name": "DefaultSkipsRowScoping",
-     "nullable": false
+     "nullable": false,
+     "rawType": "tinyint(1)",
+     "default": "0"
     },
     {
      "name": "IsInheritable",
-     "nullable": false
+     "nullable": false,
+     "rawType": "tinyint(1)",
+     "default": "1"
     },
     {
      "name": "IsSystemManaged",
-     "nullable": false
+     "nullable": false,
+     "rawType": "tinyint(1)",
+     "default": "0"
     },
     {
      "name": "CreatedAt_UTC",
-     "nullable": false
+     "nullable": false,
+     "rawType": "datetime",
+     "default": "CURRENT_TIMESTAMP"
     },
     {
      "name": "CreatedBy",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "ModifiedAt_UTC",
-     "nullable": true
+     "nullable": true,
+     "rawType": "datetime",
+     "default": "CURRENT_TIMESTAMP"
     },
     {
      "name": "ModifiedBy",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "RecordDeleted",
      "nullable": false,
+     "rawType": "tinyint(1)",
+     "default": "0",
      "keyword": "deleted"
     }
    ],
@@ -2924,69 +3477,102 @@
    "columns": [
     {
      "name": "Id",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null,
+     "autoIncrement": true
     },
     {
      "name": "EntityId",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "VehicleId",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "UserId",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "ActENUM",
      "nullable": false,
+     "rawType": "int unsigned",
+     "default": null,
      "keyword": "act"
     },
     {
      "name": "ScenarioId",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "ConfigBaseId",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "Value",
-     "nullable": false
+     "nullable": false,
+     "rawType": "varchar(128)",
+     "default": null
     },
     {
      "name": "IsOverridable",
-     "nullable": false
+     "nullable": false,
+     "rawType": "tinyint(1)",
+     "default": "1"
     },
     {
      "name": "SkipsRowScoping",
      "nullable": false,
+     "rawType": "tinyint(1)",
+     "default": "0",
      "keyword": "skip"
     },
     {
      "name": "Signature",
-     "nullable": true
+     "nullable": true,
+     "rawType": "varchar(256)",
+     "default": null
     },
     {
      "name": "CreatedAt_UTC",
-     "nullable": false
+     "nullable": false,
+     "rawType": "datetime",
+     "default": "CURRENT_TIMESTAMP"
     },
     {
      "name": "CreatedBy",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "ModifiedAt_UTC",
-     "nullable": true
+     "nullable": true,
+     "rawType": "datetime",
+     "default": "CURRENT_TIMESTAMP"
     },
     {
      "name": "ModifiedBy",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "RecordDeleted",
      "nullable": false,
+     "rawType": "tinyint(1)",
+     "default": "0",
      "keyword": "deleted"
     }
    ],
@@ -3173,43 +3759,64 @@
    "columns": [
     {
      "name": "Id",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null,
+     "autoIncrement": true
     },
     {
      "name": "ConfigBaseId",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "Value",
-     "nullable": false
+     "nullable": false,
+     "rawType": "varchar(128)",
+     "default": null
     },
     {
      "name": "IsOverridable",
-     "nullable": false
+     "nullable": false,
+     "rawType": "tinyint(1)",
+     "default": "1"
     },
     {
      "name": "Signature",
-     "nullable": true
+     "nullable": true,
+     "rawType": "varchar(256)",
+     "default": null
     },
     {
      "name": "CreatedAt_UTC",
-     "nullable": false
+     "nullable": false,
+     "rawType": "datetime",
+     "default": "CURRENT_TIMESTAMP"
     },
     {
      "name": "CreatedBy",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "ModifiedAt_UTC",
-     "nullable": true
+     "nullable": true,
+     "rawType": "datetime",
+     "default": "CURRENT_TIMESTAMP"
     },
     {
      "name": "ModifiedBy",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "RecordDeleted",
      "nullable": false,
+     "rawType": "tinyint(1)",
+     "default": "0",
      "keyword": "deleted"
     }
    ],
@@ -3349,54 +3956,79 @@
    "columns": [
     {
      "name": "Id",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null,
+     "autoIncrement": true
     },
     {
      "name": "CVOId",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "DriverId",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "ScheduleId",
      "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null,
      "keyword": "schedule"
     },
     {
      "name": "IssuedDate",
      "nullable": true,
+     "rawType": "datetime",
+     "default": null,
      "keyword": "validFrom"
     },
     {
      "name": "ExpiryDate",
      "nullable": true,
+     "rawType": "datetime",
+     "default": null,
      "keyword": "validTo"
     },
     {
      "name": "RecordKey",
-     "nullable": false
+     "nullable": false,
+     "rawType": "char(36)",
+     "default": null
     },
     {
      "name": "CreatedAt_UTC",
-     "nullable": false
+     "nullable": false,
+     "rawType": "datetime",
+     "default": "CURRENT_TIMESTAMP"
     },
     {
      "name": "CreatedBy",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "ModifiedAt_UTC",
-     "nullable": true
+     "nullable": true,
+     "rawType": "datetime",
+     "default": "CURRENT_TIMESTAMP"
     },
     {
      "name": "ModifiedBy",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "RecordDeleted",
      "nullable": false,
+     "rawType": "tinyint(1)",
+     "default": "0",
      "keyword": "deleted"
     }
    ],
@@ -3528,39 +4160,58 @@
    "columns": [
     {
      "name": "Id",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null,
+     "autoIncrement": true
     },
     {
      "name": "EntityId",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "UserId",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "RecordKey",
-     "nullable": false
+     "nullable": false,
+     "rawType": "char(36)",
+     "default": null
     },
     {
      "name": "CreatedAt_UTC",
-     "nullable": false
+     "nullable": false,
+     "rawType": "datetime",
+     "default": "CURRENT_TIMESTAMP"
     },
     {
      "name": "CreatedBy",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "ModifiedAt_UTC",
-     "nullable": true
+     "nullable": true,
+     "rawType": "datetime",
+     "default": "CURRENT_TIMESTAMP"
     },
     {
      "name": "ModifiedBy",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "RecordDeleted",
      "nullable": false,
+     "rawType": "tinyint(1)",
+     "default": "0",
      "keyword": "deleted"
     }
    ],
@@ -3719,54 +4370,79 @@
    "columns": [
     {
      "name": "Id",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null,
+     "autoIncrement": true
     },
     {
      "name": "CVOId",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "VehicleId",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "ScheduleId",
      "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null,
      "keyword": "schedule"
     },
     {
      "name": "IssuedDate",
      "nullable": true,
+     "rawType": "datetime",
+     "default": null,
      "keyword": "validFrom"
     },
     {
      "name": "ExpiryDate",
      "nullable": true,
+     "rawType": "datetime",
+     "default": null,
      "keyword": "validTo"
     },
     {
      "name": "RecordKey",
-     "nullable": false
+     "nullable": false,
+     "rawType": "char(36)",
+     "default": null
     },
     {
      "name": "CreatedAt_UTC",
-     "nullable": false
+     "nullable": false,
+     "rawType": "datetime",
+     "default": "CURRENT_TIMESTAMP"
     },
     {
      "name": "CreatedBy",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "ModifiedAt_UTC",
-     "nullable": true
+     "nullable": true,
+     "rawType": "datetime",
+     "default": "CURRENT_TIMESTAMP"
     },
     {
      "name": "ModifiedBy",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "RecordDeleted",
      "nullable": false,
+     "rawType": "tinyint(1)",
+     "default": "0",
      "keyword": "deleted"
     }
    ],
@@ -3944,54 +4620,79 @@
    "columns": [
     {
      "name": "Id",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null,
+     "autoIncrement": true
     },
     {
      "name": "DistributorId",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "CVOId",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "ScheduleId",
      "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null,
      "keyword": "schedule"
     },
     {
      "name": "IssuedDate",
      "nullable": true,
+     "rawType": "datetime",
+     "default": null,
      "keyword": "validFrom"
     },
     {
      "name": "ExpiryDate",
      "nullable": true,
+     "rawType": "datetime",
+     "default": null,
      "keyword": "validTo"
     },
     {
      "name": "RecordKey",
-     "nullable": false
+     "nullable": false,
+     "rawType": "char(36)",
+     "default": null
     },
     {
      "name": "CreatedAt_UTC",
-     "nullable": false
+     "nullable": false,
+     "rawType": "datetime",
+     "default": "CURRENT_TIMESTAMP"
     },
     {
      "name": "CreatedBy",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "ModifiedAt_UTC",
-     "nullable": true
+     "nullable": true,
+     "rawType": "datetime",
+     "default": "CURRENT_TIMESTAMP"
     },
     {
      "name": "ModifiedBy",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "RecordDeleted",
      "nullable": false,
+     "rawType": "tinyint(1)",
+     "default": "0",
      "keyword": "deleted"
     }
    ],
@@ -4169,54 +4870,79 @@
    "columns": [
     {
      "name": "Id",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null,
+     "autoIncrement": true
     },
     {
      "name": "DistributorId",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "DriverId",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "ScheduleId",
      "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null,
      "keyword": "schedule"
     },
     {
      "name": "IssuedDate",
      "nullable": true,
+     "rawType": "datetime",
+     "default": null,
      "keyword": "validFrom"
     },
     {
      "name": "ExpiryDate",
      "nullable": true,
+     "rawType": "datetime",
+     "default": null,
      "keyword": "validTo"
     },
     {
      "name": "RecordKey",
-     "nullable": false
+     "nullable": false,
+     "rawType": "char(36)",
+     "default": null
     },
     {
      "name": "CreatedAt_UTC",
-     "nullable": false
+     "nullable": false,
+     "rawType": "datetime",
+     "default": "CURRENT_TIMESTAMP"
     },
     {
      "name": "CreatedBy",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "ModifiedAt_UTC",
-     "nullable": true
+     "nullable": true,
+     "rawType": "datetime",
+     "default": "CURRENT_TIMESTAMP"
     },
     {
      "name": "ModifiedBy",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "RecordDeleted",
      "nullable": false,
+     "rawType": "tinyint(1)",
+     "default": "0",
      "keyword": "deleted"
     }
    ],
@@ -4342,35 +5068,52 @@
    "columns": [
     {
      "name": "Id",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null,
+     "autoIncrement": true
     },
     {
      "name": "EntityId",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "RecordKey",
-     "nullable": false
+     "nullable": false,
+     "rawType": "char(36)",
+     "default": null
     },
     {
      "name": "CreatedAt_UTC",
-     "nullable": false
+     "nullable": false,
+     "rawType": "datetime",
+     "default": "CURRENT_TIMESTAMP"
     },
     {
      "name": "CreatedBy",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "ModifiedAt_UTC",
-     "nullable": true
+     "nullable": true,
+     "rawType": "datetime",
+     "default": "CURRENT_TIMESTAMP"
     },
     {
      "name": "ModifiedBy",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "RecordDeleted",
      "nullable": false,
+     "rawType": "tinyint(1)",
+     "default": "0",
      "keyword": "deleted"
     }
    ],
@@ -4435,51 +5178,76 @@
    "columns": [
     {
      "name": "Id",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null,
+     "autoIncrement": true
     },
     {
      "name": "ScenarioId",
-     "nullable": false
+     "nullable": false,
+     "rawType": "int unsigned",
+     "default": null
     },
     {
      "name": "EntityId",
-     "nullable": false
+     "nullable": false,
+     "rawType": "int unsigned",
+     "default": null
     },
     {
      "name": "ComponentType",
-     "nullable": false
+     "nullable": false,
+     "rawType": "enum('breadcrumb','built-page','button','form','grid','header','footer','input-field','lookup-field','menu','modal','page','wizard','search-bar','label','select','radio-group','upload-files','take-photo','multiselect','signature','select-day','calendar','checkbox','select-color','report','container','chart','list','dpgv','date-picker','time-picker','role-builder','ui-config','blue-print','list-report','widget','autocomplete','country-select')",
+     "default": null
     },
     {
      "name": "ComponentCodeName",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "Version",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "Comments",
-     "nullable": true
+     "nullable": true,
+     "rawType": "tinytext",
+     "default": null
     },
     {
      "name": "CreatedAt_UTC",
-     "nullable": false
+     "nullable": false,
+     "rawType": "datetime",
+     "default": "CURRENT_TIMESTAMP"
     },
     {
      "name": "ModifiedAt_UTC",
-     "nullable": true
+     "nullable": true,
+     "rawType": "datetime",
+     "default": "CURRENT_TIMESTAMP"
     },
     {
      "name": "CreatedBy",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "ModifiedBy",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "RecordDeleted",
      "nullable": true,
+     "rawType": "tinyint(1)",
+     "default": null,
      "keyword": "deleted"
     }
    ],
@@ -4527,35 +5295,52 @@
    "columns": [
     {
      "name": "Id",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null,
+     "autoIncrement": true
     },
     {
      "name": "Type",
-     "nullable": false
+     "nullable": false,
+     "rawType": "enum('breadcrumb','built-page','button','form','grid','header','footer','input-field','lookup-field','menu','modal','page','wizard','search-bar','label','select','radio-group','upload-files','take-photo','multiselect','signature','select-day','calendar','checkbox','select-color','report','container','chart','list','dpgv','date-picker','time-picker','role-builder','ui-config','blue-print','list-report','widget','autocomplete','country-select')",
+     "default": null
     },
     {
      "name": "CodeName",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "CreatedAt_UTC",
-     "nullable": false
+     "nullable": false,
+     "rawType": "datetime",
+     "default": "CURRENT_TIMESTAMP"
     },
     {
      "name": "ModifiedAt_UTC",
-     "nullable": true
+     "nullable": true,
+     "rawType": "datetime",
+     "default": "CURRENT_TIMESTAMP"
     },
     {
      "name": "CreatedBy",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "ModifiedBy",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "RecordDeleted",
      "nullable": false,
+     "rawType": "tinyint(1)",
+     "default": "0",
      "keyword": "deleted"
     }
    ],
@@ -4602,39 +5387,58 @@
    "columns": [
     {
      "name": "Id",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null,
+     "autoIncrement": true
     },
     {
      "name": "ParentComponentId",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "DP_ChildComponentType",
-     "nullable": false
+     "nullable": false,
+     "rawType": "enum('breadcrumb','built-page','button','form','grid','header','footer','input-field','lookup-field','menu','modal','page','wizard','search-bar','label','select','radio-group','upload-files','take-photo','multiselect','signature','select-day','calendar','checkbox','select-color','report','container','chart','list','dpgv','date-picker','time-picker','role-builder','ui-config','blue-print','list-report','widget','autocomplete','country-select')",
+     "default": null
     },
     {
      "name": "DP_ChildComponentCodeName",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "CreatedAt_UTC",
-     "nullable": false
+     "nullable": false,
+     "rawType": "datetime",
+     "default": "CURRENT_TIMESTAMP"
     },
     {
      "name": "ModifiedAt_UTC",
-     "nullable": true
+     "nullable": true,
+     "rawType": "datetime",
+     "default": "CURRENT_TIMESTAMP"
     },
     {
      "name": "CreatedBy",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "ModifiedBy",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "RecordDeleted",
      "nullable": false,
+     "rawType": "tinyint(1)",
+     "default": "0",
      "keyword": "deleted"
     }
    ],
@@ -4728,51 +5532,76 @@
    "columns": [
     {
      "name": "Id",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null,
+     "autoIncrement": true
     },
     {
      "name": "Type",
-     "nullable": false
+     "nullable": false,
+     "rawType": "enum('breadcrumb','built-page','button','form','grid','header','footer','input-field','lookup-field','menu','modal','page','wizard','search-bar','label','select','radio-group','upload-files','take-photo','multiselect','signature','select-day','calendar','checkbox','select-color','report','container','chart','list','dpgv','date-picker','time-picker','role-builder','ui-config','blue-print','list-report','widget','autocomplete','country-select')",
+     "default": null
     },
     {
      "name": "CodeName",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "Version",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "Description",
-     "nullable": true
+     "nullable": true,
+     "rawType": "mediumtext",
+     "default": null
     },
     {
      "name": "Data",
-     "nullable": false
+     "nullable": false,
+     "rawType": "json",
+     "default": null
     },
     {
      "name": "DataExtra",
-     "nullable": true
+     "nullable": true,
+     "rawType": "json",
+     "default": null
     },
     {
      "name": "CreatedAt_UTC",
-     "nullable": false
+     "nullable": false,
+     "rawType": "datetime",
+     "default": "CURRENT_TIMESTAMP"
     },
     {
      "name": "ModifiedAt_UTC",
-     "nullable": true
+     "nullable": true,
+     "rawType": "datetime",
+     "default": "CURRENT_TIMESTAMP"
     },
     {
      "name": "CreatedBy",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "ModifiedBy",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "RecordDeleted",
      "nullable": false,
+     "rawType": "tinyint(1)",
+     "default": "0",
      "keyword": "deleted"
     }
    ],
@@ -4853,39 +5682,58 @@
    "columns": [
     {
      "name": "Id",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null,
+     "autoIncrement": true
     },
     {
      "name": "PermitId",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "VehicleType",
-     "nullable": false
+     "nullable": false,
+     "rawType": "tinyint",
+     "default": null
     },
     {
      "name": "RecordKey",
-     "nullable": false
+     "nullable": false,
+     "rawType": "char(36)",
+     "default": null
     },
     {
      "name": "CreatedAt_UTC",
-     "nullable": false
+     "nullable": false,
+     "rawType": "datetime",
+     "default": "CURRENT_TIMESTAMP"
     },
     {
      "name": "CreatedBy",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "ModifiedAt_UTC",
-     "nullable": true
+     "nullable": true,
+     "rawType": "datetime",
+     "default": "CURRENT_TIMESTAMP"
     },
     {
      "name": "ModifiedBy",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "RecordDeleted",
      "nullable": false,
+     "rawType": "tinyint(1)",
+     "default": "0",
      "keyword": "deleted"
     }
    ],
@@ -4969,35 +5817,52 @@
    "columns": [
     {
      "name": "Id",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null,
+     "autoIncrement": true
     },
     {
      "name": "UserId",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "RecordKey",
-     "nullable": false
+     "nullable": false,
+     "rawType": "char(36)",
+     "default": null
     },
     {
      "name": "CreatedAt_UTC",
-     "nullable": false
+     "nullable": false,
+     "rawType": "datetime",
+     "default": "CURRENT_TIMESTAMP"
     },
     {
      "name": "CreatedBy",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "ModifiedAt_UTC",
-     "nullable": true
+     "nullable": true,
+     "rawType": "datetime",
+     "default": "CURRENT_TIMESTAMP"
     },
     {
      "name": "ModifiedBy",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "RecordDeleted",
      "nullable": false,
+     "rawType": "tinyint(1)",
+     "default": "0",
      "keyword": "deleted"
     }
    ],
@@ -5060,11 +5925,15 @@
    "columns": [
     {
      "name": "ENUM",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "Title",
-     "nullable": false
+     "nullable": false,
+     "rawType": "varchar(128)",
+     "default": null
     }
    ],
    "pk": [
@@ -5107,11 +5976,15 @@
    "columns": [
     {
      "name": "ENUM",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "Title",
-     "nullable": false
+     "nullable": false,
+     "rawType": "varchar(128)",
+     "default": null
     }
    ],
    "pk": [
@@ -5154,11 +6027,15 @@
    "columns": [
     {
      "name": "ENUM",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "Title",
-     "nullable": false
+     "nullable": false,
+     "rawType": "varchar(128)",
+     "default": null
     }
    ],
    "pk": [
@@ -5201,11 +6078,15 @@
    "columns": [
     {
      "name": "ENUM",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "Title",
-     "nullable": false
+     "nullable": false,
+     "rawType": "varchar(128)",
+     "default": null
     }
    ],
    "pk": [
@@ -5248,11 +6129,15 @@
    "columns": [
     {
      "name": "ENUM",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "Title",
-     "nullable": false
+     "nullable": false,
+     "rawType": "varchar(128)",
+     "default": null
     }
    ],
    "pk": [
@@ -5295,11 +6180,15 @@
    "columns": [
     {
      "name": "ENUM",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "Title",
-     "nullable": false
+     "nullable": false,
+     "rawType": "varchar(128)",
+     "default": null
     }
    ],
    "pk": [
@@ -5342,11 +6231,15 @@
    "columns": [
     {
      "name": "ENUM",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "Title",
-     "nullable": false
+     "nullable": false,
+     "rawType": "varchar(128)",
+     "default": null
     }
    ],
    "pk": [
@@ -5389,11 +6282,15 @@
    "columns": [
     {
      "name": "ENUM",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "Title",
-     "nullable": false
+     "nullable": false,
+     "rawType": "varchar(128)",
+     "default": null
     }
    ],
    "pk": [
@@ -5436,11 +6333,15 @@
    "columns": [
     {
      "name": "ENUM",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "Title",
-     "nullable": false
+     "nullable": false,
+     "rawType": "varchar(128)",
+     "default": null
     }
    ],
    "pk": [
@@ -5483,11 +6384,15 @@
    "columns": [
     {
      "name": "ENUM",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "Title",
-     "nullable": false
+     "nullable": false,
+     "rawType": "varchar(128)",
+     "default": null
     }
    ],
    "pk": [
@@ -5530,11 +6435,15 @@
    "columns": [
     {
      "name": "ENUM",
-     "nullable": false
+     "nullable": false,
+     "rawType": "int unsigned",
+     "default": null
     },
     {
      "name": "Title",
-     "nullable": false
+     "nullable": false,
+     "rawType": "varchar(128)",
+     "default": null
     }
    ],
    "pk": [
@@ -5577,11 +6486,15 @@
    "columns": [
     {
      "name": "ENUM",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "Title",
-     "nullable": false
+     "nullable": false,
+     "rawType": "varchar(128)",
+     "default": null
     }
    ],
    "pk": [
@@ -5624,11 +6537,15 @@
    "columns": [
     {
      "name": "ENUM",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "Title",
-     "nullable": false
+     "nullable": false,
+     "rawType": "varchar(128)",
+     "default": null
     }
    ],
    "pk": [
@@ -5671,11 +6588,15 @@
    "columns": [
     {
      "name": "ENUM",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "Title",
-     "nullable": false
+     "nullable": false,
+     "rawType": "varchar(128)",
+     "default": null
     }
    ],
    "pk": [
@@ -5718,11 +6639,15 @@
    "columns": [
     {
      "name": "ENUM",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "Title",
-     "nullable": false
+     "nullable": false,
+     "rawType": "varchar(128)",
+     "default": null
     }
    ],
    "pk": [
@@ -5765,11 +6690,15 @@
    "columns": [
     {
      "name": "ENUM",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "Title",
-     "nullable": false
+     "nullable": false,
+     "rawType": "varchar(128)",
+     "default": null
     }
    ],
    "pk": [
@@ -5814,51 +6743,76 @@
    "columns": [
     {
      "name": "Id",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null,
+     "autoIncrement": true
     },
     {
      "name": "AppId",
-     "nullable": false
+     "nullable": false,
+     "rawType": "int unsigned",
+     "default": null
     },
     {
      "name": "Code",
-     "nullable": false
+     "nullable": false,
+     "rawType": "varchar(64)",
+     "default": null
     },
     {
      "name": "Label",
-     "nullable": false
+     "nullable": false,
+     "rawType": "varchar(256)",
+     "default": null
     },
     {
      "name": "Title",
-     "nullable": true
+     "nullable": true,
+     "rawType": "varchar(256)",
+     "default": null
     },
     {
      "name": "Message",
-     "nullable": true
+     "nullable": true,
+     "rawType": "text",
+     "default": null
     },
     {
      "name": "HttpCode",
-     "nullable": true
+     "nullable": true,
+     "rawType": "smallint unsigned",
+     "default": null
     },
     {
      "name": "CreatedAt_UTC",
-     "nullable": false
+     "nullable": false,
+     "rawType": "datetime",
+     "default": "CURRENT_TIMESTAMP"
     },
     {
      "name": "CreatedBy",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "ModifiedAt_UTC",
-     "nullable": true
+     "nullable": true,
+     "rawType": "datetime",
+     "default": "CURRENT_TIMESTAMP"
     },
     {
      "name": "ModifiedBy",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "RecordDeleted",
      "nullable": true,
+     "rawType": "tinyint(1)",
+     "default": null,
      "keyword": "deleted"
     }
    ],
@@ -5905,35 +6859,52 @@
    "columns": [
     {
      "name": "Id",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null,
+     "autoIncrement": true
     },
     {
      "name": "Title",
-     "nullable": false
+     "nullable": false,
+     "rawType": "varchar(128)",
+     "default": null
     },
     {
      "name": "RecordKey",
-     "nullable": false
+     "nullable": false,
+     "rawType": "char(36)",
+     "default": null
     },
     {
      "name": "CreatedAt_UTC",
-     "nullable": false
+     "nullable": false,
+     "rawType": "datetime",
+     "default": "CURRENT_TIMESTAMP"
     },
     {
      "name": "CreatedBy",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "ModifiedAt_UTC",
-     "nullable": true
+     "nullable": true,
+     "rawType": "datetime",
+     "default": "CURRENT_TIMESTAMP"
     },
     {
      "name": "ModifiedBy",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "RecordDeleted",
      "nullable": false,
+     "rawType": "tinyint(1)",
+     "default": "0",
      "keyword": "deleted"
     }
    ],
@@ -6061,58 +7032,85 @@
    "columns": [
     {
      "name": "Id",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null,
+     "autoIncrement": true
     },
     {
      "name": "DistributorId",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "HUBId",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "ParticipationCategory",
-     "nullable": true
+     "nullable": true,
+     "rawType": "tinyint",
+     "default": null
     },
     {
      "name": "ScheduleId",
      "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null,
      "keyword": "schedule"
     },
     {
      "name": "IssuedDate",
      "nullable": true,
+     "rawType": "datetime",
+     "default": null,
      "keyword": "validFrom"
     },
     {
      "name": "ExpiryDate",
      "nullable": true,
+     "rawType": "datetime",
+     "default": null,
      "keyword": "validTo"
     },
     {
      "name": "RecordKey",
-     "nullable": false
+     "nullable": false,
+     "rawType": "char(36)",
+     "default": null
     },
     {
      "name": "CreatedAt_UTC",
-     "nullable": false
+     "nullable": false,
+     "rawType": "datetime",
+     "default": "CURRENT_TIMESTAMP"
     },
     {
      "name": "CreatedBy",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "ModifiedAt_UTC",
-     "nullable": true
+     "nullable": true,
+     "rawType": "datetime",
+     "default": "CURRENT_TIMESTAMP"
     },
     {
      "name": "ModifiedBy",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "RecordDeleted",
      "nullable": false,
+     "rawType": "tinyint(1)",
+     "default": "0",
      "keyword": "deleted"
     }
    ],
@@ -6238,35 +7236,52 @@
    "columns": [
     {
      "name": "Id",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null,
+     "autoIncrement": true
     },
     {
      "name": "EntityId",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "RecordKey",
-     "nullable": false
+     "nullable": false,
+     "rawType": "char(36)",
+     "default": null
     },
     {
      "name": "CreatedAt_UTC",
-     "nullable": false
+     "nullable": false,
+     "rawType": "datetime",
+     "default": "CURRENT_TIMESTAMP"
     },
     {
      "name": "CreatedBy",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "ModifiedAt_UTC",
-     "nullable": true
+     "nullable": true,
+     "rawType": "datetime",
+     "default": "CURRENT_TIMESTAMP"
     },
     {
      "name": "ModifiedBy",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "RecordDeleted",
      "nullable": false,
+     "rawType": "tinyint(1)",
+     "default": "0",
      "keyword": "deleted"
     }
    ],
@@ -6355,35 +7370,52 @@
    "columns": [
     {
      "name": "Id",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null,
+     "autoIncrement": true
     },
     {
      "name": "EntityId",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "RecordKey",
-     "nullable": false
+     "nullable": false,
+     "rawType": "char(36)",
+     "default": null
     },
     {
      "name": "CreatedAt_UTC",
-     "nullable": false
+     "nullable": false,
+     "rawType": "datetime",
+     "default": "CURRENT_TIMESTAMP"
     },
     {
      "name": "CreatedBy",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "ModifiedAt_UTC",
-     "nullable": true
+     "nullable": true,
+     "rawType": "datetime",
+     "default": "CURRENT_TIMESTAMP"
     },
     {
      "name": "ModifiedBy",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "RecordDeleted",
      "nullable": false,
+     "rawType": "tinyint(1)",
+     "default": "0",
      "keyword": "deleted"
     }
    ],
@@ -6711,81 +7743,120 @@
    "columns": [
     {
      "name": "Id",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null,
+     "autoIncrement": true
     },
     {
      "name": "HUBId",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "DistributorId",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "CVOId",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "VehicleId",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "DriverId",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "EntityId",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "UserId",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "ActENUM",
      "nullable": false,
+     "rawType": "int unsigned",
+     "default": null,
      "keyword": "act"
     },
     {
      "name": "PermitIssuerId",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "PermitTypeId",
-     "nullable": false
+     "nullable": false,
+     "rawType": "int unsigned",
+     "default": null
     },
     {
      "name": "Code",
-     "nullable": true
+     "nullable": true,
+     "rawType": "varchar(64)",
+     "default": null
     },
     {
      "name": "IssuedDate",
      "nullable": false,
+     "rawType": "datetime",
+     "default": null,
      "keyword": "validFrom"
     },
     {
      "name": "RecordKey",
-     "nullable": false
+     "nullable": false,
+     "rawType": "char(36)",
+     "default": null
     },
     {
      "name": "CreatedAt_UTC",
-     "nullable": false
+     "nullable": false,
+     "rawType": "datetime",
+     "default": "CURRENT_TIMESTAMP"
     },
     {
      "name": "CreatedBy",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "ModifiedAt_UTC",
-     "nullable": true
+     "nullable": true,
+     "rawType": "datetime",
+     "default": "CURRENT_TIMESTAMP"
     },
     {
      "name": "ModifiedBy",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "RecordDeleted",
      "nullable": false,
+     "rawType": "tinyint(1)",
+     "default": "0",
      "keyword": "deleted"
     }
    ],
@@ -7016,52 +8087,77 @@
    "columns": [
     {
      "name": "Id",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null,
+     "autoIncrement": true
     },
     {
      "name": "PermitId",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "ExpiryDate",
      "nullable": false,
+     "rawType": "datetime",
+     "default": null,
      "keyword": "validTo"
     },
     {
      "name": "ConditionENUM",
-     "nullable": true
+     "nullable": true,
+     "rawType": "tinyint",
+     "default": null
     },
     {
      "name": "ConditionEndDate",
-     "nullable": true
+     "nullable": true,
+     "rawType": "datetime",
+     "default": null
     },
     {
      "name": "MediaRecordKey",
-     "nullable": true
+     "nullable": true,
+     "rawType": "varchar(36)",
+     "default": null
     },
     {
      "name": "RecordKey",
-     "nullable": false
+     "nullable": false,
+     "rawType": "char(36)",
+     "default": null
     },
     {
      "name": "CreatedAt_UTC",
-     "nullable": false
+     "nullable": false,
+     "rawType": "datetime",
+     "default": "CURRENT_TIMESTAMP"
     },
     {
      "name": "CreatedBy",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "ModifiedAt_UTC",
-     "nullable": true
+     "nullable": true,
+     "rawType": "datetime",
+     "default": "CURRENT_TIMESTAMP"
     },
     {
      "name": "ModifiedBy",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "RecordDeleted",
      "nullable": false,
+     "rawType": "tinyint(1)",
+     "default": "0",
      "keyword": "deleted"
     }
    ],
@@ -7170,39 +8266,58 @@
    "columns": [
     {
      "name": "Id",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null,
+     "autoIncrement": true
     },
     {
      "name": "PermitStatusId",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "RequestStatusId",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "RecordKey",
-     "nullable": false
+     "nullable": false,
+     "rawType": "char(36)",
+     "default": null
     },
     {
      "name": "CreatedAt_UTC",
-     "nullable": false
+     "nullable": false,
+     "rawType": "datetime",
+     "default": "CURRENT_TIMESTAMP"
     },
     {
      "name": "CreatedBy",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "ModifiedAt_UTC",
-     "nullable": true
+     "nullable": true,
+     "rawType": "datetime",
+     "default": "CURRENT_TIMESTAMP"
     },
     {
      "name": "ModifiedBy",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "RecordDeleted",
      "nullable": false,
+     "rawType": "tinyint(1)",
+     "default": "0",
      "keyword": "deleted"
     }
    ],
@@ -7319,39 +8434,58 @@
    "columns": [
     {
      "name": "Id",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null,
+     "autoIncrement": true
     },
     {
      "name": "PermitIssuerId",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "PermitTypeId",
-     "nullable": false
+     "nullable": false,
+     "rawType": "int unsigned",
+     "default": null
     },
     {
      "name": "RecordKey",
-     "nullable": false
+     "nullable": false,
+     "rawType": "char(36)",
+     "default": null
     },
     {
      "name": "CreatedAt_UTC",
-     "nullable": false
+     "nullable": false,
+     "rawType": "datetime",
+     "default": "CURRENT_TIMESTAMP"
     },
     {
      "name": "CreatedBy",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "ModifiedAt_UTC",
-     "nullable": true
+     "nullable": true,
+     "rawType": "datetime",
+     "default": "CURRENT_TIMESTAMP"
     },
     {
      "name": "ModifiedBy",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "RecordDeleted",
      "nullable": false,
+     "rawType": "tinyint(1)",
+     "default": "0",
      "keyword": "deleted"
     }
    ],
@@ -7447,91 +8581,135 @@
    "columns": [
     {
      "name": "Id",
-     "nullable": false
+     "nullable": false,
+     "rawType": "int unsigned",
+     "default": null
     },
     {
      "name": "PromotionActENUM",
-     "nullable": true
+     "nullable": true,
+     "rawType": "int unsigned",
+     "default": null
     },
     {
      "name": "CounterpartActENUM",
-     "nullable": true
+     "nullable": true,
+     "rawType": "int unsigned",
+     "default": null
     },
     {
      "name": "ActivityClassENUM",
-     "nullable": true
+     "nullable": true,
+     "rawType": "int unsigned",
+     "default": null
     },
     {
      "name": "Title",
-     "nullable": false
+     "nullable": false,
+     "rawType": "varchar(128)",
+     "default": null
     },
     {
      "name": "AllowedServiceCategories",
-     "nullable": true
+     "nullable": true,
+     "rawType": "json",
+     "default": null
     },
     {
      "name": "Extendable",
-     "nullable": false
+     "nullable": false,
+     "rawType": "tinyint(1)",
+     "default": "0"
     },
     {
      "name": "ProfileDependant",
-     "nullable": false
+     "nullable": false,
+     "rawType": "tinyint(1)",
+     "default": "0"
     },
     {
      "name": "RequiredByIncorporation",
-     "nullable": false
+     "nullable": false,
+     "rawType": "tinyint(1)",
+     "default": "0"
     },
     {
      "name": "RequiredByOwnership",
-     "nullable": false
+     "nullable": false,
+     "rawType": "tinyint(1)",
+     "default": "0"
     },
     {
      "name": "RequiredByAct",
-     "nullable": false
+     "nullable": false,
+     "rawType": "tinyint(1)",
+     "default": "0"
     },
     {
      "name": "RequiredByRelation",
-     "nullable": false
+     "nullable": false,
+     "rawType": "tinyint(1)",
+     "default": "0"
     },
     {
      "name": "MultiHolderAllowed",
-     "nullable": false
+     "nullable": false,
+     "rawType": "tinyint(1)",
+     "default": "0"
     },
     {
      "name": "Promotee",
-     "nullable": false
+     "nullable": false,
+     "rawType": "tinyint(1)",
+     "default": "2"
     },
     {
      "name": "PresentedAtSignup",
-     "nullable": false
+     "nullable": false,
+     "rawType": "tinyint(1)",
+     "default": "1"
     },
     {
      "name": "VerificationRequired",
-     "nullable": false
+     "nullable": false,
+     "rawType": "tinyint(1)",
+     "default": "1"
     },
     {
      "name": "RecordKey",
-     "nullable": false
+     "nullable": false,
+     "rawType": "char(36)",
+     "default": null
     },
     {
      "name": "CreatedAt_UTC",
-     "nullable": false
+     "nullable": false,
+     "rawType": "datetime",
+     "default": "CURRENT_TIMESTAMP"
     },
     {
      "name": "CreatedBy",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "ModifiedAt_UTC",
-     "nullable": true
+     "nullable": true,
+     "rawType": "datetime",
+     "default": "CURRENT_TIMESTAMP"
     },
     {
      "name": "ModifiedBy",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "RecordDeleted",
      "nullable": false,
+     "rawType": "tinyint(1)",
+     "default": "0",
      "keyword": "deleted"
     }
    ],
@@ -7626,59 +8804,88 @@
    "columns": [
     {
      "name": "Id",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null,
+     "autoIncrement": true
     },
     {
      "name": "RequesterUserId",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "RequesterEntityId",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "RequesterActENUM",
-     "nullable": false
+     "nullable": false,
+     "rawType": "int unsigned",
+     "default": null
     },
     {
      "name": "RequestType",
-     "nullable": false
+     "nullable": false,
+     "rawType": "tinyint",
+     "default": null
     },
     {
      "name": "ScenarioId",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "MetaData",
-     "nullable": true
+     "nullable": true,
+     "rawType": "text",
+     "default": null
     },
     {
      "name": "WalletProvisionState",
-     "nullable": false
+     "nullable": false,
+     "rawType": "tinyint",
+     "default": "0"
     },
     {
      "name": "Expiry_UTC",
-     "nullable": false
+     "nullable": false,
+     "rawType": "datetime",
+     "default": null
     },
     {
      "name": "CreatedAt_UTC",
-     "nullable": false
+     "nullable": false,
+     "rawType": "datetime",
+     "default": "CURRENT_TIMESTAMP"
     },
     {
      "name": "CreatedBy",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "ModifiedAt_UTC",
-     "nullable": true
+     "nullable": true,
+     "rawType": "datetime",
+     "default": "CURRENT_TIMESTAMP"
     },
     {
      "name": "ModifiedBy",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "RecordDeleted",
      "nullable": false,
+     "rawType": "tinyint(1)",
+     "default": "0",
      "keyword": "deleted"
     }
    ],
@@ -7797,47 +9004,70 @@
    "columns": [
     {
      "name": "Id",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null,
+     "autoIncrement": true
     },
     {
      "name": "RequestId",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "RequesteeUserId",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "RequesteeEntityId",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "Status",
-     "nullable": false
+     "nullable": false,
+     "rawType": "tinyint",
+     "default": null
     },
     {
      "name": "StatusReason",
-     "nullable": true
+     "nullable": true,
+     "rawType": "tinytext",
+     "default": null
     },
     {
      "name": "CreatedAt_UTC",
-     "nullable": false
+     "nullable": false,
+     "rawType": "datetime",
+     "default": "CURRENT_TIMESTAMP"
     },
     {
      "name": "CreatedBy",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "ModifiedAt_UTC",
-     "nullable": true
+     "nullable": true,
+     "rawType": "datetime",
+     "default": "CURRENT_TIMESTAMP"
     },
     {
      "name": "ModifiedBy",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "RecordDeleted",
      "nullable": false,
+     "rawType": "tinyint(1)",
+     "default": "0",
      "keyword": "deleted"
     }
    ],
@@ -7936,39 +9166,58 @@
    "columns": [
     {
      "name": "Id",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null,
+     "autoIncrement": true
     },
     {
      "name": "Title",
-     "nullable": false
+     "nullable": false,
+     "rawType": "varchar(128)",
+     "default": null
     },
     {
      "name": "Description",
-     "nullable": true
+     "nullable": true,
+     "rawType": "varchar(512)",
+     "default": null
     },
     {
      "name": "RecordKey",
-     "nullable": false
+     "nullable": false,
+     "rawType": "char(36)",
+     "default": null
     },
     {
      "name": "CreatedAt_UTC",
-     "nullable": false
+     "nullable": false,
+     "rawType": "datetime",
+     "default": "CURRENT_TIMESTAMP"
     },
     {
      "name": "CreatedBy",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "ModifiedAt_UTC",
-     "nullable": true
+     "nullable": true,
+     "rawType": "datetime",
+     "default": "CURRENT_TIMESTAMP"
     },
     {
      "name": "ModifiedBy",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "RecordDeleted",
      "nullable": false,
+     "rawType": "tinyint(1)",
+     "default": "0",
      "keyword": "deleted"
     }
    ],
@@ -8015,72 +9264,107 @@
    "columns": [
     {
      "name": "Id",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null,
+     "autoIncrement": true
     },
     {
      "name": "ScheduleId",
      "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null,
      "keyword": "schedule"
     },
     {
      "name": "Title",
-     "nullable": false
+     "nullable": false,
+     "rawType": "varchar(128)",
+     "default": null
     },
     {
      "name": "Interval_month",
-     "nullable": true
+     "nullable": true,
+     "rawType": "tinyint unsigned",
+     "default": null
     },
     {
      "name": "Interval_week",
-     "nullable": true
+     "nullable": true,
+     "rawType": "tinyint unsigned",
+     "default": null
     },
     {
      "name": "WeekNumberOfMonth",
-     "nullable": true
+     "nullable": true,
+     "rawType": "tinyint unsigned",
+     "default": null
     },
     {
      "name": "Interval_day",
-     "nullable": true
+     "nullable": true,
+     "rawType": "int unsigned",
+     "default": null
     },
     {
      "name": "DayOfTheWeekMask",
-     "nullable": true
+     "nullable": true,
+     "rawType": "tinyint unsigned",
+     "default": null
     },
     {
      "name": "DayOfTheMonthMask",
-     "nullable": true
+     "nullable": true,
+     "rawType": "int unsigned",
+     "default": null
     },
     {
      "name": "StartWallClock",
-     "nullable": false
+     "nullable": false,
+     "rawType": "char(8)",
+     "default": "00:00:00"
     },
     {
      "name": "EndWallClock",
-     "nullable": false
+     "nullable": false,
+     "rawType": "char(8)",
+     "default": "00:00:00"
     },
     {
      "name": "RecordKey",
-     "nullable": false
+     "nullable": false,
+     "rawType": "char(36)",
+     "default": null
     },
     {
      "name": "CreatedAt_UTC",
-     "nullable": false
+     "nullable": false,
+     "rawType": "datetime",
+     "default": "CURRENT_TIMESTAMP"
     },
     {
      "name": "CreatedBy",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "ModifiedAt_UTC",
-     "nullable": true
+     "nullable": true,
+     "rawType": "datetime",
+     "default": "CURRENT_TIMESTAMP"
     },
     {
      "name": "ModifiedBy",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "RecordDeleted",
      "nullable": false,
+     "rawType": "tinyint(1)",
+     "default": "0",
      "keyword": "deleted"
     }
    ],
@@ -8186,95 +9470,142 @@
    "columns": [
     {
      "name": "Id",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null,
+     "autoIncrement": true
     },
     {
      "name": "SessionId",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "StartedAt_UTC",
-     "nullable": true
+     "nullable": true,
+     "rawType": "datetime",
+     "default": null
     },
     {
      "name": "FinishedAt_UTC",
-     "nullable": true
+     "nullable": true,
+     "rawType": "datetime",
+     "default": null
     },
     {
      "name": "Source",
-     "nullable": true
+     "nullable": true,
+     "rawType": "varchar(128)",
+     "default": null
     },
     {
      "name": "SourceSystem",
-     "nullable": true
+     "nullable": true,
+     "rawType": "varchar(64)",
+     "default": null
     },
     {
      "name": "Destination",
-     "nullable": false
+     "nullable": false,
+     "rawType": "varchar(128)",
+     "default": null
     },
     {
      "name": "CheckModificationSince_UTC",
-     "nullable": true
+     "nullable": true,
+     "rawType": "datetime",
+     "default": null
     },
     {
      "name": "CheckModificationTill_UTC",
-     "nullable": true
+     "nullable": true,
+     "rawType": "datetime",
+     "default": null
     },
     {
      "name": "SourceLastModifiedAt_UTC",
-     "nullable": false
+     "nullable": false,
+     "rawType": "datetime",
+     "default": null
     },
     {
      "name": "SourceLastId",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "DestModifiedAt_UTC",
-     "nullable": true
+     "nullable": true,
+     "rawType": "datetime",
+     "default": null
     },
     {
      "name": "DestUpdateStartedAt_UTC",
-     "nullable": false
+     "nullable": false,
+     "rawType": "datetime",
+     "default": null
     },
     {
      "name": "TotalSyncRequiredRecords",
-     "nullable": true
+     "nullable": true,
+     "rawType": "int unsigned",
+     "default": null
     },
     {
      "name": "ProcessedRecords",
-     "nullable": true
+     "nullable": true,
+     "rawType": "int unsigned",
+     "default": null
     },
     {
      "name": "SyncSucceeded",
-     "nullable": true
+     "nullable": true,
+     "rawType": "int unsigned",
+     "default": null
     },
     {
      "name": "SyncFailed",
-     "nullable": true
+     "nullable": true,
+     "rawType": "int unsigned",
+     "default": null
     },
     {
      "name": "LastError",
-     "nullable": true
+     "nullable": true,
+     "rawType": "longtext",
+     "default": null
     },
     {
      "name": "CreatedAt_UTC",
-     "nullable": false
+     "nullable": false,
+     "rawType": "datetime",
+     "default": "CURRENT_TIMESTAMP"
     },
     {
      "name": "CreatedBy",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint",
+     "default": null
     },
     {
      "name": "ModifiedAt_UTC",
-     "nullable": true
+     "nullable": true,
+     "rawType": "datetime",
+     "default": "CURRENT_TIMESTAMP"
     },
     {
      "name": "ModifiedBy",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint",
+     "default": null
     },
     {
      "name": "RecordDeleted",
      "nullable": true,
+     "rawType": "tinyint(1)",
+     "default": null,
      "keyword": "deleted"
     }
    ],
@@ -8332,59 +9663,88 @@
    "columns": [
     {
      "name": "Id",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null,
+     "autoIncrement": true
     },
     {
      "name": "Actor",
-     "nullable": false
+     "nullable": false,
+     "rawType": "varchar(128)",
+     "default": null
     },
     {
      "name": "Status",
-     "nullable": false
+     "nullable": false,
+     "rawType": "tinyint unsigned",
+     "default": null
     },
     {
      "name": "Summary",
-     "nullable": true
+     "nullable": true,
+     "rawType": "varchar(1024)",
+     "default": null
     },
     {
      "name": "TotalVerifiedSources",
-     "nullable": true
+     "nullable": true,
+     "rawType": "int unsigned",
+     "default": null
     },
     {
      "name": "SyncRequiredSources",
-     "nullable": true
+     "nullable": true,
+     "rawType": "int unsigned",
+     "default": null
     },
     {
      "name": "ProcessedSource",
-     "nullable": true
+     "nullable": true,
+     "rawType": "int unsigned",
+     "default": null
     },
     {
      "name": "SyncSucceeded",
-     "nullable": true
+     "nullable": true,
+     "rawType": "int unsigned",
+     "default": null
     },
     {
      "name": "SyncFailed",
-     "nullable": true
+     "nullable": true,
+     "rawType": "int unsigned",
+     "default": null
     },
     {
      "name": "CreatedAt_UTC",
-     "nullable": false
+     "nullable": false,
+     "rawType": "datetime",
+     "default": "CURRENT_TIMESTAMP"
     },
     {
      "name": "CreatedBy",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint",
+     "default": null
     },
     {
      "name": "ModifiedAt_UTC",
-     "nullable": true
+     "nullable": true,
+     "rawType": "datetime",
+     "default": "CURRENT_TIMESTAMP"
     },
     {
      "name": "ModifiedBy",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint",
+     "default": null
     },
     {
      "name": "RecordDeleted",
      "nullable": true,
+     "rawType": "tinyint(1)",
+     "default": null,
      "keyword": "deleted"
     }
    ],
@@ -8494,54 +9854,79 @@
    "columns": [
     {
      "name": "Id",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null,
+     "autoIncrement": true
     },
     {
      "name": "VehicleId",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "DriverId",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "ScheduleId",
      "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null,
      "keyword": "schedule"
     },
     {
      "name": "IssuedDate",
      "nullable": true,
+     "rawType": "datetime",
+     "default": null,
      "keyword": "validFrom"
     },
     {
      "name": "ExpiryDate",
      "nullable": true,
+     "rawType": "datetime",
+     "default": null,
      "keyword": "validTo"
     },
     {
      "name": "RecordKey",
-     "nullable": false
+     "nullable": false,
+     "rawType": "char(36)",
+     "default": null
     },
     {
      "name": "CreatedAt_UTC",
-     "nullable": false
+     "nullable": false,
+     "rawType": "datetime",
+     "default": "CURRENT_TIMESTAMP"
     },
     {
      "name": "CreatedBy",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "ModifiedAt_UTC",
-     "nullable": true
+     "nullable": true,
+     "rawType": "datetime",
+     "default": "CURRENT_TIMESTAMP"
     },
     {
      "name": "ModifiedBy",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "RecordDeleted",
      "nullable": false,
+     "rawType": "tinyint(1)",
+     "default": "0",
      "keyword": "deleted"
     }
    ],
@@ -8671,54 +10056,79 @@
    "columns": [
     {
      "name": "Id",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null,
+     "autoIncrement": true
     },
     {
      "name": "FeatureId",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "VehicleId",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "ScheduleId",
      "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null,
      "keyword": "schedule"
     },
     {
      "name": "IssuedDate",
      "nullable": true,
+     "rawType": "datetime",
+     "default": null,
      "keyword": "validFrom"
     },
     {
      "name": "ExpiryDate",
      "nullable": true,
+     "rawType": "datetime",
+     "default": null,
      "keyword": "validTo"
     },
     {
      "name": "RecordKey",
-     "nullable": false
+     "nullable": false,
+     "rawType": "char(36)",
+     "default": null
     },
     {
      "name": "CreatedAt_UTC",
-     "nullable": false
+     "nullable": false,
+     "rawType": "datetime",
+     "default": "CURRENT_TIMESTAMP"
     },
     {
      "name": "CreatedBy",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "ModifiedAt_UTC",
-     "nullable": true
+     "nullable": true,
+     "rawType": "datetime",
+     "default": "CURRENT_TIMESTAMP"
     },
     {
      "name": "ModifiedBy",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "RecordDeleted",
      "nullable": false,
+     "rawType": "tinyint(1)",
+     "default": "0",
      "keyword": "deleted"
     }
    ],
@@ -8828,91 +10238,136 @@
    "columns": [
     {
      "name": "Id",
-     "nullable": false
+     "nullable": false,
+     "rawType": "bigint unsigned",
+     "default": null,
+     "autoIncrement": true
     },
     {
      "name": "Plate",
-     "nullable": true
+     "nullable": true,
+     "rawType": "varchar(10)",
+     "default": null
     },
     {
      "name": "VIN",
-     "nullable": true
+     "nullable": true,
+     "rawType": "varchar(36)",
+     "default": null
     },
     {
      "name": "Make",
-     "nullable": true
+     "nullable": true,
+     "rawType": "varchar(50)",
+     "default": null
     },
     {
      "name": "Model",
-     "nullable": true
+     "nullable": true,
+     "rawType": "varchar(50)",
+     "default": null
     },
     {
      "name": "Province",
-     "nullable": true
+     "nullable": true,
+     "rawType": "varchar(64)",
+     "default": null
     },
     {
      "name": "Color",
-     "nullable": true
+     "nullable": true,
+     "rawType": "varchar(128)",
+     "default": null
     },
     {
      "name": "Year",
-     "nullable": true
+     "nullable": true,
+     "rawType": "int",
+     "default": null
     },
     {
      "name": "TransportCategory",
-     "nullable": true
+     "nullable": true,
+     "rawType": "tinyint",
+     "default": null
     },
     {
      "name": "Cargo_Height",
-     "nullable": true
+     "nullable": true,
+     "rawType": "decimal(5,2)",
+     "default": null
     },
     {
      "name": "Cargo_Weight",
-     "nullable": true
+     "nullable": true,
+     "rawType": "decimal(7,2)",
+     "default": null
     },
     {
      "name": "Cargo_Length",
-     "nullable": true
+     "nullable": true,
+     "rawType": "decimal(5,2)",
+     "default": null
     },
     {
      "name": "Cargo_Width",
-     "nullable": true
+     "nullable": true,
+     "rawType": "decimal(5,2)",
+     "default": null
     },
     {
      "name": "Capacity_Passengers",
-     "nullable": true
+     "nullable": true,
+     "rawType": "int unsigned",
+     "default": null
     },
     {
      "name": "Capacity_Luggage",
-     "nullable": true
+     "nullable": true,
+     "rawType": "int unsigned",
+     "default": null
     },
     {
      "name": "VehicleType",
-     "nullable": true
+     "nullable": true,
+     "rawType": "tinyint",
+     "default": null
     },
     {
      "name": "RecordKey",
-     "nullable": false
+     "nullable": false,
+     "rawType": "char(36)",
+     "default": null
     },
     {
      "name": "CreatedAt_UTC",
-     "nullable": false
+     "nullable": false,
+     "rawType": "datetime",
+     "default": "CURRENT_TIMESTAMP"
     },
     {
      "name": "CreatedBy",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "ModifiedAt_UTC",
-     "nullable": true
+     "nullable": true,
+     "rawType": "datetime",
+     "default": "CURRENT_TIMESTAMP"
     },
     {
      "name": "ModifiedBy",
-     "nullable": true
+     "nullable": true,
+     "rawType": "bigint unsigned",
+     "default": null
     },
     {
      "name": "RecordDeleted",
      "nullable": false,
+     "rawType": "tinyint(1)",
+     "default": "0",
      "keyword": "deleted"
     }
    ],
@@ -8975,7 +10430,9 @@
    "columns": [
     {
      "name": "name",
-     "nullable": false
+     "nullable": false,
+     "rawType": "varchar(255)",
+     "default": null
     }
    ],
    "pk": [
@@ -9018,7 +10475,9 @@
    "columns": [
     {
      "name": "name",
-     "nullable": false
+     "nullable": false,
+     "rawType": "varchar(255)",
+     "default": null
     }
    ],
    "pk": [
@@ -9054,7 +10513,9 @@
    "columns": [
     {
      "name": "name",
-     "nullable": false
+     "nullable": false,
+     "rawType": "varchar(255)",
+     "default": null
     }
    ],
    "pk": [
