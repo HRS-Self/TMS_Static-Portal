@@ -50,10 +50,12 @@ export async function hydrateSurfaceCapabilities(
 
     // C4 — per-tab projection: hide a relation tab when the user lacks its read code (User.<Junction>.Get).
     const tabs: Record<string, boolean> = {};
-    for (const [rcKey, rc] of Object.entries(relationContracts as Record<string, { viewCode?: string | null }>)) {
+    for (const [rcKey, rc] of Object.entries(relationContracts as Record<string, { viewCode?: string | null; visibilityScope?: string }>)) {
       if (!rcKey.startsWith(`${surfaceId}::`)) continue;
       const area = rcKey.slice(surfaceId.length + 2);
       const code = rc.viewCode;
+      // S4-11: SYSTEM ADMIN-only tabs (audit trails) are hidden from everyone else
+      if (rc.visibilityScope === 'system-admin' && !session.isSystemAdmin) { tabs[area] = false; continue; }
       tabs[area] = !gate || typeof code !== 'string' ? true : codeUris.has(code);
     }
 

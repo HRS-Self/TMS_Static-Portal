@@ -67,6 +67,10 @@ export async function POST(request: NextRequest) {
       { status: 404 },
     );
   }
+  // S4-11: an audit tab is SYSTEM ADMIN only (refused here too, not only hidden)
+  if ((tab as { visibilityScope?: string } | undefined)?.visibilityScope === 'system-admin' && !session.isSystemAdmin) {
+    return NextResponse.json({ message: 'Forbidden' }, { status: 403 });
+  }
   // S4 (new chain): the tab binding carries its parent key, columns and backend (a tab may read its base table,
   // shared by several tabs, and may live in another backend than its surface)
   const key = tab?.parentKey ?? (familyKeys as Record<string, string>)[view];

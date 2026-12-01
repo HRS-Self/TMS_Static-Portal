@@ -9,7 +9,7 @@ import { logger } from '@/src/server/logger';
 
 export const dynamic = 'force-dynamic';
 
-type RelationEndpoint = { action?: string; method?: string; path?: string; backend?: string; mode: string; note?: string };
+type RelationEndpoint = { action?: string; method?: string; path?: string; backend?: string; mode: string; note?: string; invitedActEnum?: number | null; visibilityScope?: string };
 type RelationContract = {
   kind: 'bridge' | 'child';
   junctionTable: string;
@@ -22,15 +22,15 @@ type RelationContract = {
   sensitiveLinkage?: boolean;
   assignEndpoint?: RelationEndpoint;
   unassignEndpoint?: RelationEndpoint;
+  adminBackdoor?: RelationEndpoint;
 };
 
 /**
  * Assign / Unassign a relation family record (the layer-2 picker + the relation grid's row action).
- * Resolves the per-family relation contract (junction + both FKs + assign/unassign endpoint) and
- * forwards to the domain backend: a dedicated /Assign-/Unassign recipe where the evidence has one,
- * else the junction /Set (assign = both FKs; unassign = soft-delete RecordDeleted:1). Sensitive
- * linkage (assigning an L1 user) is request-governed (invite policy Rule 5) — refused here until the
- * request flow (E4) lands, rather than faked as a direct write (Rule 7, honest gap).
+ * Write path (S4-14, PERMIT-WORLD §6): the cell's recipe Assign/Unassign where the evidence has one; for an
+ * actor↔actor link without one, the invitation (answered 409 `invitation_required`: the client sends it through
+ * /api/portal/invite with kind `relate`); the junction /Set only as the SYSTEM ADMIN backdoor (op `backdoor-*`,
+ * after an admin verified a system error). A scoped junction keeps recipe → Set (mode `set` / `set-softdelete`).
  */
 export async function POST(request: NextRequest) {
   const session = await getOptionalSession();
@@ -39,7 +39,7 @@ export async function POST(request: NextRequest) {
   const body = (await request.json().catch(() => ({}))) as {
     surfaceId?: string;
     area?: string;
-    op?: 'assign' | 'unassign';
+    op?: 'assign' | 'unassign' | 'backdoor-assign' | 'backdoor-unassign';
     parentId?: string | number;
     relatedId?: string | number;
     junctionRowId?: string | number;
@@ -50,16 +50,21 @@ export async function POST(request: NextRequest) {
   if (!contract || contract.kind !== 'bridge' || !contract.parentFk || !contract.relatedFk) {
     return NextResponse.json({ error: 'no_relation', surfaceId, area: body.area }, { status: 404 });
   }
-  const op = body.op === 'unassign' ? 'unassign' : 'assign';
+  const backdoor = body.op === 'backdoor-assign' || body.op === 'backdoor-unassign';
+  const op = body.op === 'unassign' || body.op === 'backdoor-unassign' ? 'unassign' : 'assign';
 
-  if (contract.sensitiveLinkage) {
+  if (backdoor && (!contract.adminBackdoor || !session.isSystemAdmin)) {
+    return NextResponse.json({ error: 'forbidden', message: 'The Set backdoor is for a SYSTEM ADMIN who verified a system error.' }, { status: 403 });
+  }
+  const endpoint = backdoor
+    ? { ...contract.adminBackdoor!, mode: op === 'unassign' ? 'set-softdelete' : 'set' }
+    : op === 'assign' ? contract.assignEndpoint : contract.unassignEndpoint;
+  if (!backdoor && endpoint?.mode === 'invite') {
     return NextResponse.json(
-      { error: 'request_governed', message: 'Linking this record is request/approval-governed and cannot be set directly.' },
-      { status: 501 },
+      { error: 'invitation_required', message: 'This link is created on approval of an invitation.', invite: { area: body.area, requesteeActEnum: endpoint.invitedActEnum ?? null } },
+      { status: 409 },
     );
   }
-
-  const endpoint = op === 'assign' ? contract.assignEndpoint : contract.unassignEndpoint;
   if (!endpoint || endpoint.mode === 'PLACEHOLDER' || !endpoint.path) {
     return NextResponse.json({ error: 'no_endpoint', message: endpoint?.note ?? 'no endpoint for this relation' }, { status: 501 });
   }

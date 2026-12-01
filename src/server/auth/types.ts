@@ -45,4 +45,7 @@ export type AuthSession = {
       entityChoices?: Array<{ entityId: number; entityTitle: string; sources: BackendName[] }>;
       userSettings?: PortalUserSettings;
       surfaceCapabilities?: SurfaceCapabilities;
+      /** SYSTEM ADMIN (act 0) session: audit tabs and the relation Set backdoor. Unset = not an admin (fail closed);
+       *  nothing sets it yet — which evidence marks a SYSTEM ADMIN session is an open question for the Architect. */
+      isSystemAdmin?: boolean;
 };
