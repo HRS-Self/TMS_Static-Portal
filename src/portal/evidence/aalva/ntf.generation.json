@@ -4838,6 +4838,13 @@
     "H_AAA_EntityRoles",
     "H_AAA_Permissions"
    ],
+   "columns": [
+    "Id",
+    "RoleId",
+    "ActENUM",
+    "PermissionCodeUri",
+    "Title"
+   ],
    "unionBranches": 1,
    "ctes": 0,
    "groupBy": false,
@@ -4854,6 +4861,13 @@
     "H_AAA_AppTypePermissions",
     "H_AAA_AppTypes"
    ],
+   "columns": [
+    "Id",
+    "AppTypeId_sig",
+    "AppPermissionCodeUri_sig",
+    "Signature",
+    "RecordDeleted_sig"
+   ],
    "unionBranches": 1,
    "ctes": 0,
    "groupBy": false,
@@ -4869,6 +4883,44 @@
     "H_AAA_Synced_UserInfo",
     "H_AAA_Synced_UserProfile"
    ],
+   "columns": [
+    "Id",
+    "Firstname_fsx",
+    "Lastname_fsx",
+    "Username",
+    "Email_fsx",
+    "Email_hash",
+    "EmailConfirmed",
+    "CellPhone_fsx",
+    "CellPhone_hash",
+    "CellPhoneConfirmed",
+    "IssuedBy",
+    "IssuedVia",
+    "RecordKey",
+    "Address_fsx",
+    "City",
+    "Province",
+    "Country",
+    "Language",
+    "TimeZone",
+    "Currency",
+    "SignatureUri",
+    "PhotoUri",
+    "PostalCode_fsx",
+    "BirthDate_fsx",
+    "Notification_SMS_fsx",
+    "Notification_SMS_hash",
+    "Notification_SMSConfirmed",
+    "Notification_Phone_fsx",
+    "Notification_Phone_hash",
+    "Notification_PhoneConfirmed",
+    "Notification_Email_fsx",
+    "Notification_Email_hash",
+    "Notification_EmailConfirmed",
+    "Notification_WhatsApp_fsx",
+    "Notification_WhatsApp_hash",
+    "Notification_WhatsAppConfirmed"
+   ],
    "unionBranches": 1,
    "ctes": 0,
    "groupBy": false,
@@ -4883,6 +4935,15 @@
    "tables": [
     "H_AAA_EntityScenarios",
     "H_AAA_Scenarios"
+   ],
+   "columns": [
+    "Id",
+    "ScenarioId",
+    "EntityId",
+    "AuthorityEntityId",
+    "ActENUM",
+    "ActivityClassENUM",
+    "Description"
    ],
    "unionBranches": 1,
    "ctes": 0,
@@ -4901,6 +4962,15 @@
     "H_AAA_Synced_UserInfo",
     "H_AAA_UserEntityRoles"
    ],
+   "columns": [
+    "Id",
+    "EntityId",
+    "EntityTitle",
+    "UserId",
+    "EntityRoleId",
+    "UserRecordKey",
+    "EntityRecordKey"
+   ],
    "unionBranches": 1,
    "ctes": 0,
    "groupBy": false,
@@ -4916,6 +4986,13 @@
     "H_AAA_EntityRolePermissions",
     "H_AAA_EntityRoles",
     "H_AAA_UserEntityRoles"
+   ],
+   "columns": [
+    "Id",
+    "UserId",
+    "RoleId",
+    "EntityId",
+    "ActEnum"
    ],
    "unionBranches": 1,
    "ctes": 0,
@@ -4934,6 +5011,16 @@
     "H_AAA_Permissions",
     "H_AAA_UserEntityRoles"
    ],
+   "columns": [
+    "Id",
+    "UserId",
+    "RoleId_sig",
+    "EntityId",
+    "PermittedAct",
+    "PermissionCodeUri_sig",
+    "Signature",
+    "RecordDeleted_sig"
+   ],
    "unionBranches": 1,
    "ctes": 0,
    "groupBy": false,
@@ -4947,6 +5034,15 @@
    "mode": "dead",
    "tables": [
     "H_AAA_AppClients"
+   ],
+   "columns": [
+    "Id",
+    "Title",
+    "ClientId",
+    "ClientSecret",
+    "AppTypeId",
+    "IsActive",
+    "TimeZone"
    ],
    "unionBranches": 1,
    "ctes": 0,
@@ -4963,6 +5059,16 @@
     "H_AAA_AppClients",
     "H_AAA_AppTypes"
    ],
+   "columns": [
+    "AppTypeId",
+    "AppTypeCode",
+    "AppTypeTitle",
+    "Title",
+    "ClientId",
+    "ClientSecret",
+    "IsActive",
+    "TimeZone"
+   ],
    "unionBranches": 1,
    "ctes": 0,
    "groupBy": false,
@@ -4978,6 +5084,16 @@
     "H_AAA_AppClients",
     "H_AAA_UserAppSettings"
    ],
+   "columns": [
+    "Id",
+    "Title",
+    "ClientId",
+    "ClientSecret",
+    "AppTypeId",
+    "IsActive",
+    "TimeZone",
+    "UserAppSettingsCount"
+   ],
    "unionBranches": 1,
    "ctes": 0,
    "groupBy": false,
@@ -4991,6 +5107,11 @@
    "mode": "dead",
    "tables": [
     "H_AAA_AppPermissions"
+   ],
+   "columns": [
+    "Id",
+    "Title",
+    "CodeUri"
    ],
    "unionBranches": 1,
    "ctes": 0,
@@ -5007,6 +5128,12 @@
     "H_AAA_AppPermissions",
     "H_AAA_AppTypePermissions"
    ],
+   "columns": [
+    "Id",
+    "Title",
+    "CodeUri",
+    "AppTypePermissionsCount"
+   ],
    "unionBranches": 1,
    "ctes": 0,
    "groupBy": false,
@@ -5020,6 +5147,11 @@
    "mode": "dead",
    "tables": [
     "H_AAA_AppTypes"
+   ],
+   "columns": [
+    "Id",
+    "Code",
+    "Title"
    ],
    "unionBranches": 1,
    "ctes": 0,
@@ -5037,6 +5169,14 @@
     "H_AAA_AppTypePermissions",
     "H_AAA_AppTypes"
    ],
+   "columns": [
+    "AppPermissionId",
+    "AppPermissionTitle",
+    "AppPermissionCodeUri",
+    "AppTypeId",
+    "AppTypeCode",
+    "AppTypeTitle"
+   ],
    "unionBranches": 1,
    "ctes": 0,
    "groupBy": false,
@@ -5053,6 +5193,13 @@
     "H_AAA_AppTypePermissions",
     "H_AAA_AppTypes"
    ],
+   "columns": [
+    "Id",
+    "Code",
+    "Title",
+    "AppClientsCount",
+    "PermissionsCount"
+   ],
    "unionBranches": 1,
    "ctes": 0,
    "groupBy": false,
@@ -5067,6 +5214,25 @@
    "tables": [
     "H_AAA_EntityRoles",
     "H_AAA_Synced_EntityProfile"
+   ],
+   "columns": [
+    "Id",
+    "Title",
+    "EntityId",
+    "ActENUM",
+    "IsDefault",
+    "EntityTitle",
+    "EntityAddress_fsx",
+    "EntityCity",
+    "EntityProvince",
+    "EntityCountry",
+    "EntityPostalCode_fsx",
+    "EntityPhone_fsx",
+    "EntityPhone_hash",
+    "EntityFaxNumber_fsx",
+    "EntityEmail_fsx",
+    "EntityEmail_hash",
+    "EntityBusinessReferenceNo"
    ],
    "unionBranches": 1,
    "ctes": 0,
@@ -5085,6 +5251,27 @@
     "H_AAA_Permissions",
     "H_AAA_Synced_EntityProfile"
    ],
+   "columns": [
+    "EntityRoleId",
+    "EntityRoleTitle",
+    "EntityRoleEntityId",
+    "EntityRoleActENUM",
+    "EntityRoleIsDefault",
+    "EntityRoleEntityTitle",
+    "EntityRoleEntityAddress_fsx",
+    "EntityRoleEntityCity",
+    "EntityRoleEntityProvince",
+    "EntityRoleEntityCountry",
+    "EntityRoleEntityPostalCode_fsx",
+    "EntityRoleEntityPhone_fsx",
+    "EntityRoleEntityPhone_hash",
+    "EntityRoleEntityFaxNumber_fsx",
+    "EntityRoleEntityEmail_fsx",
+    "EntityRoleEntityEmail_hash",
+    "EntityRoleEntityBusinessReferenceNo",
+    "PermissionCodeUri",
+    "PermissionTitle"
+   ],
    "unionBranches": 1,
    "ctes": 0,
    "groupBy": false,
@@ -5102,6 +5289,27 @@
     "H_AAA_Synced_EntityProfile",
     "H_AAA_UserEntityRoles"
    ],
+   "columns": [
+    "Id",
+    "Title",
+    "EntityId",
+    "ActENUM",
+    "IsDefault",
+    "EntityTitle",
+    "EntityAddress_fsx",
+    "EntityCity",
+    "EntityProvince",
+    "EntityCountry",
+    "EntityPostalCode_fsx",
+    "EntityPhone_fsx",
+    "EntityPhone_hash",
+    "EntityFaxNumber_fsx",
+    "EntityEmail_fsx",
+    "EntityEmail_hash",
+    "EntityBusinessReferenceNo",
+    "PermissionsCount",
+    "UsersCount"
+   ],
    "unionBranches": 1,
    "ctes": 0,
    "groupBy": false,
@@ -5117,6 +5325,38 @@
     "H_AAA_EntityScenarios",
     "H_AAA_Scenarios",
     "H_AAA_Synced_EntityProfile"
+   ],
+   "columns": [
+    "ScenarioId",
+    "ScenarioDescription",
+    "ScenarioActivityClassENUM",
+    "ScenarioClientEntityId",
+    "ScenarioEntityTitle",
+    "ScenarioEntityAddress_fsx",
+    "ScenarioEntityCity",
+    "ScenarioEntityProvince",
+    "ScenarioEntityCountry",
+    "ScenarioEntityPostalCode_fsx",
+    "ScenarioEntityPhone_fsx",
+    "ScenarioEntityPhone_hash",
+    "ScenarioEntityFaxNumber_fsx",
+    "ScenarioEntityEmail_fsx",
+    "ScenarioEntityEmail_hash",
+    "ScenarioEntityBusinessReferenceNo",
+    "EntityId",
+    "PermittedActENUM",
+    "EntityProfileTitle",
+    "EntityProfileAddress_fsx",
+    "EntityProfileCity",
+    "EntityProfileProvince",
+    "EntityProfileCountry",
+    "EntityProfilePostalCode_fsx",
+    "EntityProfilePhone_fsx",
+    "EntityProfilePhone_hash",
+    "EntityProfileFaxNumber_fsx",
+    "EntityProfileEmail_fsx",
+    "EntityProfileEmail_hash",
+    "EntityProfileBusinessReferenceNo"
    ],
    "unionBranches": 1,
    "ctes": 0,
@@ -5134,6 +5374,37 @@
     "H_NotificationQueue",
     "H_NotificationRequests"
    ],
+   "columns": [
+    "NotificationRequestId",
+    "NotificationRequestHasRule",
+    "NotificationRequestUserRecordKey",
+    "NotificationRequestEntityRecordKey",
+    "NotificationRequestRuleRecordKey",
+    "NotificationRequestBody",
+    "NotificationRequestDigestStatusENUM",
+    "NotificationRequestDigestAttempts",
+    "NotificationRequestNextDigestAt_UTC",
+    "NotificationRequestDigestReason",
+    "UserId",
+    "EntityId",
+    "ChannelType",
+    "Destination_fsx",
+    "Status",
+    "Reason",
+    "RetryCount",
+    "BroadcastedAt_UTC",
+    "UserInfoFirstname_fsx",
+    "UserInfoLastname_fsx",
+    "UserInfoUsername",
+    "UserInfoEmail_fsx",
+    "UserInfoEmail_hash",
+    "UserInfoEmailConfirmed",
+    "UserInfoCellPhone_fsx",
+    "UserInfoCellPhone_hash",
+    "UserInfoCellPhoneConfirmed",
+    "UserInfoIssuedBy",
+    "UserInfoIssuedVia"
+   ],
    "unionBranches": 1,
    "ctes": 0,
    "groupBy": false,
@@ -5147,6 +5418,18 @@
    "mode": "unscoped",
    "tables": [
     "H_NotificationRequests"
+   ],
+   "columns": [
+    "Id",
+    "HasRule",
+    "UserRecordKey",
+    "EntityRecordKey",
+    "RuleRecordKey",
+    "Body",
+    "DigestStatusENUM",
+    "DigestAttempts",
+    "NextDigestAt_UTC",
+    "DigestReason"
    ],
    "unionBranches": 1,
    "ctes": 0,
@@ -5163,6 +5446,19 @@
     "H_NotificationQueue",
     "H_NotificationRequests"
    ],
+   "columns": [
+    "Id",
+    "HasRule",
+    "UserRecordKey",
+    "EntityRecordKey",
+    "RuleRecordKey",
+    "Body",
+    "DigestStatusENUM",
+    "DigestAttempts",
+    "NextDigestAt_UTC",
+    "DigestReason",
+    "NotificationQueueCount"
+   ],
    "unionBranches": 1,
    "ctes": 0,
    "groupBy": false,
@@ -5176,6 +5472,11 @@
    "mode": "rule",
    "tables": [
     "H_AAA_Permissions"
+   ],
+   "columns": [
+    "Id",
+    "Title",
+    "CodeUri"
    ],
    "unionBranches": 1,
    "ctes": 0,
@@ -5192,6 +5493,12 @@
     "H_AAA_EntityRolePermissions",
     "H_AAA_Permissions"
    ],
+   "columns": [
+    "Id",
+    "Title",
+    "CodeUri",
+    "EntityRolesCount"
+   ],
    "unionBranches": 1,
    "ctes": 0,
    "groupBy": false,
@@ -5206,6 +5513,24 @@
    "tables": [
     "H_AAA_Scenarios",
     "H_AAA_Synced_EntityProfile"
+   ],
+   "columns": [
+    "Id",
+    "Description",
+    "ActivityClassENUM",
+    "ClientEntityId",
+    "EntityTitle",
+    "EntityAddress_fsx",
+    "EntityCity",
+    "EntityProvince",
+    "EntityCountry",
+    "EntityPostalCode_fsx",
+    "EntityPhone_fsx",
+    "EntityPhone_hash",
+    "EntityFaxNumber_fsx",
+    "EntityEmail_fsx",
+    "EntityEmail_hash",
+    "EntityBusinessReferenceNo"
    ],
    "unionBranches": 1,
    "ctes": 0,
@@ -5222,6 +5547,50 @@
     "H_AAA_ScenarioDataMap",
     "H_AAA_Scenarios",
     "H_AAA_Synced_EntityProfile"
+   ],
+   "columns": [
+    "ScenarioId",
+    "ScenarioDescription",
+    "ScenarioActivityClassENUM",
+    "ScenarioClientEntityId",
+    "ScenarioEntityTitle",
+    "ScenarioEntityAddress_fsx",
+    "ScenarioEntityCity",
+    "ScenarioEntityProvince",
+    "ScenarioEntityCountry",
+    "ScenarioEntityPostalCode_fsx",
+    "ScenarioEntityPhone_fsx",
+    "ScenarioEntityPhone_hash",
+    "ScenarioEntityFaxNumber_fsx",
+    "ScenarioEntityEmail_fsx",
+    "ScenarioEntityEmail_hash",
+    "ScenarioEntityBusinessReferenceNo",
+    "TargetActENUM",
+    "PermitTableName",
+    "PermitEntityFieldName",
+    "IsPublicWithinScenario",
+    "SourceDataType",
+    "EntityId",
+    "BaseTableName",
+    "BaseTargetColumn",
+    "JoinerActENUM",
+    "BridgeTableName",
+    "BridgeJoinerColumn",
+    "BridgeTargetColumn",
+    "CachedQuerySQL",
+    "CachedQueryHash",
+    "EntityProfileTitle",
+    "EntityProfileAddress_fsx",
+    "EntityProfileCity",
+    "EntityProfileProvince",
+    "EntityProfileCountry",
+    "EntityProfilePostalCode_fsx",
+    "EntityProfilePhone_fsx",
+    "EntityProfilePhone_hash",
+    "EntityProfileFaxNumber_fsx",
+    "EntityProfileEmail_fsx",
+    "EntityProfileEmail_hash",
+    "EntityProfileBusinessReferenceNo"
    ],
    "unionBranches": 1,
    "ctes": 0,
@@ -5240,6 +5609,26 @@
     "H_AAA_Scenarios",
     "H_AAA_Synced_EntityProfile"
    ],
+   "columns": [
+    "Id",
+    "Description",
+    "ActivityClassENUM",
+    "ClientEntityId",
+    "EntityTitle",
+    "EntityAddress_fsx",
+    "EntityCity",
+    "EntityProvince",
+    "EntityCountry",
+    "EntityPostalCode_fsx",
+    "EntityPhone_fsx",
+    "EntityPhone_hash",
+    "EntityFaxNumber_fsx",
+    "EntityEmail_fsx",
+    "EntityEmail_hash",
+    "EntityBusinessReferenceNo",
+    "EntitysCount",
+    "DataMapCount"
+   ],
    "unionBranches": 1,
    "ctes": 0,
    "groupBy": false,
@@ -5255,6 +5644,28 @@
     "H_AAA_AppClients",
     "H_AAA_Synced_UserInfo",
     "H_AAA_UserAppSettings"
+   ],
+   "columns": [
+    "AppClientId",
+    "AppClientTitle",
+    "AppClientClientId",
+    "AppClientClientSecret",
+    "AppClientAppTypeId",
+    "AppClientIsActive",
+    "AppClientTimeZone",
+    "UserId",
+    "Setting_fsx",
+    "UserInfoFirstname_fsx",
+    "UserInfoLastname_fsx",
+    "UserInfoUsername",
+    "UserInfoEmail_fsx",
+    "UserInfoEmail_hash",
+    "UserInfoEmailConfirmed",
+    "UserInfoCellPhone_fsx",
+    "UserInfoCellPhone_hash",
+    "UserInfoCellPhoneConfirmed",
+    "UserInfoIssuedBy",
+    "UserInfoIssuedVia"
    ],
    "unionBranches": 1,
    "ctes": 0,
@@ -5273,6 +5684,37 @@
     "H_AAA_Synced_UserInfo",
     "H_AAA_UserEntityRoles"
    ],
+   "columns": [
+    "EntityRoleId",
+    "EntityRoleTitle",
+    "EntityRoleEntityId",
+    "EntityRoleActENUM",
+    "EntityRoleIsDefault",
+    "EntityRoleEntityTitle",
+    "EntityRoleEntityAddress_fsx",
+    "EntityRoleEntityCity",
+    "EntityRoleEntityProvince",
+    "EntityRoleEntityCountry",
+    "EntityRoleEntityPostalCode_fsx",
+    "EntityRoleEntityPhone_fsx",
+    "EntityRoleEntityPhone_hash",
+    "EntityRoleEntityFaxNumber_fsx",
+    "EntityRoleEntityEmail_fsx",
+    "EntityRoleEntityEmail_hash",
+    "EntityRoleEntityBusinessReferenceNo",
+    "UserId",
+    "UserInfoFirstname_fsx",
+    "UserInfoLastname_fsx",
+    "UserInfoUsername",
+    "UserInfoEmail_fsx",
+    "UserInfoEmail_hash",
+    "UserInfoEmailConfirmed",
+    "UserInfoCellPhone_fsx",
+    "UserInfoCellPhone_hash",
+    "UserInfoCellPhoneConfirmed",
+    "UserInfoIssuedBy",
+    "UserInfoIssuedVia"
+   ],
    "unionBranches": 1,
    "ctes": 0,
    "groupBy": false,
@@ -5289,6 +5731,13 @@
     "H_AAA_EntityRoles",
     "H_AAA_Permissions"
    ],
+   "columns": [
+    "RoleId",
+    "HasPermission",
+    "ActENUM",
+    "PermissionCodeUri",
+    "Title"
+   ],
    "unionBranches": 1,
    "ctes": 0,
    "groupBy": false,
@@ -5303,6 +5752,15 @@
    "tables": [
     "H_AAA_EntityScenarios",
     "H_AAA_Scenarios"
+   ],
+   "columns": [
+    "Id",
+    "EntityScenarioId",
+    "EntityId",
+    "ClientEntityId",
+    "ActENUM",
+    "ActivityClassENUM",
+    "Description"
    ],
    "unionBranches": 1,
    "ctes": 0,
@@ -5322,6 +5780,18 @@
     "H_AAA_UserEntityRoles",
     "H_ENUM_Actors"
    ],
+   "columns": [
+    "EntityId",
+    "EntityTitle",
+    "EntityRecordKey",
+    "RoleId",
+    "RoleTitle",
+    "UserId",
+    "UserRecordKey",
+    "ActEnum",
+    "ActTitle",
+    "IsReadOnly"
+   ],
    "unionBranches": 1,
    "ctes": 0,
    "groupBy": false,
@@ -5334,6 +5804,10 @@
    "modelled": false,
    "mode": "unscoped",
    "tables": [],
+   "columns": [
+    "id",
+    "title"
+   ],
    "unionBranches": 1,
    "ctes": 0,
    "groupBy": false,
@@ -5351,6 +5825,19 @@
     "H_NotificationQueue",
     "H_NotificationRequests"
    ],
+   "columns": [
+    "Id",
+    "UserId",
+    "EntityId",
+    "UserRecordKey",
+    "EntityRecordKey",
+    "Status",
+    "Body",
+    "Text",
+    "Subject",
+    "BroadcastedAt_UTC",
+    "CreatedAt_UTC"
+   ],
    "unionBranches": 1,
    "ctes": 0,
    "groupBy": false,
@@ -5365,6 +5852,21 @@
    "tables": [
     "H_AAA_Synced_UserInfo",
     "H_UserNotificationSettings"
+   ],
+   "columns": [
+    "Id",
+    "UserId",
+    "IsEnabledInApp",
+    "IsEnabledEmail",
+    "IsEnabledSMS",
+    "IsEnabledPhone",
+    "IsEnabledWhatsApp",
+    "CreatedAt_UTC",
+    "CreatedBy",
+    "ModifiedAt_UTC",
+    "ModifiedBy",
+    "RecordDeleted",
+    "UserRecordKey"
    ],
    "unionBranches": 1,
    "ctes": 0,

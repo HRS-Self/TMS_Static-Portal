@@ -1,0 +1,890 @@
+[
+  {
+    "surfaceKey": "system.cfg.action-config-bases",
+    "view": "Vi_SPC_ActionConfigBaseActorConfigs",
+    "backend": "core",
+    "kind": "tab",
+    "binding": "order",
+    "basis": "missing"
+  },
+  {
+    "surfaceKey": "system.cfg.action-config-bases",
+    "view": "Vi_SPC_ActionConfigBaseGlobalConfigs",
+    "backend": "core",
+    "kind": "tab",
+    "binding": "order",
+    "basis": "missing"
+  },
+  {
+    "surfaceKey": "system.aaa.app-permissions",
+    "view": "Vi_SPC_AppPermissionAppTypePermissions",
+    "backend": "core",
+    "kind": "tab",
+    "binding": "order",
+    "basis": "missing"
+  },
+  {
+    "surfaceKey": "system.aaa.app-types",
+    "view": "Vi_SPC_AppTypeAppClients",
+    "backend": "core",
+    "kind": "tab",
+    "binding": "order",
+    "basis": "missing"
+  },
+  {
+    "surfaceKey": "system.aaa.app-types",
+    "view": "Vi_SPC_AppTypePermissions",
+    "backend": "core",
+    "kind": "tab",
+    "binding": "order",
+    "basis": "missing"
+  },
+  {
+    "surfaceKey": "transport.transport-batches",
+    "view": "Vi_SPC_BatchListSummary",
+    "backend": "core",
+    "kind": "list",
+    "binding": "order",
+    "basis": "missing"
+  },
+  {
+    "surfaceKey": "transport.transport-batches",
+    "view": "Vi_SPC_BatchProfile",
+    "backend": "core",
+    "kind": "profile",
+    "binding": "order",
+    "basis": "missing"
+  },
+  {
+    "surfaceKey": "definitions.cvos",
+    "view": "Vi_SPC_CVODistributors",
+    "backend": "gd",
+    "kind": "tab",
+    "binding": "order",
+    "basis": "missing"
+  },
+  {
+    "surfaceKey": "definitions.cvos",
+    "view": "Vi_SPC_CVODrivers",
+    "backend": "gd",
+    "kind": "tab",
+    "binding": "order",
+    "basis": "missing"
+  },
+  {
+    "surfaceKey": "definitions.cvos",
+    "view": "Vi_SPC_CVOListSummary",
+    "backend": "gd",
+    "kind": "list",
+    "binding": "order",
+    "basis": "missing"
+  },
+  {
+    "surfaceKey": "definitions.cvos",
+    "view": "Vi_SPC_CVOPermits",
+    "backend": "gd",
+    "kind": "tab",
+    "binding": "order",
+    "basis": "missing"
+  },
+  {
+    "surfaceKey": "definitions.cvos",
+    "view": "Vi_SPC_CVOProfile",
+    "backend": "gd",
+    "kind": "profile",
+    "binding": "order",
+    "basis": "missing"
+  },
+  {
+    "surfaceKey": "definitions.cvos",
+    "view": "Vi_SPC_CVOServiceRequests",
+    "backend": "core",
+    "kind": "tab",
+    "binding": "order",
+    "basis": "missing"
+  },
+  {
+    "surfaceKey": "definitions.cvos",
+    "view": "Vi_SPC_CVOServiceTransacts",
+    "backend": "core",
+    "kind": "tab",
+    "binding": "order",
+    "basis": "missing"
+  },
+  {
+    "surfaceKey": "definitions.cvos",
+    "view": "Vi_SPC_CVOVehicles",
+    "backend": "gd",
+    "kind": "tab",
+    "binding": "order",
+    "basis": "missing"
+  },
+  {
+    "surfaceKey": "definitions.customers",
+    "view": "Vi_SPC_CustomerContact",
+    "backend": "core",
+    "kind": "tab",
+    "binding": "order",
+    "basis": "missing"
+  },
+  {
+    "surfaceKey": "definitions.customers",
+    "view": "Vi_SPC_CustomerDistributors",
+    "backend": "core",
+    "kind": "tab",
+    "binding": "order",
+    "basis": "missing"
+  },
+  {
+    "surfaceKey": "definitions.customers",
+    "view": "Vi_SPC_CustomerListSummary",
+    "backend": "core",
+    "kind": "list",
+    "binding": "order",
+    "basis": "missing"
+  },
+  {
+    "surfaceKey": "definitions.customers",
+    "view": "Vi_SPC_CustomerMasterGoods",
+    "backend": "core",
+    "kind": "tab",
+    "binding": "order",
+    "basis": "missing"
+  },
+  {
+    "surfaceKey": "definitions.customers",
+    "view": "Vi_SPC_CustomerProfile",
+    "backend": "core",
+    "kind": "profile",
+    "binding": "order",
+    "basis": "missing"
+  },
+  {
+    "surfaceKey": "definitions.customers",
+    "view": "Vi_SPC_CustomerServiceRequests",
+    "backend": "core",
+    "kind": "tab",
+    "binding": "order",
+    "basis": "missing"
+  },
+  {
+    "surfaceKey": "definitions.distributors",
+    "view": "Vi_SPC_DistributorCVOs",
+    "backend": "gd",
+    "kind": "tab",
+    "binding": "order",
+    "basis": "missing"
+  },
+  {
+    "surfaceKey": "definitions.distributors",
+    "view": "Vi_SPC_DistributorCustomers",
+    "backend": "core",
+    "kind": "tab",
+    "binding": "order",
+    "basis": "missing"
+  },
+  {
+    "surfaceKey": "definitions.distributors",
+    "view": "Vi_SPC_DistributorDrivers",
+    "backend": "gd",
+    "kind": "tab",
+    "binding": "order",
+    "basis": "missing"
+  },
+  {
+    "surfaceKey": "definitions.distributors",
+    "view": "Vi_SPC_DistributorHUBs",
+    "backend": "gd",
+    "kind": "tab",
+    "binding": "order",
+    "basis": "missing"
+  },
+  {
+    "surfaceKey": "definitions.distributors",
+    "view": "Vi_SPC_DistributorListSummary",
+    "backend": "gd",
+    "kind": "list",
+    "binding": "order",
+    "basis": "missing"
+  },
+  {
+    "surfaceKey": "definitions.distributors",
+    "view": "Vi_SPC_DistributorPermits",
+    "backend": "gd",
+    "kind": "tab",
+    "binding": "order",
+    "basis": "missing"
+  },
+  {
+    "surfaceKey": "definitions.distributors",
+    "view": "Vi_SPC_DistributorProfile",
+    "backend": "gd",
+    "kind": "profile",
+    "binding": "order",
+    "basis": "missing"
+  },
+  {
+    "surfaceKey": "definitions.distributors",
+    "view": "Vi_SPC_DistributorServiceRequests",
+    "backend": "core",
+    "kind": "tab",
+    "binding": "order",
+    "basis": "missing"
+  },
+  {
+    "surfaceKey": "definitions.distributors",
+    "view": "Vi_SPC_DistributorServiceTransacts",
+    "backend": "core",
+    "kind": "tab",
+    "binding": "order",
+    "basis": "missing"
+  },
+  {
+    "surfaceKey": "definitions.drivers",
+    "view": "Vi_SPC_DriverCVOs",
+    "backend": "gd",
+    "kind": "tab",
+    "binding": "order",
+    "basis": "missing"
+  },
+  {
+    "surfaceKey": "definitions.drivers",
+    "view": "Vi_SPC_DriverDistributors",
+    "backend": "gd",
+    "kind": "tab",
+    "binding": "order",
+    "basis": "missing"
+  },
+  {
+    "surfaceKey": "definitions.drivers",
+    "view": "Vi_SPC_DriverListSummary",
+    "backend": "gd",
+    "kind": "list",
+    "binding": "order",
+    "basis": "missing"
+  },
+  {
+    "surfaceKey": "definitions.drivers",
+    "view": "Vi_SPC_DriverPermits",
+    "backend": "gd",
+    "kind": "tab",
+    "binding": "order",
+    "basis": "missing"
+  },
+  {
+    "surfaceKey": "definitions.drivers",
+    "view": "Vi_SPC_DriverProfile",
+    "backend": "gd",
+    "kind": "profile",
+    "binding": "order",
+    "basis": "missing"
+  },
+  {
+    "surfaceKey": "definitions.drivers",
+    "view": "Vi_SPC_DriverServiceRequests",
+    "backend": "core",
+    "kind": "tab",
+    "binding": "order",
+    "basis": "missing"
+  },
+  {
+    "surfaceKey": "definitions.drivers",
+    "view": "Vi_SPC_DriverServiceTransacts",
+    "backend": "core",
+    "kind": "tab",
+    "binding": "order",
+    "basis": "missing"
+  },
+  {
+    "surfaceKey": "definitions.drivers",
+    "view": "Vi_SPC_DriverVehicles",
+    "backend": "gd",
+    "kind": "tab",
+    "binding": "order",
+    "basis": "missing"
+  },
+  {
+    "surfaceKey": "definitions.access.entities",
+    "view": "Vi_SPC_EntityActorConfigs",
+    "backend": "gd",
+    "kind": "tab",
+    "binding": "order",
+    "basis": "missing"
+  },
+  {
+    "surfaceKey": "definitions.access.entities",
+    "view": "Vi_SPC_EntityActorServices",
+    "backend": "core",
+    "kind": "tab",
+    "binding": "order",
+    "basis": "missing"
+  },
+  {
+    "surfaceKey": "definitions.access.entities",
+    "view": "Vi_SPC_EntityContact",
+    "backend": "core",
+    "kind": "tab",
+    "binding": "order",
+    "basis": "missing"
+  },
+  {
+    "surfaceKey": "definitions.access.entities",
+    "view": "Vi_SPC_EntityNotificationQueue",
+    "backend": "ntf",
+    "kind": "tab",
+    "binding": "order",
+    "basis": "missing"
+  },
+  {
+    "surfaceKey": "definitions.access.entities",
+    "view": "Vi_SPC_EntityNotificationSettings",
+    "backend": "ntf",
+    "kind": "tab",
+    "binding": "order",
+    "basis": "missing"
+  },
+  {
+    "surfaceKey": "definitions.access.entities",
+    "view": "Vi_SPC_EntityPermits",
+    "backend": "gd",
+    "kind": "tab",
+    "binding": "order",
+    "basis": "missing"
+  },
+  {
+    "surfaceKey": "definitions.access.entities",
+    "view": "Vi_SPC_EntityProviderCustomers",
+    "backend": "core",
+    "kind": "tab",
+    "binding": "order",
+    "basis": "missing"
+  },
+  {
+    "surfaceKey": "definitions.access.entities",
+    "view": "Vi_SPC_EntityRequestBases",
+    "backend": "gd",
+    "kind": "tab",
+    "binding": "order",
+    "basis": "missing"
+  },
+  {
+    "surfaceKey": "system.aaa.entity-roles",
+    "view": "Vi_SPC_EntityRolePermissions",
+    "backend": "core",
+    "kind": "tab",
+    "binding": "order",
+    "basis": "missing"
+  },
+  {
+    "surfaceKey": "system.aaa.entity-roles",
+    "view": "Vi_SPC_EntityRoleUserEntityRoles",
+    "backend": "core",
+    "kind": "tab",
+    "binding": "order",
+    "basis": "missing"
+  },
+  {
+    "surfaceKey": "definitions.access.entities",
+    "view": "Vi_SPC_EntityScenarios",
+    "backend": "gd",
+    "kind": "tab",
+    "binding": "order",
+    "basis": "missing"
+  },
+  {
+    "surfaceKey": "definitions.access.entities",
+    "view": "Vi_SPC_EntityServiceProviderAccounts",
+    "backend": "core",
+    "kind": "tab",
+    "binding": "order",
+    "basis": "missing"
+  },
+  {
+    "surfaceKey": "definitions.access.entities",
+    "view": "Vi_SPC_EntityStoredValueAccounts",
+    "backend": "core",
+    "kind": "tab",
+    "binding": "order",
+    "basis": "missing"
+  },
+  {
+    "surfaceKey": "transport.transport-fare-authorities",
+    "view": "Vi_SPC_FareAuthorityFareCalculations",
+    "backend": "core",
+    "kind": "tab",
+    "binding": "order",
+    "basis": "missing"
+  },
+  {
+    "surfaceKey": "transport.transport-fare-authorities",
+    "view": "Vi_SPC_FareAuthorityListSummary",
+    "backend": "core",
+    "kind": "list",
+    "binding": "order",
+    "basis": "missing"
+  },
+  {
+    "surfaceKey": "transport.transport-fare-authorities",
+    "view": "Vi_SPC_FareAuthorityProfile",
+    "backend": "core",
+    "kind": "profile",
+    "binding": "order",
+    "basis": "missing"
+  },
+  {
+    "surfaceKey": "definitions.hubs",
+    "view": "Vi_SPC_HUBDistributors",
+    "backend": "gd",
+    "kind": "tab",
+    "binding": "order",
+    "basis": "missing"
+  },
+  {
+    "surfaceKey": "definitions.hubs",
+    "view": "Vi_SPC_HUBListSummary",
+    "backend": "gd",
+    "kind": "list",
+    "binding": "order",
+    "basis": "missing"
+  },
+  {
+    "surfaceKey": "definitions.hubs",
+    "view": "Vi_SPC_HUBPermits",
+    "backend": "gd",
+    "kind": "tab",
+    "binding": "order",
+    "basis": "missing"
+  },
+  {
+    "surfaceKey": "definitions.hubs",
+    "view": "Vi_SPC_HUBProfile",
+    "backend": "gd",
+    "kind": "profile",
+    "binding": "order",
+    "basis": "missing"
+  },
+  {
+    "surfaceKey": "definitions.hubs",
+    "view": "Vi_SPC_HUBServiceRequests",
+    "backend": "core",
+    "kind": "tab",
+    "binding": "order",
+    "basis": "missing"
+  },
+  {
+    "surfaceKey": "definitions.hubs",
+    "view": "Vi_SPC_HUBServiceTransacts",
+    "backend": "core",
+    "kind": "tab",
+    "binding": "order",
+    "basis": "missing"
+  },
+  {
+    "surfaceKey": "system.fin.payment-accounts",
+    "view": "Vi_SPC_PaymentAccountAccountTransactions",
+    "backend": "core",
+    "kind": "tab",
+    "binding": "order",
+    "basis": "missing"
+  },
+  {
+    "surfaceKey": "system.fin.payment-accounts",
+    "view": "Vi_SPC_PaymentAccountGuestTransactionDetails",
+    "backend": "core",
+    "kind": "tab",
+    "binding": "order",
+    "basis": "missing"
+  },
+  {
+    "surfaceKey": "system.fin.payment-accounts",
+    "view": "Vi_SPC_PaymentAccountGuestTransactions",
+    "backend": "core",
+    "kind": "tab",
+    "binding": "order",
+    "basis": "missing"
+  },
+  {
+    "surfaceKey": "system.fin.payment-accounts",
+    "view": "Vi_SPC_PaymentAccountListSummary",
+    "backend": "core",
+    "kind": "list",
+    "binding": "order",
+    "basis": "missing"
+  },
+  {
+    "surfaceKey": "system.fin.payment-accounts",
+    "view": "Vi_SPC_PaymentAccountProfile",
+    "backend": "core",
+    "kind": "profile",
+    "binding": "order",
+    "basis": "missing"
+  },
+  {
+    "surfaceKey": "system.fin.payment-accounts",
+    "view": "Vi_SPC_PaymentAccountProviderCustomers",
+    "backend": "core",
+    "kind": "tab",
+    "binding": "order",
+    "basis": "missing"
+  },
+  {
+    "surfaceKey": "system.fin.payment-accounts",
+    "view": "Vi_SPC_PaymentAccountScenarios",
+    "backend": "core",
+    "kind": "tab",
+    "binding": "order",
+    "basis": "missing"
+  },
+  {
+    "surfaceKey": "system.fin.payment-accounts",
+    "view": "Vi_SPC_PaymentAccountStoredValueAccounts",
+    "backend": "core",
+    "kind": "tab",
+    "binding": "order",
+    "basis": "missing"
+  },
+  {
+    "surfaceKey": "system.aaa.permissions",
+    "view": "Vi_SPC_PermissionEntityRolePermissions",
+    "backend": "core",
+    "kind": "tab",
+    "binding": "order",
+    "basis": "missing"
+  },
+  {
+    "surfaceKey": "system.permit-management.permit-issuers",
+    "view": "Vi_SPC_PermitIssuerListSummary",
+    "backend": "gd",
+    "kind": "list",
+    "binding": "order",
+    "basis": "missing"
+  },
+  {
+    "surfaceKey": "system.permit-management.permit-issuers",
+    "view": "Vi_SPC_PermitIssuerPermitTypeIssuers",
+    "backend": "gd",
+    "kind": "tab",
+    "binding": "order",
+    "basis": "missing"
+  },
+  {
+    "surfaceKey": "system.permit-management.permit-issuers",
+    "view": "Vi_SPC_PermitIssuerPermits",
+    "backend": "gd",
+    "kind": "tab",
+    "binding": "order",
+    "basis": "missing"
+  },
+  {
+    "surfaceKey": "system.permit-management.permit-issuers",
+    "view": "Vi_SPC_PermitIssuerProfile",
+    "backend": "gd",
+    "kind": "profile",
+    "binding": "order",
+    "basis": "missing"
+  },
+  {
+    "surfaceKey": "transport.transport-req-deliveries",
+    "view": "Vi_SPC_ReqDeliveryAddons",
+    "backend": "core",
+    "kind": "tab",
+    "binding": "order",
+    "basis": "missing"
+  },
+  {
+    "surfaceKey": "transport.transport-req-deliveries",
+    "view": "Vi_SPC_ReqDeliveryCustomerMasterGoods",
+    "backend": "core",
+    "kind": "tab",
+    "binding": "order",
+    "basis": "missing"
+  },
+  {
+    "surfaceKey": "transport.transport-req-deliveries",
+    "view": "Vi_SPC_ReqDeliveryListSummary",
+    "backend": "core",
+    "kind": "list",
+    "binding": "order",
+    "basis": "missing"
+  },
+  {
+    "surfaceKey": "transport.transport-req-deliveries",
+    "view": "Vi_SPC_ReqDeliveryProfile",
+    "backend": "core",
+    "kind": "profile",
+    "binding": "order",
+    "basis": "missing"
+  },
+  {
+    "surfaceKey": "transport.transport-req-rides",
+    "view": "Vi_SPC_ReqRideAddons",
+    "backend": "core",
+    "kind": "tab",
+    "binding": "order",
+    "basis": "missing"
+  },
+  {
+    "surfaceKey": "transport.transport-req-rides",
+    "view": "Vi_SPC_ReqRideCustomerContacts",
+    "backend": "core",
+    "kind": "tab",
+    "binding": "order",
+    "basis": "missing"
+  },
+  {
+    "surfaceKey": "transport.transport-req-rides",
+    "view": "Vi_SPC_ReqRideListSummary",
+    "backend": "core",
+    "kind": "list",
+    "binding": "order",
+    "basis": "missing"
+  },
+  {
+    "surfaceKey": "transport.transport-req-rides",
+    "view": "Vi_SPC_ReqRideProfile",
+    "backend": "core",
+    "kind": "profile",
+    "binding": "order",
+    "basis": "missing"
+  },
+  {
+    "surfaceKey": "definitions.requests",
+    "view": "Vi_SPC_RequestStatusListSummary",
+    "backend": "gd",
+    "kind": "list",
+    "binding": "order",
+    "basis": "missing"
+  },
+  {
+    "surfaceKey": "definitions.requests",
+    "view": "Vi_SPC_RequestStatusPermitStatuses",
+    "backend": "gd",
+    "kind": "tab",
+    "binding": "order",
+    "basis": "missing"
+  },
+  {
+    "surfaceKey": "definitions.requests",
+    "view": "Vi_SPC_RequestStatusProfile",
+    "backend": "gd",
+    "kind": "profile",
+    "binding": "order",
+    "basis": "missing"
+  },
+  {
+    "surfaceKey": "system.aaa.scenarios",
+    "view": "Vi_SPC_ScenarioDataMap",
+    "backend": "core",
+    "kind": "tab",
+    "binding": "order",
+    "basis": "missing"
+  },
+  {
+    "surfaceKey": "system.aaa.scenarios",
+    "view": "Vi_SPC_ScenarioEntityScenarios",
+    "backend": "core",
+    "kind": "tab",
+    "binding": "order",
+    "basis": "missing"
+  },
+  {
+    "surfaceKey": "system.aaa.scenarios",
+    "view": "Vi_SPC_ScenarioListSummary",
+    "backend": "core",
+    "kind": "list",
+    "binding": "order",
+    "basis": "missing"
+  },
+  {
+    "surfaceKey": "system.aaa.scenarios",
+    "view": "Vi_SPC_ScenarioPaymentAccounts",
+    "backend": "core",
+    "kind": "tab",
+    "binding": "order",
+    "basis": "missing"
+  },
+  {
+    "surfaceKey": "system.aaa.scenarios",
+    "view": "Vi_SPC_ScenarioProfile",
+    "backend": "core",
+    "kind": "profile",
+    "binding": "order",
+    "basis": "missing"
+  },
+  {
+    "surfaceKey": "transport.transport-transacts",
+    "view": "Vi_SPC_TransactAccountTransactions",
+    "backend": "core",
+    "kind": "tab",
+    "binding": "order",
+    "basis": "missing"
+  },
+  {
+    "surfaceKey": "transport.transport-transacts",
+    "view": "Vi_SPC_TransactListSummary",
+    "backend": "core",
+    "kind": "list",
+    "binding": "order",
+    "basis": "missing"
+  },
+  {
+    "surfaceKey": "transport.transport-transacts",
+    "view": "Vi_SPC_TransactProfile",
+    "backend": "core",
+    "kind": "profile",
+    "binding": "order",
+    "basis": "missing"
+  },
+  {
+    "surfaceKey": "transport.transport-transacts",
+    "view": "Vi_SPC_TransactServiceTransacts",
+    "backend": "core",
+    "kind": "tab",
+    "binding": "order",
+    "basis": "missing"
+  },
+  {
+    "surfaceKey": "definitions.access.users",
+    "view": "Vi_SPC_UserActorConfigs",
+    "backend": "core",
+    "kind": "tab",
+    "binding": "order",
+    "basis": "missing"
+  },
+  {
+    "surfaceKey": "definitions.access.users",
+    "view": "Vi_SPC_UserActorServices",
+    "backend": "core",
+    "kind": "tab",
+    "binding": "order",
+    "basis": "missing"
+  },
+  {
+    "surfaceKey": "definitions.access.users",
+    "view": "Vi_SPC_UserAppSettings",
+    "backend": "core",
+    "kind": "tab",
+    "binding": "order",
+    "basis": "missing"
+  },
+  {
+    "surfaceKey": "definitions.access.users",
+    "view": "Vi_SPC_UserContact",
+    "backend": "core",
+    "kind": "tab",
+    "binding": "order",
+    "basis": "missing"
+  },
+  {
+    "surfaceKey": "definitions.access.users",
+    "view": "Vi_SPC_UserNotificationQueue",
+    "backend": "ntf",
+    "kind": "tab",
+    "binding": "order",
+    "basis": "missing"
+  },
+  {
+    "surfaceKey": "definitions.access.users",
+    "view": "Vi_SPC_UserNotificationSettings",
+    "backend": "ntf",
+    "kind": "tab",
+    "binding": "order",
+    "basis": "missing"
+  },
+  {
+    "surfaceKey": "definitions.access.users",
+    "view": "Vi_SPC_UserPermits",
+    "backend": "gd",
+    "kind": "tab",
+    "binding": "order",
+    "basis": "missing"
+  },
+  {
+    "surfaceKey": "definitions.access.users",
+    "view": "Vi_SPC_UserProviderCustomers",
+    "backend": "core",
+    "kind": "tab",
+    "binding": "order",
+    "basis": "missing"
+  },
+  {
+    "surfaceKey": "definitions.access.users",
+    "view": "Vi_SPC_UserRequestBases",
+    "backend": "gd",
+    "kind": "tab",
+    "binding": "order",
+    "basis": "missing"
+  },
+  {
+    "surfaceKey": "definitions.access.users",
+    "view": "Vi_SPC_UserStoredValueAccounts",
+    "backend": "core",
+    "kind": "tab",
+    "binding": "order",
+    "basis": "missing"
+  },
+  {
+    "surfaceKey": "definitions.vehicles",
+    "view": "Vi_SPC_VehicleActorConfigs",
+    "backend": "gd",
+    "kind": "tab",
+    "binding": "order",
+    "basis": "missing"
+  },
+  {
+    "surfaceKey": "definitions.vehicles",
+    "view": "Vi_SPC_VehicleActorServices",
+    "backend": "core",
+    "kind": "tab",
+    "binding": "order",
+    "basis": "missing"
+  },
+  {
+    "surfaceKey": "definitions.vehicles",
+    "view": "Vi_SPC_VehicleCVOs",
+    "backend": "gd",
+    "kind": "tab",
+    "binding": "order",
+    "basis": "missing"
+  },
+  {
+    "surfaceKey": "definitions.vehicles",
+    "view": "Vi_SPC_VehicleDrivers",
+    "backend": "gd",
+    "kind": "tab",
+    "binding": "order",
+    "basis": "missing"
+  },
+  {
+    "surfaceKey": "definitions.vehicles",
+    "view": "Vi_SPC_VehicleFeatures",
+    "backend": "gd",
+    "kind": "tab",
+    "binding": "order",
+    "basis": "missing"
+  },
+  {
+    "surfaceKey": "definitions.vehicles",
+    "view": "Vi_SPC_VehiclePermits",
+    "backend": "gd",
+    "kind": "tab",
+    "binding": "order",
+    "basis": "missing"
+  },
+  {
+    "surfaceKey": "definitions.vehicles",
+    "view": "Vi_SPC_VehicleServiceRequests",
+    "backend": "core",
+    "kind": "tab",
+    "binding": "order",
+    "basis": "missing"
+  },
+  {
+    "surfaceKey": "definitions.vehicles",
+    "view": "Vi_SPC_VehicleServiceTransacts",
+    "backend": "core",
+    "kind": "tab",
+    "binding": "order",
+    "basis": "missing"
+  }
+]

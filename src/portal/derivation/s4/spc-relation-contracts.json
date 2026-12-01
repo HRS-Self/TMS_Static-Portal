@@ -1,0 +1,1142 @@
+{
+  "definitions.access.entities::ActorConfigs": {
+    "kind": "child",
+    "junctionSubject": "cfg.actor-configs",
+    "junctionTable": "H_CFG_ActorConfigs",
+    "backend": "gd",
+    "viewCode": null,
+    "parentFk": "EntityId"
+  },
+  "definitions.access.entities::ActorServices": {
+    "kind": "child",
+    "junctionSubject": "actor-services",
+    "junctionTable": "H_ActorServices",
+    "backend": "core",
+    "viewCode": null,
+    "parentFk": "EntityId"
+  },
+  "definitions.access.entities::Contact": {
+    "kind": "child",
+    "junctionSubject": "transport-contact-registry",
+    "junctionTable": "H_TransportContactRegistry",
+    "backend": "core",
+    "viewCode": "User.TransportContactRegistry.Get",
+    "parentFk": "PossibleEntityId"
+  },
+  "definitions.access.entities::NotificationQueue": {
+    "kind": "child",
+    "junctionSubject": "notification-queue",
+    "junctionTable": "H_NotificationQueue",
+    "backend": "ntf",
+    "viewCode": "User.NotificationQueue.Get",
+    "parentFk": "EntityId"
+  },
+  "definitions.access.entities::NotificationSettings": {
+    "kind": "child",
+    "junctionSubject": "entity-notification-settings",
+    "junctionTable": "H_EntityNotificationSettings",
+    "backend": "ntf",
+    "viewCode": "User.EntityNotificationSettings.Get",
+    "parentFk": "EntityId"
+  },
+  "definitions.access.entities::Permits": {
+    "kind": "child",
+    "junctionSubject": "permits",
+    "junctionTable": "H_Permits",
+    "backend": "gd",
+    "viewCode": "User.Permits.Get",
+    "parentFk": "EntityId"
+  },
+  "definitions.access.entities::ProviderCustomers": {
+    "kind": "child",
+    "junctionSubject": "fin.provider-customers",
+    "junctionTable": "H_FIN_ProviderCustomers",
+    "backend": "core",
+    "viewCode": null,
+    "parentFk": "EntityId"
+  },
+  "definitions.access.entities::RequestBases": {
+    "kind": "child",
+    "junctionSubject": "request-bases",
+    "junctionTable": "H_RequestBases",
+    "backend": "gd",
+    "viewCode": "User.RequestBases.Get",
+    "parentFk": "RequesterEntityId"
+  },
+  "definitions.access.entities::Scenarios": {
+    "kind": "child",
+    "junctionSubject": "aaa.entity-scenarios",
+    "junctionTable": "H_AAA_EntityScenarios",
+    "backend": "gd",
+    "viewCode": "User.AaaEntityScenarios.Get",
+    "parentFk": "EntityId"
+  },
+  "definitions.access.entities::ServiceProviderAccounts": {
+    "kind": "child",
+    "junctionSubject": "service-provider-accounts",
+    "junctionTable": "H_ServiceProviderAccounts",
+    "backend": "core",
+    "viewCode": null,
+    "parentFk": "OwnerEntityId"
+  },
+  "definitions.access.entities::StoredValueAccounts": {
+    "kind": "child",
+    "junctionSubject": "fin.stored-value-accounts",
+    "junctionTable": "H_FIN_StoredValueAccounts",
+    "backend": "core",
+    "viewCode": null,
+    "parentFk": "EntityId"
+  },
+  "definitions.access.users::ActorConfigs": {
+    "kind": "child",
+    "junctionSubject": "cfg.actor-configs",
+    "junctionTable": "H_CFG_ActorConfigs",
+    "backend": "core",
+    "viewCode": "User.CfgActorConfigs.Get",
+    "parentFk": "UserId"
+  },
+  "definitions.access.users::ActorServices": {
+    "kind": "child",
+    "junctionSubject": "actor-services",
+    "junctionTable": "H_ActorServices",
+    "backend": "core",
+    "viewCode": null,
+    "parentFk": "UserId"
+  },
+  "definitions.access.users::AppSettings": {
+    "kind": "child",
+    "junctionSubject": "aaa.user-app-settings",
+    "junctionTable": "H_AAA_UserAppSettings",
+    "backend": "core",
+    "viewCode": null,
+    "parentFk": "UserId"
+  },
+  "definitions.access.users::Contact": {
+    "kind": "child",
+    "junctionSubject": "transport-contact-registry",
+    "junctionTable": "H_TransportContactRegistry",
+    "backend": "core",
+    "viewCode": "User.TransportContactRegistry.Get",
+    "parentFk": "PossibleUserId"
+  },
+  "definitions.access.users::NotificationQueue": {
+    "kind": "child",
+    "junctionSubject": "notification-queue",
+    "junctionTable": "H_NotificationQueue",
+    "backend": "ntf",
+    "viewCode": "User.NotificationQueue.Get",
+    "parentFk": "UserId"
+  },
+  "definitions.access.users::NotificationSettings": {
+    "kind": "child",
+    "junctionSubject": "user-notification-settings",
+    "junctionTable": "H_UserNotificationSettings",
+    "backend": "ntf",
+    "viewCode": "User.UserNotificationSettings.Get",
+    "parentFk": "UserId"
+  },
+  "definitions.access.users::Permits": {
+    "kind": "child",
+    "junctionSubject": "permits",
+    "junctionTable": "H_Permits",
+    "backend": "gd",
+    "viewCode": "User.Permits.Get",
+    "parentFk": "UserId"
+  },
+  "definitions.access.users::ProviderCustomers": {
+    "kind": "child",
+    "junctionSubject": "fin.provider-customers",
+    "junctionTable": "H_FIN_ProviderCustomers",
+    "backend": "core",
+    "viewCode": null,
+    "parentFk": "UserId"
+  },
+  "definitions.access.users::RequestBases": {
+    "kind": "child",
+    "junctionSubject": "request-bases",
+    "junctionTable": "H_RequestBases",
+    "backend": "gd",
+    "viewCode": "User.RequestBases.Get",
+    "parentFk": "RequesterUserId"
+  },
+  "definitions.access.users::StoredValueAccounts": {
+    "kind": "child",
+    "junctionSubject": "fin.stored-value-accounts",
+    "junctionTable": "H_FIN_StoredValueAccounts",
+    "backend": "core",
+    "viewCode": null,
+    "parentFk": "UserId"
+  },
+  "definitions.customers::Contact": {
+    "kind": "bridge",
+    "relationKind": "actor-identity",
+    "junctionSubject": "transport-customer-contacts",
+    "junctionTable": "H_TransportCustomerContacts",
+    "backend": "core",
+    "viewCode": "User.TransportCustomerContacts.Get",
+    "parentFk": "CustomerId",
+    "relatedSubject": "transport-contact-registry",
+    "relatedTable": "H_TransportContactRegistry",
+    "relatedFk": "ContactId",
+    "relatedHasRootSurface": false,
+    "assignableSurfaceKey": null,
+    "sensitiveLinkage": true,
+    "assignEndpoint": {
+      "action": "Assign",
+      "method": "POST",
+      "path": "/api/v5-m1/transport-customer-contacts/Assign",
+      "backend": "core",
+      "mode": "recipe"
+    },
+    "unassignEndpoint": {
+      "action": "Set",
+      "method": "POST",
+      "path": "/api/v5-m1/transport-customer-contacts/Set",
+      "backend": "core",
+      "mode": "set-softdelete"
+    },
+    "assignableListSource": "H_TransportContactRegistry"
+  },
+  "definitions.customers::Distributors": {
+    "kind": "bridge",
+    "relationKind": "actor-actor",
+    "junctionSubject": "transport-distributor-customers",
+    "junctionTable": "H_TransportDistributorCustomers",
+    "backend": "core",
+    "viewCode": "User.TransportDistributorCustomers.Get",
+    "parentFk": "CustomerId",
+    "relatedSubject": "distributors",
+    "relatedTable": "H_Synced_Distributors",
+    "relatedFk": "DistributorId",
+    "relatedHasRootSurface": true,
+    "assignableSurfaceKey": "definitions.distributors",
+    "sensitiveLinkage": false,
+    "assignEndpoint": {
+      "action": "Set",
+      "method": "POST",
+      "path": "/api/v5-m1/transport-distributor-customers/Set",
+      "backend": "core",
+      "mode": "set"
+    },
+    "unassignEndpoint": {
+      "action": "Set",
+      "method": "POST",
+      "path": "/api/v5-m1/transport-distributor-customers/Set",
+      "backend": "core",
+      "mode": "set-softdelete"
+    },
+    "assignableListSource": "Vi_SPC_DistributorListSummary"
+  },
+  "definitions.customers::MasterGoods": {
+    "kind": "child",
+    "junctionSubject": "transport-customer-master-goods",
+    "junctionTable": "H_TransportCustomerMasterGoods",
+    "backend": "core",
+    "viewCode": "User.TransportCustomerMasterGoods.Get",
+    "parentFk": "CustomerId"
+  },
+  "definitions.customers::ServiceRequests": {
+    "kind": "child",
+    "junctionSubject": "service-requests",
+    "junctionTable": "H_ServiceRequests",
+    "backend": "core",
+    "viewCode": null,
+    "parentFk": "CustomerId"
+  },
+  "definitions.cvos::Distributors": {
+    "kind": "bridge",
+    "relationKind": "actor-actor",
+    "junctionSubject": "distributor-cvos",
+    "junctionTable": "H_DistributorCVOs",
+    "backend": "gd",
+    "viewCode": "User.DistributorCvos.Get",
+    "parentFk": "CVOId",
+    "relatedSubject": "distributors",
+    "relatedTable": "H_Distributors",
+    "relatedFk": "DistributorId",
+    "relatedHasRootSurface": true,
+    "assignableSurfaceKey": "definitions.distributors",
+    "sensitiveLinkage": false,
+    "assignEndpoint": {
+      "action": "Set",
+      "method": "POST",
+      "path": "/api/v5-m1/distributor-cvos/Set",
+      "backend": "gd",
+      "mode": "set"
+    },
+    "unassignEndpoint": {
+      "action": "Set",
+      "method": "POST",
+      "path": "/api/v5-m1/distributor-cvos/Set",
+      "backend": "gd",
+      "mode": "set-softdelete"
+    },
+    "assignableListSource": "Vi_SPC_DistributorListSummary"
+  },
+  "definitions.cvos::Drivers": {
+    "kind": "bridge",
+    "relationKind": "actor-actor",
+    "junctionSubject": "cvodrivers",
+    "junctionTable": "H_CVODrivers",
+    "backend": "gd",
+    "viewCode": "User.Cvodrivers.Get",
+    "parentFk": "CVOId",
+    "relatedSubject": "drivers",
+    "relatedTable": "H_Drivers",
+    "relatedFk": "DriverId",
+    "relatedHasRootSurface": true,
+    "assignableSurfaceKey": "definitions.drivers",
+    "sensitiveLinkage": true,
+    "assignEndpoint": {
+      "action": "Set",
+      "method": "POST",
+      "path": "/api/v5-m1/cvodrivers/Set",
+      "backend": "gd",
+      "mode": "set"
+    },
+    "unassignEndpoint": {
+      "action": "Set",
+      "method": "POST",
+      "path": "/api/v5-m1/cvodrivers/Set",
+      "backend": "gd",
+      "mode": "set-softdelete"
+    },
+    "assignableListSource": "Vi_SPC_DriverListSummary"
+  },
+  "definitions.cvos::Permits": {
+    "kind": "child",
+    "junctionSubject": "permits",
+    "junctionTable": "H_Permits",
+    "backend": "gd",
+    "viewCode": "User.Permits.Get",
+    "parentFk": "CVOId"
+  },
+  "definitions.cvos::ServiceRequests": {
+    "kind": "child",
+    "junctionSubject": "service-requests",
+    "junctionTable": "H_ServiceRequests",
+    "backend": "core",
+    "viewCode": null,
+    "parentFk": "CVOId"
+  },
+  "definitions.cvos::ServiceTransacts": {
+    "kind": "child",
+    "junctionSubject": "service-transacts",
+    "junctionTable": "H_ServiceTransacts",
+    "backend": "core",
+    "viewCode": null,
+    "parentFk": "CVOId"
+  },
+  "definitions.cvos::Vehicles": {
+    "kind": "bridge",
+    "relationKind": "actor-actor",
+    "junctionSubject": "cvovehicles",
+    "junctionTable": "H_CVOVehicles",
+    "backend": "gd",
+    "viewCode": "User.Cvovehicles.Get",
+    "parentFk": "CVOId",
+    "relatedSubject": "vehicle-profile",
+    "relatedTable": "H_VehicleProfile",
+    "relatedFk": "VehicleId",
+    "relatedHasRootSurface": true,
+    "assignableSurfaceKey": "definitions.vehicles",
+    "sensitiveLinkage": false,
+    "assignEndpoint": {
+      "action": "Assign",
+      "method": "POST",
+      "path": "/api/v5-m1/cvovehicles/Assign",
+      "backend": "gd",
+      "mode": "recipe"
+    },
+    "unassignEndpoint": {
+      "action": "Unassign",
+      "method": "POST",
+      "path": "/api/v5-m1/cvovehicles/Unassign",
+      "backend": "gd",
+      "mode": "recipe"
+    },
+    "assignableListSource": "H_VehicleProfile"
+  },
+  "definitions.distributors::CVOs": {
+    "kind": "bridge",
+    "relationKind": "actor-actor",
+    "junctionSubject": "distributor-cvos",
+    "junctionTable": "H_DistributorCVOs",
+    "backend": "gd",
+    "viewCode": "User.DistributorCvos.Get",
+    "parentFk": "DistributorId",
+    "relatedSubject": "cvos",
+    "relatedTable": "H_CVOs",
+    "relatedFk": "CVOId",
+    "relatedHasRootSurface": true,
+    "assignableSurfaceKey": "definitions.cvos",
+    "sensitiveLinkage": true,
+    "assignEndpoint": {
+      "action": "Set",
+      "method": "POST",
+      "path": "/api/v5-m1/distributor-cvos/Set",
+      "backend": "gd",
+      "mode": "set"
+    },
+    "unassignEndpoint": {
+      "action": "Set",
+      "method": "POST",
+      "path": "/api/v5-m1/distributor-cvos/Set",
+      "backend": "gd",
+      "mode": "set-softdelete"
+    },
+    "assignableListSource": "Vi_SPC_CVOListSummary"
+  },
+  "definitions.distributors::Customers": {
+    "kind": "bridge",
+    "relationKind": "actor-actor",
+    "junctionSubject": "transport-distributor-customers",
+    "junctionTable": "H_TransportDistributorCustomers",
+    "backend": "core",
+    "viewCode": "User.TransportDistributorCustomers.Get",
+    "parentFk": "DistributorId",
+    "relatedSubject": "transport-customers",
+    "relatedTable": "H_TransportCustomers",
+    "relatedFk": "CustomerId",
+    "relatedHasRootSurface": true,
+    "assignableSurfaceKey": "definitions.customers",
+    "sensitiveLinkage": true,
+    "assignEndpoint": {
+      "action": "Set",
+      "method": "POST",
+      "path": "/api/v5-m1/transport-distributor-customers/Set",
+      "backend": "core",
+      "mode": "set"
+    },
+    "unassignEndpoint": {
+      "action": "Set",
+      "method": "POST",
+      "path": "/api/v5-m1/transport-distributor-customers/Set",
+      "backend": "core",
+      "mode": "set-softdelete"
+    },
+    "assignableListSource": "Vi_SPC_CustomerListSummary"
+  },
+  "definitions.distributors::Drivers": {
+    "kind": "bridge",
+    "relationKind": "actor-actor",
+    "junctionSubject": "distributor-drivers",
+    "junctionTable": "H_DistributorDrivers",
+    "backend": "gd",
+    "viewCode": "User.DistributorDrivers.Get",
+    "parentFk": "DistributorId",
+    "relatedSubject": "drivers",
+    "relatedTable": "H_Drivers",
+    "relatedFk": "DriverId",
+    "relatedHasRootSurface": true,
+    "assignableSurfaceKey": "definitions.drivers",
+    "sensitiveLinkage": true,
+    "assignEndpoint": {
+      "action": "Set",
+      "method": "POST",
+      "path": "/api/v5-m1/distributor-drivers/Set",
+      "backend": "gd",
+      "mode": "set"
+    },
+    "unassignEndpoint": {
+      "action": "Set",
+      "method": "POST",
+      "path": "/api/v5-m1/distributor-drivers/Set",
+      "backend": "gd",
+      "mode": "set-softdelete"
+    },
+    "assignableListSource": "Vi_SPC_DriverListSummary"
+  },
+  "definitions.distributors::HUBs": {
+    "kind": "bridge",
+    "relationKind": "actor-actor",
+    "junctionSubject": "hubdistributors",
+    "junctionTable": "H_HUBDistributors",
+    "backend": "gd",
+    "viewCode": "User.Hubdistributors.Get",
+    "parentFk": "DistributorId",
+    "relatedSubject": "hubs",
+    "relatedTable": "H_HUBs",
+    "relatedFk": "HUBId",
+    "relatedHasRootSurface": true,
+    "assignableSurfaceKey": "definitions.hubs",
+    "sensitiveLinkage": false,
+    "assignEndpoint": {
+      "action": "Set",
+      "method": "POST",
+      "path": "/api/v5-m1/hubdistributors/Set",
+      "backend": "gd",
+      "mode": "set"
+    },
+    "unassignEndpoint": {
+      "action": "Set",
+      "method": "POST",
+      "path": "/api/v5-m1/hubdistributors/Set",
+      "backend": "gd",
+      "mode": "set-softdelete"
+    },
+    "assignableListSource": "Vi_SPC_HUBListSummary"
+  },
+  "definitions.distributors::Permits": {
+    "kind": "child",
+    "junctionSubject": "permits",
+    "junctionTable": "H_Permits",
+    "backend": "gd",
+    "viewCode": "User.Permits.Get",
+    "parentFk": "DistributorId"
+  },
+  "definitions.distributors::ServiceRequests": {
+    "kind": "child",
+    "junctionSubject": "service-requests",
+    "junctionTable": "H_ServiceRequests",
+    "backend": "core",
+    "viewCode": null,
+    "parentFk": "DistributorId"
+  },
+  "definitions.distributors::ServiceTransacts": {
+    "kind": "child",
+    "junctionSubject": "service-transacts",
+    "junctionTable": "H_ServiceTransacts",
+    "backend": "core",
+    "viewCode": null,
+    "parentFk": "DistributorId"
+  },
+  "definitions.drivers::CVOs": {
+    "kind": "bridge",
+    "relationKind": "actor-actor",
+    "junctionSubject": "cvodrivers",
+    "junctionTable": "H_CVODrivers",
+    "backend": "gd",
+    "viewCode": "User.Cvodrivers.Get",
+    "parentFk": "DriverId",
+    "relatedSubject": "cvos",
+    "relatedTable": "H_CVOs",
+    "relatedFk": "CVOId",
+    "relatedHasRootSurface": true,
+    "assignableSurfaceKey": "definitions.cvos",
+    "sensitiveLinkage": true,
+    "assignEndpoint": {
+      "action": "Set",
+      "method": "POST",
+      "path": "/api/v5-m1/cvodrivers/Set",
+      "backend": "gd",
+      "mode": "set"
+    },
+    "unassignEndpoint": {
+      "action": "Set",
+      "method": "POST",
+      "path": "/api/v5-m1/cvodrivers/Set",
+      "backend": "gd",
+      "mode": "set-softdelete"
+    },
+    "assignableListSource": "Vi_SPC_CVOListSummary"
+  },
+  "definitions.drivers::Distributors": {
+    "kind": "bridge",
+    "relationKind": "actor-actor",
+    "junctionSubject": "distributor-drivers",
+    "junctionTable": "H_DistributorDrivers",
+    "backend": "gd",
+    "viewCode": "User.DistributorDrivers.Get",
+    "parentFk": "DriverId",
+    "relatedSubject": "distributors",
+    "relatedTable": "H_Distributors",
+    "relatedFk": "DistributorId",
+    "relatedHasRootSurface": true,
+    "assignableSurfaceKey": "definitions.distributors",
+    "sensitiveLinkage": false,
+    "assignEndpoint": {
+      "action": "Set",
+      "method": "POST",
+      "path": "/api/v5-m1/distributor-drivers/Set",
+      "backend": "gd",
+      "mode": "set"
+    },
+    "unassignEndpoint": {
+      "action": "Set",
+      "method": "POST",
+      "path": "/api/v5-m1/distributor-drivers/Set",
+      "backend": "gd",
+      "mode": "set-softdelete"
+    },
+    "assignableListSource": "Vi_SPC_DistributorListSummary"
+  },
+  "definitions.drivers::Permits": {
+    "kind": "child",
+    "junctionSubject": "permits",
+    "junctionTable": "H_Permits",
+    "backend": "gd",
+    "viewCode": "User.Permits.Get",
+    "parentFk": "DriverId"
+  },
+  "definitions.drivers::ServiceRequests": {
+    "kind": "child",
+    "junctionSubject": "service-requests",
+    "junctionTable": "H_ServiceRequests",
+    "backend": "core",
+    "viewCode": null,
+    "parentFk": "DriverId"
+  },
+  "definitions.drivers::ServiceTransacts": {
+    "kind": "child",
+    "junctionSubject": "service-transacts",
+    "junctionTable": "H_ServiceTransacts",
+    "backend": "core",
+    "viewCode": null,
+    "parentFk": "DriverId"
+  },
+  "definitions.drivers::Vehicles": {
+    "kind": "bridge",
+    "relationKind": "actor-actor",
+    "junctionSubject": "vehicle-drivers",
+    "junctionTable": "H_VehicleDrivers",
+    "backend": "gd",
+    "viewCode": "User.VehicleDrivers.Get",
+    "parentFk": "DriverId",
+    "relatedSubject": "vehicle-profile",
+    "relatedTable": "H_VehicleProfile",
+    "relatedFk": "VehicleId",
+    "relatedHasRootSurface": true,
+    "assignableSurfaceKey": "definitions.vehicles",
+    "sensitiveLinkage": false,
+    "assignEndpoint": {
+      "action": "Set",
+      "method": "POST",
+      "path": "/api/v5-m1/vehicle-drivers/Set",
+      "backend": "gd",
+      "mode": "set"
+    },
+    "unassignEndpoint": {
+      "action": "Set",
+      "method": "POST",
+      "path": "/api/v5-m1/vehicle-drivers/Set",
+      "backend": "gd",
+      "mode": "set-softdelete"
+    },
+    "assignableListSource": "H_VehicleProfile"
+  },
+  "definitions.hubs::Distributors": {
+    "kind": "bridge",
+    "relationKind": "actor-actor",
+    "junctionSubject": "hubdistributors",
+    "junctionTable": "H_HUBDistributors",
+    "backend": "gd",
+    "viewCode": "User.Hubdistributors.Get",
+    "parentFk": "HUBId",
+    "relatedSubject": "distributors",
+    "relatedTable": "H_Distributors",
+    "relatedFk": "DistributorId",
+    "relatedHasRootSurface": true,
+    "assignableSurfaceKey": "definitions.distributors",
+    "sensitiveLinkage": false,
+    "assignEndpoint": {
+      "action": "Set",
+      "method": "POST",
+      "path": "/api/v5-m1/hubdistributors/Set",
+      "backend": "gd",
+      "mode": "set"
+    },
+    "unassignEndpoint": {
+      "action": "Set",
+      "method": "POST",
+      "path": "/api/v5-m1/hubdistributors/Set",
+      "backend": "gd",
+      "mode": "set-softdelete"
+    },
+    "assignableListSource": "Vi_SPC_DistributorListSummary"
+  },
+  "definitions.hubs::Permits": {
+    "kind": "child",
+    "junctionSubject": "permits",
+    "junctionTable": "H_Permits",
+    "backend": "gd",
+    "viewCode": "User.Permits.Get",
+    "parentFk": "HUBId"
+  },
+  "definitions.hubs::ServiceRequests": {
+    "kind": "child",
+    "junctionSubject": "service-requests",
+    "junctionTable": "H_ServiceRequests",
+    "backend": "core",
+    "viewCode": null,
+    "parentFk": "HUBId"
+  },
+  "definitions.hubs::ServiceTransacts": {
+    "kind": "child",
+    "junctionSubject": "service-transacts",
+    "junctionTable": "H_ServiceTransacts",
+    "backend": "core",
+    "viewCode": null,
+    "parentFk": "HUBId"
+  },
+  "definitions.requests::PermitStatuses": {
+    "kind": "bridge",
+    "relationKind": "scoped-scoped",
+    "junctionSubject": "permit-status-verifications",
+    "junctionTable": "H_PermitStatusVerifications",
+    "backend": "gd",
+    "viewCode": "User.PermitStatusVerifications.Get",
+    "parentFk": "RequestStatusId",
+    "relatedSubject": "permit-statuses",
+    "relatedTable": "H_PermitStatuses",
+    "relatedFk": "PermitStatusId",
+    "relatedHasRootSurface": false,
+    "assignableSurfaceKey": null,
+    "sensitiveLinkage": false,
+    "assignEndpoint": {
+      "action": "Set",
+      "method": "POST",
+      "path": "/api/v5-m1/permit-status-verifications/Set",
+      "backend": "gd",
+      "mode": "set"
+    },
+    "unassignEndpoint": {
+      "action": "Set",
+      "method": "POST",
+      "path": "/api/v5-m1/permit-status-verifications/Set",
+      "backend": "gd",
+      "mode": "set-softdelete"
+    },
+    "assignableListSource": "H_PermitStatuses"
+  },
+  "definitions.vehicles::ActorConfigs": {
+    "kind": "child",
+    "junctionSubject": "cfg.actor-configs",
+    "junctionTable": "H_CFG_ActorConfigs",
+    "backend": "gd",
+    "viewCode": null,
+    "parentFk": "VehicleId"
+  },
+  "definitions.vehicles::ActorServices": {
+    "kind": "child",
+    "junctionSubject": "actor-services",
+    "junctionTable": "H_ActorServices",
+    "backend": "core",
+    "viewCode": null,
+    "parentFk": "VehicleId"
+  },
+  "definitions.vehicles::CVOs": {
+    "kind": "bridge",
+    "relationKind": "actor-actor",
+    "junctionSubject": "cvovehicles",
+    "junctionTable": "H_CVOVehicles",
+    "backend": "gd",
+    "viewCode": "User.Cvovehicles.Get",
+    "parentFk": "VehicleId",
+    "relatedSubject": "cvos",
+    "relatedTable": "H_CVOs",
+    "relatedFk": "CVOId",
+    "relatedHasRootSurface": true,
+    "assignableSurfaceKey": "definitions.cvos",
+    "sensitiveLinkage": true,
+    "assignEndpoint": {
+      "action": "Assign",
+      "method": "POST",
+      "path": "/api/v5-m1/cvovehicles/Assign",
+      "backend": "gd",
+      "mode": "recipe"
+    },
+    "unassignEndpoint": {
+      "action": "Unassign",
+      "method": "POST",
+      "path": "/api/v5-m1/cvovehicles/Unassign",
+      "backend": "gd",
+      "mode": "recipe"
+    },
+    "assignableListSource": "Vi_SPC_CVOListSummary"
+  },
+  "definitions.vehicles::Drivers": {
+    "kind": "bridge",
+    "relationKind": "actor-actor",
+    "junctionSubject": "vehicle-drivers",
+    "junctionTable": "H_VehicleDrivers",
+    "backend": "gd",
+    "viewCode": "User.VehicleDrivers.Get",
+    "parentFk": "VehicleId",
+    "relatedSubject": "drivers",
+    "relatedTable": "H_Drivers",
+    "relatedFk": "DriverId",
+    "relatedHasRootSurface": true,
+    "assignableSurfaceKey": "definitions.drivers",
+    "sensitiveLinkage": true,
+    "assignEndpoint": {
+      "action": "Set",
+      "method": "POST",
+      "path": "/api/v5-m1/vehicle-drivers/Set",
+      "backend": "gd",
+      "mode": "set"
+    },
+    "unassignEndpoint": {
+      "action": "Set",
+      "method": "POST",
+      "path": "/api/v5-m1/vehicle-drivers/Set",
+      "backend": "gd",
+      "mode": "set-softdelete"
+    },
+    "assignableListSource": "Vi_SPC_DriverListSummary"
+  },
+  "definitions.vehicles::Features": {
+    "kind": "child",
+    "junctionSubject": "vehicle-features",
+    "junctionTable": "H_VehicleFeatures",
+    "backend": "gd",
+    "viewCode": "User.VehicleFeatures.Get",
+    "parentFk": "VehicleId"
+  },
+  "definitions.vehicles::Permits": {
+    "kind": "child",
+    "junctionSubject": "permits",
+    "junctionTable": "H_Permits",
+    "backend": "gd",
+    "viewCode": "User.Permits.Get",
+    "parentFk": "VehicleId"
+  },
+  "definitions.vehicles::ServiceRequests": {
+    "kind": "child",
+    "junctionSubject": "service-requests",
+    "junctionTable": "H_ServiceRequests",
+    "backend": "core",
+    "viewCode": null,
+    "parentFk": "VehicleId"
+  },
+  "definitions.vehicles::ServiceTransacts": {
+    "kind": "child",
+    "junctionSubject": "service-transacts",
+    "junctionTable": "H_ServiceTransacts",
+    "backend": "core",
+    "viewCode": null,
+    "parentFk": "VehicleId"
+  },
+  "system.aaa.app-permissions::AppTypePermissions": {
+    "kind": "child",
+    "junctionSubject": "aaa.app-type-permissions",
+    "junctionTable": "H_AAA_AppTypePermissions",
+    "backend": "core",
+    "viewCode": "User.AaaAppTypePermissions.Get",
+    "parentFk": "AppPermissionCodeUri"
+  },
+  "system.aaa.app-types::AppClients": {
+    "kind": "child",
+    "junctionSubject": "aaa.app-clients",
+    "junctionTable": "H_AAA_AppClients",
+    "backend": "core",
+    "viewCode": "User.AaaAppClients.Get",
+    "parentFk": "AppTypeId"
+  },
+  "system.aaa.app-types::Permissions": {
+    "kind": "child",
+    "junctionSubject": "aaa.app-type-permissions",
+    "junctionTable": "H_AAA_AppTypePermissions",
+    "backend": "core",
+    "viewCode": "User.AaaAppTypePermissions.Get",
+    "parentFk": "AppTypeId"
+  },
+  "system.aaa.entity-roles::Permissions": {
+    "kind": "child",
+    "junctionSubject": "aaa.entity-role-permissions",
+    "junctionTable": "H_AAA_EntityRolePermissions",
+    "backend": "core",
+    "viewCode": "User.AaaEntityRolePermissions.Get",
+    "parentFk": "RoleId"
+  },
+  "system.aaa.entity-roles::UserEntityRoles": {
+    "kind": "child",
+    "junctionSubject": "aaa.user-entity-roles",
+    "junctionTable": "H_AAA_UserEntityRoles",
+    "backend": "core",
+    "viewCode": "User.AaaUserEntityRoles.Get",
+    "parentFk": "EntityRoleId"
+  },
+  "system.aaa.permissions::EntityRolePermissions": {
+    "kind": "child",
+    "junctionSubject": "aaa.entity-role-permissions",
+    "junctionTable": "H_AAA_EntityRolePermissions",
+    "backend": "core",
+    "viewCode": "User.AaaEntityRolePermissions.Get",
+    "parentFk": "PermissionCodeUri"
+  },
+  "system.aaa.scenarios::DataMap": {
+    "kind": "child",
+    "junctionSubject": "aaa.scenario-data-map",
+    "junctionTable": "H_AAA_ScenarioDataMap",
+    "backend": "core",
+    "viewCode": "User.AaaScenarioDataMap.Get",
+    "parentFk": "ScenarioId"
+  },
+  "system.aaa.scenarios::EntityScenarios": {
+    "kind": "child",
+    "junctionSubject": "aaa.entity-scenarios",
+    "junctionTable": "H_AAA_EntityScenarios",
+    "backend": "core",
+    "viewCode": "User.AaaEntityScenarios.Get",
+    "parentFk": "ScenarioId"
+  },
+  "system.aaa.scenarios::PaymentAccounts": {
+    "kind": "bridge",
+    "relationKind": "scoped-unowned",
+    "junctionSubject": "fin.scenario-payment-accounts",
+    "junctionTable": "H_FIN_ScenarioPaymentAccounts",
+    "backend": "core",
+    "viewCode": null,
+    "parentFk": "ScenarioId",
+    "relatedSubject": "fin.payment-accounts",
+    "relatedTable": "H_FIN_PaymentAccounts",
+    "relatedFk": "PaymentAccountId",
+    "relatedHasRootSurface": true,
+    "assignableSurfaceKey": "system.fin.payment-accounts",
+    "sensitiveLinkage": false,
+    "assignEndpoint": {
+      "mode": "PLACEHOLDER",
+      "note": "no Assign/Set endpoint for fin.scenario-payment-accounts"
+    },
+    "unassignEndpoint": {
+      "mode": "PLACEHOLDER",
+      "note": "no Unassign/Set endpoint for fin.scenario-payment-accounts"
+    },
+    "assignableListSource": "Vi_SPC_PaymentAccountListSummary"
+  },
+  "system.cfg.action-config-bases::ActorConfigs": {
+    "kind": "child",
+    "junctionSubject": "cfg.actor-configs",
+    "junctionTable": "H_CFG_ActorConfigs",
+    "backend": "core",
+    "viewCode": "User.CfgActorConfigs.Get",
+    "parentFk": "ConfigBaseId"
+  },
+  "system.cfg.action-config-bases::GlobalConfigs": {
+    "kind": "child",
+    "junctionSubject": "cfg.global-configs",
+    "junctionTable": "H_CFG_GlobalConfigs",
+    "backend": "core",
+    "viewCode": "User.CfgGlobalConfigs.Get",
+    "parentFk": "ConfigBaseId"
+  },
+  "system.fin.payment-accounts::AccountTransactions": {
+    "kind": "child",
+    "junctionSubject": "fin.account-transactions",
+    "junctionTable": "H_FIN_AccountTransactions",
+    "backend": "core",
+    "viewCode": null,
+    "parentFk": "PaymentAccountId"
+  },
+  "system.fin.payment-accounts::GuestTransactionDetails": {
+    "kind": "child",
+    "junctionSubject": "fin.guest-transaction-details",
+    "junctionTable": "H_FIN_GuestTransactionDetails",
+    "backend": "core",
+    "viewCode": null,
+    "parentFk": "PaymentAccountId"
+  },
+  "system.fin.payment-accounts::GuestTransactions": {
+    "kind": "child",
+    "junctionSubject": "fin.guest-transactions",
+    "junctionTable": "H_FIN_GuestTransactions",
+    "backend": "core",
+    "viewCode": null,
+    "parentFk": "PaymentAccountId"
+  },
+  "system.fin.payment-accounts::ProviderCustomers": {
+    "kind": "child",
+    "junctionSubject": "fin.provider-customers",
+    "junctionTable": "H_FIN_ProviderCustomers",
+    "backend": "core",
+    "viewCode": null,
+    "parentFk": "PaymentAccountId"
+  },
+  "system.fin.payment-accounts::Scenarios": {
+    "kind": "bridge",
+    "relationKind": "scoped-unowned",
+    "junctionSubject": "fin.scenario-payment-accounts",
+    "junctionTable": "H_FIN_ScenarioPaymentAccounts",
+    "backend": "core",
+    "viewCode": null,
+    "parentFk": "PaymentAccountId",
+    "relatedSubject": "aaa.scenarios",
+    "relatedTable": "H_AAA_Scenarios",
+    "relatedFk": "ScenarioId",
+    "relatedHasRootSurface": true,
+    "assignableSurfaceKey": "system.aaa.scenarios",
+    "sensitiveLinkage": false,
+    "assignEndpoint": {
+      "mode": "PLACEHOLDER",
+      "note": "no Assign/Set endpoint for fin.scenario-payment-accounts"
+    },
+    "unassignEndpoint": {
+      "mode": "PLACEHOLDER",
+      "note": "no Unassign/Set endpoint for fin.scenario-payment-accounts"
+    },
+    "assignableListSource": "Vi_SPC_ScenarioListSummary"
+  },
+  "system.fin.payment-accounts::StoredValueAccounts": {
+    "kind": "child",
+    "junctionSubject": "fin.stored-value-accounts",
+    "junctionTable": "H_FIN_StoredValueAccounts",
+    "backend": "core",
+    "viewCode": null,
+    "parentFk": "PaymentAccountId"
+  },
+  "system.permit-management.permit-issuers::PermitTypeIssuers": {
+    "kind": "child",
+    "junctionSubject": "permit-type-issuers",
+    "junctionTable": "H_PermitTypeIssuers",
+    "backend": "gd",
+    "viewCode": "User.PermitTypeIssuers.Get",
+    "parentFk": "PermitIssuerId"
+  },
+  "system.permit-management.permit-issuers::Permits": {
+    "kind": "child",
+    "junctionSubject": "permits",
+    "junctionTable": "H_Permits",
+    "backend": "gd",
+    "viewCode": "User.Permits.Get",
+    "parentFk": "PermitIssuerId"
+  },
+  "transport.transport-batches::Items": {
+    "kind": "child",
+    "junctionSubject": "transport-batch-items",
+    "junctionTable": "H_TransportBatchItems",
+    "backend": "core",
+    "viewCode": "User.TransportBatchItems.Get",
+    "parentFk": "BatchId"
+  },
+  "transport.transport-fare-authorities::FareBaseInclusions": {
+    "kind": "child",
+    "junctionSubject": "transport-fare-base-inclusions",
+    "junctionTable": "H_TransportFareBaseInclusions",
+    "backend": "core",
+    "viewCode": null,
+    "parentFk": "FareAuthorityId"
+  },
+  "transport.transport-fare-authorities::FareCalculations": {
+    "kind": "child",
+    "junctionSubject": "transport-fare-calculations",
+    "junctionTable": "H_TransportFareCalculations",
+    "backend": "core",
+    "viewCode": "User.TransportFareCalculations.Get",
+    "parentFk": "FareAuthorityId"
+  },
+  "transport.transport-req-deliveries::Addons": {
+    "kind": "child",
+    "junctionSubject": "transport-req-delivery-addons",
+    "junctionTable": "H_TransportReqDeliveryAddons",
+    "backend": "core",
+    "viewCode": "User.TransportReqDeliveryAddons.Get",
+    "parentFk": "TransportReqDeliveryId"
+  },
+  "transport.transport-req-deliveries::BatchItems": {
+    "kind": "child",
+    "junctionSubject": "transport-batch-items",
+    "junctionTable": "H_TransportBatchItems",
+    "backend": "core",
+    "viewCode": "User.TransportBatchItems.Get",
+    "parentFk": "TransportReqDeliveryId"
+  },
+  "transport.transport-req-deliveries::CustomerMasterGoods": {
+    "kind": "bridge",
+    "relationKind": "scoped-scoped",
+    "junctionSubject": "transport-req-delivery-goods",
+    "junctionTable": "H_TransportReqDeliveryGoods",
+    "backend": "core",
+    "viewCode": "User.TransportReqDeliveryGoods.Get",
+    "parentFk": "ReqDeliveryId",
+    "relatedSubject": "transport-customer-master-goods",
+    "relatedTable": "H_TransportCustomerMasterGoods",
+    "relatedFk": "CustomerGoodId",
+    "relatedHasRootSurface": false,
+    "assignableSurfaceKey": null,
+    "sensitiveLinkage": false,
+    "assignEndpoint": {
+      "action": "Set",
+      "method": "POST",
+      "path": "/api/v5-m1/transport-req-delivery-goods/Set",
+      "backend": "core",
+      "mode": "set"
+    },
+    "unassignEndpoint": {
+      "action": "Set",
+      "method": "POST",
+      "path": "/api/v5-m1/transport-req-delivery-goods/Set",
+      "backend": "core",
+      "mode": "set-softdelete"
+    },
+    "assignableListSource": "H_TransportCustomerMasterGoods"
+  },
+  "transport.transport-req-rides::Addons": {
+    "kind": "child",
+    "junctionSubject": "transport-req-ride-addons",
+    "junctionTable": "H_TransportReqRideAddons",
+    "backend": "core",
+    "viewCode": "User.TransportReqRideAddons.Get",
+    "parentFk": "TransportReqRideId"
+  },
+  "transport.transport-req-rides::BatchItems": {
+    "kind": "child",
+    "junctionSubject": "transport-batch-items",
+    "junctionTable": "H_TransportBatchItems",
+    "backend": "core",
+    "viewCode": "User.TransportBatchItems.Get",
+    "parentFk": "TransportReqRideId"
+  },
+  "transport.transport-req-rides::CustomerContacts": {
+    "kind": "bridge",
+    "relationKind": "scoped-scoped",
+    "junctionSubject": "transport-req-ride-passengers",
+    "junctionTable": "H_TransportReqRidePassengers",
+    "backend": "core",
+    "viewCode": "User.TransportReqRidePassengers.Get",
+    "parentFk": "ReqRideId",
+    "relatedSubject": "transport-customer-contacts",
+    "relatedTable": "H_TransportCustomerContacts",
+    "relatedFk": "PassengerId",
+    "relatedHasRootSurface": false,
+    "assignableSurfaceKey": null,
+    "sensitiveLinkage": false,
+    "assignEndpoint": {
+      "action": "Assign",
+      "method": "POST",
+      "path": "/api/v5-m1/transport-req-ride-passengers/Assign",
+      "backend": "core",
+      "mode": "recipe"
+    },
+    "unassignEndpoint": {
+      "action": "Unassign",
+      "method": "POST",
+      "path": "/api/v5-m1/transport-req-ride-passengers/Unassign",
+      "backend": "core",
+      "mode": "recipe"
+    },
+    "assignableListSource": "H_TransportCustomerContacts"
+  },
+  "transport.transport-transacts::AccountTransactions": {
+    "kind": "child",
+    "junctionSubject": "fin.account-transactions",
+    "junctionTable": "H_FIN_AccountTransactions",
+    "backend": "core",
+    "viewCode": null,
+    "parentFk": "TransportTransactId"
+  },
+  "transport.transport-transacts::Items": {
+    "kind": "child",
+    "junctionSubject": "transport-transact-items",
+    "junctionTable": "H_TransportTransactItems",
+    "backend": "core",
+    "viewCode": "User.TransportTransactItems.Get",
+    "parentFk": "TransportTransactId"
+  },
+  "transport.transport-transacts::ServiceTransacts": {
+    "kind": "child",
+    "junctionSubject": "service-transacts",
+    "junctionTable": "H_ServiceTransacts",
+    "backend": "core",
+    "viewCode": null,
+    "parentFk": "TransportTransactId"
+  },
+  "transport.transport-transacts::Stages": {
+    "kind": "child",
+    "junctionSubject": "transport-transact-stages",
+    "junctionTable": "H_TransportTransactStages",
+    "backend": "core",
+    "viewCode": "User.TransportTransactStages.Get",
+    "parentFk": "TransportTransactId"
+  }
+}

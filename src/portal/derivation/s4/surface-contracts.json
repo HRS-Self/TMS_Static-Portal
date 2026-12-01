@@ -1,0 +1,5612 @@
+{
+  "definitions.access.entities": {
+    "surfaceKey": "definitions.access.entities",
+    "subject": "aaa.entity-profile",
+    "primarySubject": "H_AAA_EntityProfile",
+    "backendOwner": "gd",
+    "entranceMode": "create",
+    "read": {
+      "backend": "gd",
+      "list": {
+        "area": "list",
+        "backend": "gd",
+        "subject": "aaa.entity-profile",
+        "view": null,
+        "binding": "aligned",
+        "dataSourceType": "table",
+        "dataSourceValue": "H_AAA_EntityProfile",
+        "columns": [
+          "Id",
+          "PartyCode",
+          "Title",
+          "Address_fsx",
+          "City",
+          "Province",
+          "Country",
+          "PostalCode_fsx",
+          "Phone_fsx",
+          "FaxNumber_fsx",
+          "Email_fsx",
+          "BusinessReferenceNo",
+          "RecordKey",
+          "CreatedAt_UTC",
+          "CreatedBy",
+          "ModifiedAt_UTC",
+          "ModifiedBy",
+          "RecordDeleted"
+        ],
+        "basis": "base table (no join: DataGateway reads it directly)"
+      },
+      "profile": {
+        "area": "profile",
+        "backend": "gd",
+        "subject": "aaa.entity-profile",
+        "view": null,
+        "binding": "aligned",
+        "dataSourceType": "table",
+        "dataSourceValue": "H_AAA_EntityProfile",
+        "columns": [
+          "Id",
+          "PartyCode",
+          "Title",
+          "Address_fsx",
+          "City",
+          "Province",
+          "Country",
+          "PostalCode_fsx",
+          "Phone_fsx",
+          "FaxNumber_fsx",
+          "Email_fsx",
+          "BusinessReferenceNo",
+          "RecordKey",
+          "CreatedAt_UTC",
+          "CreatedBy",
+          "ModifiedAt_UTC",
+          "ModifiedBy",
+          "RecordDeleted"
+        ],
+        "basis": "base table (no join: DataGateway reads it directly)"
+      },
+      "familyTabs": [
+        {
+          "area": "Scenarios",
+          "backend": "gd",
+          "subject": "aaa.entity-scenarios",
+          "view": null,
+          "binding": "order",
+          "viewOrder": "Vi_SPC_EntityScenarios",
+          "dataSourceType": "view",
+          "dataSourceValue": null,
+          "columns": [
+            "Id",
+            "EntityId",
+            "PermittedActENUM",
+            "ScenarioId",
+            "RecordKey",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "RecordDeleted",
+            "EntityTitle",
+            "ScenarioTitle"
+          ],
+          "basis": "missing",
+          "parentKey": "EntityId"
+        },
+        {
+          "area": "ActorServices",
+          "backend": "core",
+          "subject": "actor-services",
+          "view": null,
+          "binding": "order",
+          "viewOrder": "Vi_SPC_EntityActorServices",
+          "dataSourceType": "view",
+          "dataSourceValue": null,
+          "columns": [
+            "Id",
+            "ScenarioId",
+            "EntityId",
+            "UserId",
+            "ActENUM",
+            "VehicleId",
+            "ServiceBaseId",
+            "ServiceCategory",
+            "ServiceClass",
+            "IsPrePaymentRequired",
+            "IsTransportIndependent",
+            "ServiceProviderAccountId",
+            "DeliveryFailureActionENUM",
+            "Signature",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "RecordDeleted",
+            "EntityTitle",
+            "ScenarioTitle",
+            "ServiceBaseTitle",
+            "ServiceProviderAccountTitle",
+            "Firstname_fsx",
+            "Lastname_fsx",
+            "Username",
+            "Email_fsx",
+            "CellPhone_fsx"
+          ],
+          "basis": "missing",
+          "parentKey": "EntityId"
+        },
+        {
+          "area": "ActorConfigs",
+          "backend": "gd",
+          "subject": "cfg.actor-configs",
+          "view": null,
+          "binding": "order",
+          "viewOrder": "Vi_SPC_EntityActorConfigs",
+          "dataSourceType": "view",
+          "dataSourceValue": null,
+          "columns": [
+            "Id",
+            "EntityId",
+            "VehicleId",
+            "UserId",
+            "ActENUM",
+            "ScenarioId",
+            "ConfigBaseId",
+            "Value",
+            "IsOverridable",
+            "SkipsRowScoping",
+            "Signature",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "RecordDeleted",
+            "ConfigBaseCode",
+            "EntityTitle",
+            "ScenarioTitle",
+            "Firstname_fsx",
+            "Lastname_fsx",
+            "Username",
+            "Email_fsx",
+            "CellPhone_fsx"
+          ],
+          "basis": "missing",
+          "parentKey": "EntityId"
+        },
+        {
+          "area": "NotificationSettings",
+          "backend": "ntf",
+          "subject": "entity-notification-settings",
+          "view": null,
+          "binding": "order",
+          "viewOrder": "Vi_SPC_EntityNotificationSettings",
+          "dataSourceType": "view",
+          "dataSourceValue": null,
+          "columns": [
+            "Id",
+            "EntityId",
+            "IsEnabledInApp",
+            "IsEnabledEmail",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "RecordDeleted",
+            "EntityTitle"
+          ],
+          "basis": "missing",
+          "parentKey": "EntityId"
+        },
+        {
+          "area": "ProviderCustomers",
+          "backend": "core",
+          "subject": "fin.provider-customers",
+          "view": null,
+          "binding": "order",
+          "viewOrder": "Vi_SPC_EntityProviderCustomers",
+          "dataSourceType": "view",
+          "dataSourceValue": null,
+          "columns": [
+            "Id",
+            "PaymentAccountId",
+            "EntityId",
+            "UserId",
+            "ProviderCustomerId_fsx",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "RecordActive",
+            "EntityTitle",
+            "PaymentAccountTitle",
+            "Firstname_fsx",
+            "Lastname_fsx",
+            "Username",
+            "Email_fsx",
+            "CellPhone_fsx"
+          ],
+          "basis": "missing",
+          "parentKey": "EntityId"
+        },
+        {
+          "area": "StoredValueAccounts",
+          "backend": "core",
+          "subject": "fin.stored-value-accounts",
+          "view": null,
+          "binding": "order",
+          "viewOrder": "Vi_SPC_EntityStoredValueAccounts",
+          "dataSourceType": "view",
+          "dataSourceValue": null,
+          "columns": [
+            "Id",
+            "PaymentAccountId",
+            "EntityId",
+            "UserId",
+            "Description",
+            "Comment",
+            "Balance",
+            "CreditLimit",
+            "Currency",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "IsFrozen",
+            "EntityTitle",
+            "PaymentAccountTitle",
+            "Firstname_fsx",
+            "Lastname_fsx",
+            "Username",
+            "Email_fsx",
+            "CellPhone_fsx"
+          ],
+          "basis": "missing",
+          "parentKey": "EntityId"
+        },
+        {
+          "area": "NotificationQueue",
+          "backend": "ntf",
+          "subject": "notification-queue",
+          "view": null,
+          "binding": "order",
+          "viewOrder": "Vi_SPC_EntityNotificationQueue",
+          "dataSourceType": "view",
+          "dataSourceValue": null,
+          "columns": [
+            "Id",
+            "NotificationRequestId",
+            "UserId",
+            "EntityId",
+            "ChannelType",
+            "Destination_fsx",
+            "Status",
+            "Reason",
+            "RetryCount",
+            "BroadcastedAt_UTC",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "RecordDeleted",
+            "EntityTitle",
+            "Firstname_fsx",
+            "Lastname_fsx",
+            "Username",
+            "Email_fsx",
+            "CellPhone_fsx"
+          ],
+          "basis": "missing",
+          "parentKey": "EntityId"
+        },
+        {
+          "area": "RequestBases",
+          "backend": "gd",
+          "subject": "request-bases",
+          "view": null,
+          "binding": "order",
+          "viewOrder": "Vi_SPC_EntityRequestBases",
+          "dataSourceType": "view",
+          "dataSourceValue": null,
+          "columns": [
+            "Id",
+            "RequesterUserId",
+            "RequesterEntityId",
+            "RequesterActENUM",
+            "RequestType",
+            "ScenarioId",
+            "MetaData",
+            "WalletProvisionState",
+            "Expiry_UTC",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "RecordDeleted",
+            "RequesterEntityTitle",
+            "Firstname_fsx",
+            "Lastname_fsx",
+            "Username",
+            "Email_fsx",
+            "CellPhone_fsx",
+            "ScenarioTitle"
+          ],
+          "basis": "missing",
+          "parentKey": "RequesterEntityId"
+        },
+        {
+          "area": "ServiceProviderAccounts",
+          "backend": "core",
+          "subject": "service-provider-accounts",
+          "view": null,
+          "binding": "order",
+          "viewOrder": "Vi_SPC_EntityServiceProviderAccounts",
+          "dataSourceType": "view",
+          "dataSourceValue": null,
+          "columns": [
+            "Id",
+            "OwnerEntityId",
+            "Description",
+            "ProviderENUM",
+            "NonCredentialData_fsx",
+            "Signature",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "OwnerEntityTitle"
+          ],
+          "basis": "missing",
+          "parentKey": "OwnerEntityId"
+        },
+        {
+          "area": "Contact",
+          "backend": "core",
+          "subject": "transport-contact-registry",
+          "view": null,
+          "binding": "order",
+          "viewOrder": "Vi_SPC_EntityContact",
+          "dataSourceType": "view",
+          "dataSourceValue": null,
+          "columns": [
+            "Id",
+            "PossibleUserId",
+            "Firstname_fsx",
+            "Lastname_fsx",
+            "PossibleEntityId",
+            "Title",
+            "MainLocationId",
+            "Buzzer",
+            "Language",
+            "TimeZone",
+            "Currency",
+            "SignatureUri",
+            "PhotoUri",
+            "BirthDate_fsx",
+            "Notification_SMS_fsx",
+            "Notification_Phone_fsx",
+            "Notification_Phone_Extension_fsx",
+            "Notification_Email_fsx",
+            "Notification_WhatsApp_fsx",
+            "UserIdConfirmedAt_UTC",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "RecordDeleted",
+            "MainLocationTitle",
+            "PossibleEntityTitle",
+            "PossibleUserFirstname_fsx",
+            "PossibleUserLastname_fsx",
+            "Username",
+            "Email_fsx",
+            "CellPhone_fsx"
+          ],
+          "basis": "missing",
+          "parentKey": "PossibleEntityId"
+        }
+      ],
+      "permits": {
+        "area": "Permits",
+        "backend": "gd",
+        "subject": "permits",
+        "view": null,
+        "binding": "order",
+        "viewOrder": "Vi_SPC_EntityPermits",
+        "dataSourceType": "view",
+        "dataSourceValue": null,
+        "columns": [
+          "Id",
+          "HUBId",
+          "DistributorId",
+          "CVOId",
+          "VehicleId",
+          "DriverId",
+          "EntityId",
+          "UserId",
+          "ActENUM",
+          "PermitIssuerId",
+          "PermitTypeId",
+          "Code",
+          "IssuedDate",
+          "RecordKey",
+          "CreatedAt_UTC",
+          "CreatedBy",
+          "ModifiedAt_UTC",
+          "ModifiedBy",
+          "RecordDeleted",
+          "CVOTitle",
+          "DistributorTitle",
+          "EntityTitle",
+          "HUBTitle",
+          "PermitIssuerTitle",
+          "PermitTypeTitle",
+          "Firstname_fsx",
+          "Lastname_fsx",
+          "Username",
+          "Email_fsx",
+          "CellPhone_fsx"
+        ],
+        "basis": "missing",
+        "parentKey": "EntityId"
+      }
+    },
+    "write": {
+      "backend": "gd",
+      "base": {
+        "action": "Set",
+        "method": "POST",
+        "path": "/api/v5-m1/aaa.entity-profile/Set"
+      },
+      "actions": [],
+      "exception": null
+    },
+    "render": {
+      "archetype": "managed-list",
+      "tabs": [
+        "Profile",
+        "Scenarios",
+        "ActorServices",
+        "ActorConfigs",
+        "NotificationSettings",
+        "ProviderCustomers",
+        "StoredValueAccounts",
+        "NotificationQueue",
+        "RequestBases",
+        "ServiceProviderAccounts",
+        "Contact",
+        "Permits"
+      ],
+      "headerActions": [
+        "New"
+      ],
+      "rowActions": [
+        "Manage",
+        "Delete"
+      ]
+    },
+    "capability": {
+      "create": "User.AaaEntityProfile.Create",
+      "delete": "User.AaaEntityProfile.Delete",
+      "view": "User.AaaEntityProfile.Get",
+      "manage": "User.AaaEntityProfile.Update"
+    },
+    "citations": [
+      {
+        "source": "core",
+        "sha256": "f1c1403d780eaf9acb5df96131bb9107b1efea88b1cfde88ab04e4ea15c6bd0e"
+      },
+      {
+        "source": "gd",
+        "sha256": "0c82447d1aa523d2b4a0d1ab1f50c9db73899d5f89d6d4be77e61004cb6ddcc4"
+      },
+      {
+        "source": "ntf",
+        "sha256": "82078d9cb86ac66cc201c7d2e1ed47d6c2592dc5913363d4ccc91c4e43f64562"
+      }
+    ]
+  },
+  "definitions.access.users": {
+    "surfaceKey": "definitions.access.users",
+    "subject": "aaa.user-info",
+    "primarySubject": "H_AAA_Synced_UserInfo",
+    "backendOwner": "core",
+    "entranceMode": "invite",
+    "read": {
+      "backend": "core",
+      "list": {
+        "area": "list",
+        "backend": "core",
+        "subject": "aaa.user-info",
+        "view": null,
+        "binding": "aligned",
+        "dataSourceType": "table",
+        "dataSourceValue": "H_AAA_Synced_UserInfo",
+        "columns": [
+          "Id",
+          "Firstname_fsx",
+          "Lastname_fsx",
+          "Username",
+          "Email_fsx",
+          "EmailConfirmed",
+          "CellPhone_fsx",
+          "CellPhoneConfirmed",
+          "IssuedBy",
+          "IssuedVia",
+          "RecordKey",
+          "CreatedAt_UTC",
+          "CreatedBy",
+          "ModifiedAt_UTC",
+          "ModifiedBy",
+          "RecordDeleted"
+        ],
+        "basis": "base table (no join: DataGateway reads it directly)"
+      },
+      "profile": {
+        "area": "profile",
+        "backend": "core",
+        "subject": "aaa.user-info",
+        "view": null,
+        "binding": "aligned",
+        "dataSourceType": "table",
+        "dataSourceValue": "H_AAA_Synced_UserInfo",
+        "columns": [
+          "Id",
+          "Firstname_fsx",
+          "Lastname_fsx",
+          "Username",
+          "Email_fsx",
+          "EmailConfirmed",
+          "CellPhone_fsx",
+          "CellPhoneConfirmed",
+          "IssuedBy",
+          "IssuedVia",
+          "RecordKey",
+          "CreatedAt_UTC",
+          "CreatedBy",
+          "ModifiedAt_UTC",
+          "ModifiedBy",
+          "RecordDeleted"
+        ],
+        "basis": "base table (no join: DataGateway reads it directly)"
+      },
+      "familyTabs": [
+        {
+          "area": "AppSettings",
+          "backend": "core",
+          "subject": "aaa.user-app-settings",
+          "view": null,
+          "binding": "order",
+          "viewOrder": "Vi_SPC_UserAppSettings",
+          "dataSourceType": "view",
+          "dataSourceValue": null,
+          "columns": [
+            "Id",
+            "UserId",
+            "AppClientId",
+            "Setting_fsx",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "RecordDeleted",
+            "AppClientTitle",
+            "Firstname_fsx",
+            "Lastname_fsx",
+            "Username",
+            "Email_fsx",
+            "CellPhone_fsx"
+          ],
+          "basis": "missing",
+          "parentKey": "UserId"
+        },
+        {
+          "area": "ActorServices",
+          "backend": "core",
+          "subject": "actor-services",
+          "view": null,
+          "binding": "order",
+          "viewOrder": "Vi_SPC_UserActorServices",
+          "dataSourceType": "view",
+          "dataSourceValue": null,
+          "columns": [
+            "Id",
+            "ScenarioId",
+            "EntityId",
+            "UserId",
+            "ActENUM",
+            "VehicleId",
+            "ServiceBaseId",
+            "ServiceCategory",
+            "ServiceClass",
+            "IsPrePaymentRequired",
+            "IsTransportIndependent",
+            "ServiceProviderAccountId",
+            "DeliveryFailureActionENUM",
+            "Signature",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "RecordDeleted",
+            "EntityTitle",
+            "ScenarioTitle",
+            "ServiceBaseTitle",
+            "ServiceProviderAccountTitle",
+            "Firstname_fsx",
+            "Lastname_fsx",
+            "Username",
+            "Email_fsx",
+            "CellPhone_fsx"
+          ],
+          "basis": "missing",
+          "parentKey": "UserId"
+        },
+        {
+          "area": "ActorConfigs",
+          "backend": "core",
+          "subject": "cfg.actor-configs",
+          "view": null,
+          "binding": "order",
+          "viewOrder": "Vi_SPC_UserActorConfigs",
+          "dataSourceType": "view",
+          "dataSourceValue": null,
+          "columns": [
+            "Id",
+            "EntityId",
+            "VehicleId",
+            "UserId",
+            "ActENUM",
+            "ScenarioId",
+            "ConfigBaseId",
+            "Value",
+            "IsOverridable",
+            "SkipsRowScoping",
+            "Signature",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "RecordDeleted",
+            "ConfigBaseCode",
+            "EntityTitle",
+            "ScenarioTitle",
+            "Firstname_fsx",
+            "Lastname_fsx",
+            "Username",
+            "Email_fsx",
+            "CellPhone_fsx"
+          ],
+          "basis": "missing",
+          "parentKey": "UserId"
+        },
+        {
+          "area": "ProviderCustomers",
+          "backend": "core",
+          "subject": "fin.provider-customers",
+          "view": null,
+          "binding": "order",
+          "viewOrder": "Vi_SPC_UserProviderCustomers",
+          "dataSourceType": "view",
+          "dataSourceValue": null,
+          "columns": [
+            "Id",
+            "PaymentAccountId",
+            "EntityId",
+            "UserId",
+            "ProviderCustomerId_fsx",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "RecordActive",
+            "EntityTitle",
+            "PaymentAccountTitle",
+            "Firstname_fsx",
+            "Lastname_fsx",
+            "Username",
+            "Email_fsx",
+            "CellPhone_fsx"
+          ],
+          "basis": "missing",
+          "parentKey": "UserId"
+        },
+        {
+          "area": "StoredValueAccounts",
+          "backend": "core",
+          "subject": "fin.stored-value-accounts",
+          "view": null,
+          "binding": "order",
+          "viewOrder": "Vi_SPC_UserStoredValueAccounts",
+          "dataSourceType": "view",
+          "dataSourceValue": null,
+          "columns": [
+            "Id",
+            "PaymentAccountId",
+            "EntityId",
+            "UserId",
+            "Description",
+            "Comment",
+            "Balance",
+            "CreditLimit",
+            "Currency",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "IsFrozen",
+            "EntityTitle",
+            "PaymentAccountTitle",
+            "Firstname_fsx",
+            "Lastname_fsx",
+            "Username",
+            "Email_fsx",
+            "CellPhone_fsx"
+          ],
+          "basis": "missing",
+          "parentKey": "UserId"
+        },
+        {
+          "area": "NotificationQueue",
+          "backend": "ntf",
+          "subject": "notification-queue",
+          "view": null,
+          "binding": "order",
+          "viewOrder": "Vi_SPC_UserNotificationQueue",
+          "dataSourceType": "view",
+          "dataSourceValue": null,
+          "columns": [
+            "Id",
+            "NotificationRequestId",
+            "UserId",
+            "EntityId",
+            "ChannelType",
+            "Destination_fsx",
+            "Status",
+            "Reason",
+            "RetryCount",
+            "BroadcastedAt_UTC",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "RecordDeleted",
+            "EntityTitle",
+            "Firstname_fsx",
+            "Lastname_fsx",
+            "Username",
+            "Email_fsx",
+            "CellPhone_fsx"
+          ],
+          "basis": "missing",
+          "parentKey": "UserId"
+        },
+        {
+          "area": "RequestBases",
+          "backend": "gd",
+          "subject": "request-bases",
+          "view": null,
+          "binding": "order",
+          "viewOrder": "Vi_SPC_UserRequestBases",
+          "dataSourceType": "view",
+          "dataSourceValue": null,
+          "columns": [
+            "Id",
+            "RequesterUserId",
+            "RequesterEntityId",
+            "RequesterActENUM",
+            "RequestType",
+            "ScenarioId",
+            "MetaData",
+            "WalletProvisionState",
+            "Expiry_UTC",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "RecordDeleted",
+            "RequesterEntityTitle",
+            "Firstname_fsx",
+            "Lastname_fsx",
+            "Username",
+            "Email_fsx",
+            "CellPhone_fsx",
+            "ScenarioTitle"
+          ],
+          "basis": "missing",
+          "parentKey": "RequesterUserId"
+        },
+        {
+          "area": "Contact",
+          "backend": "core",
+          "subject": "transport-contact-registry",
+          "view": null,
+          "binding": "order",
+          "viewOrder": "Vi_SPC_UserContact",
+          "dataSourceType": "view",
+          "dataSourceValue": null,
+          "columns": [
+            "Id",
+            "PossibleUserId",
+            "Firstname_fsx",
+            "Lastname_fsx",
+            "PossibleEntityId",
+            "Title",
+            "MainLocationId",
+            "Buzzer",
+            "Language",
+            "TimeZone",
+            "Currency",
+            "SignatureUri",
+            "PhotoUri",
+            "BirthDate_fsx",
+            "Notification_SMS_fsx",
+            "Notification_Phone_fsx",
+            "Notification_Phone_Extension_fsx",
+            "Notification_Email_fsx",
+            "Notification_WhatsApp_fsx",
+            "UserIdConfirmedAt_UTC",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "RecordDeleted",
+            "MainLocationTitle",
+            "PossibleEntityTitle",
+            "PossibleUserFirstname_fsx",
+            "PossibleUserLastname_fsx",
+            "Username",
+            "Email_fsx",
+            "CellPhone_fsx"
+          ],
+          "basis": "missing",
+          "parentKey": "PossibleUserId"
+        },
+        {
+          "area": "NotificationSettings",
+          "backend": "ntf",
+          "subject": "user-notification-settings",
+          "view": null,
+          "binding": "order",
+          "viewOrder": "Vi_SPC_UserNotificationSettings",
+          "dataSourceType": "view",
+          "dataSourceValue": null,
+          "columns": [
+            "Id",
+            "UserId",
+            "IsEnabledInApp",
+            "IsEnabledEmail",
+            "IsEnabledSMS",
+            "IsEnabledPhone",
+            "IsEnabledWhatsApp",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "RecordDeleted",
+            "Firstname_fsx",
+            "Lastname_fsx",
+            "Username",
+            "Email_fsx",
+            "CellPhone_fsx"
+          ],
+          "basis": "missing",
+          "parentKey": "UserId"
+        }
+      ],
+      "permits": {
+        "area": "Permits",
+        "backend": "gd",
+        "subject": "permits",
+        "view": null,
+        "binding": "order",
+        "viewOrder": "Vi_SPC_UserPermits",
+        "dataSourceType": "view",
+        "dataSourceValue": null,
+        "columns": [
+          "Id",
+          "HUBId",
+          "DistributorId",
+          "CVOId",
+          "VehicleId",
+          "DriverId",
+          "EntityId",
+          "UserId",
+          "ActENUM",
+          "PermitIssuerId",
+          "PermitTypeId",
+          "Code",
+          "IssuedDate",
+          "RecordKey",
+          "CreatedAt_UTC",
+          "CreatedBy",
+          "ModifiedAt_UTC",
+          "ModifiedBy",
+          "RecordDeleted",
+          "CVOTitle",
+          "DistributorTitle",
+          "EntityTitle",
+          "HUBTitle",
+          "PermitIssuerTitle",
+          "PermitTypeTitle",
+          "Firstname_fsx",
+          "Lastname_fsx",
+          "Username",
+          "Email_fsx",
+          "CellPhone_fsx"
+        ],
+        "basis": "missing",
+        "parentKey": "UserId"
+      }
+    },
+    "write": {
+      "backend": "core",
+      "base": null,
+      "actions": [],
+      "exception": "external identity: every backend holds a replica (IdP-managed); no portal write"
+    },
+    "render": {
+      "archetype": "read-only-list",
+      "tabs": [
+        "Profile",
+        "AppSettings",
+        "ActorServices",
+        "ActorConfigs",
+        "ProviderCustomers",
+        "StoredValueAccounts",
+        "NotificationQueue",
+        "RequestBases",
+        "Contact",
+        "NotificationSettings",
+        "Permits"
+      ],
+      "headerActions": [],
+      "rowActions": [
+        "View"
+      ]
+    },
+    "capability": {
+      "create": "User.AaaUserInfo.Create",
+      "view": "User.AaaUserInfo.Get",
+      "invite": "User.AaaUserInfo.Invite"
+    },
+    "citations": [
+      {
+        "source": "core",
+        "sha256": "f1c1403d780eaf9acb5df96131bb9107b1efea88b1cfde88ab04e4ea15c6bd0e"
+      },
+      {
+        "source": "gd",
+        "sha256": "0c82447d1aa523d2b4a0d1ab1f50c9db73899d5f89d6d4be77e61004cb6ddcc4"
+      },
+      {
+        "source": "ntf",
+        "sha256": "82078d9cb86ac66cc201c7d2e1ed47d6c2592dc5913363d4ccc91c4e43f64562"
+      }
+    ]
+  },
+  "definitions.catalog.transport-zone-bases": {
+    "surfaceKey": "definitions.catalog.transport-zone-bases",
+    "subject": "transport-zone-bases",
+    "primarySubject": "H_TransportZoneBases",
+    "backendOwner": "core",
+    "entranceMode": "create",
+    "read": {
+      "backend": "core",
+      "list": {
+        "area": "list",
+        "backend": "core",
+        "subject": "transport-zone-bases",
+        "view": null,
+        "binding": "aligned",
+        "dataSourceType": "table",
+        "dataSourceValue": "H_TransportZoneBases",
+        "columns": [
+          "Id",
+          "Code",
+          "Title",
+          "Description",
+          "ZoneType",
+          "CreatedAt_UTC",
+          "CreatedBy",
+          "ModifiedAt_UTC",
+          "ModifiedBy",
+          "RecordDeleted"
+        ],
+        "basis": "base table (no join: DataGateway reads it directly)"
+      },
+      "profile": null,
+      "familyTabs": [],
+      "permits": null
+    },
+    "write": {
+      "backend": "core",
+      "base": {
+        "action": "Set",
+        "method": "POST",
+        "path": "/api/v5-m1/transport-zone-bases/Set"
+      },
+      "actions": [],
+      "exception": null
+    },
+    "render": {
+      "archetype": "compact-catalog",
+      "tabs": [],
+      "headerActions": [
+        "New"
+      ],
+      "rowActions": [
+        "Manage",
+        "Delete"
+      ]
+    },
+    "capability": {},
+    "citations": [
+      {
+        "source": "core",
+        "sha256": "f1c1403d780eaf9acb5df96131bb9107b1efea88b1cfde88ab04e4ea15c6bd0e"
+      }
+    ]
+  },
+  "definitions.customers": {
+    "surfaceKey": "definitions.customers",
+    "subject": "transport-customers",
+    "primarySubject": "H_TransportCustomers",
+    "backendOwner": "core",
+    "entranceMode": "invite",
+    "read": {
+      "backend": "core",
+      "list": {
+        "area": "list",
+        "backend": "core",
+        "subject": "transport-customers",
+        "view": null,
+        "binding": "order",
+        "viewOrder": "Vi_SPC_CustomerListSummary",
+        "dataSourceType": "view",
+        "dataSourceValue": null,
+        "columns": [
+          "Id",
+          "EntityId",
+          "UserId",
+          "CreatedAt_UTC",
+          "CreatedBy",
+          "ModifiedAt_UTC",
+          "ModifiedBy",
+          "RecordDeleted",
+          "EntityTitle",
+          "Firstname_fsx",
+          "Lastname_fsx",
+          "Username",
+          "Email_fsx",
+          "CellPhone_fsx"
+        ],
+        "basis": "missing"
+      },
+      "profile": {
+        "area": "profile",
+        "backend": "core",
+        "subject": "transport-customers",
+        "view": null,
+        "binding": "order",
+        "viewOrder": "Vi_SPC_CustomerProfile",
+        "dataSourceType": "view",
+        "dataSourceValue": null,
+        "columns": [
+          "Id",
+          "EntityId",
+          "UserId",
+          "CreatedAt_UTC",
+          "CreatedBy",
+          "ModifiedAt_UTC",
+          "ModifiedBy",
+          "RecordDeleted",
+          "EntityTitle",
+          "Firstname_fsx",
+          "Lastname_fsx",
+          "Username",
+          "Email_fsx",
+          "CellPhone_fsx"
+        ],
+        "basis": "missing"
+      },
+      "familyTabs": [
+        {
+          "area": "ServiceRequests",
+          "backend": "core",
+          "subject": "service-requests",
+          "view": null,
+          "binding": "order",
+          "viewOrder": "Vi_SPC_CustomerServiceRequests",
+          "dataSourceType": "view",
+          "dataSourceValue": null,
+          "columns": [
+            "Id",
+            "ScenarioId",
+            "HUBId",
+            "DistributorId",
+            "CVOId",
+            "VehicleId",
+            "DriverId",
+            "CustomerId",
+            "GuestRef",
+            "Firstname_fsx",
+            "Lastname_fsx",
+            "Email_fsx",
+            "CellPhone_fsx",
+            "DriverLicence_fsx",
+            "ClaimedPlate",
+            "DetectedApproachingPlate",
+            "RequestedLatitude",
+            "RequestedLongitude",
+            "GeoFenceId",
+            "FareAtSubmission",
+            "Currency",
+            "BaseFareCalculationId",
+            "Status",
+            "IsEditable",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "RecordDeleted",
+            "CVOTitle",
+            "CustomerTitle",
+            "DistributorTitle",
+            "GeoFenceTitle",
+            "HUBTitle",
+            "ScenarioTitle"
+          ],
+          "basis": "missing",
+          "parentKey": "CustomerId"
+        },
+        {
+          "area": "Contact",
+          "backend": "core",
+          "subject": "transport-customer-contacts",
+          "view": null,
+          "binding": "order",
+          "viewOrder": "Vi_SPC_CustomerContact",
+          "dataSourceType": "view",
+          "dataSourceValue": null,
+          "columns": [
+            "LinkId",
+            "ContactId",
+            "CustomerId",
+            "Id",
+            "PossibleUserId",
+            "Firstname_fsx",
+            "Lastname_fsx",
+            "PossibleEntityId",
+            "Title",
+            "MainLocationId",
+            "Buzzer",
+            "Language",
+            "TimeZone",
+            "Currency",
+            "SignatureUri",
+            "PhotoUri",
+            "BirthDate_fsx",
+            "Notification_SMS_fsx",
+            "Notification_Phone_fsx",
+            "Notification_Phone_Extension_fsx",
+            "Notification_Email_fsx",
+            "Notification_WhatsApp_fsx",
+            "UserIdConfirmedAt_UTC",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "RecordDeleted",
+            "MainLocationTitle",
+            "PossibleEntityTitle",
+            "PossibleUserFirstname_fsx",
+            "PossibleUserLastname_fsx",
+            "Username",
+            "Email_fsx",
+            "CellPhone_fsx"
+          ],
+          "basis": "missing",
+          "parentKey": "CustomerId"
+        },
+        {
+          "area": "MasterGoods",
+          "backend": "core",
+          "subject": "transport-customer-master-goods",
+          "view": null,
+          "binding": "order",
+          "viewOrder": "Vi_SPC_CustomerMasterGoods",
+          "dataSourceType": "view",
+          "dataSourceValue": null,
+          "columns": [
+            "Id",
+            "Code",
+            "Title",
+            "Description",
+            "CustomerId",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "RecordDeleted",
+            "CustomerTitle"
+          ],
+          "basis": "missing",
+          "parentKey": "CustomerId"
+        },
+        {
+          "area": "Distributors",
+          "backend": "core",
+          "subject": "transport-distributor-customers",
+          "view": null,
+          "binding": "order",
+          "viewOrder": "Vi_SPC_CustomerDistributors",
+          "dataSourceType": "view",
+          "dataSourceValue": null,
+          "columns": [
+            "LinkId",
+            "DistributorId",
+            "CustomerId",
+            "Id",
+            "EntityId",
+            "RecordKey",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "RecordDeleted",
+            "EntityTitle"
+          ],
+          "basis": "missing",
+          "parentKey": "CustomerId"
+        }
+      ],
+      "permits": null
+    },
+    "write": {
+      "backend": "core",
+      "base": {
+        "action": "Set",
+        "method": "POST",
+        "path": "/api/v5-m1/transport-customers/Set"
+      },
+      "actions": [
+        {
+          "action": "Create",
+          "method": "POST",
+          "path": "/api/v5-m1/transport-customers/Create"
+        }
+      ],
+      "exception": null
+    },
+    "render": {
+      "archetype": "managed-list",
+      "tabs": [
+        "Profile",
+        "ServiceRequests",
+        "Contact",
+        "MasterGoods",
+        "Distributors"
+      ],
+      "headerActions": [
+        "Invite"
+      ],
+      "rowActions": [
+        "Manage",
+        "Delete"
+      ]
+    },
+    "capability": {
+      "create": "User.TransportCustomers.Create",
+      "delete": "User.TransportCustomers.Delete",
+      "view": "User.TransportCustomers.Get",
+      "manage": "User.TransportCustomers.Update"
+    },
+    "citations": [
+      {
+        "source": "core",
+        "sha256": "f1c1403d780eaf9acb5df96131bb9107b1efea88b1cfde88ab04e4ea15c6bd0e"
+      }
+    ]
+  },
+  "definitions.cvos": {
+    "surfaceKey": "definitions.cvos",
+    "subject": "cvos",
+    "primarySubject": "H_CVOs",
+    "backendOwner": "gd",
+    "entranceMode": "invite",
+    "read": {
+      "backend": "gd",
+      "list": {
+        "area": "list",
+        "backend": "gd",
+        "subject": "cvos",
+        "view": null,
+        "binding": "order",
+        "viewOrder": "Vi_SPC_CVOListSummary",
+        "dataSourceType": "view",
+        "dataSourceValue": null,
+        "columns": [
+          "Id",
+          "EntityId",
+          "UserId",
+          "RecordKey",
+          "CreatedAt_UTC",
+          "CreatedBy",
+          "ModifiedAt_UTC",
+          "ModifiedBy",
+          "RecordDeleted",
+          "EntityTitle",
+          "Firstname_fsx",
+          "Lastname_fsx",
+          "Username",
+          "Email_fsx",
+          "CellPhone_fsx"
+        ],
+        "basis": "missing"
+      },
+      "profile": {
+        "area": "profile",
+        "backend": "gd",
+        "subject": "cvos",
+        "view": null,
+        "binding": "order",
+        "viewOrder": "Vi_SPC_CVOProfile",
+        "dataSourceType": "view",
+        "dataSourceValue": null,
+        "columns": [
+          "Id",
+          "EntityId",
+          "UserId",
+          "RecordKey",
+          "CreatedAt_UTC",
+          "CreatedBy",
+          "ModifiedAt_UTC",
+          "ModifiedBy",
+          "RecordDeleted",
+          "EntityTitle",
+          "Firstname_fsx",
+          "Lastname_fsx",
+          "Username",
+          "Email_fsx",
+          "CellPhone_fsx"
+        ],
+        "basis": "missing"
+      },
+      "familyTabs": [
+        {
+          "area": "Drivers",
+          "backend": "gd",
+          "subject": "cvodrivers",
+          "view": null,
+          "binding": "order",
+          "viewOrder": "Vi_SPC_CVODrivers",
+          "dataSourceType": "view",
+          "dataSourceValue": null,
+          "columns": [
+            "LinkId",
+            "CVOId",
+            "DriverId",
+            "ScheduleId",
+            "IssuedDate",
+            "ExpiryDate",
+            "LinkRecordKey",
+            "Id",
+            "UserId",
+            "RecordKey",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "RecordDeleted",
+            "Firstname_fsx",
+            "Lastname_fsx",
+            "Username",
+            "Email_fsx",
+            "CellPhone_fsx"
+          ],
+          "basis": "missing",
+          "parentKey": "CVOId"
+        },
+        {
+          "area": "Vehicles",
+          "backend": "gd",
+          "subject": "cvovehicles",
+          "view": null,
+          "binding": "order",
+          "viewOrder": "Vi_SPC_CVOVehicles",
+          "dataSourceType": "view",
+          "dataSourceValue": null,
+          "columns": [
+            "LinkId",
+            "CVOId",
+            "VehicleId",
+            "ScheduleId",
+            "IssuedDate",
+            "ExpiryDate",
+            "LinkRecordKey",
+            "Id",
+            "Plate",
+            "VIN",
+            "Make",
+            "Model",
+            "Province",
+            "Color",
+            "Year",
+            "TransportCategory",
+            "Cargo_Height",
+            "Cargo_Weight",
+            "Cargo_Length",
+            "Cargo_Width",
+            "Capacity_Passengers",
+            "Capacity_Luggage",
+            "VehicleType",
+            "RecordKey",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "RecordDeleted"
+          ],
+          "basis": "missing",
+          "parentKey": "CVOId"
+        },
+        {
+          "area": "Distributors",
+          "backend": "gd",
+          "subject": "distributor-cvos",
+          "view": null,
+          "binding": "order",
+          "viewOrder": "Vi_SPC_CVODistributors",
+          "dataSourceType": "view",
+          "dataSourceValue": null,
+          "columns": [
+            "LinkId",
+            "DistributorId",
+            "CVOId",
+            "ScheduleId",
+            "IssuedDate",
+            "ExpiryDate",
+            "LinkRecordKey",
+            "Id",
+            "EntityId",
+            "RecordKey",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "RecordDeleted",
+            "EntityTitle"
+          ],
+          "basis": "missing",
+          "parentKey": "CVOId"
+        },
+        {
+          "area": "ServiceRequests",
+          "backend": "core",
+          "subject": "service-requests",
+          "view": null,
+          "binding": "order",
+          "viewOrder": "Vi_SPC_CVOServiceRequests",
+          "dataSourceType": "view",
+          "dataSourceValue": null,
+          "columns": [
+            "Id",
+            "ScenarioId",
+            "HUBId",
+            "DistributorId",
+            "CVOId",
+            "VehicleId",
+            "DriverId",
+            "CustomerId",
+            "GuestRef",
+            "Firstname_fsx",
+            "Lastname_fsx",
+            "Email_fsx",
+            "CellPhone_fsx",
+            "DriverLicence_fsx",
+            "ClaimedPlate",
+            "DetectedApproachingPlate",
+            "RequestedLatitude",
+            "RequestedLongitude",
+            "GeoFenceId",
+            "FareAtSubmission",
+            "Currency",
+            "BaseFareCalculationId",
+            "Status",
+            "IsEditable",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "RecordDeleted",
+            "CVOTitle",
+            "CustomerTitle",
+            "DistributorTitle",
+            "GeoFenceTitle",
+            "HUBTitle",
+            "ScenarioTitle"
+          ],
+          "basis": "missing",
+          "parentKey": "CVOId"
+        },
+        {
+          "area": "ServiceTransacts",
+          "backend": "core",
+          "subject": "service-transacts",
+          "view": null,
+          "binding": "order",
+          "viewOrder": "Vi_SPC_CVOServiceTransacts",
+          "dataSourceType": "view",
+          "dataSourceValue": null,
+          "columns": [
+            "Id",
+            "ServiceRequestId",
+            "TransportTransactId",
+            "HUBId",
+            "DistributorId",
+            "CVOId",
+            "VehicleId",
+            "DriverId",
+            "DetectedAtGatePlate",
+            "GuestTransactionId",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "RecordDeleted",
+            "CVOTitle",
+            "DistributorTitle",
+            "HUBTitle"
+          ],
+          "basis": "missing",
+          "parentKey": "CVOId"
+        }
+      ],
+      "permits": {
+        "area": "Permits",
+        "backend": "gd",
+        "subject": "permits",
+        "view": null,
+        "binding": "order",
+        "viewOrder": "Vi_SPC_CVOPermits",
+        "dataSourceType": "view",
+        "dataSourceValue": null,
+        "columns": [
+          "Id",
+          "HUBId",
+          "DistributorId",
+          "CVOId",
+          "VehicleId",
+          "DriverId",
+          "EntityId",
+          "UserId",
+          "ActENUM",
+          "PermitIssuerId",
+          "PermitTypeId",
+          "Code",
+          "IssuedDate",
+          "RecordKey",
+          "CreatedAt_UTC",
+          "CreatedBy",
+          "ModifiedAt_UTC",
+          "ModifiedBy",
+          "RecordDeleted",
+          "CVOTitle",
+          "DistributorTitle",
+          "EntityTitle",
+          "HUBTitle",
+          "PermitIssuerTitle",
+          "PermitTypeTitle",
+          "Firstname_fsx",
+          "Lastname_fsx",
+          "Username",
+          "Email_fsx",
+          "CellPhone_fsx"
+        ],
+        "basis": "missing",
+        "parentKey": "CVOId"
+      }
+    },
+    "write": {
+      "backend": "gd",
+      "base": {
+        "action": "Set",
+        "method": "POST",
+        "path": "/api/v5-m1/cvos/Set"
+      },
+      "actions": [],
+      "exception": null
+    },
+    "render": {
+      "archetype": "managed-list",
+      "tabs": [
+        "Profile",
+        "Drivers",
+        "Vehicles",
+        "Distributors",
+        "ServiceRequests",
+        "ServiceTransacts",
+        "Permits"
+      ],
+      "headerActions": [
+        "Invite"
+      ],
+      "rowActions": [
+        "Manage",
+        "Delete"
+      ]
+    },
+    "capability": {
+      "create": "User.Cvos.Create",
+      "delete": "User.Cvos.Delete",
+      "view": "User.Cvos.Get",
+      "manage": "User.Cvos.Update"
+    },
+    "citations": [
+      {
+        "source": "core",
+        "sha256": "f1c1403d780eaf9acb5df96131bb9107b1efea88b1cfde88ab04e4ea15c6bd0e"
+      },
+      {
+        "source": "gd",
+        "sha256": "0c82447d1aa523d2b4a0d1ab1f50c9db73899d5f89d6d4be77e61004cb6ddcc4"
+      }
+    ]
+  },
+  "definitions.distributors": {
+    "surfaceKey": "definitions.distributors",
+    "subject": "distributors",
+    "primarySubject": "H_Distributors",
+    "backendOwner": "gd",
+    "entranceMode": "create",
+    "read": {
+      "backend": "gd",
+      "list": {
+        "area": "list",
+        "backend": "gd",
+        "subject": "distributors",
+        "view": null,
+        "binding": "order",
+        "viewOrder": "Vi_SPC_DistributorListSummary",
+        "dataSourceType": "view",
+        "dataSourceValue": null,
+        "columns": [
+          "Id",
+          "EntityId",
+          "RecordKey",
+          "CreatedAt_UTC",
+          "CreatedBy",
+          "ModifiedAt_UTC",
+          "ModifiedBy",
+          "RecordDeleted",
+          "EntityTitle"
+        ],
+        "basis": "missing"
+      },
+      "profile": {
+        "area": "profile",
+        "backend": "gd",
+        "subject": "distributors",
+        "view": null,
+        "binding": "order",
+        "viewOrder": "Vi_SPC_DistributorProfile",
+        "dataSourceType": "view",
+        "dataSourceValue": null,
+        "columns": [
+          "Id",
+          "EntityId",
+          "RecordKey",
+          "CreatedAt_UTC",
+          "CreatedBy",
+          "ModifiedAt_UTC",
+          "ModifiedBy",
+          "RecordDeleted",
+          "EntityTitle"
+        ],
+        "basis": "missing"
+      },
+      "familyTabs": [
+        {
+          "area": "CVOs",
+          "backend": "gd",
+          "subject": "distributor-cvos",
+          "view": null,
+          "binding": "order",
+          "viewOrder": "Vi_SPC_DistributorCVOs",
+          "dataSourceType": "view",
+          "dataSourceValue": null,
+          "columns": [
+            "LinkId",
+            "DistributorId",
+            "CVOId",
+            "ScheduleId",
+            "IssuedDate",
+            "ExpiryDate",
+            "LinkRecordKey",
+            "Id",
+            "EntityId",
+            "UserId",
+            "RecordKey",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "RecordDeleted",
+            "EntityTitle",
+            "Firstname_fsx",
+            "Lastname_fsx",
+            "Username",
+            "Email_fsx",
+            "CellPhone_fsx"
+          ],
+          "basis": "missing",
+          "parentKey": "DistributorId"
+        },
+        {
+          "area": "Drivers",
+          "backend": "gd",
+          "subject": "distributor-drivers",
+          "view": null,
+          "binding": "order",
+          "viewOrder": "Vi_SPC_DistributorDrivers",
+          "dataSourceType": "view",
+          "dataSourceValue": null,
+          "columns": [
+            "LinkId",
+            "DistributorId",
+            "DriverId",
+            "ScheduleId",
+            "IssuedDate",
+            "ExpiryDate",
+            "LinkRecordKey",
+            "Id",
+            "UserId",
+            "RecordKey",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "RecordDeleted",
+            "Firstname_fsx",
+            "Lastname_fsx",
+            "Username",
+            "Email_fsx",
+            "CellPhone_fsx"
+          ],
+          "basis": "missing",
+          "parentKey": "DistributorId"
+        },
+        {
+          "area": "HUBs",
+          "backend": "gd",
+          "subject": "hubdistributors",
+          "view": null,
+          "binding": "order",
+          "viewOrder": "Vi_SPC_DistributorHUBs",
+          "dataSourceType": "view",
+          "dataSourceValue": null,
+          "columns": [
+            "LinkId",
+            "DistributorId",
+            "HUBId",
+            "ParticipationCategory",
+            "ScheduleId",
+            "IssuedDate",
+            "ExpiryDate",
+            "LinkRecordKey",
+            "Id",
+            "EntityId",
+            "RecordKey",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "RecordDeleted",
+            "EntityTitle"
+          ],
+          "basis": "missing",
+          "parentKey": "DistributorId"
+        },
+        {
+          "area": "ServiceRequests",
+          "backend": "core",
+          "subject": "service-requests",
+          "view": null,
+          "binding": "order",
+          "viewOrder": "Vi_SPC_DistributorServiceRequests",
+          "dataSourceType": "view",
+          "dataSourceValue": null,
+          "columns": [
+            "Id",
+            "ScenarioId",
+            "HUBId",
+            "DistributorId",
+            "CVOId",
+            "VehicleId",
+            "DriverId",
+            "CustomerId",
+            "GuestRef",
+            "Firstname_fsx",
+            "Lastname_fsx",
+            "Email_fsx",
+            "CellPhone_fsx",
+            "DriverLicence_fsx",
+            "ClaimedPlate",
+            "DetectedApproachingPlate",
+            "RequestedLatitude",
+            "RequestedLongitude",
+            "GeoFenceId",
+            "FareAtSubmission",
+            "Currency",
+            "BaseFareCalculationId",
+            "Status",
+            "IsEditable",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "RecordDeleted",
+            "CVOTitle",
+            "CustomerTitle",
+            "DistributorTitle",
+            "GeoFenceTitle",
+            "HUBTitle",
+            "ScenarioTitle"
+          ],
+          "basis": "missing",
+          "parentKey": "DistributorId"
+        },
+        {
+          "area": "ServiceTransacts",
+          "backend": "core",
+          "subject": "service-transacts",
+          "view": null,
+          "binding": "order",
+          "viewOrder": "Vi_SPC_DistributorServiceTransacts",
+          "dataSourceType": "view",
+          "dataSourceValue": null,
+          "columns": [
+            "Id",
+            "ServiceRequestId",
+            "TransportTransactId",
+            "HUBId",
+            "DistributorId",
+            "CVOId",
+            "VehicleId",
+            "DriverId",
+            "DetectedAtGatePlate",
+            "GuestTransactionId",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "RecordDeleted",
+            "CVOTitle",
+            "DistributorTitle",
+            "HUBTitle"
+          ],
+          "basis": "missing",
+          "parentKey": "DistributorId"
+        },
+        {
+          "area": "Customers",
+          "backend": "core",
+          "subject": "transport-distributor-customers",
+          "view": null,
+          "binding": "order",
+          "viewOrder": "Vi_SPC_DistributorCustomers",
+          "dataSourceType": "view",
+          "dataSourceValue": null,
+          "columns": [
+            "LinkId",
+            "DistributorId",
+            "CustomerId",
+            "Id",
+            "EntityId",
+            "UserId",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "RecordDeleted",
+            "EntityTitle",
+            "Firstname_fsx",
+            "Lastname_fsx",
+            "Username",
+            "Email_fsx",
+            "CellPhone_fsx"
+          ],
+          "basis": "missing",
+          "parentKey": "DistributorId"
+        }
+      ],
+      "permits": {
+        "area": "Permits",
+        "backend": "gd",
+        "subject": "permits",
+        "view": null,
+        "binding": "order",
+        "viewOrder": "Vi_SPC_DistributorPermits",
+        "dataSourceType": "view",
+        "dataSourceValue": null,
+        "columns": [
+          "Id",
+          "HUBId",
+          "DistributorId",
+          "CVOId",
+          "VehicleId",
+          "DriverId",
+          "EntityId",
+          "UserId",
+          "ActENUM",
+          "PermitIssuerId",
+          "PermitTypeId",
+          "Code",
+          "IssuedDate",
+          "RecordKey",
+          "CreatedAt_UTC",
+          "CreatedBy",
+          "ModifiedAt_UTC",
+          "ModifiedBy",
+          "RecordDeleted",
+          "CVOTitle",
+          "DistributorTitle",
+          "EntityTitle",
+          "HUBTitle",
+          "PermitIssuerTitle",
+          "PermitTypeTitle",
+          "Firstname_fsx",
+          "Lastname_fsx",
+          "Username",
+          "Email_fsx",
+          "CellPhone_fsx"
+        ],
+        "basis": "missing",
+        "parentKey": "DistributorId"
+      }
+    },
+    "write": {
+      "backend": "gd",
+      "base": {
+        "action": "Set",
+        "method": "POST",
+        "path": "/api/v5-m1/distributors/Set"
+      },
+      "actions": [],
+      "exception": null
+    },
+    "render": {
+      "archetype": "managed-list",
+      "tabs": [
+        "Profile",
+        "CVOs",
+        "Drivers",
+        "HUBs",
+        "ServiceRequests",
+        "ServiceTransacts",
+        "Customers",
+        "Permits"
+      ],
+      "headerActions": [
+        "New"
+      ],
+      "rowActions": [
+        "Manage",
+        "Delete"
+      ]
+    },
+    "capability": {
+      "create": "User.Distributors.Create",
+      "delete": "User.Distributors.Delete",
+      "view": "User.Distributors.Get",
+      "manage": "User.Distributors.Update"
+    },
+    "citations": [
+      {
+        "source": "core",
+        "sha256": "f1c1403d780eaf9acb5df96131bb9107b1efea88b1cfde88ab04e4ea15c6bd0e"
+      },
+      {
+        "source": "gd",
+        "sha256": "0c82447d1aa523d2b4a0d1ab1f50c9db73899d5f89d6d4be77e61004cb6ddcc4"
+      }
+    ]
+  },
+  "definitions.drivers": {
+    "surfaceKey": "definitions.drivers",
+    "subject": "drivers",
+    "primarySubject": "H_Drivers",
+    "backendOwner": "gd",
+    "entranceMode": "invite",
+    "read": {
+      "backend": "gd",
+      "list": {
+        "area": "list",
+        "backend": "gd",
+        "subject": "drivers",
+        "view": null,
+        "binding": "order",
+        "viewOrder": "Vi_SPC_DriverListSummary",
+        "dataSourceType": "view",
+        "dataSourceValue": null,
+        "columns": [
+          "Id",
+          "UserId",
+          "RecordKey",
+          "CreatedAt_UTC",
+          "CreatedBy",
+          "ModifiedAt_UTC",
+          "ModifiedBy",
+          "RecordDeleted",
+          "Firstname_fsx",
+          "Lastname_fsx",
+          "Username",
+          "Email_fsx",
+          "CellPhone_fsx"
+        ],
+        "basis": "missing"
+      },
+      "profile": {
+        "area": "profile",
+        "backend": "gd",
+        "subject": "drivers",
+        "view": null,
+        "binding": "order",
+        "viewOrder": "Vi_SPC_DriverProfile",
+        "dataSourceType": "view",
+        "dataSourceValue": null,
+        "columns": [
+          "Id",
+          "UserId",
+          "RecordKey",
+          "CreatedAt_UTC",
+          "CreatedBy",
+          "ModifiedAt_UTC",
+          "ModifiedBy",
+          "RecordDeleted",
+          "Firstname_fsx",
+          "Lastname_fsx",
+          "Username",
+          "Email_fsx",
+          "CellPhone_fsx"
+        ],
+        "basis": "missing"
+      },
+      "familyTabs": [
+        {
+          "area": "CVOs",
+          "backend": "gd",
+          "subject": "cvodrivers",
+          "view": null,
+          "binding": "order",
+          "viewOrder": "Vi_SPC_DriverCVOs",
+          "dataSourceType": "view",
+          "dataSourceValue": null,
+          "columns": [
+            "LinkId",
+            "CVOId",
+            "DriverId",
+            "ScheduleId",
+            "IssuedDate",
+            "ExpiryDate",
+            "LinkRecordKey",
+            "Id",
+            "EntityId",
+            "UserId",
+            "RecordKey",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "RecordDeleted",
+            "EntityTitle",
+            "Firstname_fsx",
+            "Lastname_fsx",
+            "Username",
+            "Email_fsx",
+            "CellPhone_fsx"
+          ],
+          "basis": "missing",
+          "parentKey": "DriverId"
+        },
+        {
+          "area": "Distributors",
+          "backend": "gd",
+          "subject": "distributor-drivers",
+          "view": null,
+          "binding": "order",
+          "viewOrder": "Vi_SPC_DriverDistributors",
+          "dataSourceType": "view",
+          "dataSourceValue": null,
+          "columns": [
+            "LinkId",
+            "DistributorId",
+            "DriverId",
+            "ScheduleId",
+            "IssuedDate",
+            "ExpiryDate",
+            "LinkRecordKey",
+            "Id",
+            "EntityId",
+            "RecordKey",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "RecordDeleted",
+            "EntityTitle"
+          ],
+          "basis": "missing",
+          "parentKey": "DriverId"
+        },
+        {
+          "area": "ServiceRequests",
+          "backend": "core",
+          "subject": "service-requests",
+          "view": null,
+          "binding": "order",
+          "viewOrder": "Vi_SPC_DriverServiceRequests",
+          "dataSourceType": "view",
+          "dataSourceValue": null,
+          "columns": [
+            "Id",
+            "ScenarioId",
+            "HUBId",
+            "DistributorId",
+            "CVOId",
+            "VehicleId",
+            "DriverId",
+            "CustomerId",
+            "GuestRef",
+            "Firstname_fsx",
+            "Lastname_fsx",
+            "Email_fsx",
+            "CellPhone_fsx",
+            "DriverLicence_fsx",
+            "ClaimedPlate",
+            "DetectedApproachingPlate",
+            "RequestedLatitude",
+            "RequestedLongitude",
+            "GeoFenceId",
+            "FareAtSubmission",
+            "Currency",
+            "BaseFareCalculationId",
+            "Status",
+            "IsEditable",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "RecordDeleted",
+            "CVOTitle",
+            "CustomerTitle",
+            "DistributorTitle",
+            "GeoFenceTitle",
+            "HUBTitle",
+            "ScenarioTitle"
+          ],
+          "basis": "missing",
+          "parentKey": "DriverId"
+        },
+        {
+          "area": "ServiceTransacts",
+          "backend": "core",
+          "subject": "service-transacts",
+          "view": null,
+          "binding": "order",
+          "viewOrder": "Vi_SPC_DriverServiceTransacts",
+          "dataSourceType": "view",
+          "dataSourceValue": null,
+          "columns": [
+            "Id",
+            "ServiceRequestId",
+            "TransportTransactId",
+            "HUBId",
+            "DistributorId",
+            "CVOId",
+            "VehicleId",
+            "DriverId",
+            "DetectedAtGatePlate",
+            "GuestTransactionId",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "RecordDeleted",
+            "CVOTitle",
+            "DistributorTitle",
+            "HUBTitle"
+          ],
+          "basis": "missing",
+          "parentKey": "DriverId"
+        },
+        {
+          "area": "Vehicles",
+          "backend": "gd",
+          "subject": "vehicle-drivers",
+          "view": null,
+          "binding": "order",
+          "viewOrder": "Vi_SPC_DriverVehicles",
+          "dataSourceType": "view",
+          "dataSourceValue": null,
+          "columns": [
+            "LinkId",
+            "VehicleId",
+            "DriverId",
+            "ScheduleId",
+            "IssuedDate",
+            "ExpiryDate",
+            "LinkRecordKey",
+            "Id",
+            "Plate",
+            "VIN",
+            "Make",
+            "Model",
+            "Province",
+            "Color",
+            "Year",
+            "TransportCategory",
+            "Cargo_Height",
+            "Cargo_Weight",
+            "Cargo_Length",
+            "Cargo_Width",
+            "Capacity_Passengers",
+            "Capacity_Luggage",
+            "VehicleType",
+            "RecordKey",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "RecordDeleted"
+          ],
+          "basis": "missing",
+          "parentKey": "DriverId"
+        }
+      ],
+      "permits": {
+        "area": "Permits",
+        "backend": "gd",
+        "subject": "permits",
+        "view": null,
+        "binding": "order",
+        "viewOrder": "Vi_SPC_DriverPermits",
+        "dataSourceType": "view",
+        "dataSourceValue": null,
+        "columns": [
+          "Id",
+          "HUBId",
+          "DistributorId",
+          "CVOId",
+          "VehicleId",
+          "DriverId",
+          "EntityId",
+          "UserId",
+          "ActENUM",
+          "PermitIssuerId",
+          "PermitTypeId",
+          "Code",
+          "IssuedDate",
+          "RecordKey",
+          "CreatedAt_UTC",
+          "CreatedBy",
+          "ModifiedAt_UTC",
+          "ModifiedBy",
+          "RecordDeleted",
+          "CVOTitle",
+          "DistributorTitle",
+          "EntityTitle",
+          "HUBTitle",
+          "PermitIssuerTitle",
+          "PermitTypeTitle",
+          "Firstname_fsx",
+          "Lastname_fsx",
+          "Username",
+          "Email_fsx",
+          "CellPhone_fsx"
+        ],
+        "basis": "missing",
+        "parentKey": "DriverId"
+      }
+    },
+    "write": {
+      "backend": "gd",
+      "base": {
+        "action": "Set",
+        "method": "POST",
+        "path": "/api/v5-m1/drivers/Set"
+      },
+      "actions": [],
+      "exception": null
+    },
+    "render": {
+      "archetype": "managed-list",
+      "tabs": [
+        "Profile",
+        "CVOs",
+        "Distributors",
+        "ServiceRequests",
+        "ServiceTransacts",
+        "Vehicles",
+        "Permits"
+      ],
+      "headerActions": [
+        "Invite"
+      ],
+      "rowActions": [
+        "Manage",
+        "Delete"
+      ]
+    },
+    "capability": {
+      "create": "User.Drivers.Create",
+      "delete": "User.Drivers.Delete",
+      "view": "User.Drivers.Get",
+      "manage": "User.Drivers.Update"
+    },
+    "citations": [
+      {
+        "source": "core",
+        "sha256": "f1c1403d780eaf9acb5df96131bb9107b1efea88b1cfde88ab04e4ea15c6bd0e"
+      },
+      {
+        "source": "gd",
+        "sha256": "0c82447d1aa523d2b4a0d1ab1f50c9db73899d5f89d6d4be77e61004cb6ddcc4"
+      }
+    ]
+  },
+  "definitions.hubs": {
+    "surfaceKey": "definitions.hubs",
+    "subject": "hubs",
+    "primarySubject": "H_HUBs",
+    "backendOwner": "gd",
+    "entranceMode": "create",
+    "read": {
+      "backend": "gd",
+      "list": {
+        "area": "list",
+        "backend": "gd",
+        "subject": "hubs",
+        "view": null,
+        "binding": "order",
+        "viewOrder": "Vi_SPC_HUBListSummary",
+        "dataSourceType": "view",
+        "dataSourceValue": null,
+        "columns": [
+          "Id",
+          "EntityId",
+          "RecordKey",
+          "CreatedAt_UTC",
+          "CreatedBy",
+          "ModifiedAt_UTC",
+          "ModifiedBy",
+          "RecordDeleted",
+          "EntityTitle"
+        ],
+        "basis": "missing"
+      },
+      "profile": {
+        "area": "profile",
+        "backend": "gd",
+        "subject": "hubs",
+        "view": null,
+        "binding": "order",
+        "viewOrder": "Vi_SPC_HUBProfile",
+        "dataSourceType": "view",
+        "dataSourceValue": null,
+        "columns": [
+          "Id",
+          "EntityId",
+          "RecordKey",
+          "CreatedAt_UTC",
+          "CreatedBy",
+          "ModifiedAt_UTC",
+          "ModifiedBy",
+          "RecordDeleted",
+          "EntityTitle"
+        ],
+        "basis": "missing"
+      },
+      "familyTabs": [
+        {
+          "area": "Distributors",
+          "backend": "gd",
+          "subject": "hubdistributors",
+          "view": null,
+          "binding": "order",
+          "viewOrder": "Vi_SPC_HUBDistributors",
+          "dataSourceType": "view",
+          "dataSourceValue": null,
+          "columns": [
+            "LinkId",
+            "DistributorId",
+            "HUBId",
+            "ParticipationCategory",
+            "ScheduleId",
+            "IssuedDate",
+            "ExpiryDate",
+            "LinkRecordKey",
+            "Id",
+            "EntityId",
+            "RecordKey",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "RecordDeleted",
+            "EntityTitle"
+          ],
+          "basis": "missing",
+          "parentKey": "HUBId"
+        },
+        {
+          "area": "ServiceRequests",
+          "backend": "core",
+          "subject": "service-requests",
+          "view": null,
+          "binding": "order",
+          "viewOrder": "Vi_SPC_HUBServiceRequests",
+          "dataSourceType": "view",
+          "dataSourceValue": null,
+          "columns": [
+            "Id",
+            "ScenarioId",
+            "HUBId",
+            "DistributorId",
+            "CVOId",
+            "VehicleId",
+            "DriverId",
+            "CustomerId",
+            "GuestRef",
+            "Firstname_fsx",
+            "Lastname_fsx",
+            "Email_fsx",
+            "CellPhone_fsx",
+            "DriverLicence_fsx",
+            "ClaimedPlate",
+            "DetectedApproachingPlate",
+            "RequestedLatitude",
+            "RequestedLongitude",
+            "GeoFenceId",
+            "FareAtSubmission",
+            "Currency",
+            "BaseFareCalculationId",
+            "Status",
+            "IsEditable",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "RecordDeleted",
+            "CVOTitle",
+            "CustomerTitle",
+            "DistributorTitle",
+            "GeoFenceTitle",
+            "HUBTitle",
+            "ScenarioTitle"
+          ],
+          "basis": "missing",
+          "parentKey": "HUBId"
+        },
+        {
+          "area": "ServiceTransacts",
+          "backend": "core",
+          "subject": "service-transacts",
+          "view": null,
+          "binding": "order",
+          "viewOrder": "Vi_SPC_HUBServiceTransacts",
+          "dataSourceType": "view",
+          "dataSourceValue": null,
+          "columns": [
+            "Id",
+            "ServiceRequestId",
+            "TransportTransactId",
+            "HUBId",
+            "DistributorId",
+            "CVOId",
+            "VehicleId",
+            "DriverId",
+            "DetectedAtGatePlate",
+            "GuestTransactionId",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "RecordDeleted",
+            "CVOTitle",
+            "DistributorTitle",
+            "HUBTitle"
+          ],
+          "basis": "missing",
+          "parentKey": "HUBId"
+        }
+      ],
+      "permits": {
+        "area": "Permits",
+        "backend": "gd",
+        "subject": "permits",
+        "view": null,
+        "binding": "order",
+        "viewOrder": "Vi_SPC_HUBPermits",
+        "dataSourceType": "view",
+        "dataSourceValue": null,
+        "columns": [
+          "Id",
+          "HUBId",
+          "DistributorId",
+          "CVOId",
+          "VehicleId",
+          "DriverId",
+          "EntityId",
+          "UserId",
+          "ActENUM",
+          "PermitIssuerId",
+          "PermitTypeId",
+          "Code",
+          "IssuedDate",
+          "RecordKey",
+          "CreatedAt_UTC",
+          "CreatedBy",
+          "ModifiedAt_UTC",
+          "ModifiedBy",
+          "RecordDeleted",
+          "CVOTitle",
+          "DistributorTitle",
+          "EntityTitle",
+          "HUBTitle",
+          "PermitIssuerTitle",
+          "PermitTypeTitle",
+          "Firstname_fsx",
+          "Lastname_fsx",
+          "Username",
+          "Email_fsx",
+          "CellPhone_fsx"
+        ],
+        "basis": "missing",
+        "parentKey": "HUBId"
+      }
+    },
+    "write": {
+      "backend": "gd",
+      "base": {
+        "action": "Set",
+        "method": "POST",
+        "path": "/api/v5-m1/hubs/Set"
+      },
+      "actions": [],
+      "exception": null
+    },
+    "render": {
+      "archetype": "managed-list",
+      "tabs": [
+        "Profile",
+        "Distributors",
+        "ServiceRequests",
+        "ServiceTransacts",
+        "Permits"
+      ],
+      "headerActions": [
+        "New"
+      ],
+      "rowActions": [
+        "Manage",
+        "Delete"
+      ]
+    },
+    "capability": {
+      "create": "User.Hubs.Create",
+      "delete": "User.Hubs.Delete",
+      "view": "User.Hubs.Get",
+      "manage": "User.Hubs.Update"
+    },
+    "citations": [
+      {
+        "source": "core",
+        "sha256": "f1c1403d780eaf9acb5df96131bb9107b1efea88b1cfde88ab04e4ea15c6bd0e"
+      },
+      {
+        "source": "gd",
+        "sha256": "0c82447d1aa523d2b4a0d1ab1f50c9db73899d5f89d6d4be77e61004cb6ddcc4"
+      }
+    ]
+  },
+  "definitions.requests": {
+    "surfaceKey": "definitions.requests",
+    "subject": "request-statuses",
+    "primarySubject": "H_RequestStatuses",
+    "backendOwner": "gd",
+    "entranceMode": "invite",
+    "read": {
+      "backend": "gd",
+      "list": {
+        "area": "list",
+        "backend": "gd",
+        "subject": "request-statuses",
+        "view": null,
+        "binding": "order",
+        "viewOrder": "Vi_SPC_RequestStatusListSummary",
+        "dataSourceType": "view",
+        "dataSourceValue": null,
+        "columns": [
+          "Id",
+          "RequestId",
+          "RequesteeUserId",
+          "RequesteeEntityId",
+          "Status",
+          "StatusReason",
+          "CreatedAt_UTC",
+          "CreatedBy",
+          "ModifiedAt_UTC",
+          "ModifiedBy",
+          "RecordDeleted",
+          "RequestTitle",
+          "RequesteeEntityTitle",
+          "Firstname_fsx",
+          "Lastname_fsx",
+          "Username",
+          "Email_fsx",
+          "CellPhone_fsx"
+        ],
+        "basis": "missing"
+      },
+      "profile": {
+        "area": "profile",
+        "backend": "gd",
+        "subject": "request-statuses",
+        "view": null,
+        "binding": "order",
+        "viewOrder": "Vi_SPC_RequestStatusProfile",
+        "dataSourceType": "view",
+        "dataSourceValue": null,
+        "columns": [
+          "Id",
+          "RequestId",
+          "RequesteeUserId",
+          "RequesteeEntityId",
+          "Status",
+          "StatusReason",
+          "CreatedAt_UTC",
+          "CreatedBy",
+          "ModifiedAt_UTC",
+          "ModifiedBy",
+          "RecordDeleted",
+          "RequestTitle",
+          "RequesteeEntityTitle",
+          "Firstname_fsx",
+          "Lastname_fsx",
+          "Username",
+          "Email_fsx",
+          "CellPhone_fsx"
+        ],
+        "basis": "missing"
+      },
+      "familyTabs": [
+        {
+          "area": "PermitStatuses",
+          "backend": "gd",
+          "subject": "permit-status-verifications",
+          "view": null,
+          "binding": "order",
+          "viewOrder": "Vi_SPC_RequestStatusPermitStatuses",
+          "dataSourceType": "view",
+          "dataSourceValue": null,
+          "columns": [
+            "LinkId",
+            "PermitStatusId",
+            "RequestStatusId",
+            "LinkRecordKey",
+            "Id",
+            "PermitId",
+            "ExpiryDate",
+            "ConditionENUM",
+            "ConditionEndDate",
+            "MediaRecordKey",
+            "RecordKey",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "RecordDeleted",
+            "PermitTitle"
+          ],
+          "basis": "missing",
+          "parentKey": "RequestStatusId"
+        }
+      ],
+      "permits": null
+    },
+    "write": {
+      "backend": "gd",
+      "base": {
+        "action": "Set",
+        "method": "POST",
+        "path": "/api/v5-m1/request-statuses/Set"
+      },
+      "actions": [],
+      "exception": null
+    },
+    "render": {
+      "archetype": "requests-control-plane",
+      "tabs": [
+        "Profile",
+        "PermitStatuses"
+      ],
+      "headerActions": [
+        "Invite"
+      ],
+      "rowActions": [
+        "Manage",
+        "Delete"
+      ]
+    },
+    "capability": {
+      "create": "User.RequestStatuses.Create",
+      "delete": "User.RequestStatuses.Delete",
+      "view": "User.RequestStatuses.Get",
+      "manage": "User.RequestStatuses.Update"
+    },
+    "citations": [
+      {
+        "source": "gd",
+        "sha256": "0c82447d1aa523d2b4a0d1ab1f50c9db73899d5f89d6d4be77e61004cb6ddcc4"
+      }
+    ]
+  },
+  "definitions.vehicles": {
+    "surfaceKey": "definitions.vehicles",
+    "subject": "vehicle-profile",
+    "primarySubject": "H_VehicleProfile",
+    "backendOwner": "gd",
+    "entranceMode": "create",
+    "read": {
+      "backend": "gd",
+      "list": {
+        "area": "list",
+        "backend": "gd",
+        "subject": "vehicle-profile",
+        "view": null,
+        "binding": "aligned",
+        "dataSourceType": "table",
+        "dataSourceValue": "H_VehicleProfile",
+        "columns": [
+          "Id",
+          "Plate",
+          "VIN",
+          "Make",
+          "Model",
+          "Province",
+          "Color",
+          "Year",
+          "TransportCategory",
+          "Cargo_Height",
+          "Cargo_Weight",
+          "Cargo_Length",
+          "Cargo_Width",
+          "Capacity_Passengers",
+          "Capacity_Luggage",
+          "VehicleType",
+          "RecordKey",
+          "CreatedAt_UTC",
+          "CreatedBy",
+          "ModifiedAt_UTC",
+          "ModifiedBy",
+          "RecordDeleted"
+        ],
+        "basis": "base table (no join: DataGateway reads it directly)"
+      },
+      "profile": {
+        "area": "profile",
+        "backend": "gd",
+        "subject": "vehicle-profile",
+        "view": null,
+        "binding": "aligned",
+        "dataSourceType": "table",
+        "dataSourceValue": "H_VehicleProfile",
+        "columns": [
+          "Id",
+          "Plate",
+          "VIN",
+          "Make",
+          "Model",
+          "Province",
+          "Color",
+          "Year",
+          "TransportCategory",
+          "Cargo_Height",
+          "Cargo_Weight",
+          "Cargo_Length",
+          "Cargo_Width",
+          "Capacity_Passengers",
+          "Capacity_Luggage",
+          "VehicleType",
+          "RecordKey",
+          "CreatedAt_UTC",
+          "CreatedBy",
+          "ModifiedAt_UTC",
+          "ModifiedBy",
+          "RecordDeleted"
+        ],
+        "basis": "base table (no join: DataGateway reads it directly)"
+      },
+      "familyTabs": [
+        {
+          "area": "ActorServices",
+          "backend": "core",
+          "subject": "actor-services",
+          "view": null,
+          "binding": "order",
+          "viewOrder": "Vi_SPC_VehicleActorServices",
+          "dataSourceType": "view",
+          "dataSourceValue": null,
+          "columns": [
+            "Id",
+            "ScenarioId",
+            "EntityId",
+            "UserId",
+            "ActENUM",
+            "VehicleId",
+            "ServiceBaseId",
+            "ServiceCategory",
+            "ServiceClass",
+            "IsPrePaymentRequired",
+            "IsTransportIndependent",
+            "ServiceProviderAccountId",
+            "DeliveryFailureActionENUM",
+            "Signature",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "RecordDeleted",
+            "EntityTitle",
+            "ScenarioTitle",
+            "ServiceBaseTitle",
+            "ServiceProviderAccountTitle",
+            "Firstname_fsx",
+            "Lastname_fsx",
+            "Username",
+            "Email_fsx",
+            "CellPhone_fsx"
+          ],
+          "basis": "missing",
+          "parentKey": "VehicleId"
+        },
+        {
+          "area": "ActorConfigs",
+          "backend": "gd",
+          "subject": "cfg.actor-configs",
+          "view": null,
+          "binding": "order",
+          "viewOrder": "Vi_SPC_VehicleActorConfigs",
+          "dataSourceType": "view",
+          "dataSourceValue": null,
+          "columns": [
+            "Id",
+            "EntityId",
+            "VehicleId",
+            "UserId",
+            "ActENUM",
+            "ScenarioId",
+            "ConfigBaseId",
+            "Value",
+            "IsOverridable",
+            "SkipsRowScoping",
+            "Signature",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "RecordDeleted",
+            "ConfigBaseCode",
+            "EntityTitle",
+            "ScenarioTitle",
+            "Firstname_fsx",
+            "Lastname_fsx",
+            "Username",
+            "Email_fsx",
+            "CellPhone_fsx"
+          ],
+          "basis": "missing",
+          "parentKey": "VehicleId"
+        },
+        {
+          "area": "CVOs",
+          "backend": "gd",
+          "subject": "cvovehicles",
+          "view": null,
+          "binding": "order",
+          "viewOrder": "Vi_SPC_VehicleCVOs",
+          "dataSourceType": "view",
+          "dataSourceValue": null,
+          "columns": [
+            "LinkId",
+            "CVOId",
+            "VehicleId",
+            "ScheduleId",
+            "IssuedDate",
+            "ExpiryDate",
+            "LinkRecordKey",
+            "Id",
+            "EntityId",
+            "UserId",
+            "RecordKey",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "RecordDeleted",
+            "EntityTitle",
+            "Firstname_fsx",
+            "Lastname_fsx",
+            "Username",
+            "Email_fsx",
+            "CellPhone_fsx"
+          ],
+          "basis": "missing",
+          "parentKey": "VehicleId"
+        },
+        {
+          "area": "ServiceRequests",
+          "backend": "core",
+          "subject": "service-requests",
+          "view": null,
+          "binding": "order",
+          "viewOrder": "Vi_SPC_VehicleServiceRequests",
+          "dataSourceType": "view",
+          "dataSourceValue": null,
+          "columns": [
+            "Id",
+            "ScenarioId",
+            "HUBId",
+            "DistributorId",
+            "CVOId",
+            "VehicleId",
+            "DriverId",
+            "CustomerId",
+            "GuestRef",
+            "Firstname_fsx",
+            "Lastname_fsx",
+            "Email_fsx",
+            "CellPhone_fsx",
+            "DriverLicence_fsx",
+            "ClaimedPlate",
+            "DetectedApproachingPlate",
+            "RequestedLatitude",
+            "RequestedLongitude",
+            "GeoFenceId",
+            "FareAtSubmission",
+            "Currency",
+            "BaseFareCalculationId",
+            "Status",
+            "IsEditable",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "RecordDeleted",
+            "CVOTitle",
+            "CustomerTitle",
+            "DistributorTitle",
+            "GeoFenceTitle",
+            "HUBTitle",
+            "ScenarioTitle"
+          ],
+          "basis": "missing",
+          "parentKey": "VehicleId"
+        },
+        {
+          "area": "ServiceTransacts",
+          "backend": "core",
+          "subject": "service-transacts",
+          "view": null,
+          "binding": "order",
+          "viewOrder": "Vi_SPC_VehicleServiceTransacts",
+          "dataSourceType": "view",
+          "dataSourceValue": null,
+          "columns": [
+            "Id",
+            "ServiceRequestId",
+            "TransportTransactId",
+            "HUBId",
+            "DistributorId",
+            "CVOId",
+            "VehicleId",
+            "DriverId",
+            "DetectedAtGatePlate",
+            "GuestTransactionId",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "RecordDeleted",
+            "CVOTitle",
+            "DistributorTitle",
+            "HUBTitle"
+          ],
+          "basis": "missing",
+          "parentKey": "VehicleId"
+        },
+        {
+          "area": "Drivers",
+          "backend": "gd",
+          "subject": "vehicle-drivers",
+          "view": null,
+          "binding": "order",
+          "viewOrder": "Vi_SPC_VehicleDrivers",
+          "dataSourceType": "view",
+          "dataSourceValue": null,
+          "columns": [
+            "LinkId",
+            "VehicleId",
+            "DriverId",
+            "ScheduleId",
+            "IssuedDate",
+            "ExpiryDate",
+            "LinkRecordKey",
+            "Id",
+            "UserId",
+            "RecordKey",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "RecordDeleted",
+            "Firstname_fsx",
+            "Lastname_fsx",
+            "Username",
+            "Email_fsx",
+            "CellPhone_fsx"
+          ],
+          "basis": "missing",
+          "parentKey": "VehicleId"
+        },
+        {
+          "area": "Features",
+          "backend": "gd",
+          "subject": "vehicle-features",
+          "view": null,
+          "binding": "order",
+          "viewOrder": "Vi_SPC_VehicleFeatures",
+          "dataSourceType": "view",
+          "dataSourceValue": null,
+          "columns": [
+            "Id",
+            "FeatureId",
+            "VehicleId",
+            "ScheduleId",
+            "IssuedDate",
+            "ExpiryDate",
+            "RecordKey",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "RecordDeleted",
+            "FeatureTitle"
+          ],
+          "basis": "missing",
+          "parentKey": "VehicleId"
+        }
+      ],
+      "permits": {
+        "area": "Permits",
+        "backend": "gd",
+        "subject": "permits",
+        "view": null,
+        "binding": "order",
+        "viewOrder": "Vi_SPC_VehiclePermits",
+        "dataSourceType": "view",
+        "dataSourceValue": null,
+        "columns": [
+          "Id",
+          "HUBId",
+          "DistributorId",
+          "CVOId",
+          "VehicleId",
+          "DriverId",
+          "EntityId",
+          "UserId",
+          "ActENUM",
+          "PermitIssuerId",
+          "PermitTypeId",
+          "Code",
+          "IssuedDate",
+          "RecordKey",
+          "CreatedAt_UTC",
+          "CreatedBy",
+          "ModifiedAt_UTC",
+          "ModifiedBy",
+          "RecordDeleted",
+          "CVOTitle",
+          "DistributorTitle",
+          "EntityTitle",
+          "HUBTitle",
+          "PermitIssuerTitle",
+          "PermitTypeTitle",
+          "Firstname_fsx",
+          "Lastname_fsx",
+          "Username",
+          "Email_fsx",
+          "CellPhone_fsx"
+        ],
+        "basis": "missing",
+        "parentKey": "VehicleId"
+      }
+    },
+    "write": {
+      "backend": "gd",
+      "base": {
+        "action": "Set",
+        "method": "POST",
+        "path": "/api/v5-m1/vehicle-profile/Set"
+      },
+      "actions": [],
+      "exception": null
+    },
+    "render": {
+      "archetype": "managed-list",
+      "tabs": [
+        "Profile",
+        "ActorServices",
+        "ActorConfigs",
+        "CVOs",
+        "ServiceRequests",
+        "ServiceTransacts",
+        "Drivers",
+        "Features",
+        "Permits"
+      ],
+      "headerActions": [
+        "New"
+      ],
+      "rowActions": [
+        "Manage",
+        "Delete"
+      ]
+    },
+    "capability": {
+      "create": "User.VehicleProfile.Create",
+      "delete": "User.VehicleProfile.Delete",
+      "view": "User.VehicleProfile.Get",
+      "manage": "User.VehicleProfile.Update"
+    },
+    "citations": [
+      {
+        "source": "core",
+        "sha256": "f1c1403d780eaf9acb5df96131bb9107b1efea88b1cfde88ab04e4ea15c6bd0e"
+      },
+      {
+        "source": "gd",
+        "sha256": "0c82447d1aa523d2b4a0d1ab1f50c9db73899d5f89d6d4be77e61004cb6ddcc4"
+      }
+    ]
+  },
+  "system.aaa.app-permissions": {
+    "surfaceKey": "system.aaa.app-permissions",
+    "subject": "aaa.app-permissions",
+    "primarySubject": "H_AAA_AppPermissions",
+    "backendOwner": "core",
+    "entranceMode": "create",
+    "read": {
+      "backend": "core",
+      "list": {
+        "area": "list",
+        "backend": "core",
+        "subject": "aaa.app-permissions",
+        "view": null,
+        "binding": "aligned",
+        "dataSourceType": "table",
+        "dataSourceValue": "H_AAA_AppPermissions",
+        "columns": [
+          "Id",
+          "Title",
+          "CodeUri",
+          "CreatedAt_UTC",
+          "CreatedBy",
+          "ModifiedAt_UTC",
+          "ModifiedBy",
+          "RecordDeleted"
+        ],
+        "basis": "base table (no join: DataGateway reads it directly)"
+      },
+      "profile": {
+        "area": "profile",
+        "backend": "core",
+        "subject": "aaa.app-permissions",
+        "view": null,
+        "binding": "aligned",
+        "dataSourceType": "table",
+        "dataSourceValue": "H_AAA_AppPermissions",
+        "columns": [
+          "Id",
+          "Title",
+          "CodeUri",
+          "CreatedAt_UTC",
+          "CreatedBy",
+          "ModifiedAt_UTC",
+          "ModifiedBy",
+          "RecordDeleted"
+        ],
+        "basis": "base table (no join: DataGateway reads it directly)"
+      },
+      "familyTabs": [
+        {
+          "area": "AppTypePermissions",
+          "backend": "core",
+          "subject": "aaa.app-type-permissions",
+          "view": null,
+          "binding": "order",
+          "viewOrder": "Vi_SPC_AppPermissionAppTypePermissions",
+          "dataSourceType": "view",
+          "dataSourceValue": null,
+          "columns": [
+            "Id",
+            "AppTypeId",
+            "AppPermissionCodeUri",
+            "Signature",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "RecordDeleted",
+            "AppPermissionCodeUriTitle",
+            "AppTypeTitle"
+          ],
+          "basis": "missing",
+          "parentKey": "AppPermissionCodeUri"
+        }
+      ],
+      "permits": null
+    },
+    "write": {
+      "backend": "core",
+      "base": null,
+      "actions": [],
+      "exception": "PLACEHOLDER: no write action in the API evidence"
+    },
+    "render": {
+      "archetype": "read-only-list",
+      "tabs": [
+        "Profile",
+        "AppTypePermissions"
+      ],
+      "headerActions": [],
+      "rowActions": [
+        "View"
+      ]
+    },
+    "capability": {
+      "create": "User.AaaAppPermissions.Create",
+      "delete": "User.AaaAppPermissions.Delete",
+      "view": "User.AaaAppPermissions.Get",
+      "manage": "User.AaaAppPermissions.Update"
+    },
+    "citations": [
+      {
+        "source": "core",
+        "sha256": "f1c1403d780eaf9acb5df96131bb9107b1efea88b1cfde88ab04e4ea15c6bd0e"
+      }
+    ]
+  },
+  "system.aaa.app-types": {
+    "surfaceKey": "system.aaa.app-types",
+    "subject": "aaa.app-types",
+    "primarySubject": "H_AAA_AppTypes",
+    "backendOwner": "core",
+    "entranceMode": "create",
+    "read": {
+      "backend": "core",
+      "list": {
+        "area": "list",
+        "backend": "core",
+        "subject": "aaa.app-types",
+        "view": null,
+        "binding": "aligned",
+        "dataSourceType": "table",
+        "dataSourceValue": "H_AAA_AppTypes",
+        "columns": [
+          "Id",
+          "Code",
+          "Title",
+          "CreatedAt_UTC",
+          "CreatedBy",
+          "ModifiedAt_UTC",
+          "ModifiedBy",
+          "RecordDeleted"
+        ],
+        "basis": "base table (no join: DataGateway reads it directly)"
+      },
+      "profile": {
+        "area": "profile",
+        "backend": "core",
+        "subject": "aaa.app-types",
+        "view": null,
+        "binding": "aligned",
+        "dataSourceType": "table",
+        "dataSourceValue": "H_AAA_AppTypes",
+        "columns": [
+          "Id",
+          "Code",
+          "Title",
+          "CreatedAt_UTC",
+          "CreatedBy",
+          "ModifiedAt_UTC",
+          "ModifiedBy",
+          "RecordDeleted"
+        ],
+        "basis": "base table (no join: DataGateway reads it directly)"
+      },
+      "familyTabs": [
+        {
+          "area": "AppClients",
+          "backend": "core",
+          "subject": "aaa.app-clients",
+          "view": null,
+          "binding": "order",
+          "viewOrder": "Vi_SPC_AppTypeAppClients",
+          "dataSourceType": "view",
+          "dataSourceValue": null,
+          "columns": [
+            "Id",
+            "Title",
+            "ClientId",
+            "AppTypeId",
+            "IsActive",
+            "TimeZone",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "RecordDeleted",
+            "AppTypeTitle"
+          ],
+          "basis": "missing",
+          "parentKey": "AppTypeId"
+        },
+        {
+          "area": "Permissions",
+          "backend": "core",
+          "subject": "aaa.app-type-permissions",
+          "view": null,
+          "binding": "order",
+          "viewOrder": "Vi_SPC_AppTypePermissions",
+          "dataSourceType": "view",
+          "dataSourceValue": null,
+          "columns": [
+            "Id",
+            "AppTypeId",
+            "AppPermissionCodeUri",
+            "Signature",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "RecordDeleted",
+            "AppPermissionCodeUriTitle",
+            "AppTypeTitle"
+          ],
+          "basis": "missing",
+          "parentKey": "AppTypeId"
+        }
+      ],
+      "permits": null
+    },
+    "write": {
+      "backend": "core",
+      "base": null,
+      "actions": [],
+      "exception": "PLACEHOLDER: no write action in the API evidence"
+    },
+    "render": {
+      "archetype": "read-only-list",
+      "tabs": [
+        "Profile",
+        "AppClients",
+        "Permissions"
+      ],
+      "headerActions": [],
+      "rowActions": [
+        "View"
+      ]
+    },
+    "capability": {
+      "create": "User.AaaAppTypes.Create",
+      "delete": "User.AaaAppTypes.Delete",
+      "view": "User.AaaAppTypes.Get",
+      "manage": "User.AaaAppTypes.Update"
+    },
+    "citations": [
+      {
+        "source": "core",
+        "sha256": "f1c1403d780eaf9acb5df96131bb9107b1efea88b1cfde88ab04e4ea15c6bd0e"
+      }
+    ]
+  },
+  "system.aaa.entity-roles": {
+    "surfaceKey": "system.aaa.entity-roles",
+    "subject": "aaa.entity-roles",
+    "primarySubject": "H_AAA_EntityRoles",
+    "backendOwner": "core",
+    "entranceMode": "create",
+    "read": {
+      "backend": "core",
+      "list": {
+        "area": "list",
+        "backend": "core",
+        "subject": "aaa.entity-roles",
+        "view": null,
+        "binding": "aligned",
+        "dataSourceType": "table",
+        "dataSourceValue": "H_AAA_EntityRoles",
+        "columns": [
+          "Id",
+          "Title",
+          "EntityId",
+          "ActENUM",
+          "IsDefault",
+          "CreatedAt_UTC",
+          "CreatedBy",
+          "ModifiedAt_UTC",
+          "ModifiedBy",
+          "RecordDeleted"
+        ],
+        "basis": "base table (no join: DataGateway reads it directly)"
+      },
+      "profile": {
+        "area": "profile",
+        "backend": "core",
+        "subject": "aaa.entity-roles",
+        "view": null,
+        "binding": "aligned",
+        "dataSourceType": "table",
+        "dataSourceValue": "H_AAA_EntityRoles",
+        "columns": [
+          "Id",
+          "Title",
+          "EntityId",
+          "ActENUM",
+          "IsDefault",
+          "CreatedAt_UTC",
+          "CreatedBy",
+          "ModifiedAt_UTC",
+          "ModifiedBy",
+          "RecordDeleted"
+        ],
+        "basis": "base table (no join: DataGateway reads it directly)"
+      },
+      "familyTabs": [
+        {
+          "area": "Permissions",
+          "backend": "core",
+          "subject": "aaa.entity-role-permissions",
+          "view": null,
+          "binding": "order",
+          "viewOrder": "Vi_SPC_EntityRolePermissions",
+          "dataSourceType": "view",
+          "dataSourceValue": null,
+          "columns": [
+            "Id",
+            "RoleId",
+            "PermissionCodeUri",
+            "Signature",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "RecordDeleted",
+            "PermissionCodeUriTitle",
+            "RoleTitle"
+          ],
+          "basis": "missing",
+          "parentKey": "RoleId"
+        },
+        {
+          "area": "UserEntityRoles",
+          "backend": "core",
+          "subject": "aaa.user-entity-roles",
+          "view": null,
+          "binding": "order",
+          "viewOrder": "Vi_SPC_EntityRoleUserEntityRoles",
+          "dataSourceType": "view",
+          "dataSourceValue": null,
+          "columns": [
+            "Id",
+            "UserId",
+            "EntityRoleId",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "RecordDeleted",
+            "EntityRoleTitle",
+            "Firstname_fsx",
+            "Lastname_fsx",
+            "Username",
+            "Email_fsx",
+            "CellPhone_fsx"
+          ],
+          "basis": "missing",
+          "parentKey": "EntityRoleId"
+        }
+      ],
+      "permits": null
+    },
+    "write": {
+      "backend": "core",
+      "base": {
+        "action": "Set",
+        "method": "POST",
+        "path": "/api/v5-m1/aaa.entity-roles/Set"
+      },
+      "actions": [],
+      "exception": null
+    },
+    "render": {
+      "archetype": "managed-list",
+      "tabs": [
+        "Profile",
+        "Permissions",
+        "UserEntityRoles"
+      ],
+      "headerActions": [
+        "New"
+      ],
+      "rowActions": [
+        "Manage",
+        "Delete"
+      ]
+    },
+    "capability": {
+      "create": "User.AaaEntityRoles.Create",
+      "delete": "User.AaaEntityRoles.Delete",
+      "view": "User.AaaEntityRoles.Get",
+      "manage": "User.AaaEntityRoles.Update"
+    },
+    "citations": [
+      {
+        "source": "core",
+        "sha256": "f1c1403d780eaf9acb5df96131bb9107b1efea88b1cfde88ab04e4ea15c6bd0e"
+      }
+    ]
+  },
+  "system.aaa.permissions": {
+    "surfaceKey": "system.aaa.permissions",
+    "subject": "aaa.permissions",
+    "primarySubject": "H_AAA_Permissions",
+    "backendOwner": "core",
+    "entranceMode": "create",
+    "read": {
+      "backend": "core",
+      "list": {
+        "area": "list",
+        "backend": "core",
+        "subject": "aaa.permissions",
+        "view": null,
+        "binding": "aligned",
+        "dataSourceType": "table",
+        "dataSourceValue": "H_AAA_Permissions",
+        "columns": [
+          "Id",
+          "Title",
+          "CodeUri",
+          "CreatedAt_UTC",
+          "CreatedBy",
+          "ModifiedAt_UTC",
+          "ModifiedBy",
+          "RecordDeleted"
+        ],
+        "basis": "base table (no join: DataGateway reads it directly)"
+      },
+      "profile": {
+        "area": "profile",
+        "backend": "core",
+        "subject": "aaa.permissions",
+        "view": null,
+        "binding": "aligned",
+        "dataSourceType": "table",
+        "dataSourceValue": "H_AAA_Permissions",
+        "columns": [
+          "Id",
+          "Title",
+          "CodeUri",
+          "CreatedAt_UTC",
+          "CreatedBy",
+          "ModifiedAt_UTC",
+          "ModifiedBy",
+          "RecordDeleted"
+        ],
+        "basis": "base table (no join: DataGateway reads it directly)"
+      },
+      "familyTabs": [
+        {
+          "area": "EntityRolePermissions",
+          "backend": "core",
+          "subject": "aaa.entity-role-permissions",
+          "view": null,
+          "binding": "order",
+          "viewOrder": "Vi_SPC_PermissionEntityRolePermissions",
+          "dataSourceType": "view",
+          "dataSourceValue": null,
+          "columns": [
+            "Id",
+            "RoleId",
+            "PermissionCodeUri",
+            "Signature",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "RecordDeleted",
+            "PermissionCodeUriTitle",
+            "RoleTitle"
+          ],
+          "basis": "missing",
+          "parentKey": "PermissionCodeUri"
+        }
+      ],
+      "permits": null
+    },
+    "write": {
+      "backend": "core",
+      "base": null,
+      "actions": [],
+      "exception": "PLACEHOLDER: no write action in the API evidence"
+    },
+    "render": {
+      "archetype": "read-only-list",
+      "tabs": [
+        "Profile",
+        "EntityRolePermissions"
+      ],
+      "headerActions": [],
+      "rowActions": [
+        "View"
+      ]
+    },
+    "capability": {
+      "create": "User.AaaPermissions.Create",
+      "delete": "User.AaaPermissions.Delete",
+      "view": "User.AaaPermissions.Get",
+      "manage": "User.AaaPermissions.Update"
+    },
+    "citations": [
+      {
+        "source": "core",
+        "sha256": "f1c1403d780eaf9acb5df96131bb9107b1efea88b1cfde88ab04e4ea15c6bd0e"
+      }
+    ]
+  },
+  "system.aaa.scenarios": {
+    "surfaceKey": "system.aaa.scenarios",
+    "subject": "aaa.scenarios",
+    "primarySubject": "H_AAA_Scenarios",
+    "backendOwner": "core",
+    "entranceMode": "create",
+    "read": {
+      "backend": "core",
+      "list": {
+        "area": "list",
+        "backend": "core",
+        "subject": "aaa.scenarios",
+        "view": null,
+        "binding": "order",
+        "viewOrder": "Vi_SPC_ScenarioListSummary",
+        "dataSourceType": "view",
+        "dataSourceValue": null,
+        "columns": [
+          "Id",
+          "Description",
+          "ActivityClassENUM",
+          "ClientEntityId",
+          "RecordKey",
+          "CreatedAt_UTC",
+          "CreatedBy",
+          "ModifiedAt_UTC",
+          "ModifiedBy",
+          "RecordDeleted",
+          "ClientEntityTitle"
+        ],
+        "basis": "missing"
+      },
+      "profile": {
+        "area": "profile",
+        "backend": "core",
+        "subject": "aaa.scenarios",
+        "view": null,
+        "binding": "order",
+        "viewOrder": "Vi_SPC_ScenarioProfile",
+        "dataSourceType": "view",
+        "dataSourceValue": null,
+        "columns": [
+          "Id",
+          "Description",
+          "ActivityClassENUM",
+          "ClientEntityId",
+          "RecordKey",
+          "CreatedAt_UTC",
+          "CreatedBy",
+          "ModifiedAt_UTC",
+          "ModifiedBy",
+          "RecordDeleted",
+          "ClientEntityTitle"
+        ],
+        "basis": "missing"
+      },
+      "familyTabs": [
+        {
+          "area": "EntityScenarios",
+          "backend": "core",
+          "subject": "aaa.entity-scenarios",
+          "view": null,
+          "binding": "order",
+          "viewOrder": "Vi_SPC_ScenarioEntityScenarios",
+          "dataSourceType": "view",
+          "dataSourceValue": null,
+          "columns": [
+            "Id",
+            "EntityId",
+            "PermittedActENUM",
+            "ScenarioId",
+            "RecordKey",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "RecordDeleted",
+            "EntityTitle",
+            "ScenarioTitle"
+          ],
+          "basis": "missing",
+          "parentKey": "ScenarioId"
+        },
+        {
+          "area": "DataMap",
+          "backend": "core",
+          "subject": "aaa.scenario-data-map",
+          "view": null,
+          "binding": "order",
+          "viewOrder": "Vi_SPC_ScenarioDataMap",
+          "dataSourceType": "view",
+          "dataSourceValue": null,
+          "columns": [
+            "Id",
+            "ScenarioId",
+            "TargetActENUM",
+            "PermitTableName",
+            "PermitEntityFieldName",
+            "IsPublicWithinScenario",
+            "SourceDataType",
+            "EntityId",
+            "BaseTableName",
+            "BaseTargetColumn",
+            "JoinerActENUM",
+            "BridgeTableName",
+            "BridgeJoinerColumn",
+            "BridgeTargetColumn",
+            "CachedQuerySQL",
+            "Signature",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "RecordDeleted",
+            "EntityTitle",
+            "ScenarioTitle"
+          ],
+          "basis": "missing",
+          "parentKey": "ScenarioId"
+        },
+        {
+          "area": "PaymentAccounts",
+          "backend": "core",
+          "subject": "fin.scenario-payment-accounts",
+          "view": null,
+          "binding": "order",
+          "viewOrder": "Vi_SPC_ScenarioPaymentAccounts",
+          "dataSourceType": "view",
+          "dataSourceValue": null,
+          "columns": [
+            "LinkId",
+            "ScenarioId",
+            "PaymentAccountId",
+            "Signature",
+            "RecordActive",
+            "AcceptGuestPayments",
+            "Id",
+            "OwnerEntityId",
+            "Description",
+            "ProviderENUM",
+            "NonCredentialData_fsx",
+            "relSignature",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "OwnerEntityTitle"
+          ],
+          "basis": "missing",
+          "parentKey": "ScenarioId"
+        }
+      ],
+      "permits": null
+    },
+    "write": {
+      "backend": "core",
+      "base": {
+        "action": "Set",
+        "method": "POST",
+        "path": "/api/v5-m1/aaa.scenarios/Set"
+      },
+      "actions": [
+        {
+          "action": "Create-full",
+          "method": "POST",
+          "path": "/api/v5-m1/aaa.scenarios/Create-full"
+        },
+        {
+          "action": "Onboard",
+          "method": "POST",
+          "path": "/api/v5-m1/aaa.scenarios/Onboard"
+        }
+      ],
+      "exception": null
+    },
+    "render": {
+      "archetype": "managed-list",
+      "tabs": [
+        "Profile",
+        "EntityScenarios",
+        "DataMap",
+        "PaymentAccounts"
+      ],
+      "headerActions": [
+        "New"
+      ],
+      "rowActions": [
+        "Manage",
+        "Delete"
+      ]
+    },
+    "capability": {
+      "create": "User.AaaScenarios.Create",
+      "delete": "User.AaaScenarios.Delete",
+      "view": "User.AaaScenarios.Get",
+      "manage": "User.AaaScenarios.Update"
+    },
+    "citations": [
+      {
+        "source": "core",
+        "sha256": "f1c1403d780eaf9acb5df96131bb9107b1efea88b1cfde88ab04e4ea15c6bd0e"
+      }
+    ]
+  },
+  "system.cfg.action-config-bases": {
+    "surfaceKey": "system.cfg.action-config-bases",
+    "subject": "cfg.action-config-bases",
+    "primarySubject": "H_CFG_ActionConfigBases",
+    "backendOwner": "core",
+    "entranceMode": "create",
+    "read": {
+      "backend": "core",
+      "list": {
+        "area": "list",
+        "backend": "core",
+        "subject": "cfg.action-config-bases",
+        "view": null,
+        "binding": "aligned",
+        "dataSourceType": "table",
+        "dataSourceValue": "H_CFG_ActionConfigBases",
+        "columns": [
+          "Id",
+          "Code",
+          "Description",
+          "DefaultSkipsRowScoping",
+          "IsInheritable",
+          "IsSystemManaged",
+          "CreatedAt_UTC",
+          "CreatedBy",
+          "ModifiedAt_UTC",
+          "ModifiedBy",
+          "RecordDeleted"
+        ],
+        "basis": "base table (no join: DataGateway reads it directly)"
+      },
+      "profile": {
+        "area": "profile",
+        "backend": "core",
+        "subject": "cfg.action-config-bases",
+        "view": null,
+        "binding": "aligned",
+        "dataSourceType": "table",
+        "dataSourceValue": "H_CFG_ActionConfigBases",
+        "columns": [
+          "Id",
+          "Code",
+          "Description",
+          "DefaultSkipsRowScoping",
+          "IsInheritable",
+          "IsSystemManaged",
+          "CreatedAt_UTC",
+          "CreatedBy",
+          "ModifiedAt_UTC",
+          "ModifiedBy",
+          "RecordDeleted"
+        ],
+        "basis": "base table (no join: DataGateway reads it directly)"
+      },
+      "familyTabs": [
+        {
+          "area": "ActorConfigs",
+          "backend": "core",
+          "subject": "cfg.actor-configs",
+          "view": null,
+          "binding": "order",
+          "viewOrder": "Vi_SPC_ActionConfigBaseActorConfigs",
+          "dataSourceType": "view",
+          "dataSourceValue": null,
+          "columns": [
+            "Id",
+            "EntityId",
+            "VehicleId",
+            "UserId",
+            "ActENUM",
+            "ScenarioId",
+            "ConfigBaseId",
+            "Value",
+            "IsOverridable",
+            "SkipsRowScoping",
+            "Signature",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "RecordDeleted",
+            "ConfigBaseCode",
+            "EntityTitle",
+            "ScenarioTitle",
+            "Firstname_fsx",
+            "Lastname_fsx",
+            "Username",
+            "Email_fsx",
+            "CellPhone_fsx"
+          ],
+          "basis": "missing",
+          "parentKey": "ConfigBaseId"
+        },
+        {
+          "area": "GlobalConfigs",
+          "backend": "core",
+          "subject": "cfg.global-configs",
+          "view": null,
+          "binding": "order",
+          "viewOrder": "Vi_SPC_ActionConfigBaseGlobalConfigs",
+          "dataSourceType": "view",
+          "dataSourceValue": null,
+          "columns": [
+            "Id",
+            "ConfigBaseId",
+            "Value",
+            "IsOverridable",
+            "Signature",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "RecordDeleted",
+            "ConfigBaseCode"
+          ],
+          "basis": "missing",
+          "parentKey": "ConfigBaseId"
+        }
+      ],
+      "permits": null
+    },
+    "write": {
+      "backend": "core",
+      "base": {
+        "action": "Set",
+        "method": "POST",
+        "path": "/api/v5-m1/cfg.action-config-bases/Set"
+      },
+      "actions": [],
+      "exception": null
+    },
+    "render": {
+      "archetype": "managed-list",
+      "tabs": [
+        "Profile",
+        "ActorConfigs",
+        "GlobalConfigs"
+      ],
+      "headerActions": [
+        "New"
+      ],
+      "rowActions": [
+        "Manage",
+        "Delete"
+      ]
+    },
+    "capability": {
+      "create": "User.CfgActionConfigBases.Create",
+      "delete": "User.CfgActionConfigBases.Delete",
+      "view": "User.CfgActionConfigBases.Get",
+      "manage": "User.CfgActionConfigBases.Update"
+    },
+    "citations": [
+      {
+        "source": "core",
+        "sha256": "f1c1403d780eaf9acb5df96131bb9107b1efea88b1cfde88ab04e4ea15c6bd0e"
+      }
+    ]
+  },
+  "system.fin.payment-accounts": {
+    "surfaceKey": "system.fin.payment-accounts",
+    "subject": "fin.payment-accounts",
+    "primarySubject": "H_FIN_PaymentAccounts",
+    "backendOwner": "core",
+    "entranceMode": "create",
+    "read": {
+      "backend": "core",
+      "list": {
+        "area": "list",
+        "backend": "core",
+        "subject": "fin.payment-accounts",
+        "view": null,
+        "binding": "order",
+        "viewOrder": "Vi_SPC_PaymentAccountListSummary",
+        "dataSourceType": "view",
+        "dataSourceValue": null,
+        "columns": [
+          "Id",
+          "OwnerEntityId",
+          "Description",
+          "ProviderENUM",
+          "NonCredentialData_fsx",
+          "Signature",
+          "CreatedAt_UTC",
+          "CreatedBy",
+          "ModifiedAt_UTC",
+          "ModifiedBy",
+          "OwnerEntityTitle"
+        ],
+        "basis": "missing"
+      },
+      "profile": {
+        "area": "profile",
+        "backend": "core",
+        "subject": "fin.payment-accounts",
+        "view": null,
+        "binding": "order",
+        "viewOrder": "Vi_SPC_PaymentAccountProfile",
+        "dataSourceType": "view",
+        "dataSourceValue": null,
+        "columns": [
+          "Id",
+          "OwnerEntityId",
+          "Description",
+          "ProviderENUM",
+          "NonCredentialData_fsx",
+          "Signature",
+          "CreatedAt_UTC",
+          "CreatedBy",
+          "ModifiedAt_UTC",
+          "ModifiedBy",
+          "OwnerEntityTitle"
+        ],
+        "basis": "missing"
+      },
+      "familyTabs": [
+        {
+          "area": "AccountTransactions",
+          "backend": "core",
+          "subject": "fin.account-transactions",
+          "view": null,
+          "binding": "order",
+          "viewOrder": "Vi_SPC_PaymentAccountAccountTransactions",
+          "dataSourceType": "view",
+          "dataSourceValue": null,
+          "columns": [
+            "Id",
+            "AccountId",
+            "ScenarioId",
+            "PaymentAccountId",
+            "PerformedActENUM",
+            "Amount",
+            "Direction",
+            "Method",
+            "ProviderRawResponse",
+            "ProviderTransactionId",
+            "ReversesTransactionId",
+            "TransportTransactId",
+            "TransportBatchItemId",
+            "ServiceTransactItemId",
+            "ServiceTitle",
+            "Description",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "AccountTitle",
+            "PaymentAccountTitle",
+            "ScenarioTitle"
+          ],
+          "basis": "missing",
+          "parentKey": "PaymentAccountId"
+        },
+        {
+          "area": "GuestTransactionDetails",
+          "backend": "core",
+          "subject": "fin.guest-transaction-details",
+          "view": null,
+          "binding": "order",
+          "viewOrder": "Vi_SPC_PaymentAccountGuestTransactionDetails",
+          "dataSourceType": "view",
+          "dataSourceValue": null,
+          "columns": [
+            "Id",
+            "GuestTransactionId",
+            "ProviderTransactionId",
+            "ProviderENUM",
+            "PaymentAccountId",
+            "ScenarioId",
+            "Method",
+            "GuestRef",
+            "ReceiptCode",
+            "Amount",
+            "Currency",
+            "InitiatedAt_UTC",
+            "ConfirmedAt_UTC",
+            "FailedAt_UTC",
+            "FailureReason",
+            "InitiateRaw",
+            "ConfirmRaw",
+            "HostColumnsJson",
+            "ProviderOrderRef",
+            "PaymentAccountTitle",
+            "ScenarioTitle"
+          ],
+          "basis": "missing",
+          "parentKey": "PaymentAccountId"
+        },
+        {
+          "area": "GuestTransactions",
+          "backend": "core",
+          "subject": "fin.guest-transactions",
+          "view": null,
+          "binding": "order",
+          "viewOrder": "Vi_SPC_PaymentAccountGuestTransactions",
+          "dataSourceType": "view",
+          "dataSourceValue": null,
+          "columns": [
+            "Id",
+            "GuestRef",
+            "ReceiptCode",
+            "SessionId",
+            "ScenarioId",
+            "PaymentAccountId",
+            "Amount",
+            "Currency",
+            "Direction",
+            "Method",
+            "ProviderRawResponse",
+            "ProviderTransactionId",
+            "PlateDeclared",
+            "DriverLicenceDeclared_fsx",
+            "Email_fsx",
+            "Phone_fsx",
+            "ReversesGuestTransactionId",
+            "ServiceTitle",
+            "Description",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "PaymentAccountTitle",
+            "ScenarioTitle"
+          ],
+          "basis": "missing",
+          "parentKey": "PaymentAccountId"
+        },
+        {
+          "area": "ProviderCustomers",
+          "backend": "core",
+          "subject": "fin.provider-customers",
+          "view": null,
+          "binding": "order",
+          "viewOrder": "Vi_SPC_PaymentAccountProviderCustomers",
+          "dataSourceType": "view",
+          "dataSourceValue": null,
+          "columns": [
+            "Id",
+            "PaymentAccountId",
+            "EntityId",
+            "UserId",
+            "ProviderCustomerId_fsx",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "RecordActive",
+            "EntityTitle",
+            "PaymentAccountTitle",
+            "Firstname_fsx",
+            "Lastname_fsx",
+            "Username",
+            "Email_fsx",
+            "CellPhone_fsx"
+          ],
+          "basis": "missing",
+          "parentKey": "PaymentAccountId"
+        },
+        {
+          "area": "Scenarios",
+          "backend": "core",
+          "subject": "fin.scenario-payment-accounts",
+          "view": null,
+          "binding": "order",
+          "viewOrder": "Vi_SPC_PaymentAccountScenarios",
+          "dataSourceType": "view",
+          "dataSourceValue": null,
+          "columns": [
+            "LinkId",
+            "ScenarioId",
+            "PaymentAccountId",
+            "Signature",
+            "RecordActive",
+            "AcceptGuestPayments",
+            "Id",
+            "Description",
+            "ActivityClassENUM",
+            "ClientEntityId",
+            "RecordKey",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "RecordDeleted",
+            "ClientEntityTitle"
+          ],
+          "basis": "missing",
+          "parentKey": "PaymentAccountId"
+        },
+        {
+          "area": "StoredValueAccounts",
+          "backend": "core",
+          "subject": "fin.stored-value-accounts",
+          "view": null,
+          "binding": "order",
+          "viewOrder": "Vi_SPC_PaymentAccountStoredValueAccounts",
+          "dataSourceType": "view",
+          "dataSourceValue": null,
+          "columns": [
+            "Id",
+            "PaymentAccountId",
+            "EntityId",
+            "UserId",
+            "Description",
+            "Comment",
+            "Balance",
+            "CreditLimit",
+            "Currency",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "IsFrozen",
+            "EntityTitle",
+            "PaymentAccountTitle",
+            "Firstname_fsx",
+            "Lastname_fsx",
+            "Username",
+            "Email_fsx",
+            "CellPhone_fsx"
+          ],
+          "basis": "missing",
+          "parentKey": "PaymentAccountId"
+        }
+      ],
+      "permits": null
+    },
+    "write": {
+      "backend": "core",
+      "base": null,
+      "actions": [],
+      "exception": "PLACEHOLDER: no write action in the API evidence"
+    },
+    "render": {
+      "archetype": "read-only-list",
+      "tabs": [
+        "Profile",
+        "AccountTransactions",
+        "GuestTransactionDetails",
+        "GuestTransactions",
+        "ProviderCustomers",
+        "Scenarios",
+        "StoredValueAccounts"
+      ],
+      "headerActions": [],
+      "rowActions": [
+        "View"
+      ]
+    },
+    "capability": {},
+    "citations": [
+      {
+        "source": "core",
+        "sha256": "f1c1403d780eaf9acb5df96131bb9107b1efea88b1cfde88ab04e4ea15c6bd0e"
+      }
+    ]
+  },
+  "system.permit-management.permit-issuers": {
+    "surfaceKey": "system.permit-management.permit-issuers",
+    "subject": "permit-issuers",
+    "primarySubject": "H_PermitIssuers",
+    "backendOwner": "gd",
+    "entranceMode": "create",
+    "read": {
+      "backend": "gd",
+      "list": {
+        "area": "list",
+        "backend": "gd",
+        "subject": "permit-issuers",
+        "view": null,
+        "binding": "order",
+        "viewOrder": "Vi_SPC_PermitIssuerListSummary",
+        "dataSourceType": "view",
+        "dataSourceValue": null,
+        "columns": [
+          "Id",
+          "EntityId",
+          "RecordKey",
+          "CreatedAt_UTC",
+          "CreatedBy",
+          "ModifiedAt_UTC",
+          "ModifiedBy",
+          "RecordDeleted",
+          "EntityTitle"
+        ],
+        "basis": "missing"
+      },
+      "profile": {
+        "area": "profile",
+        "backend": "gd",
+        "subject": "permit-issuers",
+        "view": null,
+        "binding": "order",
+        "viewOrder": "Vi_SPC_PermitIssuerProfile",
+        "dataSourceType": "view",
+        "dataSourceValue": null,
+        "columns": [
+          "Id",
+          "EntityId",
+          "RecordKey",
+          "CreatedAt_UTC",
+          "CreatedBy",
+          "ModifiedAt_UTC",
+          "ModifiedBy",
+          "RecordDeleted",
+          "EntityTitle"
+        ],
+        "basis": "missing"
+      },
+      "familyTabs": [
+        {
+          "area": "PermitTypeIssuers",
+          "backend": "gd",
+          "subject": "permit-type-issuers",
+          "view": null,
+          "binding": "order",
+          "viewOrder": "Vi_SPC_PermitIssuerPermitTypeIssuers",
+          "dataSourceType": "view",
+          "dataSourceValue": null,
+          "columns": [
+            "Id",
+            "PermitIssuerId",
+            "PermitTypeId",
+            "RecordKey",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "RecordDeleted",
+            "PermitIssuerTitle",
+            "PermitTypeTitle"
+          ],
+          "basis": "missing",
+          "parentKey": "PermitIssuerId"
+        }
+      ],
+      "permits": {
+        "area": "Permits",
+        "backend": "gd",
+        "subject": "permits",
+        "view": null,
+        "binding": "order",
+        "viewOrder": "Vi_SPC_PermitIssuerPermits",
+        "dataSourceType": "view",
+        "dataSourceValue": null,
+        "columns": [
+          "Id",
+          "HUBId",
+          "DistributorId",
+          "CVOId",
+          "VehicleId",
+          "DriverId",
+          "EntityId",
+          "UserId",
+          "ActENUM",
+          "PermitIssuerId",
+          "PermitTypeId",
+          "Code",
+          "IssuedDate",
+          "RecordKey",
+          "CreatedAt_UTC",
+          "CreatedBy",
+          "ModifiedAt_UTC",
+          "ModifiedBy",
+          "RecordDeleted",
+          "CVOTitle",
+          "DistributorTitle",
+          "EntityTitle",
+          "HUBTitle",
+          "PermitIssuerTitle",
+          "PermitTypeTitle",
+          "Firstname_fsx",
+          "Lastname_fsx",
+          "Username",
+          "Email_fsx",
+          "CellPhone_fsx"
+        ],
+        "basis": "missing",
+        "parentKey": "PermitIssuerId"
+      }
+    },
+    "write": {
+      "backend": "gd",
+      "base": {
+        "action": "Set",
+        "method": "POST",
+        "path": "/api/v5-m1/permit-issuers/Set"
+      },
+      "actions": [],
+      "exception": null
+    },
+    "render": {
+      "archetype": "managed-list",
+      "tabs": [
+        "Profile",
+        "PermitTypeIssuers",
+        "Permits"
+      ],
+      "headerActions": [
+        "New"
+      ],
+      "rowActions": [
+        "Manage",
+        "Delete"
+      ]
+    },
+    "capability": {
+      "create": "User.PermitIssuers.Create",
+      "delete": "User.PermitIssuers.Delete",
+      "view": "User.PermitIssuers.Get",
+      "manage": "User.PermitIssuers.Update"
+    },
+    "citations": [
+      {
+        "source": "gd",
+        "sha256": "0c82447d1aa523d2b4a0d1ab1f50c9db73899d5f89d6d4be77e61004cb6ddcc4"
+      }
+    ]
+  },
+  "system.permit-management.permit-types": {
+    "surfaceKey": "system.permit-management.permit-types",
+    "subject": "permit-types",
+    "primarySubject": "H_PermitTypes",
+    "backendOwner": "gd",
+    "entranceMode": "create",
+    "read": {
+      "backend": "gd",
+      "list": {
+        "area": "list",
+        "backend": "gd",
+        "subject": "permit-types",
+        "view": null,
+        "binding": "aligned",
+        "dataSourceType": "table",
+        "dataSourceValue": "H_PermitTypes",
+        "columns": [
+          "Id",
+          "PromotionActENUM",
+          "CounterpartActENUM",
+          "ActivityClassENUM",
+          "Title",
+          "AllowedServiceCategories",
+          "Extendable",
+          "ProfileDependant",
+          "RequiredByIncorporation",
+          "RequiredByOwnership",
+          "RequiredByAct",
+          "RequiredByRelation",
+          "MultiHolderAllowed",
+          "Promotee",
+          "PresentedAtSignup",
+          "VerificationRequired",
+          "RecordKey",
+          "CreatedAt_UTC",
+          "CreatedBy",
+          "ModifiedAt_UTC",
+          "ModifiedBy",
+          "RecordDeleted"
+        ],
+        "basis": "base table (no join: DataGateway reads it directly)"
+      },
+      "profile": null,
+      "familyTabs": [],
+      "permits": null
+    },
+    "write": {
+      "backend": "gd",
+      "base": {
+        "action": "Set",
+        "method": "POST",
+        "path": "/api/v5-m1/permit-types/Set"
+      },
+      "actions": [],
+      "exception": null
+    },
+    "render": {
+      "archetype": "compact-catalog",
+      "tabs": [],
+      "headerActions": [
+        "New"
+      ],
+      "rowActions": [
+        "Manage",
+        "Delete"
+      ]
+    },
+    "capability": {
+      "create": "User.PermitTypes.Create",
+      "delete": "User.PermitTypes.Delete",
+      "view": "User.PermitTypes.Get",
+      "manage": "User.PermitTypes.Update"
+    },
+    "citations": [
+      {
+        "source": "gd",
+        "sha256": "0c82447d1aa523d2b4a0d1ab1f50c9db73899d5f89d6d4be77e61004cb6ddcc4"
+      }
+    ]
+  },
+  "transport.transport-batches": {
+    "surfaceKey": "transport.transport-batches",
+    "subject": "transport-batches",
+    "primarySubject": "H_TransportBatches",
+    "backendOwner": "core",
+    "entranceMode": "create",
+    "read": {
+      "backend": "core",
+      "list": {
+        "area": "list",
+        "backend": "core",
+        "subject": "transport-batches",
+        "view": null,
+        "binding": "order",
+        "viewOrder": "Vi_SPC_BatchListSummary",
+        "dataSourceType": "view",
+        "dataSourceValue": null,
+        "columns": [
+          "Id",
+          "FMS_OId",
+          "DistributorId",
+          "TotalFareAtDispatch",
+          "FarePortionAmount_CVO",
+          "FarePortionAmount_Distributor",
+          "FarePortionAmount_Driver",
+          "AllowedDiscountPercent",
+          "IsEditable",
+          "IsChargePerItem",
+          "CreatedAt_UTC",
+          "CreatedBy",
+          "ModifiedAt_UTC",
+          "ModifiedBy",
+          "RecordDeleted",
+          "DistributorTitle"
+        ],
+        "basis": "missing"
+      },
+      "profile": {
+        "area": "profile",
+        "backend": "core",
+        "subject": "transport-batches",
+        "view": null,
+        "binding": "order",
+        "viewOrder": "Vi_SPC_BatchProfile",
+        "dataSourceType": "view",
+        "dataSourceValue": null,
+        "columns": [
+          "Id",
+          "FMS_OId",
+          "DistributorId",
+          "TotalFareAtDispatch",
+          "FarePortionAmount_CVO",
+          "FarePortionAmount_Distributor",
+          "FarePortionAmount_Driver",
+          "AllowedDiscountPercent",
+          "IsEditable",
+          "IsChargePerItem",
+          "CreatedAt_UTC",
+          "CreatedBy",
+          "ModifiedAt_UTC",
+          "ModifiedBy",
+          "RecordDeleted",
+          "DistributorTitle"
+        ],
+        "basis": "missing"
+      },
+      "familyTabs": [
+        {
+          "area": "Items",
+          "backend": "core",
+          "subject": "transport-batch-items",
+          "view": null,
+          "binding": "aligned",
+          "dataSourceType": "table",
+          "dataSourceValue": "H_TransportBatchItems",
+          "columns": [
+            "Id",
+            "BatchId",
+            "ItemOrder",
+            "TransportReqRideId",
+            "TransportReqDeliveryId",
+            "Discriminator",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "RecordDeleted"
+          ],
+          "basis": "base table (no join: DataGateway reads it directly)",
+          "parentKey": "BatchId"
+        }
+      ],
+      "permits": null
+    },
+    "write": {
+      "backend": "core",
+      "base": {
+        "action": "Set",
+        "method": "POST",
+        "path": "/api/v5-m1/transport-batches/Set"
+      },
+      "actions": [
+        {
+          "action": "Finalize",
+          "method": "POST",
+          "path": "/api/v5-m1/transport-batches/Finalize"
+        },
+        {
+          "action": "Upsert",
+          "method": "POST",
+          "path": "/api/v5-m1/transport-batches/Upsert"
+        }
+      ],
+      "exception": null
+    },
+    "render": {
+      "archetype": "production-workbench",
+      "tabs": [
+        "Profile",
+        "Items"
+      ],
+      "headerActions": [
+        "New"
+      ],
+      "rowActions": [
+        "Manage",
+        "Delete"
+      ]
+    },
+    "capability": {
+      "create": "User.TransportBatches.Create",
+      "delete": "User.TransportBatches.Delete",
+      "view": "User.TransportBatches.Get",
+      "manage": "User.TransportBatches.Update"
+    },
+    "citations": [
+      {
+        "source": "core",
+        "sha256": "f1c1403d780eaf9acb5df96131bb9107b1efea88b1cfde88ab04e4ea15c6bd0e"
+      }
+    ]
+  },
+  "transport.transport-fare-authorities": {
+    "surfaceKey": "transport.transport-fare-authorities",
+    "subject": "transport-fare-authorities",
+    "primarySubject": "H_TransportFareAuthorities",
+    "backendOwner": "core",
+    "entranceMode": "create",
+    "read": {
+      "backend": "core",
+      "list": {
+        "area": "list",
+        "backend": "core",
+        "subject": "transport-fare-authorities",
+        "view": null,
+        "binding": "order",
+        "viewOrder": "Vi_SPC_FareAuthorityListSummary",
+        "dataSourceType": "view",
+        "dataSourceValue": null,
+        "columns": [
+          "Id",
+          "HUBId",
+          "DistributorId",
+          "CVOId",
+          "TransportCategory",
+          "ServiceCategory",
+          "VehicleType",
+          "ServiceClass",
+          "CreatedAt_UTC",
+          "CreatedBy",
+          "ModifiedAt_UTC",
+          "ModifiedBy",
+          "RecordActive",
+          "CVOTitle",
+          "DistributorTitle",
+          "HUBTitle"
+        ],
+        "basis": "missing"
+      },
+      "profile": {
+        "area": "profile",
+        "backend": "core",
+        "subject": "transport-fare-authorities",
+        "view": null,
+        "binding": "order",
+        "viewOrder": "Vi_SPC_FareAuthorityProfile",
+        "dataSourceType": "view",
+        "dataSourceValue": null,
+        "columns": [
+          "Id",
+          "HUBId",
+          "DistributorId",
+          "CVOId",
+          "TransportCategory",
+          "ServiceCategory",
+          "VehicleType",
+          "ServiceClass",
+          "CreatedAt_UTC",
+          "CreatedBy",
+          "ModifiedAt_UTC",
+          "ModifiedBy",
+          "RecordActive",
+          "CVOTitle",
+          "DistributorTitle",
+          "HUBTitle"
+        ],
+        "basis": "missing"
+      },
+      "familyTabs": [
+        {
+          "area": "FareBaseInclusions",
+          "backend": "core",
+          "subject": "transport-fare-base-inclusions",
+          "view": null,
+          "binding": "aligned",
+          "dataSourceType": "table",
+          "dataSourceValue": "H_TransportFareBaseInclusions",
+          "columns": [
+            "Id",
+            "FareAuthorityId",
+            "IncludedSeatCounts",
+            "IncludedLuggageCounts",
+            "IncludedParcelCounts",
+            "IncludedWeightKg",
+            "IncludedVolumeCubicM",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "RecordDeleted"
+          ],
+          "basis": "base table (no join: DataGateway reads it directly)",
+          "parentKey": "FareAuthorityId"
+        },
+        {
+          "area": "FareCalculations",
+          "backend": "core",
+          "subject": "transport-fare-calculations",
+          "view": null,
+          "binding": "order",
+          "viewOrder": "Vi_SPC_FareAuthorityFareCalculations",
+          "dataSourceType": "view",
+          "dataSourceValue": null,
+          "columns": [
+            "Id",
+            "FareAuthorityId",
+            "ServiceId",
+            "CalculationType",
+            "CalculateMethod",
+            "CalculationPriority",
+            "CalculationUnit",
+            "UnitAmount",
+            "Price",
+            "Currency",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "RecordDeleted",
+            "ServiceTitle"
+          ],
+          "basis": "missing",
+          "parentKey": "FareAuthorityId"
+        }
+      ],
+      "permits": null
+    },
+    "write": {
+      "backend": "core",
+      "base": {
+        "action": "Set",
+        "method": "POST",
+        "path": "/api/v5-m1/transport-fare-authorities/Set"
+      },
+      "actions": [],
+      "exception": null
+    },
+    "render": {
+      "archetype": "production-workbench",
+      "tabs": [
+        "Profile",
+        "FareBaseInclusions",
+        "FareCalculations"
+      ],
+      "headerActions": [
+        "New"
+      ],
+      "rowActions": [
+        "Manage",
+        "Delete"
+      ]
+    },
+    "capability": {},
+    "citations": [
+      {
+        "source": "core",
+        "sha256": "f1c1403d780eaf9acb5df96131bb9107b1efea88b1cfde88ab04e4ea15c6bd0e"
+      }
+    ]
+  },
+  "transport.transport-req-deliveries": {
+    "surfaceKey": "transport.transport-req-deliveries",
+    "subject": "transport-req-deliveries",
+    "primarySubject": "H_TransportReqDeliveries",
+    "backendOwner": "core",
+    "entranceMode": "create",
+    "read": {
+      "backend": "core",
+      "list": {
+        "area": "list",
+        "backend": "core",
+        "subject": "transport-req-deliveries",
+        "view": null,
+        "binding": "order",
+        "viewOrder": "Vi_SPC_ReqDeliveryListSummary",
+        "dataSourceType": "view",
+        "dataSourceValue": null,
+        "columns": [
+          "Id",
+          "IsEditable",
+          "CustomerId",
+          "HUBId",
+          "DistributorId",
+          "CVOId",
+          "VehicleId",
+          "DriverId",
+          "FromContactLocationId",
+          "ToContactLocationId",
+          "PickupAfterDateTime",
+          "PickupAfterDateTime_UTC",
+          "PickupBeforeDateTime",
+          "PickupBeforeDateTime_UTC",
+          "DropOffAfterDateTime",
+          "DropOffAfterDateTime_UTC",
+          "DropOffBeforeDateTime",
+          "DropOffBeforeDateTime_UTC",
+          "VehicleType",
+          "VehicleProfileSubType",
+          "ServiceClass",
+          "ActionOnAbsentReceiver",
+          "Comments",
+          "FareAtSubmission",
+          "Currency",
+          "BaseFareCalculationId",
+          "PromoCode",
+          "PaymentCategory",
+          "PaymentMethod",
+          "PaidAt_UTC",
+          "Status",
+          "CreatedAt_UTC",
+          "CreatedBy",
+          "ModifiedAt_UTC",
+          "ModifiedBy",
+          "RecordDeleted",
+          "CVOTitle",
+          "CustomerTitle",
+          "DistributorTitle",
+          "HUBTitle"
+        ],
+        "basis": "missing"
+      },
+      "profile": {
+        "area": "profile",
+        "backend": "core",
+        "subject": "transport-req-deliveries",
+        "view": null,
+        "binding": "order",
+        "viewOrder": "Vi_SPC_ReqDeliveryProfile",
+        "dataSourceType": "view",
+        "dataSourceValue": null,
+        "columns": [
+          "Id",
+          "IsEditable",
+          "CustomerId",
+          "HUBId",
+          "DistributorId",
+          "CVOId",
+          "VehicleId",
+          "DriverId",
+          "FromContactLocationId",
+          "ToContactLocationId",
+          "PickupAfterDateTime",
+          "PickupAfterDateTime_UTC",
+          "PickupBeforeDateTime",
+          "PickupBeforeDateTime_UTC",
+          "DropOffAfterDateTime",
+          "DropOffAfterDateTime_UTC",
+          "DropOffBeforeDateTime",
+          "DropOffBeforeDateTime_UTC",
+          "VehicleType",
+          "VehicleProfileSubType",
+          "ServiceClass",
+          "ActionOnAbsentReceiver",
+          "Comments",
+          "FareAtSubmission",
+          "Currency",
+          "BaseFareCalculationId",
+          "PromoCode",
+          "PaymentCategory",
+          "PaymentMethod",
+          "PaidAt_UTC",
+          "Status",
+          "CreatedAt_UTC",
+          "CreatedBy",
+          "ModifiedAt_UTC",
+          "ModifiedBy",
+          "RecordDeleted",
+          "CVOTitle",
+          "CustomerTitle",
+          "DistributorTitle",
+          "HUBTitle"
+        ],
+        "basis": "missing"
+      },
+      "familyTabs": [
+        {
+          "area": "BatchItems",
+          "backend": "core",
+          "subject": "transport-batch-items",
+          "view": null,
+          "binding": "aligned",
+          "dataSourceType": "table",
+          "dataSourceValue": "H_TransportBatchItems",
+          "columns": [
+            "Id",
+            "BatchId",
+            "ItemOrder",
+            "TransportReqRideId",
+            "TransportReqDeliveryId",
+            "Discriminator",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "RecordDeleted"
+          ],
+          "basis": "base table (no join: DataGateway reads it directly)",
+          "parentKey": "TransportReqDeliveryId"
+        },
+        {
+          "area": "Addons",
+          "backend": "core",
+          "subject": "transport-req-delivery-addons",
+          "view": null,
+          "binding": "order",
+          "viewOrder": "Vi_SPC_ReqDeliveryAddons",
+          "dataSourceType": "view",
+          "dataSourceValue": null,
+          "columns": [
+            "Id",
+            "TransportReqDeliveryId",
+            "ServiceId",
+            "ServicePointId",
+            "ServiceClass",
+            "CalculationUnit",
+            "ServiceDetail",
+            "Amount",
+            "AddonFareCalculationId",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "RecordDeleted",
+            "ServiceTitle",
+            "ServicePointTitle"
+          ],
+          "basis": "missing",
+          "parentKey": "TransportReqDeliveryId"
+        },
+        {
+          "area": "CustomerMasterGoods",
+          "backend": "core",
+          "subject": "transport-req-delivery-goods",
+          "view": null,
+          "binding": "order",
+          "viewOrder": "Vi_SPC_ReqDeliveryCustomerMasterGoods",
+          "dataSourceType": "view",
+          "dataSourceValue": null,
+          "columns": [
+            "LinkId",
+            "ReqDeliveryId",
+            "CustomerGoodId",
+            "Id",
+            "Code",
+            "Title",
+            "Description",
+            "CustomerId",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "RecordDeleted",
+            "CustomerTitle"
+          ],
+          "basis": "missing",
+          "parentKey": "ReqDeliveryId"
+        }
+      ],
+      "permits": null
+    },
+    "write": {
+      "backend": "core",
+      "base": {
+        "action": "Set",
+        "method": "POST",
+        "path": "/api/v5-m1/transport-req-deliveries/Set"
+      },
+      "actions": [],
+      "exception": null
+    },
+    "render": {
+      "archetype": "production-workbench",
+      "tabs": [
+        "Profile",
+        "BatchItems",
+        "Addons",
+        "CustomerMasterGoods"
+      ],
+      "headerActions": [
+        "New"
+      ],
+      "rowActions": [
+        "Manage",
+        "Delete"
+      ]
+    },
+    "capability": {
+      "create": "User.TransportReqDeliveries.Create",
+      "delete": "User.TransportReqDeliveries.Delete",
+      "view": "User.TransportReqDeliveries.Get",
+      "manage": "User.TransportReqDeliveries.Update"
+    },
+    "citations": [
+      {
+        "source": "core",
+        "sha256": "f1c1403d780eaf9acb5df96131bb9107b1efea88b1cfde88ab04e4ea15c6bd0e"
+      }
+    ]
+  },
+  "transport.transport-req-rides": {
+    "surfaceKey": "transport.transport-req-rides",
+    "subject": "transport-req-rides",
+    "primarySubject": "H_TransportReqRides",
+    "backendOwner": "core",
+    "entranceMode": "create",
+    "read": {
+      "backend": "core",
+      "list": {
+        "area": "list",
+        "backend": "core",
+        "subject": "transport-req-rides",
+        "view": null,
+        "binding": "order",
+        "viewOrder": "Vi_SPC_ReqRideListSummary",
+        "dataSourceType": "view",
+        "dataSourceValue": null,
+        "columns": [
+          "Id",
+          "IsEditable",
+          "CustomerId",
+          "HUBId",
+          "DistributorId",
+          "CVOId",
+          "VehicleId",
+          "DriverId",
+          "FromContactLocationId",
+          "ToContactLocationId",
+          "PickupAfterDateTime",
+          "PickupAfterDateTime_UTC",
+          "PickupBeforeDateTime",
+          "PickupBeforeDateTime_UTC",
+          "DropOffAfterDateTime",
+          "DropOffAfterDateTime_UTC",
+          "DropOffBeforeDateTime",
+          "DropOffBeforeDateTime_UTC",
+          "VehicleType",
+          "VehicleProfileSubType",
+          "ServiceClass",
+          "ServiceCategory",
+          "TotalRequiredSeats",
+          "NumberOfLuggages",
+          "FeaturesJSON",
+          "Comments",
+          "FareAtSubmission",
+          "Currency",
+          "BaseFareCalculationId",
+          "PromoCode",
+          "PaymentCategory",
+          "PaymentMethod",
+          "PaidAt_UTC",
+          "HubCarrierInfo",
+          "Status",
+          "CreatedAt_UTC",
+          "CreatedBy",
+          "ModifiedAt_UTC",
+          "ModifiedBy",
+          "RecordDeleted",
+          "CVOTitle",
+          "CustomerTitle",
+          "DistributorTitle",
+          "HUBTitle"
+        ],
+        "basis": "missing"
+      },
+      "profile": {
+        "area": "profile",
+        "backend": "core",
+        "subject": "transport-req-rides",
+        "view": null,
+        "binding": "order",
+        "viewOrder": "Vi_SPC_ReqRideProfile",
+        "dataSourceType": "view",
+        "dataSourceValue": null,
+        "columns": [
+          "Id",
+          "IsEditable",
+          "CustomerId",
+          "HUBId",
+          "DistributorId",
+          "CVOId",
+          "VehicleId",
+          "DriverId",
+          "FromContactLocationId",
+          "ToContactLocationId",
+          "PickupAfterDateTime",
+          "PickupAfterDateTime_UTC",
+          "PickupBeforeDateTime",
+          "PickupBeforeDateTime_UTC",
+          "DropOffAfterDateTime",
+          "DropOffAfterDateTime_UTC",
+          "DropOffBeforeDateTime",
+          "DropOffBeforeDateTime_UTC",
+          "VehicleType",
+          "VehicleProfileSubType",
+          "ServiceClass",
+          "ServiceCategory",
+          "TotalRequiredSeats",
+          "NumberOfLuggages",
+          "FeaturesJSON",
+          "Comments",
+          "FareAtSubmission",
+          "Currency",
+          "BaseFareCalculationId",
+          "PromoCode",
+          "PaymentCategory",
+          "PaymentMethod",
+          "PaidAt_UTC",
+          "HubCarrierInfo",
+          "Status",
+          "CreatedAt_UTC",
+          "CreatedBy",
+          "ModifiedAt_UTC",
+          "ModifiedBy",
+          "RecordDeleted",
+          "CVOTitle",
+          "CustomerTitle",
+          "DistributorTitle",
+          "HUBTitle"
+        ],
+        "basis": "missing"
+      },
+      "familyTabs": [
+        {
+          "area": "BatchItems",
+          "backend": "core",
+          "subject": "transport-batch-items",
+          "view": null,
+          "binding": "aligned",
+          "dataSourceType": "table",
+          "dataSourceValue": "H_TransportBatchItems",
+          "columns": [
+            "Id",
+            "BatchId",
+            "ItemOrder",
+            "TransportReqRideId",
+            "TransportReqDeliveryId",
+            "Discriminator",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "RecordDeleted"
+          ],
+          "basis": "base table (no join: DataGateway reads it directly)",
+          "parentKey": "TransportReqRideId"
+        },
+        {
+          "area": "Addons",
+          "backend": "core",
+          "subject": "transport-req-ride-addons",
+          "view": null,
+          "binding": "order",
+          "viewOrder": "Vi_SPC_ReqRideAddons",
+          "dataSourceType": "view",
+          "dataSourceValue": null,
+          "columns": [
+            "Id",
+            "TransportReqRideId",
+            "ServiceId",
+            "ServicePointId",
+            "ServiceClass",
+            "CalculationUnit",
+            "ServiceDetail",
+            "Amount",
+            "AddonFareCalculationId",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "RecordDeleted",
+            "ServiceTitle",
+            "ServicePointTitle"
+          ],
+          "basis": "missing",
+          "parentKey": "TransportReqRideId"
+        },
+        {
+          "area": "CustomerContacts",
+          "backend": "core",
+          "subject": "transport-req-ride-passengers",
+          "view": null,
+          "binding": "order",
+          "viewOrder": "Vi_SPC_ReqRideCustomerContacts",
+          "dataSourceType": "view",
+          "dataSourceValue": null,
+          "columns": [
+            "LinkId",
+            "ReqRideId",
+            "PassengerId",
+            "CustomerId",
+            "Id",
+            "ContactId",
+            "relCustomerId",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "RecordDeleted",
+            "ContactTitle",
+            "CustomerTitle"
+          ],
+          "basis": "missing",
+          "parentKey": "ReqRideId"
+        }
+      ],
+      "permits": null
+    },
+    "write": {
+      "backend": "core",
+      "base": {
+        "action": "Set",
+        "method": "POST",
+        "path": "/api/v5-m1/transport-req-rides/Set"
+      },
+      "actions": [
+        {
+          "action": "Register",
+          "method": "POST",
+          "path": "/api/v5-m1/transport-req-rides/Register"
+        }
+      ],
+      "exception": null
+    },
+    "render": {
+      "archetype": "production-workbench",
+      "tabs": [
+        "Profile",
+        "BatchItems",
+        "Addons",
+        "CustomerContacts"
+      ],
+      "headerActions": [
+        "New"
+      ],
+      "rowActions": [
+        "Manage",
+        "Delete"
+      ]
+    },
+    "capability": {
+      "create": "User.TransportReqRides.Create",
+      "delete": "User.TransportReqRides.Delete",
+      "view": "User.TransportReqRides.Get",
+      "manage": "User.TransportReqRides.Update"
+    },
+    "citations": [
+      {
+        "source": "core",
+        "sha256": "f1c1403d780eaf9acb5df96131bb9107b1efea88b1cfde88ab04e4ea15c6bd0e"
+      }
+    ]
+  },
+  "transport.transport-transacts": {
+    "surfaceKey": "transport.transport-transacts",
+    "subject": "transport-transacts",
+    "primarySubject": "H_TransportTransacts",
+    "backendOwner": "core",
+    "entranceMode": "create",
+    "read": {
+      "backend": "core",
+      "list": {
+        "area": "list",
+        "backend": "core",
+        "subject": "transport-transacts",
+        "view": null,
+        "binding": "order",
+        "viewOrder": "Vi_SPC_TransactListSummary",
+        "dataSourceType": "view",
+        "dataSourceValue": null,
+        "columns": [
+          "Id",
+          "FMS_OvId",
+          "BatchId",
+          "PickupZoneId",
+          "CVOId",
+          "VehicleId",
+          "DriverId",
+          "CurrentStatus",
+          "OfferType",
+          "PaidTripFare",
+          "PaidAddonFee",
+          "AppliedDiscount",
+          "PaidTip",
+          "PaidToll",
+          "ActualTotalFareAtTripEnd",
+          "Currency",
+          "DriverAgreedFareAmount",
+          "EnforceItemsCreationSequence",
+          "PaymentTransactionNumber",
+          "ExtraData",
+          "CreatedAt_UTC",
+          "CreatedBy",
+          "ModifiedAt_UTC",
+          "ModifiedBy",
+          "RecordDeleted",
+          "CVOTitle",
+          "PickupZoneTitle"
+        ],
+        "basis": "missing"
+      },
+      "profile": {
+        "area": "profile",
+        "backend": "core",
+        "subject": "transport-transacts",
+        "view": null,
+        "binding": "order",
+        "viewOrder": "Vi_SPC_TransactProfile",
+        "dataSourceType": "view",
+        "dataSourceValue": null,
+        "columns": [
+          "Id",
+          "FMS_OvId",
+          "BatchId",
+          "PickupZoneId",
+          "CVOId",
+          "VehicleId",
+          "DriverId",
+          "CurrentStatus",
+          "OfferType",
+          "PaidTripFare",
+          "PaidAddonFee",
+          "AppliedDiscount",
+          "PaidTip",
+          "PaidToll",
+          "ActualTotalFareAtTripEnd",
+          "Currency",
+          "DriverAgreedFareAmount",
+          "EnforceItemsCreationSequence",
+          "PaymentTransactionNumber",
+          "ExtraData",
+          "CreatedAt_UTC",
+          "CreatedBy",
+          "ModifiedAt_UTC",
+          "ModifiedBy",
+          "RecordDeleted",
+          "CVOTitle",
+          "PickupZoneTitle"
+        ],
+        "basis": "missing"
+      },
+      "familyTabs": [
+        {
+          "area": "AccountTransactions",
+          "backend": "core",
+          "subject": "fin.account-transactions",
+          "view": null,
+          "binding": "order",
+          "viewOrder": "Vi_SPC_TransactAccountTransactions",
+          "dataSourceType": "view",
+          "dataSourceValue": null,
+          "columns": [
+            "Id",
+            "AccountId",
+            "ScenarioId",
+            "PaymentAccountId",
+            "PerformedActENUM",
+            "Amount",
+            "Direction",
+            "Method",
+            "ProviderRawResponse",
+            "ProviderTransactionId",
+            "ReversesTransactionId",
+            "TransportTransactId",
+            "TransportBatchItemId",
+            "ServiceTransactItemId",
+            "ServiceTitle",
+            "Description",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "AccountTitle",
+            "PaymentAccountTitle",
+            "ScenarioTitle"
+          ],
+          "basis": "missing",
+          "parentKey": "TransportTransactId"
+        },
+        {
+          "area": "ServiceTransacts",
+          "backend": "core",
+          "subject": "service-transacts",
+          "view": null,
+          "binding": "order",
+          "viewOrder": "Vi_SPC_TransactServiceTransacts",
+          "dataSourceType": "view",
+          "dataSourceValue": null,
+          "columns": [
+            "Id",
+            "ServiceRequestId",
+            "TransportTransactId",
+            "HUBId",
+            "DistributorId",
+            "CVOId",
+            "VehicleId",
+            "DriverId",
+            "DetectedAtGatePlate",
+            "GuestTransactionId",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "RecordDeleted",
+            "CVOTitle",
+            "DistributorTitle",
+            "HUBTitle"
+          ],
+          "basis": "missing",
+          "parentKey": "TransportTransactId"
+        },
+        {
+          "area": "Items",
+          "backend": "core",
+          "subject": "transport-transact-items",
+          "view": null,
+          "binding": "aligned",
+          "dataSourceType": "table",
+          "dataSourceValue": "H_TransportTransactItems",
+          "columns": [
+            "Id",
+            "TransportTransactId",
+            "TransportBatchItemId",
+            "CurrentStatus",
+            "AggregatedComments",
+            "ImageUri",
+            "SignatureUri",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy"
+          ],
+          "basis": "base table (no join: DataGateway reads it directly)",
+          "parentKey": "TransportTransactId"
+        },
+        {
+          "area": "Stages",
+          "backend": "core",
+          "subject": "transport-transact-stages",
+          "view": null,
+          "binding": "aligned",
+          "dataSourceType": "table",
+          "dataSourceValue": "H_TransportTransactStages",
+          "columns": [
+            "Id",
+            "TimeStamp_UTC",
+            "TransportTransactId",
+            "Status",
+            "CreatedBy"
+          ],
+          "basis": "base table (no join: DataGateway reads it directly)",
+          "parentKey": "TransportTransactId"
+        }
+      ],
+      "permits": null
+    },
+    "write": {
+      "backend": "core",
+      "base": {
+        "action": "Set",
+        "method": "POST",
+        "path": "/api/v5-m1/transport-transacts/Set"
+      },
+      "actions": [],
+      "exception": null
+    },
+    "render": {
+      "archetype": "production-workbench",
+      "tabs": [
+        "Profile",
+        "AccountTransactions",
+        "ServiceTransacts",
+        "Items",
+        "Stages"
+      ],
+      "headerActions": [
+        "New"
+      ],
+      "rowActions": [
+        "Manage",
+        "Delete"
+      ]
+    },
+    "capability": {
+      "create": "User.TransportTransacts.Create",
+      "delete": "User.TransportTransacts.Delete",
+      "view": "User.TransportTransacts.Get",
+      "manage": "User.TransportTransacts.Update"
+    },
+    "citations": [
+      {
+        "source": "core",
+        "sha256": "f1c1403d780eaf9acb5df96131bb9107b1efea88b1cfde88ab04e4ea15c6bd0e"
+      }
+    ]
+  }
+}

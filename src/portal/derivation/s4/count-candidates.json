@@ -1,0 +1,376 @@
+{
+  "definitions.access.entities": [
+    {
+      "area": "Scenarios",
+      "subject": "aaa.entity-scenarios",
+      "approved": false
+    },
+    {
+      "area": "ActorConfigs",
+      "subject": "cfg.actor-configs",
+      "approved": false
+    },
+    {
+      "area": "Permits",
+      "subject": "permits",
+      "approved": false
+    },
+    {
+      "area": "RequestBases",
+      "subject": "request-bases",
+      "approved": false
+    }
+  ],
+  "definitions.access.users": [
+    {
+      "area": "AppSettings",
+      "subject": "aaa.user-app-settings",
+      "approved": false
+    },
+    {
+      "area": "ActorServices",
+      "subject": "actor-services",
+      "approved": false
+    },
+    {
+      "area": "ActorConfigs",
+      "subject": "cfg.actor-configs",
+      "approved": false
+    },
+    {
+      "area": "ProviderCustomers",
+      "subject": "fin.provider-customers",
+      "approved": false
+    },
+    {
+      "area": "StoredValueAccounts",
+      "subject": "fin.stored-value-accounts",
+      "approved": false
+    },
+    {
+      "area": "Contact",
+      "subject": "transport-contact-registry",
+      "approved": false
+    }
+  ],
+  "definitions.customers": [
+    {
+      "area": "ServiceRequests",
+      "subject": "service-requests",
+      "approved": false
+    },
+    {
+      "area": "Contact",
+      "subject": "transport-customer-contacts",
+      "approved": false
+    },
+    {
+      "area": "MasterGoods",
+      "subject": "transport-customer-master-goods",
+      "approved": false
+    },
+    {
+      "area": "Distributors",
+      "subject": "transport-distributor-customers",
+      "approved": false
+    }
+  ],
+  "definitions.cvos": [
+    {
+      "area": "Drivers",
+      "subject": "cvodrivers",
+      "approved": false
+    },
+    {
+      "area": "Vehicles",
+      "subject": "cvovehicles",
+      "approved": false
+    },
+    {
+      "area": "Distributors",
+      "subject": "distributor-cvos",
+      "approved": false
+    },
+    {
+      "area": "Permits",
+      "subject": "permits",
+      "approved": false
+    }
+  ],
+  "definitions.distributors": [
+    {
+      "area": "CVOs",
+      "subject": "distributor-cvos",
+      "approved": false
+    },
+    {
+      "area": "Drivers",
+      "subject": "distributor-drivers",
+      "approved": false
+    },
+    {
+      "area": "HUBs",
+      "subject": "hubdistributors",
+      "approved": false
+    },
+    {
+      "area": "Permits",
+      "subject": "permits",
+      "approved": false
+    }
+  ],
+  "definitions.drivers": [
+    {
+      "area": "CVOs",
+      "subject": "cvodrivers",
+      "approved": false
+    },
+    {
+      "area": "Distributors",
+      "subject": "distributor-drivers",
+      "approved": false
+    },
+    {
+      "area": "Permits",
+      "subject": "permits",
+      "approved": false
+    },
+    {
+      "area": "Vehicles",
+      "subject": "vehicle-drivers",
+      "approved": false
+    }
+  ],
+  "definitions.hubs": [
+    {
+      "area": "Distributors",
+      "subject": "hubdistributors",
+      "approved": false
+    },
+    {
+      "area": "Permits",
+      "subject": "permits",
+      "approved": false
+    }
+  ],
+  "definitions.requests": [
+    {
+      "area": "PermitStatuses",
+      "subject": "permit-status-verifications",
+      "approved": false
+    }
+  ],
+  "definitions.vehicles": [
+    {
+      "area": "ActorConfigs",
+      "subject": "cfg.actor-configs",
+      "approved": false
+    },
+    {
+      "area": "CVOs",
+      "subject": "cvovehicles",
+      "approved": false
+    },
+    {
+      "area": "Permits",
+      "subject": "permits",
+      "approved": false
+    },
+    {
+      "area": "Drivers",
+      "subject": "vehicle-drivers",
+      "approved": false
+    },
+    {
+      "area": "Features",
+      "subject": "vehicle-features",
+      "approved": false
+    }
+  ],
+  "system.aaa.app-permissions": [
+    {
+      "area": "AppTypePermissions",
+      "subject": "aaa.app-type-permissions",
+      "approved": false
+    }
+  ],
+  "system.aaa.app-types": [
+    {
+      "area": "AppClients",
+      "subject": "aaa.app-clients",
+      "approved": false
+    },
+    {
+      "area": "Permissions",
+      "subject": "aaa.app-type-permissions",
+      "approved": false
+    }
+  ],
+  "system.aaa.entity-roles": [
+    {
+      "area": "Permissions",
+      "subject": "aaa.entity-role-permissions",
+      "approved": false
+    },
+    {
+      "area": "UserEntityRoles",
+      "subject": "aaa.user-entity-roles",
+      "approved": false
+    }
+  ],
+  "system.aaa.permissions": [
+    {
+      "area": "EntityRolePermissions",
+      "subject": "aaa.entity-role-permissions",
+      "approved": false
+    }
+  ],
+  "system.aaa.scenarios": [
+    {
+      "area": "EntityScenarios",
+      "subject": "aaa.entity-scenarios",
+      "approved": false
+    },
+    {
+      "area": "DataMap",
+      "subject": "aaa.scenario-data-map",
+      "approved": false
+    },
+    {
+      "area": "PaymentAccounts",
+      "subject": "fin.scenario-payment-accounts",
+      "approved": false
+    }
+  ],
+  "system.cfg.action-config-bases": [
+    {
+      "area": "ActorConfigs",
+      "subject": "cfg.actor-configs",
+      "approved": false
+    },
+    {
+      "area": "GlobalConfigs",
+      "subject": "cfg.global-configs",
+      "approved": false
+    }
+  ],
+  "system.fin.payment-accounts": [
+    {
+      "area": "AccountTransactions",
+      "subject": "fin.account-transactions",
+      "approved": false
+    },
+    {
+      "area": "GuestTransactionDetails",
+      "subject": "fin.guest-transaction-details",
+      "approved": false
+    },
+    {
+      "area": "GuestTransactions",
+      "subject": "fin.guest-transactions",
+      "approved": false
+    },
+    {
+      "area": "ProviderCustomers",
+      "subject": "fin.provider-customers",
+      "approved": false
+    },
+    {
+      "area": "Scenarios",
+      "subject": "fin.scenario-payment-accounts",
+      "approved": false
+    },
+    {
+      "area": "StoredValueAccounts",
+      "subject": "fin.stored-value-accounts",
+      "approved": false
+    }
+  ],
+  "system.permit-management.permit-issuers": [
+    {
+      "area": "PermitTypeIssuers",
+      "subject": "permit-type-issuers",
+      "approved": false
+    },
+    {
+      "area": "Permits",
+      "subject": "permits",
+      "approved": false
+    }
+  ],
+  "transport.transport-batches": [
+    {
+      "area": "Items",
+      "subject": "transport-batch-items",
+      "approved": false
+    }
+  ],
+  "transport.transport-fare-authorities": [
+    {
+      "area": "FareBaseInclusions",
+      "subject": "transport-fare-base-inclusions",
+      "approved": false
+    },
+    {
+      "area": "FareCalculations",
+      "subject": "transport-fare-calculations",
+      "approved": false
+    }
+  ],
+  "transport.transport-req-deliveries": [
+    {
+      "area": "BatchItems",
+      "subject": "transport-batch-items",
+      "approved": false
+    },
+    {
+      "area": "Addons",
+      "subject": "transport-req-delivery-addons",
+      "approved": false
+    },
+    {
+      "area": "CustomerMasterGoods",
+      "subject": "transport-req-delivery-goods",
+      "approved": false
+    }
+  ],
+  "transport.transport-req-rides": [
+    {
+      "area": "BatchItems",
+      "subject": "transport-batch-items",
+      "approved": false
+    },
+    {
+      "area": "Addons",
+      "subject": "transport-req-ride-addons",
+      "approved": false
+    },
+    {
+      "area": "CustomerContacts",
+      "subject": "transport-req-ride-passengers",
+      "approved": false
+    }
+  ],
+  "transport.transport-transacts": [
+    {
+      "area": "AccountTransactions",
+      "subject": "fin.account-transactions",
+      "approved": false
+    },
+    {
+      "area": "ServiceTransacts",
+      "subject": "service-transacts",
+      "approved": false
+    },
+    {
+      "area": "Items",
+      "subject": "transport-transact-items",
+      "approved": false
+    },
+    {
+      "area": "Stages",
+      "subject": "transport-transact-stages",
+      "approved": false
+    }
+  ]
+}
