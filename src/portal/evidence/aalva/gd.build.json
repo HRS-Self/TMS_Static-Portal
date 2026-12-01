@@ -1,0 +1,629 @@
+{
+ "source": "gd",
+ "origin": "ssh frtms-dev:/opt/DEV/101-HexaGD-API/app",
+ "models": [
+  {
+   "cellName": "aaa.acts",
+   "tableName": "H_AAA_Acts",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "aaa.allowed-act-permissions",
+   "tableName": "Vi_BK_AAA_AllowedActPermissions",
+   "primaryKey": []
+  },
+  {
+   "cellName": "aaa.app-clients",
+   "tableName": "H_AAA_AppClients",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "aaa.app-permission-check",
+   "tableName": "Vi_BK_AAA_AppPermissionCheck",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "aaa.app-permissions",
+   "tableName": "H_AAA_AppPermissions",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "aaa.app-type-permissions",
+   "tableName": "H_AAA_AppTypePermissions",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "aaa.app-types",
+   "tableName": "H_AAA_AppTypes",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "aaa.entity-profile",
+   "tableName": "H_AAA_EntityProfile",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "aaa.entity-role-permissions",
+   "tableName": "H_AAA_EntityRolePermissions",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "aaa.entity-roles",
+   "tableName": "H_AAA_EntityRoles",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "aaa.entity-scenarios",
+   "tableName": "H_AAA_EntityScenarios",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "aaa.identified-user-profile",
+   "tableName": "Vi_BK_AAA_IdentifiedUserProfile",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "aaa.permissions",
+   "tableName": "H_AAA_Permissions",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "aaa.restricted-user-info",
+   "tableName": "H_AAA_Synced_RestrictedUserInfo",
+   "primaryKey": [
+    "UserId"
+   ]
+  },
+  {
+   "cellName": "aaa.scenario-data-map",
+   "tableName": "H_AAA_ScenarioDataMap",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "aaa.scenario-details",
+   "tableName": "Vi_BK_AAA_ScenarioDetails",
+   "primaryKey": []
+  },
+  {
+   "cellName": "aaa.scenarios",
+   "tableName": "H_AAA_Scenarios",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "aaa.table-audit-configs",
+   "tableName": "H_AAA_TableAuditConfigs",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "aaa.table-audits",
+   "tableName": "H_AAA_TableAudits",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "aaa.user-app-settings",
+   "tableName": "H_AAA_UserAppSettings",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "aaa.user-entity-profile-check",
+   "tableName": "Vi_BK_AAA_UserEntityProfileCheck",
+   "primaryKey": []
+  },
+  {
+   "cellName": "aaa.user-entity-role-check",
+   "tableName": "Vi_BK_AAA_UserEntityRoleCheck",
+   "primaryKey": []
+  },
+  {
+   "cellName": "aaa.user-entity-roles",
+   "tableName": "H_AAA_UserEntityRoles",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "aaa.user-info",
+   "tableName": "H_AAA_Synced_UserInfo",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "aaa.user-permission-check",
+   "tableName": "Vi_BK_AAA_UserPermissionCheck",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "aaa.user-profile",
+   "tableName": "H_AAA_UserProfile",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "app-configs",
+   "tableName": "H_AppConfigs",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "cfg.action-config-bases",
+   "tableName": "H_CFG_ActionConfigBases",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "cfg.actor-configs",
+   "tableName": "H_CFG_ActorConfigs",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "cfg.actor-configs-shared",
+   "tableName": "Vi_BK_CFG_ActorConfigsShared",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "cfg.global-configs",
+   "tableName": "H_CFG_GlobalConfigs",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "cvodrivers",
+   "tableName": "H_CVODrivers",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "cvos",
+   "tableName": "H_CVOs",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "cvovehicles",
+   "tableName": "H_CVOVehicles",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "distributor-cvos",
+   "tableName": "H_DistributorCVOs",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "distributor-drivers",
+   "tableName": "H_DistributorDrivers",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "distributors",
+   "tableName": "H_Distributors",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "driver-permit-vehicle-types",
+   "tableName": "H_DriverPermitVehicleTypes",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "drivers",
+   "tableName": "H_Drivers",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "enum.activity-classes",
+   "tableName": "H_ENUM_ActivityClasses",
+   "primaryKey": [
+    "ENUM"
+   ]
+  },
+  {
+   "cellName": "enum.actors",
+   "tableName": "H_ENUM_Actors",
+   "primaryKey": [
+    "ENUM"
+   ]
+  },
+  {
+   "cellName": "enum.actors-sorts",
+   "tableName": "H_ENUM_ActorsSorts",
+   "primaryKey": [
+    "ENUM"
+   ]
+  },
+  {
+   "cellName": "enum.bridge-down-modes",
+   "tableName": "H_ENUM_BridgeDownModes",
+   "primaryKey": [
+    "ENUM"
+   ]
+  },
+  {
+   "cellName": "enum.participation-categories",
+   "tableName": "H_ENUM_ParticipationCategories",
+   "primaryKey": [
+    "ENUM"
+   ]
+  },
+  {
+   "cellName": "enum.permit-conditions",
+   "tableName": "H_ENUM_PermitConditions",
+   "primaryKey": [
+    "ENUM"
+   ]
+  },
+  {
+   "cellName": "enum.request-statuses",
+   "tableName": "H_ENUM_RequestStatuses",
+   "primaryKey": [
+    "ENUM"
+   ]
+  },
+  {
+   "cellName": "enum.request-types",
+   "tableName": "H_ENUM_RequestTypes",
+   "primaryKey": [
+    "ENUM"
+   ]
+  },
+  {
+   "cellName": "enum.scenario-data-map-checking-types",
+   "tableName": "H_ENUM_ScenarioDataMapCheckingTypes",
+   "primaryKey": [
+    "ENUM"
+   ]
+  },
+  {
+   "cellName": "enum.service-categories",
+   "tableName": "H_ENUM_ServiceCategories",
+   "primaryKey": [
+    "ENUM"
+   ]
+  },
+  {
+   "cellName": "enum.service-classes",
+   "tableName": "H_ENUM_ServiceClasses",
+   "primaryKey": [
+    "ENUM"
+   ]
+  },
+  {
+   "cellName": "enum.transport-categories",
+   "tableName": "H_ENUM_TransportCategories",
+   "primaryKey": [
+    "ENUM"
+   ]
+  },
+  {
+   "cellName": "enum.vehicle-types",
+   "tableName": "H_ENUM_VehicleTypes",
+   "primaryKey": [
+    "ENUM"
+   ]
+  },
+  {
+   "cellName": "enum.wallet-provision-state",
+   "tableName": "H_ENUM_WalletProvisionState",
+   "primaryKey": [
+    "ENUM"
+   ]
+  },
+  {
+   "cellName": "features",
+   "tableName": "H_Features",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "hubdistributors",
+   "tableName": "H_HUBDistributors",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "hubs",
+   "tableName": "H_HUBs",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "permit-issuers",
+   "tableName": "H_PermitIssuers",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "permit-issuers-entity",
+   "tableName": "Vi_DPC_PermitIssuersEntity",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "permit-status-approvals",
+   "tableName": "Vi_BKC_PermitStatusApprovals",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "permit-status-check",
+   "tableName": "Vi_BK_PermitStatusCheck",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "permit-status-verifications",
+   "tableName": "H_PermitStatusVerifications",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "permit-statuses",
+   "tableName": "H_PermitStatuses",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "permit-type-issuers",
+   "tableName": "H_PermitTypeIssuers",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "permit-types",
+   "tableName": "H_PermitTypes",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "permits",
+   "tableName": "H_Permits",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "request-bases",
+   "tableName": "H_RequestBases",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "request-status-check",
+   "tableName": "Vi_BK_RequestStatusCheck",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "request-statuses",
+   "tableName": "H_RequestStatuses",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "schedule",
+   "tableName": "H_Schedule",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "schedule-detail",
+   "tableName": "H_ScheduleDetail",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "vehicle-drivers",
+   "tableName": "H_VehicleDrivers",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "vehicle-features",
+   "tableName": "H_VehicleFeatures",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "vehicle-profile",
+   "tableName": "H_VehicleProfile",
+   "primaryKey": [
+    "Id"
+   ]
+  }
+ ],
+ "pluginConfigs": {
+  "aaa": {
+   "acts": [
+    {
+     "act": 0,
+     "isSystemAct": true
+    },
+    {
+     "act": 1,
+     "assignableToEntity": true
+    },
+    {
+     "act": 2,
+     "hierarchyRank": 1,
+     "assignableToEntity": true
+    },
+    {
+     "act": 3,
+     "hierarchyRank": 2,
+     "assignableToEntity": true
+    },
+    {
+     "act": 4,
+     "hierarchyRank": 3,
+     "assignableToUser": true,
+     "assignableToEntity": true
+    },
+    {
+     "act": 6,
+     "hierarchyRank": 4
+    },
+    {
+     "act": 7,
+     "hierarchyRank": 5,
+     "assignableToUser": true
+    }
+   ],
+   "containerTables": [],
+   "identity": {
+    "asset": [
+     "H_VehicleProfile"
+    ]
+   },
+   "actorPlaymatesApi": {
+    "acts": [
+     6,
+     7
+    ]
+   }
+  }
+ },
+ "bridgeCollisionGuards": [
+  {
+   "table": "H_CVODrivers",
+   "mode": "Enabled",
+   "pair": [
+    "CVOId",
+    "DriverId"
+   ],
+   "exclusive": "DriverId",
+   "scheduleId": "ScheduleId"
+  },
+  {
+   "table": "H_CVOVehicles",
+   "mode": "Enabled",
+   "pair": [
+    "CVOId",
+    "VehicleId"
+   ],
+   "exclusive": "VehicleId",
+   "scheduleId": "ScheduleId"
+  },
+  {
+   "table": "H_DistributorCVOs",
+   "mode": "Enabled",
+   "pair": [
+    "DistributorId",
+    "CVOId"
+   ],
+   "scheduleId": "ScheduleId"
+  },
+  {
+   "table": "H_DistributorDrivers",
+   "mode": "Enabled",
+   "pair": [
+    "DistributorId",
+    "DriverId"
+   ],
+   "exclusive": "DriverId",
+   "scheduleId": "ScheduleId"
+  },
+  {
+   "table": "H_HUBDistributors",
+   "mode": "Enabled",
+   "pair": [
+    "DistributorId",
+    "HUBId"
+   ],
+   "scheduleId": "ScheduleId"
+  },
+  {
+   "table": "H_VehicleDrivers",
+   "mode": "Enabled",
+   "pair": [
+    "VehicleId",
+    "DriverId"
+   ],
+   "exclusive": "DriverId",
+   "scheduleId": "ScheduleId"
+  },
+  {
+   "table": "H_VehicleFeatures",
+   "mode": "Enabled",
+   "pair": [
+    "FeatureId",
+    "VehicleId"
+   ],
+   "scheduleId": "ScheduleId"
+  }
+ ]
+}

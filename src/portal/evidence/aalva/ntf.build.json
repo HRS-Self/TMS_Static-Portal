@@ -1,0 +1,310 @@
+{
+ "source": "ntf",
+ "origin": "ssh frtms-dev:/opt/DEV/301-HexaNtf-API/app",
+ "models": [
+  {
+   "cellName": "aaa.acts",
+   "tableName": "H_AAA_Acts",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "aaa.allowed-act-permissions",
+   "tableName": "Vi_BK_AAA_AllowedActPermissions",
+   "primaryKey": []
+  },
+  {
+   "cellName": "aaa.app-clients",
+   "tableName": "H_AAA_AppClients",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "aaa.app-permission-check",
+   "tableName": "Vi_BK_AAA_AppPermissionCheck",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "aaa.app-permissions",
+   "tableName": "H_AAA_AppPermissions",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "aaa.app-type-permissions",
+   "tableName": "H_AAA_AppTypePermissions",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "aaa.app-types",
+   "tableName": "H_AAA_AppTypes",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "aaa.entity-profile",
+   "tableName": "H_AAA_Synced_EntityProfile",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "aaa.entity-role-permissions",
+   "tableName": "H_AAA_EntityRolePermissions",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "aaa.entity-roles",
+   "tableName": "H_AAA_EntityRoles",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "aaa.entity-scenarios",
+   "tableName": "H_AAA_EntityScenarios",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "aaa.identified-user-profile",
+   "tableName": "Vi_BK_AAA_IdentifiedUserProfile",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "aaa.permissions",
+   "tableName": "H_AAA_Permissions",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "aaa.scenario-data-map",
+   "tableName": "H_AAA_ScenarioDataMap",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "aaa.scenario-details",
+   "tableName": "Vi_BK_AAA_ScenarioDetails",
+   "primaryKey": []
+  },
+  {
+   "cellName": "aaa.scenarios",
+   "tableName": "H_AAA_Scenarios",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "aaa.table-audit-configs",
+   "tableName": "H_AAA_TableAuditConfigs",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "aaa.table-audits",
+   "tableName": "H_AAA_TableAudits",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "aaa.user-app-settings",
+   "tableName": "H_AAA_UserAppSettings",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "aaa.user-entity-profile-check",
+   "tableName": "Vi_BK_AAA_UserEntityProfileCheck",
+   "primaryKey": []
+  },
+  {
+   "cellName": "aaa.user-entity-role-check",
+   "tableName": "Vi_BK_AAA_UserEntityRoleCheck",
+   "primaryKey": []
+  },
+  {
+   "cellName": "aaa.user-entity-roles",
+   "tableName": "H_AAA_UserEntityRoles",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "aaa.user-info",
+   "tableName": "H_AAA_Synced_UserInfo",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "aaa.user-permission-check",
+   "tableName": "Vi_BK_AAA_UserPermissionCheck",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "aaa.user-profile",
+   "tableName": "H_AAA_Synced_UserProfile",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "app-configs",
+   "tableName": "H_AppConfigs",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "entity-notification-settings",
+   "tableName": "H_EntityNotificationSettings",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "enum.activity-classes",
+   "tableName": "H_ENUM_ActivityClasses",
+   "primaryKey": [
+    "ENUM"
+   ]
+  },
+  {
+   "cellName": "enum.actors",
+   "tableName": "H_ENUM_Actors",
+   "primaryKey": [
+    "ENUM"
+   ]
+  },
+  {
+   "cellName": "enum.actors-sorts",
+   "tableName": "H_ENUM_ActorsSorts",
+   "primaryKey": [
+    "ENUM"
+   ]
+  },
+  {
+   "cellName": "enum.bridge-down-modes",
+   "tableName": "H_ENUM_BridgeDownModes",
+   "primaryKey": [
+    "ENUM"
+   ]
+  },
+  {
+   "cellName": "enum.notification-channel-types",
+   "tableName": "H_ENUM_NotificationChannelTypes",
+   "primaryKey": [
+    "ENUM"
+   ]
+  },
+  {
+   "cellName": "enum.notification-digest-statuses",
+   "tableName": "H_ENUM_NotificationDigestStatuses",
+   "primaryKey": [
+    "ENUM"
+   ]
+  },
+  {
+   "cellName": "enum.notification-platforms",
+   "tableName": "H_ENUM_NotificationPlatforms",
+   "primaryKey": [
+    "ENUM"
+   ]
+  },
+  {
+   "cellName": "enum.notification-statuses",
+   "tableName": "H_ENUM_NotificationStatuses",
+   "primaryKey": [
+    "ENUM"
+   ]
+  },
+  {
+   "cellName": "enum.notification-templates",
+   "tableName": "H_ENUM_NotificationTemplates",
+   "primaryKey": [
+    "ENUM"
+   ]
+  },
+  {
+   "cellName": "in-app-notifications",
+   "tableName": "Vi_DPC_InAppNotifications",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "notification-queue",
+   "tableName": "H_NotificationQueue",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "notification-requests",
+   "tableName": "H_NotificationRequests",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "notification-retry-log",
+   "tableName": "H_NotificationRetryLog",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "notification-template-settings",
+   "tableName": "H_NotificationTemplateSettings",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "user-notification-settings",
+   "tableName": "H_UserNotificationSettings",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "user-notification-settings-keyed",
+   "tableName": "Vi_DPC_UserNotificationSettingsKeyed",
+   "primaryKey": [
+    "Id"
+   ]
+  }
+ ],
+ "pluginConfigs": {
+  "aaa": {
+   "acts": [
+    {
+     "act": 0,
+     "isSystemAct": true
+    }
+   ]
+  }
+ },
+ "bridgeCollisionGuards": []
+}

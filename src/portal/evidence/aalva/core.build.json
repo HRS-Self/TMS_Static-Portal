@@ -1,0 +1,982 @@
+{
+ "source": "core",
+ "origin": "ssh frtms-dev:/opt/DEV/401-HexaCore-API/app",
+ "models": [
+  {
+   "cellName": "aaa.acts",
+   "tableName": "H_AAA_Acts",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "aaa.allowed-act-permissions",
+   "tableName": "Vi_BK_AAA_AllowedActPermissions",
+   "primaryKey": []
+  },
+  {
+   "cellName": "aaa.app-clients",
+   "tableName": "H_AAA_AppClients",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "aaa.app-permission-check",
+   "tableName": "Vi_BK_AAA_AppPermissionCheck",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "aaa.app-permissions",
+   "tableName": "H_AAA_AppPermissions",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "aaa.app-type-permissions",
+   "tableName": "H_AAA_AppTypePermissions",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "aaa.app-types",
+   "tableName": "H_AAA_AppTypes",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "aaa.entity-profile",
+   "tableName": "H_AAA_Synced_EntityProfile",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "aaa.entity-role-permissions",
+   "tableName": "H_AAA_EntityRolePermissions",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "aaa.entity-roles",
+   "tableName": "H_AAA_EntityRoles",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "aaa.entity-scenarios",
+   "tableName": "H_AAA_EntityScenarios",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "aaa.identified-user-profile",
+   "tableName": "Vi_BK_AAA_IdentifiedUserProfile",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "aaa.permissions",
+   "tableName": "H_AAA_Permissions",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "aaa.scenario-data-map",
+   "tableName": "H_AAA_ScenarioDataMap",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "aaa.scenario-details",
+   "tableName": "Vi_BK_AAA_ScenarioDetails",
+   "primaryKey": []
+  },
+  {
+   "cellName": "aaa.scenarios",
+   "tableName": "H_AAA_Scenarios",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "aaa.table-audit-configs",
+   "tableName": "H_AAA_TableAuditConfigs",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "aaa.table-audits",
+   "tableName": "H_AAA_TableAudits",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "aaa.user-app-settings",
+   "tableName": "H_AAA_UserAppSettings",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "aaa.user-entity-profile-check",
+   "tableName": "Vi_BK_AAA_UserEntityProfileCheck",
+   "primaryKey": []
+  },
+  {
+   "cellName": "aaa.user-entity-role-check",
+   "tableName": "Vi_BK_AAA_UserEntityRoleCheck",
+   "primaryKey": []
+  },
+  {
+   "cellName": "aaa.user-entity-roles",
+   "tableName": "H_AAA_UserEntityRoles",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "aaa.user-info",
+   "tableName": "H_AAA_Synced_UserInfo",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "aaa.user-permission-check",
+   "tableName": "Vi_BK_AAA_UserPermissionCheck",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "aaa.user-profile",
+   "tableName": "H_AAA_Synced_UserProfile",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "actor-services",
+   "tableName": "H_ActorServices",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "app-configs",
+   "tableName": "H_AppConfigs",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "cfg.action-config-bases",
+   "tableName": "H_CFG_ActionConfigBases",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "cfg.actor-configs",
+   "tableName": "H_CFG_ActorConfigs",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "cfg.actor-configs-shared",
+   "tableName": "Vi_BK_CFG_ActorConfigsShared",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "cfg.global-configs",
+   "tableName": "H_CFG_GlobalConfigs",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "cvodrivers",
+   "tableName": "H_Synced_CVODrivers",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "cvos",
+   "tableName": "H_Synced_CVOs",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "cvovehicles",
+   "tableName": "H_Synced_CVOVehicles",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "distributor-cvos",
+   "tableName": "H_Synced_DistributorCVOs",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "distributor-cvos-detail",
+   "tableName": "Vi_DPC_DistributorCVOsDetail",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "distributor-drivers",
+   "tableName": "H_Synced_DistributorDrivers",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "distributors",
+   "tableName": "H_Synced_Distributors",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "driver-permit-vehicle-types",
+   "tableName": "H_Synced_DriverPermitVehicleTypes",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "drivers",
+   "tableName": "H_Synced_Drivers",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "enum.activity-classes",
+   "tableName": "H_ENUM_ActivityClasses",
+   "primaryKey": [
+    "ENUM"
+   ]
+  },
+  {
+   "cellName": "enum.actors",
+   "tableName": "H_ENUM_Actors",
+   "primaryKey": [
+    "ENUM"
+   ]
+  },
+  {
+   "cellName": "enum.actors-sorts",
+   "tableName": "H_ENUM_ActorsSorts",
+   "primaryKey": [
+    "ENUM"
+   ]
+  },
+  {
+   "cellName": "enum.bridge-down-modes",
+   "tableName": "H_ENUM_BridgeDownModes",
+   "primaryKey": [
+    "ENUM"
+   ]
+  },
+  {
+   "cellName": "enum.calculate-methods",
+   "tableName": "H_ENUM_CalculateMethods",
+   "primaryKey": [
+    "ENUM"
+   ]
+  },
+  {
+   "cellName": "enum.calculation-types",
+   "tableName": "H_ENUM_CalculationTypes",
+   "primaryKey": [
+    "ENUM"
+   ]
+  },
+  {
+   "cellName": "enum.calculation-units",
+   "tableName": "H_ENUM_CalculationUnits",
+   "primaryKey": [
+    "ENUM"
+   ]
+  },
+  {
+   "cellName": "enum.event-types",
+   "tableName": "H_ENUM_EventTypes",
+   "primaryKey": [
+    "ENUM"
+   ]
+  },
+  {
+   "cellName": "enum.fin-hold-statuses",
+   "tableName": "H_ENUM_FinHoldStatuses",
+   "primaryKey": [
+    "ENUM"
+   ]
+  },
+  {
+   "cellName": "enum.fin-payment-providers",
+   "tableName": "H_ENUM_FinPaymentProviders",
+   "primaryKey": [
+    "ENUM"
+   ]
+  },
+  {
+   "cellName": "enum.fin-transaction-methods",
+   "tableName": "H_ENUM_FinTransactionMethods",
+   "primaryKey": [
+    "ENUM"
+   ]
+  },
+  {
+   "cellName": "enum.permit-conditions",
+   "tableName": "H_ENUM_PermitConditions",
+   "primaryKey": [
+    "ENUM"
+   ]
+  },
+  {
+   "cellName": "enum.request-statuses",
+   "tableName": "H_ENUM_RequestStatuses",
+   "primaryKey": [
+    "ENUM"
+   ]
+  },
+  {
+   "cellName": "enum.request-types",
+   "tableName": "H_ENUM_RequestTypes",
+   "primaryKey": [
+    "ENUM"
+   ]
+  },
+  {
+   "cellName": "enum.requester-level",
+   "tableName": "H_ENUM_RequesterLevel",
+   "primaryKey": [
+    "ENUM"
+   ]
+  },
+  {
+   "cellName": "enum.scenario-data-map-checking-types",
+   "tableName": "H_ENUM_ScenarioDataMapCheckingTypes",
+   "primaryKey": [
+    "ENUM"
+   ]
+  },
+  {
+   "cellName": "enum.service-categories",
+   "tableName": "H_ENUM_ServiceCategories",
+   "primaryKey": [
+    "ENUM"
+   ]
+  },
+  {
+   "cellName": "enum.service-classes",
+   "tableName": "H_ENUM_ServiceClasses",
+   "primaryKey": [
+    "ENUM"
+   ]
+  },
+  {
+   "cellName": "enum.service-delivery-failure-actions",
+   "tableName": "H_ENUM_ServiceDeliveryFailureActions",
+   "primaryKey": [
+    "ENUM"
+   ]
+  },
+  {
+   "cellName": "enum.service-providers",
+   "tableName": "H_ENUM_ServiceProviders",
+   "primaryKey": [
+    "ENUM"
+   ]
+  },
+  {
+   "cellName": "enum.service-request-statuses",
+   "tableName": "H_ENUM_ServiceRequestStatuses",
+   "primaryKey": [
+    "ENUM"
+   ]
+  },
+  {
+   "cellName": "enum.service-transact-item-statuses",
+   "tableName": "H_ENUM_ServiceTransactItemStatuses",
+   "primaryKey": [
+    "ENUM"
+   ]
+  },
+  {
+   "cellName": "enum.service-types",
+   "tableName": "H_ENUM_ServiceTypes",
+   "primaryKey": [
+    "ENUM"
+   ]
+  },
+  {
+   "cellName": "enum.transport-categories",
+   "tableName": "H_ENUM_TransportCategories",
+   "primaryKey": [
+    "ENUM"
+   ]
+  },
+  {
+   "cellName": "enum.transport-request-statuses",
+   "tableName": "H_ENUM_TransportRequestStatuses",
+   "primaryKey": [
+    "ENUM"
+   ]
+  },
+  {
+   "cellName": "enum.transport-transact-item-statuses",
+   "tableName": "H_ENUM_TransportTransactItemStatuses",
+   "primaryKey": [
+    "ENUM"
+   ]
+  },
+  {
+   "cellName": "enum.transport-transact-offer-statuses",
+   "tableName": "H_ENUM_TransportTransactOfferStatuses",
+   "primaryKey": [
+    "ENUM"
+   ]
+  },
+  {
+   "cellName": "enum.transport-transact-offer-types",
+   "tableName": "H_ENUM_TransportTransactOfferTypes",
+   "primaryKey": [
+    "ENUM"
+   ]
+  },
+  {
+   "cellName": "enum.transport-transact-statuses",
+   "tableName": "H_ENUM_TransportTransactStatuses",
+   "primaryKey": [
+    "ENUM"
+   ]
+  },
+  {
+   "cellName": "enum.vehicle-types",
+   "tableName": "H_ENUM_VehicleTypes",
+   "primaryKey": [
+    "ENUM"
+   ]
+  },
+  {
+   "cellName": "features",
+   "tableName": "H_Synced_Features",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "fin.account-hold-transactions",
+   "tableName": "H_FIN_AccountHoldTransactions",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "fin.account-transaction-details",
+   "tableName": "H_FIN_AccountTransactionDetails",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "fin.account-transactions",
+   "tableName": "H_FIN_AccountTransactions",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "fin.guest-transaction-details",
+   "tableName": "H_FIN_GuestTransactionDetails",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "fin.guest-transactions",
+   "tableName": "H_FIN_GuestTransactions",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "fin.payment-accounts",
+   "tableName": "H_FIN_PaymentAccounts",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "fin.provider-customers",
+   "tableName": "H_FIN_ProviderCustomers",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "fin.restricted-payment-account-info",
+   "tableName": "H_FIN_RestrictedPaymentAccountInfo",
+   "primaryKey": [
+    "PaymentAccountId"
+   ]
+  },
+  {
+   "cellName": "fin.scenario-payment-accounts",
+   "tableName": "H_FIN_ScenarioPaymentAccounts",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "fin.stored-value-accounts",
+   "tableName": "H_FIN_StoredValueAccounts",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "hubdistributors",
+   "tableName": "H_Synced_HUBDistributors",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "hubs",
+   "tableName": "H_Synced_HUBs",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "permit-issuers",
+   "tableName": "H_Synced_PermitIssuers",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "permit-status-verifications",
+   "tableName": "H_Synced_PermitStatusVerifications",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "permit-statuses",
+   "tableName": "H_Synced_PermitStatuses",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "permit-types",
+   "tableName": "H_Synced_PermitTypes",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "permits",
+   "tableName": "H_Synced_Permits",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "restricted-service-provider-account-info",
+   "tableName": "H_RestrictedServiceProviderAccountInfo",
+   "primaryKey": [
+    "ServiceProviderAccountId"
+   ]
+  },
+  {
+   "cellName": "schedule",
+   "tableName": "H_Synced_Schedule",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "schedule-detail",
+   "tableName": "H_Synced_ScheduleDetail",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "service-bases",
+   "tableName": "H_ServiceBases",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "service-catalogue",
+   "tableName": "Vi_BK_ServiceCatalogue",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "service-points",
+   "tableName": "H_ServicePoints",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "service-provider-accounts",
+   "tableName": "H_ServiceProviderAccounts",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "service-request-addons",
+   "tableName": "H_ServiceRequestAddons",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "service-requests",
+   "tableName": "H_ServiceRequests",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "service-transact-item-stages",
+   "tableName": "H_ServiceTransactItemStages",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "service-transact-items",
+   "tableName": "H_ServiceTransactItems",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "service-transacts",
+   "tableName": "H_ServiceTransacts",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "transport-batch-items",
+   "tableName": "H_TransportBatchItems",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "transport-batch-items-detail",
+   "tableName": "Vi_DPC_TransportBatchItemsDetail",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "transport-batches",
+   "tableName": "H_TransportBatches",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "transport-contact-locations",
+   "tableName": "H_TransportContactLocations",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "transport-contact-registry",
+   "tableName": "H_TransportContactRegistry",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "transport-customer-contacts",
+   "tableName": "H_TransportCustomerContacts",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "transport-customer-master-goods",
+   "tableName": "H_TransportCustomerMasterGoods",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "transport-customers",
+   "tableName": "H_TransportCustomers",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "transport-distributor-customers",
+   "tableName": "H_TransportDistributorCustomers",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "transport-fare-authorities",
+   "tableName": "H_TransportFareAuthorities",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "transport-fare-authority-resolution",
+   "tableName": "Vi_BK_TransportFareAuthorityResolution",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "transport-fare-base-inclusions",
+   "tableName": "H_TransportFareBaseInclusions",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "transport-fare-by-geo-fence",
+   "tableName": "H_TransportFareByGeoFence",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "transport-fare-by-zone",
+   "tableName": "H_TransportFareByZone",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "transport-fare-calculations",
+   "tableName": "H_TransportFareCalculations",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "transport-geo-fence-bases",
+   "tableName": "H_TransportGeoFenceBases",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "transport-locations",
+   "tableName": "H_TransportLocations",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "transport-req-deliveries",
+   "tableName": "H_TransportReqDeliveries",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "transport-req-delivery-addons",
+   "tableName": "H_TransportReqDeliveryAddons",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "transport-req-delivery-goods",
+   "tableName": "H_TransportReqDeliveryGoods",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "transport-req-ride-addons",
+   "tableName": "H_TransportReqRideAddons",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "transport-req-ride-passengers",
+   "tableName": "H_TransportReqRidePassengers",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "transport-req-rides",
+   "tableName": "H_TransportReqRides",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "transport-transact-item-stages",
+   "tableName": "H_TransportTransactItemStages",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "transport-transact-items",
+   "tableName": "H_TransportTransactItems",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "transport-transact-stages",
+   "tableName": "H_TransportTransactStages",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "transport-transacts",
+   "tableName": "H_TransportTransacts",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "transport-zone-bases",
+   "tableName": "H_TransportZoneBases",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "transport-zone-geofences",
+   "tableName": "H_TransportZoneGeofences",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "vehicle-drivers",
+   "tableName": "H_Synced_VehicleDrivers",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "vehicle-features",
+   "tableName": "H_Synced_VehicleFeatures",
+   "primaryKey": [
+    "Id"
+   ]
+  },
+  {
+   "cellName": "vehicle-profile",
+   "tableName": "H_Synced_VehicleProfile",
+   "primaryKey": [
+    "Id"
+   ]
+  }
+ ],
+ "pluginConfigs": {
+  "aaa": {
+   "actorPlaymatesApi": {
+    "acts": [
+     6,
+     7
+    ]
+   },
+   "identity": {
+    "asset": [
+     "H_Synced_VehicleProfile"
+    ]
+   },
+   "acts": [
+    {
+     "act": 0,
+     "isSystemAct": true
+    },
+    {
+     "act": 1,
+     "assignableToEntity": true
+    },
+    {
+     "act": 2,
+     "hierarchyRank": 1,
+     "assignableToEntity": true
+    },
+    {
+     "act": 3,
+     "hierarchyRank": 2,
+     "assignableToEntity": true
+    },
+    {
+     "act": 5,
+     "hierarchyRank": 3,
+     "assignableToUser": true,
+     "assignableToEntity": true
+    },
+    {
+     "act": 4,
+     "hierarchyRank": 4,
+     "assignableToUser": true,
+     "assignableToEntity": true
+    },
+    {
+     "act": 6,
+     "hierarchyRank": 5
+    },
+    {
+     "act": 7,
+     "hierarchyRank": 6,
+     "assignableToUser": true
+    }
+   ],
+   "containerTables": [
+    "transport-batches"
+   ]
+  }
+ },
+ "bridgeCollisionGuards": []
+}

@@ -1,0 +1,187 @@
+GENERATION 1 (fingerprint ["0",null,null,"0"])
+  built in 0 ms: —
+
+ACTS
+  system act 0; hierarchy (rank: act) —
+  assignable to users —; to entities —
+
+DECLARED TABLES
+  identity: Personal H_AAA_Synced_UserInfo, Legal H_AAA_Synced_EntityProfile
+  always visible H_AAA_Scenarios, H_AAA_ScenarioDataMap, H_AAA_Acts; permission family H_AAA_EntityRoles, H_AAA_UserEntityRoles, H_AAA_EntityRolePermissions, H_AAA_Permissions, H_AAA_AppTypes, H_AAA_AppTypePermissions, H_AAA_AppPermissions, H_AAA_AppClients; authentication gate H_AAA_AppTypes, H_AAA_AppTypePermissions, H_AAA_AppPermissions, H_AAA_AppClients
+  scenario table H_AAA_Scenarios; containers —; Private bridges —
+
+DATA MAP (0 rows)
+
+PLAYMATES (per act)
+  OpenSystem routes —
+
+TABLES (49)
+  H_AAA_Acts [aaa.acts]: always
+    keywords: act ActENUM, deleted RecordDeleted
+  H_AAA_AppClients [aaa.app-clients]: permission, authentication gate
+    keywords: deleted RecordDeleted
+  H_AAA_AppPermissions [aaa.app-permissions]: permission, authentication gate
+    keywords: deleted RecordDeleted
+  H_AAA_AppTypePermissions [aaa.app-type-permissions]: permission, authentication gate
+    keywords: deleted RecordDeleted
+  H_AAA_AppTypes [aaa.app-types]: permission, authentication gate
+    keywords: deleted RecordDeleted
+  H_AAA_EntityRolePermissions [aaa.entity-role-permissions]: permission
+    keywords: deleted RecordDeleted
+    layers: CallerIdentityOnly:legal 1 (hops RoleId → H_AAA_EntityRoles.Id)
+  H_AAA_EntityRoles [aaa.entity-roles]: permission
+    keywords: act ActENUM, deleted RecordDeleted
+    layers: CallerIdentityOnly:legal 0 (EntityId)
+  H_AAA_EntityScenarios [aaa.entity-scenarios]: ICT, AttributeICT, scoped
+    keywords: deleted RecordDeleted, scenario ScenarioId
+    columns: ScenarioId scenario; EntityId EIC legal (guaranteed)
+    layers: CallerIdentityOnly:legal 0 (EntityId)
+    tokens in: RelatedDown EntityId ← H_AAA_Synced_EntityProfile.Id (anchor)
+    a read records: Id; EntityId
+  H_AAA_Permissions [aaa.permissions]: permission
+    keywords: deleted RecordDeleted
+  H_AAA_ScenarioDataMap [aaa.scenario-data-map]: always
+    keywords: deleted RecordDeleted, scenario ScenarioId
+  H_AAA_Scenarios [aaa.scenarios]: always
+    keywords: deleted RecordDeleted
+  H_AAA_Synced_EntityProfile [aaa.entity-profile]: identity, scoped, identity legal
+    keywords: deleted RecordDeleted
+    layers: CallerIdentityOnly:legal 0 (Id)
+    tokens in: RelatedUp Id ← H_AAA_EntityScenarios.EntityId (row); RelatedUp Id ← H_EntityNotificationSettings.EntityId (row); RelatedUp Id ← H_EntityNotificationSettingsLog.EntityId (row); RelatedUp Id ← H_NotificationQueue.EntityId (row)
+    a read records: Id
+  H_AAA_Synced_UserInfo [aaa.user-info]: identity, scoped, identity personal
+    keywords: deleted RecordDeleted
+    layers: CallerIdentityOnly:personal 0 (Id)
+    tokens in: RelatedUp Id ← H_AAA_Synced_UserProfile.UserId (row); RelatedUp Id ← H_AAA_UserAppSettings.UserId (row); RelatedUp Id ← H_NotificationQueue.UserId (row); RelatedUp Id ← H_UserNotificationSettings.UserId (row); RelatedUp Id ← H_UserNotificationSettingsLog.UserId (row)
+    a read records: Id
+  H_AAA_Synced_UserProfile [aaa.user-profile]: ICT, AttributeICT, scoped
+    keywords: deleted RecordDeleted
+    columns: UserId EIC personal (guaranteed)
+    layers: CallerIdentityOnly:personal 0 (UserId)
+    tokens in: RelatedDown UserId ← H_AAA_Synced_UserInfo.Id (anchor)
+    a read records: Id; UserId
+  H_AAA_TableAuditConfigs [aaa.table-audit-configs]: unowned
+    keywords: deleted RecordDeleted
+  H_AAA_TableAudits [aaa.table-audits]: unowned
+  H_AAA_UserAppSettings [aaa.user-app-settings]: ICT, AttributeICT, scoped
+    keywords: deleted RecordDeleted
+    columns: UserId EIC personal (guaranteed)
+    layers: CallerIdentityOnly:personal 0 (UserId)
+    tokens in: RelatedDown UserId ← H_AAA_Synced_UserInfo.Id (anchor)
+    a read records: Id; UserId
+  H_AAA_UserEntityRoles [aaa.user-entity-roles]: permission
+    keywords: deleted RecordDeleted
+    layers: CallerIdentityOnly:personal 0 (UserId); CallerIdentityOnly:legal 1 (hops EntityRoleId → H_AAA_EntityRoles.Id)
+  H_APIs: unowned
+    keywords: deleted RecordDeleted
+  H_AppConfigs [app-configs]: unowned
+    keywords: deleted RecordDeleted
+  H_DP_ActorComponents: unowned
+    keywords: deleted RecordDeleted
+  H_DP_ComponentBases: unowned
+    keywords: deleted RecordDeleted
+  H_DP_ComponentChildren: unowned
+    keywords: deleted RecordDeleted
+  H_DP_Components: unowned
+    keywords: deleted RecordDeleted
+  H_EntityNotificationSettings [entity-notification-settings]: ICT, AttributeICT, scoped
+    keywords: deleted RecordDeleted
+    columns: EntityId EIC legal (guaranteed)
+    layers: CallerIdentityOnly:legal 0 (EntityId)
+    tokens in: RelatedDown EntityId ← H_AAA_Synced_EntityProfile.Id (anchor); RelatedUp Id ← H_EntityNotificationSettingsLog.EntityNotificationSettingId (row)
+    a read records: Id; EntityId
+  H_EntityNotificationSettingsLog: ICT, AttributeICT, scoped
+    keywords: deleted RecordDeleted
+    columns: EntityId EIC legal (guaranteed); EntityNotificationSettingId parent → H_EntityNotificationSettings
+    layers: CallerIdentityOnly:legal 0 (EntityId)
+    tokens in: RelatedDown EntityId ← H_AAA_Synced_EntityProfile.Id (anchor); RelatedDown EntityNotificationSettingId ← H_EntityNotificationSettings.Id (anchor)
+    a read records: Id; EntityId; EntityNotificationSettingId
+  H_ENUM_ActivityClasses [enum.activity-classes]: unowned
+  H_ENUM_Actors [enum.actors]: unowned
+  H_ENUM_ActorsSorts [enum.actors-sorts]: unowned
+  H_ENUM_BridgeDownModes [enum.bridge-down-modes]: unowned
+  H_ENUM_DataSourceTypes: unowned
+  H_ENUM_NotificationChannelTypes [enum.notification-channel-types]: unowned
+  H_ENUM_NotificationDigestStatuses [enum.notification-digest-statuses]: unowned
+  H_ENUM_NotificationPlatforms [enum.notification-platforms]: unowned
+  H_ENUM_NotificationStatuses [enum.notification-statuses]: unowned
+  H_ENUM_NotificationTemplates [enum.notification-templates]: unowned
+  H_ENUM_ScenarioDataMapCheckingTypes: unowned
+  H_ErrorCodes: unowned
+    keywords: deleted RecordDeleted
+  H_NotificationQueue [notification-queue]: ICT, AttributeICT, scoped
+    keywords: deleted RecordDeleted
+    columns: EntityId EIC legal; UserId EIC personal
+    layers: CallerIdentityOnly:personal 0 (UserId); CallerIdentityOnly:legal 0 (EntityId)
+    tokens in: RelatedDown EntityId ← H_AAA_Synced_EntityProfile.Id (anchor); RelatedDown UserId ← H_AAA_Synced_UserInfo.Id (anchor); RelatedUp Id ← H_NotificationRetryLog.NotificationQueueId (row)
+    a read records: Id; EntityId; UserId
+  H_NotificationRequests [notification-requests]: unowned
+    keywords: deleted RecordDeleted
+  H_NotificationRetryLog [notification-retry-log]: NAT, scoped
+    keywords: deleted RecordDeleted
+    columns: NotificationQueueId parent → H_NotificationQueue
+    layers: CallerIdentityOnly:personal 1 (hops NotificationQueueId → H_NotificationQueue.Id); CallerIdentityOnly:legal 1 (hops NotificationQueueId → H_NotificationQueue.Id)
+    tokens in: RelatedDown NotificationQueueId ← H_NotificationQueue.Id (anchor)
+    a read records: Id; NotificationQueueId
+  H_NotificationTemplateSettings [notification-template-settings]: unowned
+    keywords: deleted RecordDeleted
+  H_SYNC_DataSyncSessionDetail: unowned
+    keywords: deleted RecordDeleted
+  H_SYNC_DataSyncSessions: unowned
+    keywords: deleted RecordDeleted
+  H_UserNotificationSettings [user-notification-settings]: ICT, AttributeICT, scoped
+    keywords: deleted RecordDeleted
+    columns: UserId EIC personal (guaranteed)
+    layers: CallerIdentityOnly:personal 0 (UserId)
+    tokens in: RelatedDown UserId ← H_AAA_Synced_UserInfo.Id (anchor); RelatedUp Id ← H_UserNotificationSettingsLog.UserNotificationSettingId (row)
+    a read records: Id; UserId
+  H_UserNotificationSettingsLog: ICT, AttributeICT, scoped
+    keywords: deleted RecordDeleted
+    columns: UserId EIC personal (guaranteed); UserNotificationSettingId parent → H_UserNotificationSettings
+    layers: CallerIdentityOnly:personal 0 (UserId)
+    tokens in: RelatedDown UserId ← H_AAA_Synced_UserInfo.Id (anchor); RelatedDown UserNotificationSettingId ← H_UserNotificationSettings.Id (anchor)
+    a read records: Id; UserId; UserNotificationSettingId
+  SequelizeMeta: unowned
+  SequelizeMeta_DP: unowned
+  SequelizeMeta_SYNC: unowned
+
+HISTORY TABLES (1)
+  H_DP_ComponentsLog → H_DP_Components (ComponentId → Id)
+
+VIEWS (34)
+  Vi_BK_AAA_AllowedActPermissions: rule
+  Vi_BK_AAA_AppPermissionCheck: dead
+  Vi_BK_AAA_IdentifiedUserProfile: rule
+  Vi_BK_AAA_ScenarioDetails: rule
+  Vi_BK_AAA_UserEntityProfileCheck: rule
+  Vi_BK_AAA_UserEntityRoleCheck: rule
+  Vi_BK_AAA_UserPermissionCheck: rule
+  Vi_DPA_AppClient: dead
+  Vi_DPA_AppClientsDetail: dead
+  Vi_DPA_AppClientSummary: dead
+  Vi_DPA_AppPermission: dead
+  Vi_DPA_AppPermissionSummary: dead
+  Vi_DPA_AppType: dead
+  Vi_DPA_AppTypePermissionsSuperDetail: dead
+  Vi_DPA_AppTypeSummary: dead
+  Vi_DPA_EntityRole: rule
+  Vi_DPA_EntityRolePermissionsSuperDetail: rule
+  Vi_DPA_EntityRoleSummary: rule
+  Vi_DPA_EntityScenariosSuperDetail: rule
+  Vi_DPA_NotificationQueuesSuperDetail: rule
+  Vi_DPA_NotificationRequest: unscoped
+  Vi_DPA_NotificationRequestSummary: rule
+  Vi_DPA_Permission: rule
+  Vi_DPA_PermissionSummary: rule
+  Vi_DPA_Scenario: rule
+  Vi_DPA_ScenarioDataMapsSuperDetail: rule
+  Vi_DPA_ScenarioSummary: rule
+  Vi_DPA_UserAppSettingsSuperDetail: dead
+  Vi_DPA_UserEntityRolesSuperDetail: rule
+  Vi_DPC_AAA_RolePermissionDetail: rule
+  Vi_DPC_AAA_UserEntityRoleDetail: rule
+  Vi_DPC_ENUM_ComponentType: unscoped
+  Vi_DPC_InAppNotifications: rule
+  Vi_DPC_UserNotificationSettingsKeyed: rule
+
+WARNINGS (0)

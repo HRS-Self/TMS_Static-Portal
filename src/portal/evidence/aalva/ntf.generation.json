@@ -1,0 +1,5888 @@
+{
+ "source": "ntf",
+ "database": "HBloxNTF_DEV01",
+ "acts": {
+  "systemAct": 0,
+  "hierarchy": [],
+  "assignableTo": {
+   "personal": [],
+   "legal": []
+  }
+ },
+ "declared": {
+  "personal": "H_AAA_Synced_UserInfo",
+  "legal": "H_AAA_Synced_EntityProfile",
+  "always": [
+   "H_AAA_Scenarios",
+   "H_AAA_ScenarioDataMap",
+   "H_AAA_Acts"
+  ],
+  "permission": [
+   "H_AAA_EntityRoles",
+   "H_AAA_UserEntityRoles",
+   "H_AAA_EntityRolePermissions",
+   "H_AAA_Permissions",
+   "H_AAA_AppTypes",
+   "H_AAA_AppTypePermissions",
+   "H_AAA_AppPermissions",
+   "H_AAA_AppClients"
+  ],
+  "appGroup": [
+   "H_AAA_AppTypes",
+   "H_AAA_AppTypePermissions",
+   "H_AAA_AppPermissions",
+   "H_AAA_AppClients"
+  ],
+  "scenario": "H_AAA_Scenarios",
+  "containers": []
+ },
+ "dataMap": [],
+ "rank": {},
+ "actorTables": {},
+ "tables": [
+  {
+   "table": "H_AAA_Acts",
+   "cell": "aaa.acts",
+   "cls": "always",
+   "appGroup": false,
+   "arc": false,
+   "container": false,
+   "kw": {
+    "act": "ActENUM",
+    "deleted": "RecordDeleted"
+   },
+   "identityCols": {},
+   "identityGuaranteed": {},
+   "roles": {},
+   "actorCols": [],
+   "groups": [],
+   "scoped": false,
+   "modelled": true,
+   "columns": [
+    {
+     "name": "Id",
+     "nullable": false
+    },
+    {
+     "name": "ActENUM",
+     "nullable": false,
+     "keyword": "act"
+    },
+    {
+     "name": "IsSystemAct",
+     "nullable": false
+    },
+    {
+     "name": "HierarchyRank",
+     "nullable": true
+    },
+    {
+     "name": "AssignableToUser",
+     "nullable": false
+    },
+    {
+     "name": "AssignableToEntity",
+     "nullable": false
+    },
+    {
+     "name": "PromotedToPromotedBridgeDownModeENUM",
+     "nullable": true
+    },
+    {
+     "name": "PromotedToUnPromotedBridgeDownModeENUM",
+     "nullable": true
+    },
+    {
+     "name": "Signature",
+     "nullable": true
+    },
+    {
+     "name": "RecordKey",
+     "nullable": false
+    },
+    {
+     "name": "CreatedAt_UTC",
+     "nullable": false
+    },
+    {
+     "name": "CreatedBy",
+     "nullable": true
+    },
+    {
+     "name": "ModifiedAt_UTC",
+     "nullable": true
+    },
+    {
+     "name": "ModifiedBy",
+     "nullable": true
+    },
+    {
+     "name": "RecordDeleted",
+     "nullable": false,
+     "keyword": "deleted"
+    }
+   ],
+   "pk": [
+    "Id"
+   ],
+   "fks": [],
+   "checks": [
+    {
+     "name": "chk_aaa_acts_systemact",
+     "clause": "((`IsSystemAct` = 0) or ((`HierarchyRank` is null) and (`AssignableToUser` = 0) and (`AssignableToEntity` = 0)))"
+    }
+   ],
+   "indexes": [
+    {
+     "name": "PRIMARY",
+     "unique": true,
+     "cols": [
+      "Id"
+     ]
+    },
+    {
+     "name": "RecordKey",
+     "unique": true,
+     "cols": [
+      "RecordKey"
+     ]
+    },
+    {
+     "name": "unq_acts_live_actenum",
+     "unique": true,
+     "cols": [
+      null
+     ],
+     "exprCols": [
+      "RecordDeleted",
+      "ActENUM"
+     ]
+    },
+    {
+     "name": "unq_acts_live_hierarchyrank",
+     "unique": true,
+     "cols": [
+      null
+     ],
+     "exprCols": [
+      "RecordDeleted",
+      "HierarchyRank"
+     ]
+    },
+    {
+     "name": "unq_acts_live_systemact",
+     "unique": true,
+     "cols": [
+      null
+     ],
+     "exprCols": [
+      "RecordDeleted",
+      "IsSystemAct"
+     ]
+    }
+   ]
+  },
+  {
+   "table": "H_AAA_AppClients",
+   "cell": "aaa.app-clients",
+   "cls": "permission",
+   "appGroup": true,
+   "arc": false,
+   "container": false,
+   "kw": {
+    "deleted": "RecordDeleted"
+   },
+   "identityCols": {},
+   "identityGuaranteed": {},
+   "roles": {},
+   "actorCols": [],
+   "groups": [],
+   "scoped": false,
+   "modelled": true,
+   "columns": [
+    {
+     "name": "Id",
+     "nullable": false
+    },
+    {
+     "name": "Title",
+     "nullable": true
+    },
+    {
+     "name": "ClientId",
+     "nullable": false
+    },
+    {
+     "name": "ClientSecret",
+     "nullable": true
+    },
+    {
+     "name": "AppTypeId",
+     "nullable": false
+    },
+    {
+     "name": "IsActive",
+     "nullable": false
+    },
+    {
+     "name": "TimeZone",
+     "nullable": true
+    },
+    {
+     "name": "CreatedAt_UTC",
+     "nullable": false
+    },
+    {
+     "name": "CreatedBy",
+     "nullable": true
+    },
+    {
+     "name": "ModifiedAt_UTC",
+     "nullable": true
+    },
+    {
+     "name": "ModifiedBy",
+     "nullable": true
+    },
+    {
+     "name": "RecordDeleted",
+     "nullable": false,
+     "keyword": "deleted"
+    }
+   ],
+   "pk": [
+    "Id"
+   ],
+   "fks": [
+    {
+     "name": "fk_1827405acb205be6a3ce66d25810972f",
+     "table": "H_AAA_AppClients",
+     "cols": [
+      "AppTypeId"
+     ],
+     "ref": "H_AAA_AppTypes",
+     "refCols": [
+      "Id"
+     ]
+    }
+   ],
+   "checks": [],
+   "indexes": [
+    {
+     "name": "ClientId",
+     "unique": true,
+     "cols": [
+      "ClientId"
+     ]
+    },
+    {
+     "name": "idx_aaa_appclients_apptypeid",
+     "unique": false,
+     "cols": [
+      "AppTypeId"
+     ]
+    },
+    {
+     "name": "PRIMARY",
+     "unique": true,
+     "cols": [
+      "Id"
+     ]
+    }
+   ]
+  },
+  {
+   "table": "H_AAA_AppPermissions",
+   "cell": "aaa.app-permissions",
+   "cls": "permission",
+   "appGroup": true,
+   "arc": false,
+   "container": false,
+   "kw": {
+    "deleted": "RecordDeleted"
+   },
+   "identityCols": {},
+   "identityGuaranteed": {},
+   "roles": {},
+   "actorCols": [],
+   "groups": [],
+   "scoped": false,
+   "modelled": true,
+   "columns": [
+    {
+     "name": "Id",
+     "nullable": false
+    },
+    {
+     "name": "Title",
+     "nullable": false
+    },
+    {
+     "name": "CodeUri",
+     "nullable": false
+    },
+    {
+     "name": "CreatedAt_UTC",
+     "nullable": false
+    },
+    {
+     "name": "CreatedBy",
+     "nullable": true
+    },
+    {
+     "name": "ModifiedAt_UTC",
+     "nullable": true
+    },
+    {
+     "name": "ModifiedBy",
+     "nullable": true
+    },
+    {
+     "name": "RecordDeleted",
+     "nullable": false,
+     "keyword": "deleted"
+    }
+   ],
+   "pk": [
+    "Id"
+   ],
+   "fks": [],
+   "checks": [],
+   "indexes": [
+    {
+     "name": "PRIMARY",
+     "unique": true,
+     "cols": [
+      "Id"
+     ]
+    },
+    {
+     "name": "unq_app_permissions_code_uri",
+     "unique": true,
+     "cols": [
+      "CodeUri"
+     ]
+    }
+   ]
+  },
+  {
+   "table": "H_AAA_AppTypePermissions",
+   "cell": "aaa.app-type-permissions",
+   "cls": "permission",
+   "appGroup": true,
+   "arc": false,
+   "container": false,
+   "kw": {
+    "deleted": "RecordDeleted"
+   },
+   "identityCols": {},
+   "identityGuaranteed": {},
+   "roles": {},
+   "actorCols": [],
+   "groups": [],
+   "scoped": false,
+   "modelled": true,
+   "columns": [
+    {
+     "name": "Id",
+     "nullable": false
+    },
+    {
+     "name": "AppTypeId",
+     "nullable": false
+    },
+    {
+     "name": "AppPermissionCodeUri",
+     "nullable": false
+    },
+    {
+     "name": "Signature",
+     "nullable": true
+    },
+    {
+     "name": "CreatedAt_UTC",
+     "nullable": false
+    },
+    {
+     "name": "CreatedBy",
+     "nullable": true
+    },
+    {
+     "name": "ModifiedAt_UTC",
+     "nullable": true
+    },
+    {
+     "name": "ModifiedBy",
+     "nullable": true
+    },
+    {
+     "name": "RecordDeleted",
+     "nullable": false,
+     "keyword": "deleted"
+    }
+   ],
+   "pk": [
+    "Id"
+   ],
+   "fks": [
+    {
+     "name": "fk_b56c7a1056d85043b43d37bf24130421",
+     "table": "H_AAA_AppTypePermissions",
+     "cols": [
+      "AppPermissionCodeUri"
+     ],
+     "ref": "H_AAA_AppPermissions",
+     "refCols": [
+      "CodeUri"
+     ]
+    },
+    {
+     "name": "fk_87f3ca6afb7d5c9789a936b11c7b04e8",
+     "table": "H_AAA_AppTypePermissions",
+     "cols": [
+      "AppTypeId"
+     ],
+     "ref": "H_AAA_AppTypes",
+     "refCols": [
+      "Id"
+     ]
+    }
+   ],
+   "checks": [],
+   "indexes": [
+    {
+     "name": "idx_aaa_apptypepermissions_apppermissioncodeuri",
+     "unique": false,
+     "cols": [
+      "AppPermissionCodeUri"
+     ]
+    },
+    {
+     "name": "idx_aaa_apptypepermissions_apptypeid",
+     "unique": false,
+     "cols": [
+      "AppTypeId"
+     ]
+    },
+    {
+     "name": "PRIMARY",
+     "unique": true,
+     "cols": [
+      "Id"
+     ]
+    },
+    {
+     "name": "unq-typePermission",
+     "unique": true,
+     "cols": [
+      "AppTypeId",
+      "AppPermissionCodeUri"
+     ]
+    },
+    {
+     "name": "unq_apptypepermissions_live",
+     "unique": true,
+     "cols": [
+      null,
+      null
+     ],
+     "exprCols": [
+      "RecordDeleted",
+      "AppTypeId",
+      "AppPermissionCodeUri"
+     ]
+    }
+   ]
+  },
+  {
+   "table": "H_AAA_AppTypes",
+   "cell": "aaa.app-types",
+   "cls": "permission",
+   "appGroup": true,
+   "arc": false,
+   "container": false,
+   "kw": {
+    "deleted": "RecordDeleted"
+   },
+   "identityCols": {},
+   "identityGuaranteed": {},
+   "roles": {},
+   "actorCols": [],
+   "groups": [],
+   "scoped": false,
+   "modelled": true,
+   "columns": [
+    {
+     "name": "Id",
+     "nullable": false
+    },
+    {
+     "name": "Code",
+     "nullable": false
+    },
+    {
+     "name": "Title",
+     "nullable": true
+    },
+    {
+     "name": "CreatedAt_UTC",
+     "nullable": false
+    },
+    {
+     "name": "CreatedBy",
+     "nullable": true
+    },
+    {
+     "name": "ModifiedAt_UTC",
+     "nullable": true
+    },
+    {
+     "name": "ModifiedBy",
+     "nullable": true
+    },
+    {
+     "name": "RecordDeleted",
+     "nullable": false,
+     "keyword": "deleted"
+    }
+   ],
+   "pk": [
+    "Id"
+   ],
+   "fks": [],
+   "checks": [],
+   "indexes": [
+    {
+     "name": "PRIMARY",
+     "unique": true,
+     "cols": [
+      "Id"
+     ]
+    },
+    {
+     "name": "unq_apptypes_code_live",
+     "unique": true,
+     "cols": [
+      null
+     ],
+     "exprCols": [
+      "RecordDeleted",
+      "Code"
+     ]
+    }
+   ]
+  },
+  {
+   "table": "H_AAA_EntityRolePermissions",
+   "cell": "aaa.entity-role-permissions",
+   "cls": "permission",
+   "appGroup": false,
+   "arc": false,
+   "container": false,
+   "kw": {
+    "deleted": "RecordDeleted"
+   },
+   "identityCols": {},
+   "identityGuaranteed": {},
+   "roles": {},
+   "actorCols": [],
+   "groups": [],
+   "scoped": false,
+   "modelled": true,
+   "columns": [
+    {
+     "name": "Id",
+     "nullable": false
+    },
+    {
+     "name": "RoleId",
+     "nullable": false
+    },
+    {
+     "name": "PermissionCodeUri",
+     "nullable": false
+    },
+    {
+     "name": "Signature",
+     "nullable": true
+    },
+    {
+     "name": "CreatedAt_UTC",
+     "nullable": false
+    },
+    {
+     "name": "CreatedBy",
+     "nullable": true
+    },
+    {
+     "name": "ModifiedAt_UTC",
+     "nullable": true
+    },
+    {
+     "name": "ModifiedBy",
+     "nullable": true
+    },
+    {
+     "name": "RecordDeleted",
+     "nullable": false,
+     "keyword": "deleted"
+    }
+   ],
+   "pk": [
+    "Id"
+   ],
+   "fks": [
+    {
+     "name": "fk_80cefff5d47957b783c90f6159750346",
+     "table": "H_AAA_EntityRolePermissions",
+     "cols": [
+      "RoleId"
+     ],
+     "ref": "H_AAA_EntityRoles",
+     "refCols": [
+      "Id"
+     ]
+    },
+    {
+     "name": "fk_0b8c184a32f353a9bc14170f4f8e811a",
+     "table": "H_AAA_EntityRolePermissions",
+     "cols": [
+      "PermissionCodeUri"
+     ],
+     "ref": "H_AAA_Permissions",
+     "refCols": [
+      "CodeUri"
+     ]
+    }
+   ],
+   "checks": [],
+   "indexes": [
+    {
+     "name": "idx_aaa_entityrolepermissions_permissioncodeuri",
+     "unique": false,
+     "cols": [
+      "PermissionCodeUri"
+     ]
+    },
+    {
+     "name": "idx_aaa_entityrolepermissions_roleid",
+     "unique": false,
+     "cols": [
+      "RoleId"
+     ]
+    },
+    {
+     "name": "PRIMARY",
+     "unique": true,
+     "cols": [
+      "Id"
+     ]
+    },
+    {
+     "name": "unq_entityrolepermissions_live",
+     "unique": true,
+     "cols": [
+      null,
+      null
+     ],
+     "exprCols": [
+      "RecordDeleted",
+      "RoleId",
+      "PermissionCodeUri"
+     ]
+    }
+   ]
+  },
+  {
+   "table": "H_AAA_EntityRoles",
+   "cell": "aaa.entity-roles",
+   "cls": "permission",
+   "appGroup": false,
+   "arc": false,
+   "container": false,
+   "kw": {
+    "act": "ActENUM",
+    "deleted": "RecordDeleted"
+   },
+   "identityCols": {},
+   "identityGuaranteed": {},
+   "roles": {},
+   "actorCols": [],
+   "groups": [],
+   "scoped": false,
+   "modelled": true,
+   "columns": [
+    {
+     "name": "Id",
+     "nullable": false
+    },
+    {
+     "name": "Title",
+     "nullable": false
+    },
+    {
+     "name": "EntityId",
+     "nullable": false
+    },
+    {
+     "name": "ActENUM",
+     "nullable": false,
+     "keyword": "act"
+    },
+    {
+     "name": "IsDefault",
+     "nullable": false,
+     "keyword": "default"
+    },
+    {
+     "name": "CreatedAt_UTC",
+     "nullable": false
+    },
+    {
+     "name": "CreatedBy",
+     "nullable": true
+    },
+    {
+     "name": "ModifiedAt_UTC",
+     "nullable": true
+    },
+    {
+     "name": "ModifiedBy",
+     "nullable": true
+    },
+    {
+     "name": "RecordDeleted",
+     "nullable": false,
+     "keyword": "deleted"
+    }
+   ],
+   "pk": [
+    "Id"
+   ],
+   "fks": [
+    {
+     "name": "fk_entity_roles_entity_scenario",
+     "table": "H_AAA_EntityRoles",
+     "cols": [
+      "EntityId",
+      "ActENUM"
+     ],
+     "ref": "H_AAA_EntityScenarios",
+     "refCols": [
+      "EntityId",
+      "PermittedActENUM"
+     ]
+    }
+   ],
+   "checks": [],
+   "indexes": [
+    {
+     "name": "idx_aaa_entityroles_actenum",
+     "unique": false,
+     "cols": [
+      "ActENUM"
+     ]
+    },
+    {
+     "name": "idx_aaa_entityroles_entityid_actenum",
+     "unique": false,
+     "cols": [
+      "EntityId",
+      "ActENUM"
+     ]
+    },
+    {
+     "name": "PRIMARY",
+     "unique": true,
+     "cols": [
+      "Id"
+     ]
+    },
+    {
+     "name": "unq_entity_roles_single_default_per_act",
+     "unique": true,
+     "cols": [
+      null
+     ],
+     "exprCols": [
+      "IsDefault",
+      "RecordDeleted",
+      "ActENUM"
+     ]
+    },
+    {
+     "name": "unq_entityroles_title_live",
+     "unique": true,
+     "cols": [
+      null,
+      null
+     ],
+     "exprCols": [
+      "RecordDeleted",
+      "EntityId",
+      "Title"
+     ]
+    }
+   ]
+  },
+  {
+   "table": "H_AAA_EntityScenarios",
+   "cell": "aaa.entity-scenarios",
+   "cls": "ICT",
+   "appGroup": false,
+   "arc": false,
+   "container": false,
+   "kw": {
+    "deleted": "RecordDeleted",
+    "scenario": "ScenarioId"
+   },
+   "identityCols": {
+    "EntityId": "legal"
+   },
+   "identityGuaranteed": {
+    "EntityId": true
+   },
+   "roles": {
+    "ScenarioId": {
+     "kind": "scenario"
+    },
+    "EntityId": {
+     "kind": "identity",
+     "level": "legal"
+    }
+   },
+   "actorCols": [],
+   "groups": [],
+   "scoped": true,
+   "flavor": "AttributeICT",
+   "modelled": true,
+   "columns": [
+    {
+     "name": "Id",
+     "nullable": false
+    },
+    {
+     "name": "EntityId",
+     "nullable": false
+    },
+    {
+     "name": "PermittedActENUM",
+     "nullable": false
+    },
+    {
+     "name": "ScenarioId",
+     "nullable": false
+    },
+    {
+     "name": "RecordKey",
+     "nullable": true
+    },
+    {
+     "name": "CreatedAt_UTC",
+     "nullable": false
+    },
+    {
+     "name": "CreatedBy",
+     "nullable": true
+    },
+    {
+     "name": "ModifiedAt_UTC",
+     "nullable": true
+    },
+    {
+     "name": "ModifiedBy",
+     "nullable": true
+    },
+    {
+     "name": "RecordDeleted",
+     "nullable": false,
+     "keyword": "deleted"
+    }
+   ],
+   "pk": [
+    "Id"
+   ],
+   "fks": [
+    {
+     "name": "fk_34532e3c334f527487d3f59493f89962",
+     "table": "H_AAA_EntityScenarios",
+     "cols": [
+      "ScenarioId"
+     ],
+     "ref": "H_AAA_Scenarios",
+     "refCols": [
+      "Id"
+     ]
+    },
+    {
+     "name": "fk_7baae7efd65c5c52ae2f0fd55cca9637",
+     "table": "H_AAA_EntityScenarios",
+     "cols": [
+      "EntityId"
+     ],
+     "ref": "H_AAA_Synced_EntityProfile",
+     "refCols": [
+      "Id"
+     ]
+    }
+   ],
+   "checks": [],
+   "indexes": [
+    {
+     "name": "idx_98413c401e3f5fb9af31949039ff2db3",
+     "unique": false,
+     "cols": [
+      "EntityId"
+     ]
+    },
+    {
+     "name": "idx_aaa_entityscenarios_permittedactenum",
+     "unique": false,
+     "cols": [
+      "PermittedActENUM"
+     ]
+    },
+    {
+     "name": "idx_aaa_entityscenarios_scenarioid",
+     "unique": false,
+     "cols": [
+      "ScenarioId"
+     ]
+    },
+    {
+     "name": "PRIMARY",
+     "unique": true,
+     "cols": [
+      "Id"
+     ]
+    },
+    {
+     "name": "unq_aaa_entityscenarios_entityid_permittedactenum_scenarioid",
+     "unique": true,
+     "cols": [
+      "EntityId",
+      "PermittedActENUM",
+      "ScenarioId"
+     ]
+    }
+   ]
+  },
+  {
+   "table": "H_AAA_Permissions",
+   "cell": "aaa.permissions",
+   "cls": "permission",
+   "appGroup": false,
+   "arc": false,
+   "container": false,
+   "kw": {
+    "deleted": "RecordDeleted"
+   },
+   "identityCols": {},
+   "identityGuaranteed": {},
+   "roles": {},
+   "actorCols": [],
+   "groups": [],
+   "scoped": false,
+   "modelled": true,
+   "columns": [
+    {
+     "name": "Id",
+     "nullable": false
+    },
+    {
+     "name": "Title",
+     "nullable": false
+    },
+    {
+     "name": "CodeUri",
+     "nullable": false
+    },
+    {
+     "name": "CreatedAt_UTC",
+     "nullable": false
+    },
+    {
+     "name": "CreatedBy",
+     "nullable": true
+    },
+    {
+     "name": "ModifiedAt_UTC",
+     "nullable": true
+    },
+    {
+     "name": "ModifiedBy",
+     "nullable": true
+    },
+    {
+     "name": "RecordDeleted",
+     "nullable": false,
+     "keyword": "deleted"
+    }
+   ],
+   "pk": [
+    "Id"
+   ],
+   "fks": [],
+   "checks": [],
+   "indexes": [
+    {
+     "name": "PRIMARY",
+     "unique": true,
+     "cols": [
+      "Id"
+     ]
+    },
+    {
+     "name": "unq_permissions_code_uri",
+     "unique": true,
+     "cols": [
+      "CodeUri"
+     ]
+    }
+   ]
+  },
+  {
+   "table": "H_AAA_ScenarioDataMap",
+   "cell": "aaa.scenario-data-map",
+   "cls": "always",
+   "appGroup": false,
+   "arc": false,
+   "container": false,
+   "kw": {
+    "deleted": "RecordDeleted",
+    "scenario": "ScenarioId"
+   },
+   "identityCols": {},
+   "identityGuaranteed": {},
+   "roles": {},
+   "actorCols": [],
+   "groups": [],
+   "scoped": false,
+   "modelled": true,
+   "columns": [
+    {
+     "name": "Id",
+     "nullable": false
+    },
+    {
+     "name": "ScenarioId",
+     "nullable": false
+    },
+    {
+     "name": "TargetActENUM",
+     "nullable": false
+    },
+    {
+     "name": "PermitTableName",
+     "nullable": true
+    },
+    {
+     "name": "PermitEntityFieldName",
+     "nullable": true
+    },
+    {
+     "name": "IsPublicWithinScenario",
+     "nullable": false
+    },
+    {
+     "name": "SourceDataType",
+     "nullable": true
+    },
+    {
+     "name": "EntityId",
+     "nullable": true
+    },
+    {
+     "name": "BaseTableName",
+     "nullable": true
+    },
+    {
+     "name": "BaseTargetColumn",
+     "nullable": true
+    },
+    {
+     "name": "JoinerActENUM",
+     "nullable": true
+    },
+    {
+     "name": "BridgeTableName",
+     "nullable": true
+    },
+    {
+     "name": "BridgeJoinerColumn",
+     "nullable": true
+    },
+    {
+     "name": "BridgeTargetColumn",
+     "nullable": true
+    },
+    {
+     "name": "CachedQuerySQL",
+     "nullable": true
+    },
+    {
+     "name": "CachedQueryHash",
+     "nullable": true
+    },
+    {
+     "name": "Signature",
+     "nullable": true
+    },
+    {
+     "name": "CreatedAt_UTC",
+     "nullable": false
+    },
+    {
+     "name": "CreatedBy",
+     "nullable": true
+    },
+    {
+     "name": "ModifiedAt_UTC",
+     "nullable": true
+    },
+    {
+     "name": "ModifiedBy",
+     "nullable": true
+    },
+    {
+     "name": "RecordDeleted",
+     "nullable": false,
+     "keyword": "deleted"
+    }
+   ],
+   "pk": [
+    "Id"
+   ],
+   "fks": [
+    {
+     "name": "fk_3181e5806c8950a2a5ec8141ccb7f788",
+     "table": "H_AAA_ScenarioDataMap",
+     "cols": [
+      "ScenarioId"
+     ],
+     "ref": "H_AAA_Scenarios",
+     "refCols": [
+      "Id"
+     ]
+    },
+    {
+     "name": "fk_scenariodatamap_entity",
+     "table": "H_AAA_ScenarioDataMap",
+     "cols": [
+      "EntityId"
+     ],
+     "ref": "H_AAA_Synced_EntityProfile",
+     "refCols": [
+      "Id"
+     ]
+    }
+   ],
+   "checks": [
+    {
+     "name": "chk_aaa_scenariodatamap_no_systemact",
+     "clause": "(`TargetActENUM` <> 0)"
+    }
+   ],
+   "indexes": [
+    {
+     "name": "fk_scenariodatamap_entity",
+     "unique": false,
+     "cols": [
+      "EntityId"
+     ]
+    },
+    {
+     "name": "idx_aaa_scenariodatamap_joineractenum",
+     "unique": false,
+     "cols": [
+      "JoinerActENUM"
+     ]
+    },
+    {
+     "name": "idx_aaa_scenariodatamap_scenarioid",
+     "unique": false,
+     "cols": [
+      "ScenarioId"
+     ]
+    },
+    {
+     "name": "idx_aaa_scenariodatamap_targetactenum",
+     "unique": false,
+     "cols": [
+      "TargetActENUM"
+     ]
+    },
+    {
+     "name": "PRIMARY",
+     "unique": true,
+     "cols": [
+      "Id"
+     ]
+    },
+    {
+     "name": "unq_scenariodatamap_live",
+     "unique": true,
+     "cols": [
+      null,
+      null
+     ],
+     "exprCols": [
+      "RecordDeleted",
+      "ScenarioId",
+      "TargetActENUM"
+     ]
+    }
+   ]
+  },
+  {
+   "table": "H_AAA_Scenarios",
+   "cell": "aaa.scenarios",
+   "cls": "always",
+   "appGroup": false,
+   "arc": false,
+   "container": false,
+   "kw": {
+    "deleted": "RecordDeleted"
+   },
+   "identityCols": {},
+   "identityGuaranteed": {},
+   "roles": {},
+   "actorCols": [],
+   "groups": [],
+   "scoped": false,
+   "modelled": true,
+   "columns": [
+    {
+     "name": "Id",
+     "nullable": false
+    },
+    {
+     "name": "Description",
+     "nullable": true
+    },
+    {
+     "name": "ActivityClassENUM",
+     "nullable": false
+    },
+    {
+     "name": "ClientEntityId",
+     "nullable": false
+    },
+    {
+     "name": "RecordKey",
+     "nullable": false
+    },
+    {
+     "name": "CreatedAt_UTC",
+     "nullable": false
+    },
+    {
+     "name": "CreatedBy",
+     "nullable": true
+    },
+    {
+     "name": "ModifiedAt_UTC",
+     "nullable": true
+    },
+    {
+     "name": "ModifiedBy",
+     "nullable": true
+    },
+    {
+     "name": "RecordDeleted",
+     "nullable": false,
+     "keyword": "deleted"
+    }
+   ],
+   "pk": [
+    "Id"
+   ],
+   "fks": [
+    {
+     "name": "fk_96c9ad1b994f5260a0a5612fee99c796",
+     "table": "H_AAA_Scenarios",
+     "cols": [
+      "ClientEntityId"
+     ],
+     "ref": "H_AAA_Synced_EntityProfile",
+     "refCols": [
+      "Id"
+     ]
+    }
+   ],
+   "checks": [],
+   "indexes": [
+    {
+     "name": "idx_aaa_scenarios_cliententityid_activityclassenum",
+     "unique": false,
+     "cols": [
+      "ClientEntityId",
+      "ActivityClassENUM"
+     ]
+    },
+    {
+     "name": "PRIMARY",
+     "unique": true,
+     "cols": [
+      "Id"
+     ]
+    },
+    {
+     "name": "RecordKey",
+     "unique": true,
+     "cols": [
+      "RecordKey"
+     ]
+    },
+    {
+     "name": "unq_aaa_scenarios_activityclassenum_cliententityid",
+     "unique": true,
+     "cols": [
+      "ActivityClassENUM",
+      "ClientEntityId"
+     ]
+    }
+   ]
+  },
+  {
+   "table": "H_AAA_Synced_EntityProfile",
+   "cell": "aaa.entity-profile",
+   "cls": "identity",
+   "appGroup": false,
+   "arc": false,
+   "container": false,
+   "kw": {
+    "deleted": "RecordDeleted"
+   },
+   "identityCols": {},
+   "identityGuaranteed": {},
+   "roles": {},
+   "actorCols": [],
+   "groups": [],
+   "scoped": true,
+   "identityLevel": "legal",
+   "modelled": true,
+   "columns": [
+    {
+     "name": "Id",
+     "nullable": false
+    },
+    {
+     "name": "PartyCode",
+     "nullable": true
+    },
+    {
+     "name": "Title",
+     "nullable": false
+    },
+    {
+     "name": "Address_fsx",
+     "nullable": true
+    },
+    {
+     "name": "City",
+     "nullable": true
+    },
+    {
+     "name": "Province",
+     "nullable": true
+    },
+    {
+     "name": "Country",
+     "nullable": true
+    },
+    {
+     "name": "PostalCode_fsx",
+     "nullable": true
+    },
+    {
+     "name": "Phone_fsx",
+     "nullable": true
+    },
+    {
+     "name": "Phone_hash",
+     "nullable": true
+    },
+    {
+     "name": "FaxNumber_fsx",
+     "nullable": true
+    },
+    {
+     "name": "Email_fsx",
+     "nullable": true
+    },
+    {
+     "name": "Email_hash",
+     "nullable": true
+    },
+    {
+     "name": "BusinessReferenceNo",
+     "nullable": true
+    },
+    {
+     "name": "RecordKey",
+     "nullable": false
+    },
+    {
+     "name": "CreatedAt_UTC",
+     "nullable": false
+    },
+    {
+     "name": "CreatedBy",
+     "nullable": true
+    },
+    {
+     "name": "ModifiedAt_UTC",
+     "nullable": true
+    },
+    {
+     "name": "ModifiedBy",
+     "nullable": true
+    },
+    {
+     "name": "RecordDeleted",
+     "nullable": false,
+     "keyword": "deleted"
+    }
+   ],
+   "pk": [
+    "Id"
+   ],
+   "fks": [],
+   "checks": [],
+   "indexes": [
+    {
+     "name": "idx_aaa_entityprofile_email_hash",
+     "unique": false,
+     "cols": [
+      "Email_hash"
+     ]
+    },
+    {
+     "name": "idx_aaa_entityprofile_phone_hash",
+     "unique": false,
+     "cols": [
+      "Phone_hash"
+     ]
+    },
+    {
+     "name": "PartyCode",
+     "unique": true,
+     "cols": [
+      "PartyCode"
+     ]
+    },
+    {
+     "name": "PRIMARY",
+     "unique": true,
+     "cols": [
+      "Id"
+     ]
+    },
+    {
+     "name": "RecordKey",
+     "unique": true,
+     "cols": [
+      "RecordKey"
+     ]
+    },
+    {
+     "name": "unq_aaa_entityprofile_businessreferenceno",
+     "unique": true,
+     "cols": [
+      "BusinessReferenceNo"
+     ]
+    }
+   ]
+  },
+  {
+   "table": "H_AAA_Synced_UserInfo",
+   "cell": "aaa.user-info",
+   "cls": "identity",
+   "appGroup": false,
+   "arc": false,
+   "container": false,
+   "kw": {
+    "deleted": "RecordDeleted"
+   },
+   "identityCols": {},
+   "identityGuaranteed": {},
+   "roles": {},
+   "actorCols": [],
+   "groups": [],
+   "scoped": true,
+   "identityLevel": "personal",
+   "modelled": true,
+   "columns": [
+    {
+     "name": "Id",
+     "nullable": false
+    },
+    {
+     "name": "Firstname_fsx",
+     "nullable": true
+    },
+    {
+     "name": "Lastname_fsx",
+     "nullable": true
+    },
+    {
+     "name": "Username",
+     "nullable": true
+    },
+    {
+     "name": "Email_fsx",
+     "nullable": true
+    },
+    {
+     "name": "Email_hash",
+     "nullable": true
+    },
+    {
+     "name": "EmailConfirmed",
+     "nullable": false
+    },
+    {
+     "name": "CellPhone_fsx",
+     "nullable": true
+    },
+    {
+     "name": "CellPhone_hash",
+     "nullable": true
+    },
+    {
+     "name": "CellPhoneConfirmed",
+     "nullable": false
+    },
+    {
+     "name": "IssuedBy",
+     "nullable": true
+    },
+    {
+     "name": "IssuedVia",
+     "nullable": true
+    },
+    {
+     "name": "RecordKey",
+     "nullable": false
+    },
+    {
+     "name": "CreatedAt_UTC",
+     "nullable": false
+    },
+    {
+     "name": "CreatedBy",
+     "nullable": true
+    },
+    {
+     "name": "ModifiedAt_UTC",
+     "nullable": true
+    },
+    {
+     "name": "ModifiedBy",
+     "nullable": true
+    },
+    {
+     "name": "RecordDeleted",
+     "nullable": false,
+     "keyword": "deleted"
+    }
+   ],
+   "pk": [
+    "Id"
+   ],
+   "fks": [],
+   "checks": [],
+   "indexes": [
+    {
+     "name": "idx_userinfo_cellphone_hash",
+     "unique": false,
+     "cols": [
+      "CellPhone_hash"
+     ]
+    },
+    {
+     "name": "idx_userinfo_email_hash",
+     "unique": false,
+     "cols": [
+      "Email_hash"
+     ]
+    },
+    {
+     "name": "idx_userinfo_username",
+     "unique": false,
+     "cols": [
+      "Username"
+     ]
+    },
+    {
+     "name": "PRIMARY",
+     "unique": true,
+     "cols": [
+      "Id"
+     ]
+    },
+    {
+     "name": "RecordKey",
+     "unique": true,
+     "cols": [
+      "RecordKey"
+     ]
+    },
+    {
+     "name": "unq_userinfo_cellphone_hash_live",
+     "unique": true,
+     "cols": [
+      null
+     ],
+     "exprCols": [
+      "RecordDeleted",
+      "CellPhone_hash"
+     ]
+    },
+    {
+     "name": "unq_userinfo_email_hash_live",
+     "unique": true,
+     "cols": [
+      null
+     ],
+     "exprCols": [
+      "RecordDeleted",
+      "Email_hash"
+     ]
+    },
+    {
+     "name": "unq_userinfo_username_live",
+     "unique": true,
+     "cols": [
+      null
+     ],
+     "exprCols": [
+      "RecordDeleted",
+      "Username"
+     ]
+    }
+   ]
+  },
+  {
+   "table": "H_AAA_Synced_UserProfile",
+   "cell": "aaa.user-profile",
+   "cls": "ICT",
+   "appGroup": false,
+   "arc": false,
+   "container": false,
+   "kw": {
+    "deleted": "RecordDeleted"
+   },
+   "identityCols": {
+    "UserId": "personal"
+   },
+   "identityGuaranteed": {
+    "UserId": true
+   },
+   "roles": {
+    "UserId": {
+     "kind": "identity",
+     "level": "personal"
+    }
+   },
+   "actorCols": [],
+   "groups": [],
+   "scoped": true,
+   "flavor": "AttributeICT",
+   "modelled": true,
+   "columns": [
+    {
+     "name": "Id",
+     "nullable": false
+    },
+    {
+     "name": "UserId",
+     "nullable": false
+    },
+    {
+     "name": "Address_fsx",
+     "nullable": true
+    },
+    {
+     "name": "City",
+     "nullable": true
+    },
+    {
+     "name": "Province",
+     "nullable": true
+    },
+    {
+     "name": "Country",
+     "nullable": true
+    },
+    {
+     "name": "Language",
+     "nullable": true
+    },
+    {
+     "name": "TimeZone",
+     "nullable": true
+    },
+    {
+     "name": "Currency",
+     "nullable": true
+    },
+    {
+     "name": "SignatureUri",
+     "nullable": true
+    },
+    {
+     "name": "PhotoUri",
+     "nullable": true
+    },
+    {
+     "name": "PostalCode_fsx",
+     "nullable": true
+    },
+    {
+     "name": "BirthDate_fsx",
+     "nullable": true
+    },
+    {
+     "name": "Notification_SMS_fsx",
+     "nullable": true
+    },
+    {
+     "name": "Notification_SMS_hash",
+     "nullable": true
+    },
+    {
+     "name": "Notification_SMSConfirmed",
+     "nullable": false
+    },
+    {
+     "name": "Notification_Phone_fsx",
+     "nullable": true
+    },
+    {
+     "name": "Notification_Phone_hash",
+     "nullable": true
+    },
+    {
+     "name": "Notification_PhoneConfirmed",
+     "nullable": false
+    },
+    {
+     "name": "Notification_Email_fsx",
+     "nullable": true
+    },
+    {
+     "name": "Notification_Email_hash",
+     "nullable": true
+    },
+    {
+     "name": "Notification_EmailConfirmed",
+     "nullable": false
+    },
+    {
+     "name": "Notification_WhatsApp_fsx",
+     "nullable": true
+    },
+    {
+     "name": "Notification_WhatsApp_hash",
+     "nullable": true
+    },
+    {
+     "name": "Notification_WhatsAppConfirmed",
+     "nullable": false
+    },
+    {
+     "name": "RecordKey",
+     "nullable": false
+    },
+    {
+     "name": "CreatedAt_UTC",
+     "nullable": false
+    },
+    {
+     "name": "CreatedBy",
+     "nullable": true
+    },
+    {
+     "name": "ModifiedAt_UTC",
+     "nullable": true
+    },
+    {
+     "name": "ModifiedBy",
+     "nullable": true
+    },
+    {
+     "name": "RecordDeleted",
+     "nullable": false,
+     "keyword": "deleted"
+    }
+   ],
+   "pk": [
+    "Id"
+   ],
+   "fks": [
+    {
+     "name": "fk_ea76a6ff530c5f1cb115f1d1a04870c6",
+     "table": "H_AAA_Synced_UserProfile",
+     "cols": [
+      "UserId"
+     ],
+     "ref": "H_AAA_Synced_UserInfo",
+     "refCols": [
+      "Id"
+     ]
+    }
+   ],
+   "checks": [
+    {
+     "name": "chk_aaa_userprofile_currency_iso",
+     "clause": "((`Currency` is null) or regexp_like((`Currency` collate ascii_bin),_ascii\\'^[A-Z]{3}$\\'))"
+    }
+   ],
+   "indexes": [
+    {
+     "name": "idx_aaa_userprofile_notification_email_hash",
+     "unique": false,
+     "cols": [
+      "Notification_Email_hash"
+     ]
+    },
+    {
+     "name": "idx_aaa_userprofile_notification_phone_hash",
+     "unique": false,
+     "cols": [
+      "Notification_Phone_hash"
+     ]
+    },
+    {
+     "name": "idx_aaa_userprofile_notification_sms_hash",
+     "unique": false,
+     "cols": [
+      "Notification_SMS_hash"
+     ]
+    },
+    {
+     "name": "idx_aaa_userprofile_notification_whatsapp_hash",
+     "unique": false,
+     "cols": [
+      "Notification_WhatsApp_hash"
+     ]
+    },
+    {
+     "name": "PRIMARY",
+     "unique": true,
+     "cols": [
+      "Id"
+     ]
+    },
+    {
+     "name": "RecordKey",
+     "unique": true,
+     "cols": [
+      "RecordKey"
+     ]
+    },
+    {
+     "name": "UserId",
+     "unique": true,
+     "cols": [
+      "UserId"
+     ]
+    }
+   ]
+  },
+  {
+   "table": "H_AAA_TableAuditConfigs",
+   "cell": "aaa.table-audit-configs",
+   "cls": "unowned",
+   "appGroup": false,
+   "arc": false,
+   "container": false,
+   "kw": {
+    "deleted": "RecordDeleted"
+   },
+   "identityCols": {},
+   "identityGuaranteed": {},
+   "roles": {},
+   "actorCols": [],
+   "groups": [],
+   "scoped": false,
+   "modelled": true,
+   "columns": [
+    {
+     "name": "Id",
+     "nullable": false
+    },
+    {
+     "name": "TableName",
+     "nullable": false
+    },
+    {
+     "name": "IsActive",
+     "nullable": false
+    },
+    {
+     "name": "IsIndividualManaged",
+     "nullable": false
+    },
+    {
+     "name": "Signature",
+     "nullable": true
+    },
+    {
+     "name": "CreatedAt_UTC",
+     "nullable": false
+    },
+    {
+     "name": "CreatedBy",
+     "nullable": true
+    },
+    {
+     "name": "ModifiedAt_UTC",
+     "nullable": true
+    },
+    {
+     "name": "ModifiedBy",
+     "nullable": true
+    },
+    {
+     "name": "RecordDeleted",
+     "nullable": false,
+     "keyword": "deleted"
+    }
+   ],
+   "pk": [
+    "Id"
+   ],
+   "fks": [],
+   "checks": [],
+   "indexes": [
+    {
+     "name": "PRIMARY",
+     "unique": true,
+     "cols": [
+      "Id"
+     ]
+    },
+    {
+     "name": "unq_tableauditconfigs_live",
+     "unique": true,
+     "cols": [
+      null
+     ],
+     "exprCols": [
+      "RecordDeleted",
+      "TableName"
+     ]
+    }
+   ]
+  },
+  {
+   "table": "H_AAA_TableAudits",
+   "cell": "aaa.table-audits",
+   "cls": "unowned",
+   "appGroup": false,
+   "arc": false,
+   "container": false,
+   "kw": {},
+   "identityCols": {},
+   "identityGuaranteed": {},
+   "roles": {},
+   "actorCols": [],
+   "groups": [],
+   "scoped": false,
+   "modelled": true,
+   "columns": [
+    {
+     "name": "Id",
+     "nullable": false
+    },
+    {
+     "name": "TableName",
+     "nullable": false
+    },
+    {
+     "name": "TableRowId",
+     "nullable": false
+    },
+    {
+     "name": "Actor",
+     "nullable": true
+    },
+    {
+     "name": "Action",
+     "nullable": false
+    },
+    {
+     "name": "PreviousData",
+     "nullable": true
+    },
+    {
+     "name": "CurrentData",
+     "nullable": true
+    },
+    {
+     "name": "CreatedAt_UTC",
+     "nullable": false
+    }
+   ],
+   "pk": [
+    "Id"
+   ],
+   "fks": [],
+   "checks": [],
+   "indexes": [
+    {
+     "name": "idx_tableaudits_row",
+     "unique": false,
+     "cols": [
+      "TableName",
+      "TableRowId",
+      "CreatedAt_UTC"
+     ]
+    },
+    {
+     "name": "PRIMARY",
+     "unique": true,
+     "cols": [
+      "Id"
+     ]
+    }
+   ]
+  },
+  {
+   "table": "H_AAA_UserAppSettings",
+   "cell": "aaa.user-app-settings",
+   "cls": "ICT",
+   "appGroup": false,
+   "arc": false,
+   "container": false,
+   "kw": {
+    "deleted": "RecordDeleted"
+   },
+   "identityCols": {
+    "UserId": "personal"
+   },
+   "identityGuaranteed": {
+    "UserId": true
+   },
+   "roles": {
+    "UserId": {
+     "kind": "identity",
+     "level": "personal"
+    }
+   },
+   "actorCols": [],
+   "groups": [],
+   "scoped": true,
+   "flavor": "AttributeICT",
+   "modelled": true,
+   "columns": [
+    {
+     "name": "Id",
+     "nullable": false
+    },
+    {
+     "name": "UserId",
+     "nullable": false
+    },
+    {
+     "name": "AppClientId",
+     "nullable": false
+    },
+    {
+     "name": "Setting_fsx",
+     "nullable": true
+    },
+    {
+     "name": "CreatedAt_UTC",
+     "nullable": false
+    },
+    {
+     "name": "CreatedBy",
+     "nullable": true
+    },
+    {
+     "name": "ModifiedAt_UTC",
+     "nullable": true
+    },
+    {
+     "name": "ModifiedBy",
+     "nullable": true
+    },
+    {
+     "name": "RecordDeleted",
+     "nullable": false,
+     "keyword": "deleted"
+    }
+   ],
+   "pk": [
+    "Id"
+   ],
+   "fks": [
+    {
+     "name": "fk_user_app_settings_app_client",
+     "table": "H_AAA_UserAppSettings",
+     "cols": [
+      "AppClientId"
+     ],
+     "ref": "H_AAA_AppClients",
+     "refCols": [
+      "Id"
+     ]
+    },
+    {
+     "name": "fk_user_app_settings_user_info",
+     "table": "H_AAA_UserAppSettings",
+     "cols": [
+      "UserId"
+     ],
+     "ref": "H_AAA_Synced_UserInfo",
+     "refCols": [
+      "Id"
+     ]
+    }
+   ],
+   "checks": [],
+   "indexes": [
+    {
+     "name": "fk_UserAppSettings_AppClients_idx",
+     "unique": false,
+     "cols": [
+      "AppClientId"
+     ]
+    },
+    {
+     "name": "idx_user_app_settings_app_client_id",
+     "unique": false,
+     "cols": [
+      "AppClientId"
+     ]
+    },
+    {
+     "name": "idx_user_app_settings_user_id",
+     "unique": false,
+     "cols": [
+      "UserId"
+     ]
+    },
+    {
+     "name": "PRIMARY",
+     "unique": true,
+     "cols": [
+      "Id"
+     ]
+    },
+    {
+     "name": "unq_user_App",
+     "unique": true,
+     "cols": [
+      "UserId",
+      "AppClientId",
+      "RecordDeleted"
+     ]
+    },
+    {
+     "name": "unq_user_app_settings_live",
+     "unique": true,
+     "cols": [
+      null,
+      null
+     ],
+     "exprCols": [
+      "RecordDeleted",
+      "UserId",
+      "AppClientId"
+     ]
+    },
+    {
+     "name": "unq_user_app_settings_user_app_record_deleted",
+     "unique": true,
+     "cols": [
+      "UserId",
+      "AppClientId",
+      "RecordDeleted"
+     ]
+    },
+    {
+     "name": "UserId",
+     "unique": true,
+     "cols": [
+      "UserId"
+     ]
+    }
+   ]
+  },
+  {
+   "table": "H_AAA_UserEntityRoles",
+   "cell": "aaa.user-entity-roles",
+   "cls": "permission",
+   "appGroup": false,
+   "arc": false,
+   "container": false,
+   "kw": {
+    "deleted": "RecordDeleted"
+   },
+   "identityCols": {},
+   "identityGuaranteed": {},
+   "roles": {},
+   "actorCols": [],
+   "groups": [],
+   "scoped": false,
+   "modelled": true,
+   "columns": [
+    {
+     "name": "Id",
+     "nullable": false
+    },
+    {
+     "name": "UserId",
+     "nullable": false
+    },
+    {
+     "name": "EntityRoleId",
+     "nullable": false
+    },
+    {
+     "name": "CreatedAt_UTC",
+     "nullable": false
+    },
+    {
+     "name": "CreatedBy",
+     "nullable": true
+    },
+    {
+     "name": "ModifiedAt_UTC",
+     "nullable": true
+    },
+    {
+     "name": "ModifiedBy",
+     "nullable": true
+    },
+    {
+     "name": "RecordDeleted",
+     "nullable": false,
+     "keyword": "deleted"
+    }
+   ],
+   "pk": [
+    "Id"
+   ],
+   "fks": [
+    {
+     "name": "fk_15dfb14c346d55bda757506cbf287f8f",
+     "table": "H_AAA_UserEntityRoles",
+     "cols": [
+      "EntityRoleId"
+     ],
+     "ref": "H_AAA_EntityRoles",
+     "refCols": [
+      "Id"
+     ]
+    },
+    {
+     "name": "fk_411d58565d2552e19e469c59d78b7385",
+     "table": "H_AAA_UserEntityRoles",
+     "cols": [
+      "UserId"
+     ],
+     "ref": "H_AAA_Synced_UserInfo",
+     "refCols": [
+      "Id"
+     ]
+    }
+   ],
+   "checks": [],
+   "indexes": [
+    {
+     "name": "idx_aaa_userentityroles_entityroleid",
+     "unique": false,
+     "cols": [
+      "EntityRoleId"
+     ]
+    },
+    {
+     "name": "idx_aaa_userentityroles_userid",
+     "unique": false,
+     "cols": [
+      "UserId"
+     ]
+    },
+    {
+     "name": "PRIMARY",
+     "unique": true,
+     "cols": [
+      "Id"
+     ]
+    },
+    {
+     "name": "unq_userentityroles_live",
+     "unique": true,
+     "cols": [
+      null,
+      null
+     ],
+     "exprCols": [
+      "RecordDeleted",
+      "UserId",
+      "EntityRoleId"
+     ]
+    }
+   ]
+  },
+  {
+   "table": "H_APIs",
+   "cell": "H_APIs",
+   "cls": "unowned",
+   "appGroup": false,
+   "arc": false,
+   "container": false,
+   "kw": {
+    "deleted": "RecordDeleted"
+   },
+   "identityCols": {},
+   "identityGuaranteed": {},
+   "roles": {},
+   "actorCols": [],
+   "groups": [],
+   "scoped": false,
+   "modelled": false,
+   "columns": [
+    {
+     "name": "Id",
+     "nullable": false
+    },
+    {
+     "name": "APIId",
+     "nullable": false
+    },
+    {
+     "name": "Protocol",
+     "nullable": true
+    },
+    {
+     "name": "Host",
+     "nullable": true
+    },
+    {
+     "name": "Port",
+     "nullable": true
+    },
+    {
+     "name": "Version",
+     "nullable": true
+    },
+    {
+     "name": "ModuleId",
+     "nullable": true
+    },
+    {
+     "name": "Path",
+     "nullable": false
+    },
+    {
+     "name": "Name",
+     "nullable": false
+    },
+    {
+     "name": "Signature",
+     "nullable": true
+    },
+    {
+     "name": "CreatedAt_UTC",
+     "nullable": false
+    },
+    {
+     "name": "CreatedBy",
+     "nullable": true
+    },
+    {
+     "name": "ModifiedAt_UTC",
+     "nullable": true
+    },
+    {
+     "name": "ModifiedBy",
+     "nullable": true
+    },
+    {
+     "name": "RecordDeleted",
+     "nullable": true,
+     "keyword": "deleted"
+    }
+   ],
+   "pk": [
+    "Id"
+   ],
+   "fks": [],
+   "checks": [],
+   "indexes": [
+    {
+     "name": "APIId",
+     "unique": true,
+     "cols": [
+      "APIId"
+     ]
+    },
+    {
+     "name": "PRIMARY",
+     "unique": true,
+     "cols": [
+      "Id"
+     ]
+    }
+   ]
+  },
+  {
+   "table": "H_AppConfigs",
+   "cell": "app-configs",
+   "cls": "unowned",
+   "appGroup": false,
+   "arc": false,
+   "container": false,
+   "kw": {
+    "deleted": "RecordDeleted"
+   },
+   "identityCols": {},
+   "identityGuaranteed": {},
+   "roles": {},
+   "actorCols": [],
+   "groups": [],
+   "scoped": false,
+   "modelled": true,
+   "columns": [
+    {
+     "name": "Id",
+     "nullable": false
+    },
+    {
+     "name": "Item",
+     "nullable": false
+    },
+    {
+     "name": "Value",
+     "nullable": false
+    },
+    {
+     "name": "Signature",
+     "nullable": true
+    },
+    {
+     "name": "CreatedAt_UTC",
+     "nullable": false
+    },
+    {
+     "name": "CreatedBy",
+     "nullable": true
+    },
+    {
+     "name": "ModifiedAt_UTC",
+     "nullable": true
+    },
+    {
+     "name": "ModifiedBy",
+     "nullable": true
+    },
+    {
+     "name": "RecordDeleted",
+     "nullable": true,
+     "keyword": "deleted"
+    }
+   ],
+   "pk": [
+    "Id"
+   ],
+   "fks": [],
+   "checks": [],
+   "indexes": [
+    {
+     "name": "Item",
+     "unique": true,
+     "cols": [
+      "Item"
+     ]
+    },
+    {
+     "name": "PRIMARY",
+     "unique": true,
+     "cols": [
+      "Id"
+     ]
+    }
+   ]
+  },
+  {
+   "table": "H_DP_ActorComponents",
+   "cell": "H_DP_ActorComponents",
+   "cls": "unowned",
+   "appGroup": false,
+   "arc": false,
+   "container": false,
+   "kw": {
+    "deleted": "RecordDeleted"
+   },
+   "identityCols": {},
+   "identityGuaranteed": {},
+   "roles": {},
+   "actorCols": [],
+   "groups": [],
+   "scoped": false,
+   "modelled": false,
+   "columns": [
+    {
+     "name": "Id",
+     "nullable": false
+    },
+    {
+     "name": "ScenarioId",
+     "nullable": false
+    },
+    {
+     "name": "EntityId",
+     "nullable": false
+    },
+    {
+     "name": "ComponentType",
+     "nullable": false
+    },
+    {
+     "name": "ComponentCodeName",
+     "nullable": false
+    },
+    {
+     "name": "Version",
+     "nullable": false
+    },
+    {
+     "name": "Comments",
+     "nullable": true
+    },
+    {
+     "name": "CreatedAt_UTC",
+     "nullable": false
+    },
+    {
+     "name": "ModifiedAt_UTC",
+     "nullable": true
+    },
+    {
+     "name": "CreatedBy",
+     "nullable": true
+    },
+    {
+     "name": "ModifiedBy",
+     "nullable": true
+    },
+    {
+     "name": "RecordDeleted",
+     "nullable": true,
+     "keyword": "deleted"
+    }
+   ],
+   "pk": [
+    "Id"
+   ],
+   "fks": [],
+   "checks": [],
+   "indexes": [
+    {
+     "name": "fk_1_idx",
+     "unique": false,
+     "cols": [
+      "ComponentCodeName",
+      "Version",
+      "ComponentType"
+     ]
+    },
+    {
+     "name": "PRIMARY",
+     "unique": true,
+     "cols": [
+      "Id"
+     ]
+    }
+   ]
+  },
+  {
+   "table": "H_DP_ComponentBases",
+   "cell": "H_DP_ComponentBases",
+   "cls": "unowned",
+   "appGroup": false,
+   "arc": false,
+   "container": false,
+   "kw": {
+    "deleted": "RecordDeleted"
+   },
+   "identityCols": {},
+   "identityGuaranteed": {},
+   "roles": {},
+   "actorCols": [],
+   "groups": [],
+   "scoped": false,
+   "modelled": false,
+   "columns": [
+    {
+     "name": "Id",
+     "nullable": false
+    },
+    {
+     "name": "Type",
+     "nullable": false
+    },
+    {
+     "name": "CodeName",
+     "nullable": false
+    },
+    {
+     "name": "CreatedAt_UTC",
+     "nullable": false
+    },
+    {
+     "name": "ModifiedAt_UTC",
+     "nullable": true
+    },
+    {
+     "name": "CreatedBy",
+     "nullable": true
+    },
+    {
+     "name": "ModifiedBy",
+     "nullable": true
+    },
+    {
+     "name": "RecordDeleted",
+     "nullable": false,
+     "keyword": "deleted"
+    }
+   ],
+   "pk": [
+    "Id"
+   ],
+   "fks": [],
+   "checks": [],
+   "indexes": [
+    {
+     "name": "PRIMARY",
+     "unique": true,
+     "cols": [
+      "Id"
+     ]
+    },
+    {
+     "name": "unq_componentbases_type_codename",
+     "unique": true,
+     "cols": [
+      "Type",
+      "CodeName"
+     ]
+    }
+   ]
+  },
+  {
+   "table": "H_DP_ComponentChildren",
+   "cell": "H_DP_ComponentChildren",
+   "cls": "unowned",
+   "appGroup": false,
+   "arc": false,
+   "container": false,
+   "kw": {
+    "deleted": "RecordDeleted"
+   },
+   "identityCols": {},
+   "identityGuaranteed": {},
+   "roles": {},
+   "actorCols": [],
+   "groups": [],
+   "scoped": false,
+   "modelled": false,
+   "columns": [
+    {
+     "name": "Id",
+     "nullable": false
+    },
+    {
+     "name": "ParentComponentId",
+     "nullable": false
+    },
+    {
+     "name": "DP_ChildComponentType",
+     "nullable": false
+    },
+    {
+     "name": "DP_ChildComponentCodeName",
+     "nullable": false
+    },
+    {
+     "name": "CreatedAt_UTC",
+     "nullable": false
+    },
+    {
+     "name": "ModifiedAt_UTC",
+     "nullable": true
+    },
+    {
+     "name": "CreatedBy",
+     "nullable": true
+    },
+    {
+     "name": "ModifiedBy",
+     "nullable": true
+    },
+    {
+     "name": "RecordDeleted",
+     "nullable": false,
+     "keyword": "deleted"
+    }
+   ],
+   "pk": [
+    "Id"
+   ],
+   "fks": [
+    {
+     "name": "ComponentChildren_ibfk_2",
+     "table": "H_DP_ComponentChildren",
+     "cols": [
+      "DP_ChildComponentType",
+      "DP_ChildComponentCodeName"
+     ],
+     "ref": "H_DP_ComponentBases",
+     "refCols": [
+      "Type",
+      "CodeName"
+     ]
+    },
+    {
+     "name": "ComponentChildren_ibfk_1",
+     "table": "H_DP_ComponentChildren",
+     "cols": [
+      "ParentComponentId"
+     ],
+     "ref": "H_DP_Components",
+     "refCols": [
+      "Id"
+     ]
+    }
+   ],
+   "checks": [],
+   "indexes": [
+    {
+     "name": "ComponentChildren_ibfk_1_idx",
+     "unique": false,
+     "cols": [
+      "ParentComponentId"
+     ]
+    },
+    {
+     "name": "ComponentChildren_ibfk_2_idx",
+     "unique": false,
+     "cols": [
+      "DP_ChildComponentType",
+      "DP_ChildComponentCodeName"
+     ]
+    },
+    {
+     "name": "PRIMARY",
+     "unique": true,
+     "cols": [
+      "Id"
+     ]
+    },
+    {
+     "name": "unq_componentchildren_live",
+     "unique": true,
+     "cols": [
+      null,
+      null,
+      null
+     ],
+     "exprCols": [
+      "RecordDeleted",
+      "ParentComponentId",
+      "DP_ChildComponentType",
+      "DP_ChildComponentCodeName"
+     ]
+    }
+   ]
+  },
+  {
+   "table": "H_DP_Components",
+   "cell": "H_DP_Components",
+   "cls": "unowned",
+   "appGroup": false,
+   "arc": false,
+   "container": false,
+   "kw": {
+    "deleted": "RecordDeleted"
+   },
+   "identityCols": {},
+   "identityGuaranteed": {},
+   "roles": {},
+   "actorCols": [],
+   "groups": [],
+   "scoped": false,
+   "modelled": false,
+   "columns": [
+    {
+     "name": "Id",
+     "nullable": false
+    },
+    {
+     "name": "Type",
+     "nullable": false
+    },
+    {
+     "name": "CodeName",
+     "nullable": false
+    },
+    {
+     "name": "Version",
+     "nullable": false
+    },
+    {
+     "name": "Description",
+     "nullable": true
+    },
+    {
+     "name": "Data",
+     "nullable": false
+    },
+    {
+     "name": "DataExtra",
+     "nullable": true
+    },
+    {
+     "name": "CreatedAt_UTC",
+     "nullable": false
+    },
+    {
+     "name": "ModifiedAt_UTC",
+     "nullable": true
+    },
+    {
+     "name": "CreatedBy",
+     "nullable": true
+    },
+    {
+     "name": "ModifiedBy",
+     "nullable": true
+    },
+    {
+     "name": "RecordDeleted",
+     "nullable": false,
+     "keyword": "deleted"
+    }
+   ],
+   "pk": [
+    "Id"
+   ],
+   "fks": [
+    {
+     "name": "Components_ibfk_1",
+     "table": "H_DP_Components",
+     "cols": [
+      "Type",
+      "CodeName"
+     ],
+     "ref": "H_DP_ComponentBases",
+     "refCols": [
+      "Type",
+      "CodeName"
+     ]
+    }
+   ],
+   "checks": [],
+   "indexes": [
+    {
+     "name": "idx_Components_1",
+     "unique": false,
+     "cols": [
+      "Type",
+      "CodeName"
+     ]
+    },
+    {
+     "name": "PRIMARY",
+     "unique": true,
+     "cols": [
+      "Id"
+     ]
+    },
+    {
+     "name": "unq_components_live",
+     "unique": true,
+     "cols": [
+      null,
+      null,
+      null
+     ],
+     "exprCols": [
+      "RecordDeleted",
+      "Type",
+      "CodeName",
+      "Version"
+     ]
+    }
+   ]
+  },
+  {
+   "table": "H_EntityNotificationSettings",
+   "cell": "entity-notification-settings",
+   "cls": "ICT",
+   "appGroup": false,
+   "arc": false,
+   "container": false,
+   "kw": {
+    "deleted": "RecordDeleted"
+   },
+   "identityCols": {
+    "EntityId": "legal"
+   },
+   "identityGuaranteed": {
+    "EntityId": true
+   },
+   "roles": {
+    "EntityId": {
+     "kind": "identity",
+     "level": "legal"
+    }
+   },
+   "actorCols": [],
+   "groups": [],
+   "scoped": true,
+   "flavor": "AttributeICT",
+   "modelled": true,
+   "columns": [
+    {
+     "name": "Id",
+     "nullable": false
+    },
+    {
+     "name": "EntityId",
+     "nullable": false
+    },
+    {
+     "name": "IsEnabledInApp",
+     "nullable": false
+    },
+    {
+     "name": "IsEnabledEmail",
+     "nullable": false
+    },
+    {
+     "name": "CreatedAt_UTC",
+     "nullable": false
+    },
+    {
+     "name": "CreatedBy",
+     "nullable": true
+    },
+    {
+     "name": "ModifiedAt_UTC",
+     "nullable": true
+    },
+    {
+     "name": "ModifiedBy",
+     "nullable": true
+    },
+    {
+     "name": "RecordDeleted",
+     "nullable": true,
+     "keyword": "deleted"
+    }
+   ],
+   "pk": [
+    "Id"
+   ],
+   "fks": [
+    {
+     "name": "fk_ec93a1a45f865a3caa8f4ee2926903fc",
+     "table": "H_EntityNotificationSettings",
+     "cols": [
+      "EntityId"
+     ],
+     "ref": "H_AAA_Synced_EntityProfile",
+     "refCols": [
+      "Id"
+     ]
+    }
+   ],
+   "checks": [],
+   "indexes": [
+    {
+     "name": "idx_09ce4f31cf7758cfa34147888f7f2ea9",
+     "unique": false,
+     "cols": [
+      "EntityId"
+     ]
+    },
+    {
+     "name": "PRIMARY",
+     "unique": true,
+     "cols": [
+      "Id"
+     ]
+    }
+   ]
+  },
+  {
+   "table": "H_EntityNotificationSettingsLog",
+   "cell": "H_EntityNotificationSettingsLog",
+   "cls": "ICT",
+   "appGroup": false,
+   "arc": false,
+   "container": false,
+   "kw": {
+    "deleted": "RecordDeleted"
+   },
+   "identityCols": {
+    "EntityId": "legal"
+   },
+   "identityGuaranteed": {
+    "EntityId": true
+   },
+   "roles": {
+    "EntityId": {
+     "kind": "identity",
+     "level": "legal"
+    },
+    "EntityNotificationSettingId": {
+     "kind": "parent",
+     "table": "H_EntityNotificationSettings"
+    }
+   },
+   "actorCols": [],
+   "groups": [],
+   "scoped": true,
+   "flavor": "AttributeICT",
+   "modelled": false,
+   "columns": [
+    {
+     "name": "Id",
+     "nullable": false
+    },
+    {
+     "name": "EntityNotificationSettingId",
+     "nullable": false
+    },
+    {
+     "name": "EntityId",
+     "nullable": false
+    },
+    {
+     "name": "IsEnabledInApp",
+     "nullable": false
+    },
+    {
+     "name": "IsEnabledEmail",
+     "nullable": false
+    },
+    {
+     "name": "CreatedAt_UTC",
+     "nullable": false
+    },
+    {
+     "name": "CreatedBy",
+     "nullable": true
+    },
+    {
+     "name": "ModifiedAt_UTC",
+     "nullable": true
+    },
+    {
+     "name": "ModifiedBy",
+     "nullable": true
+    },
+    {
+     "name": "RecordDeleted",
+     "nullable": true,
+     "keyword": "deleted"
+    }
+   ],
+   "pk": [
+    "Id"
+   ],
+   "fks": [
+    {
+     "name": "fk_b514b2be469752a58ce62628c1ca8c61",
+     "table": "H_EntityNotificationSettingsLog",
+     "cols": [
+      "EntityId"
+     ],
+     "ref": "H_AAA_Synced_EntityProfile",
+     "refCols": [
+      "Id"
+     ]
+    },
+    {
+     "name": "fk_573a21ea0b7b5b00859597f662d14c18",
+     "table": "H_EntityNotificationSettingsLog",
+     "cols": [
+      "EntityNotificationSettingId"
+     ],
+     "ref": "H_EntityNotificationSettings",
+     "refCols": [
+      "Id"
+     ]
+    }
+   ],
+   "checks": [],
+   "indexes": [
+    {
+     "name": "idx_3eb97bae21175daa9191f9a6136022a2",
+     "unique": false,
+     "cols": [
+      "EntityId"
+     ]
+    },
+    {
+     "name": "idx_eb4c65a18ed051ffa27edb333e20ba90",
+     "unique": false,
+     "cols": [
+      "EntityNotificationSettingId"
+     ]
+    },
+    {
+     "name": "PRIMARY",
+     "unique": true,
+     "cols": [
+      "Id"
+     ]
+    }
+   ]
+  },
+  {
+   "table": "H_ENUM_ActivityClasses",
+   "cell": "enum.activity-classes",
+   "cls": "unowned",
+   "appGroup": false,
+   "arc": false,
+   "container": false,
+   "kw": {},
+   "identityCols": {},
+   "identityGuaranteed": {},
+   "roles": {},
+   "actorCols": [],
+   "groups": [],
+   "scoped": false,
+   "modelled": true,
+   "columns": [
+    {
+     "name": "ENUM",
+     "nullable": false
+    },
+    {
+     "name": "Title",
+     "nullable": false
+    }
+   ],
+   "pk": [
+    "ENUM"
+   ],
+   "fks": [],
+   "checks": [],
+   "indexes": [
+    {
+     "name": "PRIMARY",
+     "unique": true,
+     "cols": [
+      "ENUM"
+     ]
+    },
+    {
+     "name": "Title",
+     "unique": true,
+     "cols": [
+      "Title"
+     ]
+    }
+   ]
+  },
+  {
+   "table": "H_ENUM_Actors",
+   "cell": "enum.actors",
+   "cls": "unowned",
+   "appGroup": false,
+   "arc": false,
+   "container": false,
+   "kw": {},
+   "identityCols": {},
+   "identityGuaranteed": {},
+   "roles": {},
+   "actorCols": [],
+   "groups": [],
+   "scoped": false,
+   "modelled": true,
+   "columns": [
+    {
+     "name": "ENUM",
+     "nullable": false
+    },
+    {
+     "name": "Title",
+     "nullable": false
+    }
+   ],
+   "pk": [
+    "ENUM"
+   ],
+   "fks": [],
+   "checks": [],
+   "indexes": [
+    {
+     "name": "PRIMARY",
+     "unique": true,
+     "cols": [
+      "ENUM"
+     ]
+    },
+    {
+     "name": "Title",
+     "unique": true,
+     "cols": [
+      "Title"
+     ]
+    }
+   ]
+  },
+  {
+   "table": "H_ENUM_ActorsSorts",
+   "cell": "enum.actors-sorts",
+   "cls": "unowned",
+   "appGroup": false,
+   "arc": false,
+   "container": false,
+   "kw": {},
+   "identityCols": {},
+   "identityGuaranteed": {},
+   "roles": {},
+   "actorCols": [],
+   "groups": [],
+   "scoped": false,
+   "modelled": true,
+   "columns": [
+    {
+     "name": "ENUM",
+     "nullable": false
+    },
+    {
+     "name": "Title",
+     "nullable": false
+    }
+   ],
+   "pk": [
+    "ENUM"
+   ],
+   "fks": [],
+   "checks": [],
+   "indexes": [
+    {
+     "name": "PRIMARY",
+     "unique": true,
+     "cols": [
+      "ENUM"
+     ]
+    },
+    {
+     "name": "Title",
+     "unique": true,
+     "cols": [
+      "Title"
+     ]
+    }
+   ]
+  },
+  {
+   "table": "H_ENUM_BridgeDownModes",
+   "cell": "enum.bridge-down-modes",
+   "cls": "unowned",
+   "appGroup": false,
+   "arc": false,
+   "container": false,
+   "kw": {},
+   "identityCols": {},
+   "identityGuaranteed": {},
+   "roles": {},
+   "actorCols": [],
+   "groups": [],
+   "scoped": false,
+   "modelled": true,
+   "columns": [
+    {
+     "name": "ENUM",
+     "nullable": false
+    },
+    {
+     "name": "Title",
+     "nullable": false
+    }
+   ],
+   "pk": [
+    "ENUM"
+   ],
+   "fks": [],
+   "checks": [],
+   "indexes": [
+    {
+     "name": "PRIMARY",
+     "unique": true,
+     "cols": [
+      "ENUM"
+     ]
+    },
+    {
+     "name": "Title",
+     "unique": true,
+     "cols": [
+      "Title"
+     ]
+    }
+   ]
+  },
+  {
+   "table": "H_ENUM_DataSourceTypes",
+   "cell": "H_ENUM_DataSourceTypes",
+   "cls": "unowned",
+   "appGroup": false,
+   "arc": false,
+   "container": false,
+   "kw": {},
+   "identityCols": {},
+   "identityGuaranteed": {},
+   "roles": {},
+   "actorCols": [],
+   "groups": [],
+   "scoped": false,
+   "modelled": false,
+   "columns": [
+    {
+     "name": "ENUM",
+     "nullable": false
+    },
+    {
+     "name": "Title",
+     "nullable": false
+    }
+   ],
+   "pk": [
+    "ENUM"
+   ],
+   "fks": [],
+   "checks": [],
+   "indexes": [
+    {
+     "name": "PRIMARY",
+     "unique": true,
+     "cols": [
+      "ENUM"
+     ]
+    },
+    {
+     "name": "Title",
+     "unique": true,
+     "cols": [
+      "Title"
+     ]
+    }
+   ]
+  },
+  {
+   "table": "H_ENUM_NotificationChannelTypes",
+   "cell": "enum.notification-channel-types",
+   "cls": "unowned",
+   "appGroup": false,
+   "arc": false,
+   "container": false,
+   "kw": {},
+   "identityCols": {},
+   "identityGuaranteed": {},
+   "roles": {},
+   "actorCols": [],
+   "groups": [],
+   "scoped": false,
+   "modelled": true,
+   "columns": [
+    {
+     "name": "ENUM",
+     "nullable": false
+    },
+    {
+     "name": "Title",
+     "nullable": false
+    }
+   ],
+   "pk": [
+    "ENUM"
+   ],
+   "fks": [],
+   "checks": [],
+   "indexes": [
+    {
+     "name": "PRIMARY",
+     "unique": true,
+     "cols": [
+      "ENUM"
+     ]
+    },
+    {
+     "name": "Title",
+     "unique": true,
+     "cols": [
+      "Title"
+     ]
+    }
+   ]
+  },
+  {
+   "table": "H_ENUM_NotificationDigestStatuses",
+   "cell": "enum.notification-digest-statuses",
+   "cls": "unowned",
+   "appGroup": false,
+   "arc": false,
+   "container": false,
+   "kw": {},
+   "identityCols": {},
+   "identityGuaranteed": {},
+   "roles": {},
+   "actorCols": [],
+   "groups": [],
+   "scoped": false,
+   "modelled": true,
+   "columns": [
+    {
+     "name": "ENUM",
+     "nullable": false
+    },
+    {
+     "name": "Title",
+     "nullable": false
+    }
+   ],
+   "pk": [
+    "ENUM"
+   ],
+   "fks": [],
+   "checks": [],
+   "indexes": [
+    {
+     "name": "PRIMARY",
+     "unique": true,
+     "cols": [
+      "ENUM"
+     ]
+    },
+    {
+     "name": "Title",
+     "unique": true,
+     "cols": [
+      "Title"
+     ]
+    }
+   ]
+  },
+  {
+   "table": "H_ENUM_NotificationPlatforms",
+   "cell": "enum.notification-platforms",
+   "cls": "unowned",
+   "appGroup": false,
+   "arc": false,
+   "container": false,
+   "kw": {},
+   "identityCols": {},
+   "identityGuaranteed": {},
+   "roles": {},
+   "actorCols": [],
+   "groups": [],
+   "scoped": false,
+   "modelled": true,
+   "columns": [
+    {
+     "name": "ENUM",
+     "nullable": false
+    },
+    {
+     "name": "Title",
+     "nullable": false
+    }
+   ],
+   "pk": [
+    "ENUM"
+   ],
+   "fks": [],
+   "checks": [],
+   "indexes": [
+    {
+     "name": "PRIMARY",
+     "unique": true,
+     "cols": [
+      "ENUM"
+     ]
+    },
+    {
+     "name": "Title",
+     "unique": true,
+     "cols": [
+      "Title"
+     ]
+    }
+   ]
+  },
+  {
+   "table": "H_ENUM_NotificationStatuses",
+   "cell": "enum.notification-statuses",
+   "cls": "unowned",
+   "appGroup": false,
+   "arc": false,
+   "container": false,
+   "kw": {},
+   "identityCols": {},
+   "identityGuaranteed": {},
+   "roles": {},
+   "actorCols": [],
+   "groups": [],
+   "scoped": false,
+   "modelled": true,
+   "columns": [
+    {
+     "name": "ENUM",
+     "nullable": false
+    },
+    {
+     "name": "Title",
+     "nullable": false
+    }
+   ],
+   "pk": [
+    "ENUM"
+   ],
+   "fks": [],
+   "checks": [],
+   "indexes": [
+    {
+     "name": "PRIMARY",
+     "unique": true,
+     "cols": [
+      "ENUM"
+     ]
+    },
+    {
+     "name": "Title",
+     "unique": true,
+     "cols": [
+      "Title"
+     ]
+    }
+   ]
+  },
+  {
+   "table": "H_ENUM_NotificationTemplates",
+   "cell": "enum.notification-templates",
+   "cls": "unowned",
+   "appGroup": false,
+   "arc": false,
+   "container": false,
+   "kw": {},
+   "identityCols": {},
+   "identityGuaranteed": {},
+   "roles": {},
+   "actorCols": [],
+   "groups": [],
+   "scoped": false,
+   "modelled": true,
+   "columns": [
+    {
+     "name": "ENUM",
+     "nullable": false
+    },
+    {
+     "name": "Title",
+     "nullable": false
+    }
+   ],
+   "pk": [
+    "ENUM"
+   ],
+   "fks": [],
+   "checks": [],
+   "indexes": [
+    {
+     "name": "PRIMARY",
+     "unique": true,
+     "cols": [
+      "ENUM"
+     ]
+    },
+    {
+     "name": "Title",
+     "unique": true,
+     "cols": [
+      "Title"
+     ]
+    }
+   ]
+  },
+  {
+   "table": "H_ENUM_ScenarioDataMapCheckingTypes",
+   "cell": "H_ENUM_ScenarioDataMapCheckingTypes",
+   "cls": "unowned",
+   "appGroup": false,
+   "arc": false,
+   "container": false,
+   "kw": {},
+   "identityCols": {},
+   "identityGuaranteed": {},
+   "roles": {},
+   "actorCols": [],
+   "groups": [],
+   "scoped": false,
+   "modelled": false,
+   "columns": [
+    {
+     "name": "ENUM",
+     "nullable": false
+    },
+    {
+     "name": "Title",
+     "nullable": false
+    }
+   ],
+   "pk": [
+    "ENUM"
+   ],
+   "fks": [],
+   "checks": [],
+   "indexes": [
+    {
+     "name": "PRIMARY",
+     "unique": true,
+     "cols": [
+      "ENUM"
+     ]
+    },
+    {
+     "name": "Title",
+     "unique": true,
+     "cols": [
+      "Title"
+     ]
+    }
+   ]
+  },
+  {
+   "table": "H_ErrorCodes",
+   "cell": "H_ErrorCodes",
+   "cls": "unowned",
+   "appGroup": false,
+   "arc": false,
+   "container": false,
+   "kw": {
+    "deleted": "RecordDeleted"
+   },
+   "identityCols": {},
+   "identityGuaranteed": {},
+   "roles": {},
+   "actorCols": [],
+   "groups": [],
+   "scoped": false,
+   "modelled": false,
+   "columns": [
+    {
+     "name": "Id",
+     "nullable": false
+    },
+    {
+     "name": "AppId",
+     "nullable": false
+    },
+    {
+     "name": "Code",
+     "nullable": false
+    },
+    {
+     "name": "Label",
+     "nullable": false
+    },
+    {
+     "name": "Title",
+     "nullable": true
+    },
+    {
+     "name": "Message",
+     "nullable": true
+    },
+    {
+     "name": "HttpCode",
+     "nullable": true
+    },
+    {
+     "name": "CreatedAt_UTC",
+     "nullable": false
+    },
+    {
+     "name": "CreatedBy",
+     "nullable": true
+    },
+    {
+     "name": "ModifiedAt_UTC",
+     "nullable": true
+    },
+    {
+     "name": "ModifiedBy",
+     "nullable": true
+    },
+    {
+     "name": "RecordDeleted",
+     "nullable": true,
+     "keyword": "deleted"
+    }
+   ],
+   "pk": [
+    "Id"
+   ],
+   "fks": [],
+   "checks": [],
+   "indexes": [
+    {
+     "name": "PRIMARY",
+     "unique": true,
+     "cols": [
+      "Id"
+     ]
+    },
+    {
+     "name": "UQ_H_ErrorCodes_AppId_Code",
+     "unique": true,
+     "cols": [
+      "AppId",
+      "Code"
+     ]
+    }
+   ]
+  },
+  {
+   "table": "H_NotificationQueue",
+   "cell": "notification-queue",
+   "cls": "ICT",
+   "appGroup": false,
+   "arc": false,
+   "container": false,
+   "kw": {
+    "deleted": "RecordDeleted"
+   },
+   "identityCols": {
+    "EntityId": "legal",
+    "UserId": "personal"
+   },
+   "identityGuaranteed": {
+    "EntityId": false,
+    "UserId": false
+   },
+   "roles": {
+    "EntityId": {
+     "kind": "identity",
+     "level": "legal"
+    },
+    "UserId": {
+     "kind": "identity",
+     "level": "personal"
+    }
+   },
+   "actorCols": [],
+   "groups": [],
+   "scoped": true,
+   "flavor": "AttributeICT",
+   "modelled": true,
+   "columns": [
+    {
+     "name": "Id",
+     "nullable": false
+    },
+    {
+     "name": "NotificationRequestId",
+     "nullable": false
+    },
+    {
+     "name": "UserId",
+     "nullable": true
+    },
+    {
+     "name": "EntityId",
+     "nullable": true
+    },
+    {
+     "name": "ChannelType",
+     "nullable": false
+    },
+    {
+     "name": "Destination_fsx",
+     "nullable": true
+    },
+    {
+     "name": "Status",
+     "nullable": false
+    },
+    {
+     "name": "Reason",
+     "nullable": true
+    },
+    {
+     "name": "RetryCount",
+     "nullable": false
+    },
+    {
+     "name": "BroadcastedAt_UTC",
+     "nullable": true
+    },
+    {
+     "name": "CreatedAt_UTC",
+     "nullable": false
+    },
+    {
+     "name": "CreatedBy",
+     "nullable": true
+    },
+    {
+     "name": "ModifiedAt_UTC",
+     "nullable": true
+    },
+    {
+     "name": "ModifiedBy",
+     "nullable": true
+    },
+    {
+     "name": "RecordDeleted",
+     "nullable": true,
+     "keyword": "deleted"
+    }
+   ],
+   "pk": [
+    "Id"
+   ],
+   "fks": [
+    {
+     "name": "fk_ffb79923bd25550a816c134ba0606181",
+     "table": "H_NotificationQueue",
+     "cols": [
+      "EntityId"
+     ],
+     "ref": "H_AAA_Synced_EntityProfile",
+     "refCols": [
+      "Id"
+     ]
+    },
+    {
+     "name": "fk_59005d7006775de2a0bcef6e71370151",
+     "table": "H_NotificationQueue",
+     "cols": [
+      "UserId"
+     ],
+     "ref": "H_AAA_Synced_UserInfo",
+     "refCols": [
+      "Id"
+     ]
+    },
+    {
+     "name": "fk_60405a6357d65b3d8efe24733c693b6a",
+     "table": "H_NotificationQueue",
+     "cols": [
+      "NotificationRequestId"
+     ],
+     "ref": "H_NotificationRequests",
+     "refCols": [
+      "Id"
+     ]
+    }
+   ],
+   "checks": [
+    {
+     "name": "chk_notificationqueue_recipient",
+     "clause": "(((`UserId` is not null) + (`EntityId` is not null)) <= 1)"
+    }
+   ],
+   "indexes": [
+    {
+     "name": "idx_4bc9211edc385338bdaeff49a4955cc0",
+     "unique": false,
+     "cols": [
+      "EntityId"
+     ]
+    },
+    {
+     "name": "idx_8275069dcbea58ccb5a6a50191252a16",
+     "unique": false,
+     "cols": [
+      "UserId"
+     ]
+    },
+    {
+     "name": "idx_94ba4c99d58f5fc3aaaccb675c67005e",
+     "unique": false,
+     "cols": [
+      "NotificationRequestId"
+     ]
+    },
+    {
+     "name": "PRIMARY",
+     "unique": true,
+     "cols": [
+      "Id"
+     ]
+    }
+   ]
+  },
+  {
+   "table": "H_NotificationRequests",
+   "cell": "notification-requests",
+   "cls": "unowned",
+   "appGroup": false,
+   "arc": false,
+   "container": false,
+   "kw": {
+    "deleted": "RecordDeleted"
+   },
+   "identityCols": {},
+   "identityGuaranteed": {},
+   "roles": {},
+   "actorCols": [],
+   "groups": [],
+   "scoped": false,
+   "modelled": true,
+   "columns": [
+    {
+     "name": "Id",
+     "nullable": false
+    },
+    {
+     "name": "HasRule",
+     "nullable": false
+    },
+    {
+     "name": "UserRecordKey",
+     "nullable": true
+    },
+    {
+     "name": "EntityRecordKey",
+     "nullable": true
+    },
+    {
+     "name": "RuleRecordKey",
+     "nullable": true
+    },
+    {
+     "name": "Body",
+     "nullable": false
+    },
+    {
+     "name": "DigestStatusENUM",
+     "nullable": true
+    },
+    {
+     "name": "DigestAttempts",
+     "nullable": false
+    },
+    {
+     "name": "NextDigestAt_UTC",
+     "nullable": true
+    },
+    {
+     "name": "DigestReason",
+     "nullable": true
+    },
+    {
+     "name": "CreatedAt_UTC",
+     "nullable": false
+    },
+    {
+     "name": "CreatedBy",
+     "nullable": true
+    },
+    {
+     "name": "ModifiedAt_UTC",
+     "nullable": true
+    },
+    {
+     "name": "ModifiedBy",
+     "nullable": true
+    },
+    {
+     "name": "RecordDeleted",
+     "nullable": true,
+     "keyword": "deleted"
+    }
+   ],
+   "pk": [
+    "Id"
+   ],
+   "fks": [],
+   "checks": [],
+   "indexes": [
+    {
+     "name": "idx_notificationrequests_digest_due",
+     "unique": false,
+     "cols": [
+      "DigestStatusENUM",
+      "NextDigestAt_UTC"
+     ]
+    },
+    {
+     "name": "PRIMARY",
+     "unique": true,
+     "cols": [
+      "Id"
+     ]
+    }
+   ]
+  },
+  {
+   "table": "H_NotificationRetryLog",
+   "cell": "notification-retry-log",
+   "cls": "NAT",
+   "appGroup": false,
+   "arc": false,
+   "container": false,
+   "kw": {
+    "deleted": "RecordDeleted"
+   },
+   "identityCols": {},
+   "identityGuaranteed": {},
+   "roles": {
+    "NotificationQueueId": {
+     "kind": "parent",
+     "table": "H_NotificationQueue"
+    }
+   },
+   "actorCols": [],
+   "groups": [],
+   "scoped": true,
+   "modelled": true,
+   "columns": [
+    {
+     "name": "Id",
+     "nullable": false
+    },
+    {
+     "name": "NotificationQueueId",
+     "nullable": false
+    },
+    {
+     "name": "Status",
+     "nullable": false
+    },
+    {
+     "name": "Reason",
+     "nullable": true
+    },
+    {
+     "name": "CreatedAt_UTC",
+     "nullable": false
+    },
+    {
+     "name": "CreatedBy",
+     "nullable": true
+    },
+    {
+     "name": "ModifiedAt_UTC",
+     "nullable": true
+    },
+    {
+     "name": "ModifiedBy",
+     "nullable": true
+    },
+    {
+     "name": "RecordDeleted",
+     "nullable": true,
+     "keyword": "deleted"
+    }
+   ],
+   "pk": [
+    "Id"
+   ],
+   "fks": [
+    {
+     "name": "fk_6e923694f22653129f039f207adb2f9d",
+     "table": "H_NotificationRetryLog",
+     "cols": [
+      "NotificationQueueId"
+     ],
+     "ref": "H_NotificationQueue",
+     "refCols": [
+      "Id"
+     ]
+    }
+   ],
+   "checks": [],
+   "indexes": [
+    {
+     "name": "idx_cade9c7bc52453df9bc54e4193948e9e",
+     "unique": false,
+     "cols": [
+      "NotificationQueueId"
+     ]
+    },
+    {
+     "name": "PRIMARY",
+     "unique": true,
+     "cols": [
+      "Id"
+     ]
+    }
+   ]
+  },
+  {
+   "table": "H_NotificationTemplateSettings",
+   "cell": "notification-template-settings",
+   "cls": "unowned",
+   "appGroup": false,
+   "arc": false,
+   "container": false,
+   "kw": {
+    "deleted": "RecordDeleted"
+   },
+   "identityCols": {},
+   "identityGuaranteed": {},
+   "roles": {},
+   "actorCols": [],
+   "groups": [],
+   "scoped": false,
+   "modelled": true,
+   "columns": [
+    {
+     "name": "Id",
+     "nullable": false
+    },
+    {
+     "name": "NotificationTypeENUM",
+     "nullable": false
+    },
+    {
+     "name": "NotificationTemplateENUM",
+     "nullable": false
+    },
+    {
+     "name": "NotificationPlatformENUM",
+     "nullable": false
+    },
+    {
+     "name": "Settings",
+     "nullable": false
+    },
+    {
+     "name": "CreatedAt_UTC",
+     "nullable": false
+    },
+    {
+     "name": "CreatedBy",
+     "nullable": true
+    },
+    {
+     "name": "ModifiedAt_UTC",
+     "nullable": true
+    },
+    {
+     "name": "ModifiedBy",
+     "nullable": true
+    },
+    {
+     "name": "RecordDeleted",
+     "nullable": true,
+     "keyword": "deleted"
+    }
+   ],
+   "pk": [
+    "Id"
+   ],
+   "fks": [],
+   "checks": [],
+   "indexes": [
+    {
+     "name": "PRIMARY",
+     "unique": true,
+     "cols": [
+      "Id"
+     ]
+    }
+   ]
+  },
+  {
+   "table": "H_SYNC_DataSyncSessionDetail",
+   "cell": "H_SYNC_DataSyncSessionDetail",
+   "cls": "unowned",
+   "appGroup": false,
+   "arc": false,
+   "container": false,
+   "kw": {
+    "deleted": "RecordDeleted"
+   },
+   "identityCols": {},
+   "identityGuaranteed": {},
+   "roles": {},
+   "actorCols": [],
+   "groups": [],
+   "scoped": false,
+   "modelled": false,
+   "columns": [
+    {
+     "name": "Id",
+     "nullable": false
+    },
+    {
+     "name": "SessionId",
+     "nullable": false
+    },
+    {
+     "name": "StartedAt_UTC",
+     "nullable": true
+    },
+    {
+     "name": "FinishedAt_UTC",
+     "nullable": true
+    },
+    {
+     "name": "Source",
+     "nullable": true
+    },
+    {
+     "name": "SourceSystem",
+     "nullable": true
+    },
+    {
+     "name": "Destination",
+     "nullable": false
+    },
+    {
+     "name": "CheckModificationSince_UTC",
+     "nullable": true
+    },
+    {
+     "name": "CheckModificationTill_UTC",
+     "nullable": true
+    },
+    {
+     "name": "SourceLastModifiedAt_UTC",
+     "nullable": false
+    },
+    {
+     "name": "SourceLastId",
+     "nullable": true
+    },
+    {
+     "name": "DestModifiedAt_UTC",
+     "nullable": true
+    },
+    {
+     "name": "DestUpdateStartedAt_UTC",
+     "nullable": false
+    },
+    {
+     "name": "TotalSyncRequiredRecords",
+     "nullable": true
+    },
+    {
+     "name": "ProcessedRecords",
+     "nullable": true
+    },
+    {
+     "name": "SyncSucceeded",
+     "nullable": true
+    },
+    {
+     "name": "SyncFailed",
+     "nullable": true
+    },
+    {
+     "name": "LastError",
+     "nullable": true
+    },
+    {
+     "name": "CreatedAt_UTC",
+     "nullable": false
+    },
+    {
+     "name": "CreatedBy",
+     "nullable": true
+    },
+    {
+     "name": "ModifiedAt_UTC",
+     "nullable": true
+    },
+    {
+     "name": "ModifiedBy",
+     "nullable": true
+    },
+    {
+     "name": "RecordDeleted",
+     "nullable": true,
+     "keyword": "deleted"
+    }
+   ],
+   "pk": [
+    "Id"
+   ],
+   "fks": [
+    {
+     "name": "fk_6c37e5e86e455ba891fa82505b92e6f7",
+     "table": "H_SYNC_DataSyncSessionDetail",
+     "cols": [
+      "SessionId"
+     ],
+     "ref": "H_SYNC_DataSyncSessions",
+     "refCols": [
+      "Id"
+     ]
+    }
+   ],
+   "checks": [],
+   "indexes": [
+    {
+     "name": "idx_eb0f203c6b905ac18fcfffc9c1f1cbbf",
+     "unique": false,
+     "cols": [
+      "SessionId"
+     ]
+    },
+    {
+     "name": "PRIMARY",
+     "unique": true,
+     "cols": [
+      "Id"
+     ]
+    }
+   ]
+  },
+  {
+   "table": "H_SYNC_DataSyncSessions",
+   "cell": "H_SYNC_DataSyncSessions",
+   "cls": "unowned",
+   "appGroup": false,
+   "arc": false,
+   "container": false,
+   "kw": {
+    "deleted": "RecordDeleted"
+   },
+   "identityCols": {},
+   "identityGuaranteed": {},
+   "roles": {},
+   "actorCols": [],
+   "groups": [],
+   "scoped": false,
+   "modelled": false,
+   "columns": [
+    {
+     "name": "Id",
+     "nullable": false
+    },
+    {
+     "name": "Actor",
+     "nullable": false
+    },
+    {
+     "name": "Status",
+     "nullable": false
+    },
+    {
+     "name": "Summary",
+     "nullable": true
+    },
+    {
+     "name": "TotalVerifiedSources",
+     "nullable": true
+    },
+    {
+     "name": "SyncRequiredSources",
+     "nullable": true
+    },
+    {
+     "name": "ProcessedSource",
+     "nullable": true
+    },
+    {
+     "name": "SyncSucceeded",
+     "nullable": true
+    },
+    {
+     "name": "SyncFailed",
+     "nullable": true
+    },
+    {
+     "name": "CreatedAt_UTC",
+     "nullable": false
+    },
+    {
+     "name": "CreatedBy",
+     "nullable": true
+    },
+    {
+     "name": "ModifiedAt_UTC",
+     "nullable": true
+    },
+    {
+     "name": "ModifiedBy",
+     "nullable": true
+    },
+    {
+     "name": "RecordDeleted",
+     "nullable": true,
+     "keyword": "deleted"
+    }
+   ],
+   "pk": [
+    "Id"
+   ],
+   "fks": [],
+   "checks": [],
+   "indexes": [
+    {
+     "name": "PRIMARY",
+     "unique": true,
+     "cols": [
+      "Id"
+     ]
+    }
+   ]
+  },
+  {
+   "table": "H_UserNotificationSettings",
+   "cell": "user-notification-settings",
+   "cls": "ICT",
+   "appGroup": false,
+   "arc": false,
+   "container": false,
+   "kw": {
+    "deleted": "RecordDeleted"
+   },
+   "identityCols": {
+    "UserId": "personal"
+   },
+   "identityGuaranteed": {
+    "UserId": true
+   },
+   "roles": {
+    "UserId": {
+     "kind": "identity",
+     "level": "personal"
+    }
+   },
+   "actorCols": [],
+   "groups": [],
+   "scoped": true,
+   "flavor": "AttributeICT",
+   "modelled": true,
+   "columns": [
+    {
+     "name": "Id",
+     "nullable": false
+    },
+    {
+     "name": "UserId",
+     "nullable": false
+    },
+    {
+     "name": "IsEnabledInApp",
+     "nullable": false
+    },
+    {
+     "name": "IsEnabledEmail",
+     "nullable": false
+    },
+    {
+     "name": "IsEnabledSMS",
+     "nullable": false
+    },
+    {
+     "name": "IsEnabledPhone",
+     "nullable": false
+    },
+    {
+     "name": "IsEnabledWhatsApp",
+     "nullable": false
+    },
+    {
+     "name": "CreatedAt_UTC",
+     "nullable": false
+    },
+    {
+     "name": "CreatedBy",
+     "nullable": true
+    },
+    {
+     "name": "ModifiedAt_UTC",
+     "nullable": true
+    },
+    {
+     "name": "ModifiedBy",
+     "nullable": true
+    },
+    {
+     "name": "RecordDeleted",
+     "nullable": true,
+     "keyword": "deleted"
+    }
+   ],
+   "pk": [
+    "Id"
+   ],
+   "fks": [
+    {
+     "name": "fk_1f6e6724cfb75c2c9326be6cb0a23a5c",
+     "table": "H_UserNotificationSettings",
+     "cols": [
+      "UserId"
+     ],
+     "ref": "H_AAA_Synced_UserInfo",
+     "refCols": [
+      "Id"
+     ]
+    }
+   ],
+   "checks": [],
+   "indexes": [
+    {
+     "name": "idx_3e261e7beed656dc8b28b6e70c1e551d",
+     "unique": false,
+     "cols": [
+      "UserId"
+     ]
+    },
+    {
+     "name": "PRIMARY",
+     "unique": true,
+     "cols": [
+      "Id"
+     ]
+    }
+   ]
+  },
+  {
+   "table": "H_UserNotificationSettingsLog",
+   "cell": "H_UserNotificationSettingsLog",
+   "cls": "ICT",
+   "appGroup": false,
+   "arc": false,
+   "container": false,
+   "kw": {
+    "deleted": "RecordDeleted"
+   },
+   "identityCols": {
+    "UserId": "personal"
+   },
+   "identityGuaranteed": {
+    "UserId": true
+   },
+   "roles": {
+    "UserId": {
+     "kind": "identity",
+     "level": "personal"
+    },
+    "UserNotificationSettingId": {
+     "kind": "parent",
+     "table": "H_UserNotificationSettings"
+    }
+   },
+   "actorCols": [],
+   "groups": [],
+   "scoped": true,
+   "flavor": "AttributeICT",
+   "modelled": false,
+   "columns": [
+    {
+     "name": "Id",
+     "nullable": false
+    },
+    {
+     "name": "UserNotificationSettingId",
+     "nullable": false
+    },
+    {
+     "name": "UserId",
+     "nullable": false
+    },
+    {
+     "name": "IsEnabledInApp",
+     "nullable": false
+    },
+    {
+     "name": "IsEnabledEmail",
+     "nullable": false
+    },
+    {
+     "name": "IsEnabledSMS",
+     "nullable": false
+    },
+    {
+     "name": "IsEnabledPhone",
+     "nullable": false
+    },
+    {
+     "name": "IsEnabledWhatsApp",
+     "nullable": false
+    },
+    {
+     "name": "CreatedAt_UTC",
+     "nullable": false
+    },
+    {
+     "name": "CreatedBy",
+     "nullable": true
+    },
+    {
+     "name": "ModifiedAt_UTC",
+     "nullable": true
+    },
+    {
+     "name": "ModifiedBy",
+     "nullable": true
+    },
+    {
+     "name": "RecordDeleted",
+     "nullable": true,
+     "keyword": "deleted"
+    }
+   ],
+   "pk": [
+    "Id"
+   ],
+   "fks": [
+    {
+     "name": "fk_af0e730f7cb25c8c92fac5ae406fe277",
+     "table": "H_UserNotificationSettingsLog",
+     "cols": [
+      "UserId"
+     ],
+     "ref": "H_AAA_Synced_UserInfo",
+     "refCols": [
+      "Id"
+     ]
+    },
+    {
+     "name": "fk_08b82498802c5cce8fa90a7c3499a364",
+     "table": "H_UserNotificationSettingsLog",
+     "cols": [
+      "UserNotificationSettingId"
+     ],
+     "ref": "H_UserNotificationSettings",
+     "refCols": [
+      "Id"
+     ]
+    }
+   ],
+   "checks": [],
+   "indexes": [
+    {
+     "name": "idx_a337a4e374d9580cad5a953af27a4047",
+     "unique": false,
+     "cols": [
+      "UserNotificationSettingId"
+     ]
+    },
+    {
+     "name": "idx_b4751a041303591b9148e4050257a274",
+     "unique": false,
+     "cols": [
+      "UserId"
+     ]
+    },
+    {
+     "name": "PRIMARY",
+     "unique": true,
+     "cols": [
+      "Id"
+     ]
+    }
+   ]
+  },
+  {
+   "table": "SequelizeMeta",
+   "cell": "SequelizeMeta",
+   "cls": "unowned",
+   "appGroup": false,
+   "arc": false,
+   "container": false,
+   "kw": {},
+   "identityCols": {},
+   "identityGuaranteed": {},
+   "roles": {},
+   "actorCols": [],
+   "groups": [],
+   "scoped": false,
+   "modelled": false,
+   "columns": [
+    {
+     "name": "name",
+     "nullable": false
+    }
+   ],
+   "pk": [
+    "name"
+   ],
+   "fks": [],
+   "checks": [],
+   "indexes": [
+    {
+     "name": "name",
+     "unique": true,
+     "cols": [
+      "name"
+     ]
+    },
+    {
+     "name": "PRIMARY",
+     "unique": true,
+     "cols": [
+      "name"
+     ]
+    }
+   ]
+  },
+  {
+   "table": "SequelizeMeta_DP",
+   "cell": "SequelizeMeta_DP",
+   "cls": "unowned",
+   "appGroup": false,
+   "arc": false,
+   "container": false,
+   "kw": {},
+   "identityCols": {},
+   "identityGuaranteed": {},
+   "roles": {},
+   "actorCols": [],
+   "groups": [],
+   "scoped": false,
+   "modelled": false,
+   "columns": [
+    {
+     "name": "name",
+     "nullable": false
+    }
+   ],
+   "pk": [
+    "name"
+   ],
+   "fks": [],
+   "checks": [],
+   "indexes": [
+    {
+     "name": "name",
+     "unique": true,
+     "cols": [
+      "name"
+     ]
+    },
+    {
+     "name": "PRIMARY",
+     "unique": true,
+     "cols": [
+      "name"
+     ]
+    }
+   ]
+  },
+  {
+   "table": "SequelizeMeta_SYNC",
+   "cell": "SequelizeMeta_SYNC",
+   "cls": "unowned",
+   "appGroup": false,
+   "arc": false,
+   "container": false,
+   "kw": {},
+   "identityCols": {},
+   "identityGuaranteed": {},
+   "roles": {},
+   "actorCols": [],
+   "groups": [],
+   "scoped": false,
+   "modelled": false,
+   "columns": [
+    {
+     "name": "name",
+     "nullable": false
+    }
+   ],
+   "pk": [
+    "name"
+   ],
+   "fks": [],
+   "checks": [],
+   "indexes": [
+    {
+     "name": "name",
+     "unique": true,
+     "cols": [
+      "name"
+     ]
+    },
+    {
+     "name": "PRIMARY",
+     "unique": true,
+     "cols": [
+      "name"
+     ]
+    }
+   ]
+  }
+ ],
+ "history": [
+  {
+   "table": "H_DP_ComponentsLog",
+   "parent": "H_DP_Components",
+   "column": "ComponentId",
+   "parentKey": "Id"
+  }
+ ],
+ "views": [
+  {
+   "view": "Vi_BK_AAA_AllowedActPermissions",
+   "cell": "aaa.allowed-act-permissions",
+   "modelled": true,
+   "mode": "rule",
+   "tables": [
+    "H_AAA_EntityRolePermissions",
+    "H_AAA_EntityRoles",
+    "H_AAA_Permissions"
+   ],
+   "unionBranches": 1,
+   "ctes": 0,
+   "groupBy": false,
+   "plainRows": true,
+   "definition": "select `ERP`.`Id` AS `Id`,`ERP`.`RoleId` AS `RoleId`,`ER`.`ActENUM` AS `ActENUM`,`ERP`.`PermissionCodeUri` AS `PermissionCodeUri`,`P`.`Title` AS `Title` from ((`HBloxNTF_DEV01`.`H_AAA_EntityRoles` `ER` join `HBloxNTF_DEV01`.`H_AAA_EntityRolePermissions` `ERP` on((`ERP`.`RoleId` = `ER`.`Id`))) join `HBloxNTF_DEV01`.`H_AAA_Permissions` `P` on((`P`.`CodeUri` = `ERP`.`PermissionCodeUri`))) where ((`ER`.`IsDefault` = 0) and ((0 <> `ER`.`RecordDeleted`) is not true) and ((0 <> `ERP`.`RecordDeleted`) is not true) and ((0 <> `P`.`RecordDeleted`) is not true))"
+  },
+  {
+   "view": "Vi_BK_AAA_AppPermissionCheck",
+   "cell": "aaa.app-permission-check",
+   "modelled": true,
+   "mode": "dead",
+   "tables": [
+    "H_AAA_AppPermissions",
+    "H_AAA_AppTypePermissions",
+    "H_AAA_AppTypes"
+   ],
+   "unionBranches": 1,
+   "ctes": 0,
+   "groupBy": false,
+   "plainRows": true,
+   "definition": "select `ATP`.`Id` AS `Id`,`ATP`.`AppTypeId` AS `AppTypeId_sig`,`ATP`.`AppPermissionCodeUri` AS `AppPermissionCodeUri_sig`,`ATP`.`Signature` AS `Signature`,`ATP`.`RecordDeleted` AS `RecordDeleted_sig` from ((`HBloxNTF_DEV01`.`H_AAA_AppTypePermissions` `ATP` join `HBloxNTF_DEV01`.`H_AAA_AppTypes` `AT` on((`ATP`.`AppTypeId` = `AT`.`Id`))) join `HBloxNTF_DEV01`.`H_AAA_AppPermissions` `AP` on((`ATP`.`AppPermissionCodeUri` = `AP`.`CodeUri`))) where (((0 <> `AT`.`RecordDeleted`) is not true) and ((0 <> `AP`.`RecordDeleted`) is not true) and ((0 <> `ATP`.`RecordDeleted`) is not true))"
+  },
+  {
+   "view": "Vi_BK_AAA_IdentifiedUserProfile",
+   "cell": "aaa.identified-user-profile",
+   "modelled": true,
+   "mode": "rule",
+   "tables": [
+    "H_AAA_Synced_UserInfo",
+    "H_AAA_Synced_UserProfile"
+   ],
+   "unionBranches": 1,
+   "ctes": 0,
+   "groupBy": false,
+   "plainRows": true,
+   "definition": "select `UI`.`Id` AS `Id`,`UI`.`Firstname_fsx` AS `Firstname_fsx`,`UI`.`Lastname_fsx` AS `Lastname_fsx`,`UI`.`Username` AS `Username`,`UI`.`Email_fsx` AS `Email_fsx`,`UI`.`Email_hash` AS `Email_hash`,`UI`.`EmailConfirmed` AS `EmailConfirmed`,`UI`.`CellPhone_fsx` AS `CellPhone_fsx`,`UI`.`CellPhone_hash` AS `CellPhone_hash`,`UI`.`CellPhoneConfirmed` AS `CellPhoneConfirmed`,`UI`.`IssuedBy` AS `IssuedBy`,`UI`.`IssuedVia` AS `IssuedVia`,`UI`.`RecordKey` AS `RecordKey`,`UP`.`Address_fsx` AS `Address_fsx`,`UP`.`City` AS `City`,`UP`.`Province` AS `Province`,`UP`.`Country` AS `Country`,`UP`.`Language` AS `Language`,`UP`.`TimeZone` AS `TimeZone`,`UP`.`Currency` AS `Currency`,`UP`.`SignatureUri` AS `SignatureUri`,`UP`.`PhotoUri` AS `PhotoUri`,`UP`.`PostalCode_fsx` AS `PostalCode_fsx`,`UP`.`BirthDate_fsx` AS `BirthDate_fsx`,`UP`.`Notification_SMS_fsx` AS `Notification_SMS_fsx`,`UP`.`Notification_SMS_hash` AS `Notification_SMS_hash`,`UP`.`Notification_SMSConfirmed` AS `Notification_SMSConfirmed`,`UP`.`Notification_Phone_fsx` AS `Notification_Phone_fsx`,`UP`.`Notification_Phone_hash` AS `Notification_Phone_hash`,`UP`.`Notification_PhoneConfirmed` AS `Notification_PhoneConfirmed`,`UP`.`Notification_Email_fsx` AS `Notification_Email_fsx`,`UP`.`Notification_Email_hash` AS `Notification_Email_hash`,`UP`.`Notification_EmailConfirmed` AS `Notification_EmailConfirmed`,`UP`.`Notification_WhatsApp_fsx` AS `Notification_WhatsApp_fsx`,`UP`.`Notification_WhatsApp_hash` AS `Notification_WhatsApp_hash`,`UP`.`Notification_WhatsAppConfirmed` AS `Notification_WhatsAppConfirmed` from (`HBloxNTF_DEV01`.`H_AAA_Synced_UserInfo` `UI` left join `HBloxNTF_DEV01`.`H_AAA_Synced_UserProfile` `UP` on(((`UP`.`UserId` = `UI`.`Id`) and ((0 <> `UP`.`RecordDeleted`) is not true)))) where (((0 <> `UI`.`RecordDeleted`) is not true) and ((`UI`.`IssuedVia` is null) or (`UI`.`IssuedVia` <> 'PlaceHolder')))"
+  },
+  {
+   "view": "Vi_BK_AAA_ScenarioDetails",
+   "cell": "aaa.scenario-details",
+   "modelled": true,
+   "mode": "rule",
+   "tables": [
+    "H_AAA_EntityScenarios",
+    "H_AAA_Scenarios"
+   ],
+   "unionBranches": 1,
+   "ctes": 0,
+   "groupBy": false,
+   "plainRows": false,
+   "definition": "select distinct `_ES`.`ScenarioId` AS `Id`,`_ES`.`ScenarioId` AS `ScenarioId`,`_ES`.`EntityId` AS `EntityId`,`S`.`ClientEntityId` AS `AuthorityEntityId`,`_ES`.`PermittedActENUM` AS `ActENUM`,`S`.`ActivityClassENUM` AS `ActivityClassENUM`,`S`.`Description` AS `Description` from (`HBloxNTF_DEV01`.`H_AAA_EntityScenarios` `_ES` join `HBloxNTF_DEV01`.`H_AAA_Scenarios` `S` on((`_ES`.`ScenarioId` = `S`.`Id`))) where (((0 <> `_ES`.`RecordDeleted`) is not true) and ((0 <> `S`.`RecordDeleted`) is not true))"
+  },
+  {
+   "view": "Vi_BK_AAA_UserEntityProfileCheck",
+   "cell": "aaa.user-entity-profile-check",
+   "modelled": true,
+   "mode": "rule",
+   "tables": [
+    "H_AAA_EntityRoles",
+    "H_AAA_Synced_EntityProfile",
+    "H_AAA_Synced_UserInfo",
+    "H_AAA_UserEntityRoles"
+   ],
+   "unionBranches": 1,
+   "ctes": 0,
+   "groupBy": false,
+   "plainRows": false,
+   "definition": "select distinct `EP`.`Id` AS `Id`,`EP`.`Id` AS `EntityId`,`EP`.`Title` AS `EntityTitle`,`UER`.`UserId` AS `UserId`,`UER`.`EntityRoleId` AS `EntityRoleId`,`SUI`.`RecordKey` AS `UserRecordKey`,`EP`.`RecordKey` AS `EntityRecordKey` from (((`HBloxNTF_DEV01`.`H_AAA_UserEntityRoles` `UER` join `HBloxNTF_DEV01`.`H_AAA_EntityRoles` `ER` on((`UER`.`EntityRoleId` = `ER`.`Id`))) join `HBloxNTF_DEV01`.`H_AAA_Synced_EntityProfile` `EP` on((`ER`.`EntityId` = `EP`.`Id`))) join `HBloxNTF_DEV01`.`H_AAA_Synced_UserInfo` `SUI` on((`UER`.`UserId` = `SUI`.`Id`))) where (((0 <> `UER`.`RecordDeleted`) is not true) and ((0 <> `ER`.`RecordDeleted`) is not true) and ((0 <> `SUI`.`RecordDeleted`) is not true))"
+  },
+  {
+   "view": "Vi_BK_AAA_UserEntityRoleCheck",
+   "cell": "aaa.user-entity-role-check",
+   "modelled": true,
+   "mode": "rule",
+   "tables": [
+    "H_AAA_EntityRolePermissions",
+    "H_AAA_EntityRoles",
+    "H_AAA_UserEntityRoles"
+   ],
+   "unionBranches": 1,
+   "ctes": 0,
+   "groupBy": false,
+   "plainRows": false,
+   "definition": "select distinct `UER`.`UserId` AS `Id`,`UER`.`UserId` AS `UserId`,`ER`.`Id` AS `RoleId`,`ER`.`EntityId` AS `EntityId`,`ER`.`ActENUM` AS `ActEnum` from ((`HBloxNTF_DEV01`.`H_AAA_EntityRolePermissions` `ERP` join `HBloxNTF_DEV01`.`H_AAA_EntityRoles` `ER` on((`ERP`.`RoleId` = `ER`.`Id`))) join `HBloxNTF_DEV01`.`H_AAA_UserEntityRoles` `UER` on((`ERP`.`RoleId` = `UER`.`EntityRoleId`))) where (((0 <> `ERP`.`RecordDeleted`) is not true) and ((0 <> `ER`.`RecordDeleted`) is not true) and ((0 <> `UER`.`RecordDeleted`) is not true))"
+  },
+  {
+   "view": "Vi_BK_AAA_UserPermissionCheck",
+   "cell": "aaa.user-permission-check",
+   "modelled": true,
+   "mode": "rule",
+   "tables": [
+    "H_AAA_EntityRolePermissions",
+    "H_AAA_EntityRoles",
+    "H_AAA_Permissions",
+    "H_AAA_UserEntityRoles"
+   ],
+   "unionBranches": 1,
+   "ctes": 0,
+   "groupBy": false,
+   "plainRows": true,
+   "definition": "select `ERP`.`Id` AS `Id`,`UER`.`UserId` AS `UserId`,`ERP`.`RoleId` AS `RoleId_sig`,`ER`.`EntityId` AS `EntityId`,`ER`.`ActENUM` AS `PermittedAct`,`ERP`.`PermissionCodeUri` AS `PermissionCodeUri_sig`,`ERP`.`Signature` AS `Signature`,`ERP`.`RecordDeleted` AS `RecordDeleted_sig` from (((`HBloxNTF_DEV01`.`H_AAA_EntityRolePermissions` `ERP` join `HBloxNTF_DEV01`.`H_AAA_EntityRoles` `ER` on((`ERP`.`RoleId` = `ER`.`Id`))) join `HBloxNTF_DEV01`.`H_AAA_Permissions` `P` on((`ERP`.`PermissionCodeUri` = `P`.`CodeUri`))) join `HBloxNTF_DEV01`.`H_AAA_UserEntityRoles` `UER` on((`ERP`.`RoleId` = `UER`.`EntityRoleId`))) where (((0 <> `ERP`.`RecordDeleted`) is not true) and ((0 <> `ER`.`RecordDeleted`) is not true) and ((0 <> `P`.`RecordDeleted`) is not true) and ((0 <> `UER`.`RecordDeleted`) is not true) and (`ER`.`IsDefault` = 0))"
+  },
+  {
+   "view": "Vi_DPA_AppClient",
+   "cell": "Vi_DPA_AppClient",
+   "modelled": false,
+   "mode": "dead",
+   "tables": [
+    "H_AAA_AppClients"
+   ],
+   "unionBranches": 1,
+   "ctes": 0,
+   "groupBy": false,
+   "plainRows": true,
+   "definition": "select `BaseTable`.`Id` AS `Id`,`BaseTable`.`Title` AS `Title`,`BaseTable`.`ClientId` AS `ClientId`,`BaseTable`.`ClientSecret` AS `ClientSecret`,`BaseTable`.`AppTypeId` AS `AppTypeId`,`BaseTable`.`IsActive` AS `IsActive`,`BaseTable`.`TimeZone` AS `TimeZone` from `HBloxNTF_DEV01`.`H_AAA_AppClients` `BaseTable` where ((0 <> `BaseTable`.`RecordDeleted`) is not true)"
+  },
+  {
+   "view": "Vi_DPA_AppClientsDetail",
+   "cell": "Vi_DPA_AppClientsDetail",
+   "modelled": false,
+   "mode": "dead",
+   "tables": [
+    "H_AAA_AppClients",
+    "H_AAA_AppTypes"
+   ],
+   "unionBranches": 1,
+   "ctes": 0,
+   "groupBy": false,
+   "plainRows": true,
+   "definition": "select `BaseTable`.`Id` AS `AppTypeId`,`BaseTable`.`Code` AS `AppTypeCode`,`BaseTable`.`Title` AS `AppTypeTitle`,`RJT`.`Title` AS `Title`,`RJT`.`ClientId` AS `ClientId`,`RJT`.`ClientSecret` AS `ClientSecret`,`RJT`.`IsActive` AS `IsActive`,`RJT`.`TimeZone` AS `TimeZone` from (`HBloxNTF_DEV01`.`H_AAA_AppTypes` `BaseTable` join `HBloxNTF_DEV01`.`H_AAA_AppClients` `RJT` on(((`RJT`.`AppTypeId` = `BaseTable`.`Id`) and ((0 <> `RJT`.`RecordDeleted`) is not true)))) where ((0 <> `BaseTable`.`RecordDeleted`) is not true)"
+  },
+  {
+   "view": "Vi_DPA_AppClientSummary",
+   "cell": "Vi_DPA_AppClientSummary",
+   "modelled": false,
+   "mode": "dead",
+   "tables": [
+    "H_AAA_AppClients",
+    "H_AAA_UserAppSettings"
+   ],
+   "unionBranches": 1,
+   "ctes": 0,
+   "groupBy": false,
+   "plainRows": true,
+   "definition": "select `BaseTable`.`Id` AS `Id`,`BaseTable`.`Title` AS `Title`,`BaseTable`.`ClientId` AS `ClientId`,`BaseTable`.`ClientSecret` AS `ClientSecret`,`BaseTable`.`AppTypeId` AS `AppTypeId`,`BaseTable`.`IsActive` AS `IsActive`,`BaseTable`.`TimeZone` AS `TimeZone`,`TempQuery0`.`RelatedEntityCount` AS `UserAppSettingsCount` from (`HBloxNTF_DEV01`.`H_AAA_AppClients` `BaseTable` left join (select `RT0`.`AppClientId` AS `AppClientId`,count(`RT0`.`AppClientId`) AS `RelatedEntityCount` from `HBloxNTF_DEV01`.`H_AAA_UserAppSettings` `RT0` where ((0 <> `RT0`.`RecordDeleted`) is not true) group by `RT0`.`AppClientId`) `TempQuery0` on((`TempQuery0`.`AppClientId` = `BaseTable`.`Id`))) where ((0 <> `BaseTable`.`RecordDeleted`) is not true)"
+  },
+  {
+   "view": "Vi_DPA_AppPermission",
+   "cell": "Vi_DPA_AppPermission",
+   "modelled": false,
+   "mode": "dead",
+   "tables": [
+    "H_AAA_AppPermissions"
+   ],
+   "unionBranches": 1,
+   "ctes": 0,
+   "groupBy": false,
+   "plainRows": true,
+   "definition": "select `BaseTable`.`Id` AS `Id`,`BaseTable`.`Title` AS `Title`,`BaseTable`.`CodeUri` AS `CodeUri` from `HBloxNTF_DEV01`.`H_AAA_AppPermissions` `BaseTable` where ((0 <> `BaseTable`.`RecordDeleted`) is not true)"
+  },
+  {
+   "view": "Vi_DPA_AppPermissionSummary",
+   "cell": "Vi_DPA_AppPermissionSummary",
+   "modelled": false,
+   "mode": "dead",
+   "tables": [
+    "H_AAA_AppPermissions",
+    "H_AAA_AppTypePermissions"
+   ],
+   "unionBranches": 1,
+   "ctes": 0,
+   "groupBy": false,
+   "plainRows": true,
+   "definition": "select `BaseTable`.`Id` AS `Id`,`BaseTable`.`Title` AS `Title`,`BaseTable`.`CodeUri` AS `CodeUri`,`TempQuery0`.`RelatedEntityCount` AS `AppTypePermissionsCount` from (`HBloxNTF_DEV01`.`H_AAA_AppPermissions` `BaseTable` left join (select `RT0`.`AppPermissionCodeUri` AS `AppPermissionCodeUri`,count(`RT0`.`AppPermissionCodeUri`) AS `RelatedEntityCount` from `HBloxNTF_DEV01`.`H_AAA_AppTypePermissions` `RT0` where ((0 <> `RT0`.`RecordDeleted`) is not true) group by `RT0`.`AppPermissionCodeUri`) `TempQuery0` on((`TempQuery0`.`AppPermissionCodeUri` = `BaseTable`.`CodeUri`))) where ((0 <> `BaseTable`.`RecordDeleted`) is not true)"
+  },
+  {
+   "view": "Vi_DPA_AppType",
+   "cell": "Vi_DPA_AppType",
+   "modelled": false,
+   "mode": "dead",
+   "tables": [
+    "H_AAA_AppTypes"
+   ],
+   "unionBranches": 1,
+   "ctes": 0,
+   "groupBy": false,
+   "plainRows": true,
+   "definition": "select `BaseTable`.`Id` AS `Id`,`BaseTable`.`Code` AS `Code`,`BaseTable`.`Title` AS `Title` from `HBloxNTF_DEV01`.`H_AAA_AppTypes` `BaseTable` where ((0 <> `BaseTable`.`RecordDeleted`) is not true)"
+  },
+  {
+   "view": "Vi_DPA_AppTypePermissionsSuperDetail",
+   "cell": "Vi_DPA_AppTypePermissionsSuperDetail",
+   "modelled": false,
+   "mode": "dead",
+   "tables": [
+    "H_AAA_AppPermissions",
+    "H_AAA_AppTypePermissions",
+    "H_AAA_AppTypes"
+   ],
+   "unionBranches": 1,
+   "ctes": 0,
+   "groupBy": false,
+   "plainRows": true,
+   "definition": "select `BaseTable`.`Id` AS `AppPermissionId`,`BaseTable`.`Title` AS `AppPermissionTitle`,`BaseTable`.`CodeUri` AS `AppPermissionCodeUri`,`RJT`.`AppTypeId` AS `AppTypeId`,`PJT0`.`Code` AS `AppTypeCode`,`PJT0`.`Title` AS `AppTypeTitle` from ((`HBloxNTF_DEV01`.`H_AAA_AppPermissions` `BaseTable` join `HBloxNTF_DEV01`.`H_AAA_AppTypePermissions` `RJT` on(((`RJT`.`AppPermissionCodeUri` = `BaseTable`.`CodeUri`) and ((0 <> `RJT`.`RecordDeleted`) is not true)))) join `HBloxNTF_DEV01`.`H_AAA_AppTypes` `PJT0` on(((`RJT`.`AppTypeId` = `PJT0`.`Id`) and ((0 <> `PJT0`.`RecordDeleted`) is not true)))) where ((0 <> `BaseTable`.`RecordDeleted`) is not true)"
+  },
+  {
+   "view": "Vi_DPA_AppTypeSummary",
+   "cell": "Vi_DPA_AppTypeSummary",
+   "modelled": false,
+   "mode": "dead",
+   "tables": [
+    "H_AAA_AppClients",
+    "H_AAA_AppTypePermissions",
+    "H_AAA_AppTypes"
+   ],
+   "unionBranches": 1,
+   "ctes": 0,
+   "groupBy": false,
+   "plainRows": true,
+   "definition": "select `BaseTable`.`Id` AS `Id`,`BaseTable`.`Code` AS `Code`,`BaseTable`.`Title` AS `Title`,`TempQuery0`.`RelatedEntityCount` AS `AppClientsCount`,`TempQuery1`.`RelatedEntityCount` AS `PermissionsCount` from ((`HBloxNTF_DEV01`.`H_AAA_AppTypes` `BaseTable` left join (select `RT0`.`AppTypeId` AS `AppTypeId`,count(`RT0`.`AppTypeId`) AS `RelatedEntityCount` from `HBloxNTF_DEV01`.`H_AAA_AppClients` `RT0` where ((0 <> `RT0`.`RecordDeleted`) is not true) group by `RT0`.`AppTypeId`) `TempQuery0` on((`TempQuery0`.`AppTypeId` = `BaseTable`.`Id`))) left join (select `RT1`.`AppTypeId` AS `AppTypeId`,count(`RT1`.`AppTypeId`) AS `RelatedEntityCount` from `HBloxNTF_DEV01`.`H_AAA_AppTypePermissions` `RT1` where ((0 <> `RT1`.`RecordDeleted`) is not true) group by `RT1`.`AppTypeId`) `TempQuery1` on((`TempQuery1`.`AppTypeId` = `BaseTable`.`Id`))) where ((0 <> `BaseTable`.`RecordDeleted`) is not true)"
+  },
+  {
+   "view": "Vi_DPA_EntityRole",
+   "cell": "Vi_DPA_EntityRole",
+   "modelled": false,
+   "mode": "rule",
+   "tables": [
+    "H_AAA_EntityRoles",
+    "H_AAA_Synced_EntityProfile"
+   ],
+   "unionBranches": 1,
+   "ctes": 0,
+   "groupBy": false,
+   "plainRows": true,
+   "definition": "select `BaseTable`.`Id` AS `Id`,`BaseTable`.`Title` AS `Title`,`BaseTable`.`EntityId` AS `EntityId`,`BaseTable`.`ActENUM` AS `ActENUM`,`BaseTable`.`IsDefault` AS `IsDefault`,`AP`.`Title` AS `EntityTitle`,`AP`.`Address_fsx` AS `EntityAddress_fsx`,`AP`.`City` AS `EntityCity`,`AP`.`Province` AS `EntityProvince`,`AP`.`Country` AS `EntityCountry`,`AP`.`PostalCode_fsx` AS `EntityPostalCode_fsx`,`AP`.`Phone_fsx` AS `EntityPhone_fsx`,`AP`.`Phone_hash` AS `EntityPhone_hash`,`AP`.`FaxNumber_fsx` AS `EntityFaxNumber_fsx`,`AP`.`Email_fsx` AS `EntityEmail_fsx`,`AP`.`Email_hash` AS `EntityEmail_hash`,`AP`.`BusinessReferenceNo` AS `EntityBusinessReferenceNo` from (`HBloxNTF_DEV01`.`H_AAA_EntityRoles` `BaseTable` join `HBloxNTF_DEV01`.`H_AAA_Synced_EntityProfile` `AP` on(((`BaseTable`.`EntityId` = `AP`.`Id`) and ((0 <> `AP`.`RecordDeleted`) is not true)))) where (((0 <> `BaseTable`.`RecordDeleted`) is not true) and ((0 <> `BaseTable`.`IsDefault`) is not true))"
+  },
+  {
+   "view": "Vi_DPA_EntityRolePermissionsSuperDetail",
+   "cell": "Vi_DPA_EntityRolePermissionsSuperDetail",
+   "modelled": false,
+   "mode": "rule",
+   "tables": [
+    "H_AAA_EntityRolePermissions",
+    "H_AAA_EntityRoles",
+    "H_AAA_Permissions",
+    "H_AAA_Synced_EntityProfile"
+   ],
+   "unionBranches": 1,
+   "ctes": 0,
+   "groupBy": false,
+   "plainRows": true,
+   "definition": "select `BaseTable`.`Id` AS `EntityRoleId`,`BaseTable`.`Title` AS `EntityRoleTitle`,`BaseTable`.`EntityId` AS `EntityRoleEntityId`,`BaseTable`.`ActENUM` AS `EntityRoleActENUM`,`BaseTable`.`IsDefault` AS `EntityRoleIsDefault`,`AP`.`Title` AS `EntityRoleEntityTitle`,`AP`.`Address_fsx` AS `EntityRoleEntityAddress_fsx`,`AP`.`City` AS `EntityRoleEntityCity`,`AP`.`Province` AS `EntityRoleEntityProvince`,`AP`.`Country` AS `EntityRoleEntityCountry`,`AP`.`PostalCode_fsx` AS `EntityRoleEntityPostalCode_fsx`,`AP`.`Phone_fsx` AS `EntityRoleEntityPhone_fsx`,`AP`.`Phone_hash` AS `EntityRoleEntityPhone_hash`,`AP`.`FaxNumber_fsx` AS `EntityRoleEntityFaxNumber_fsx`,`AP`.`Email_fsx` AS `EntityRoleEntityEmail_fsx`,`AP`.`Email_hash` AS `EntityRoleEntityEmail_hash`,`AP`.`BusinessReferenceNo` AS `EntityRoleEntityBusinessReferenceNo`,`RJT`.`PermissionCodeUri` AS `PermissionCodeUri`,`PJT0`.`Title` AS `PermissionTitle` from (((`HBloxNTF_DEV01`.`H_AAA_EntityRoles` `BaseTable` join `HBloxNTF_DEV01`.`H_AAA_Synced_EntityProfile` `AP` on(((`BaseTable`.`EntityId` = `AP`.`Id`) and ((0 <> `AP`.`RecordDeleted`) is not true)))) join `HBloxNTF_DEV01`.`H_AAA_EntityRolePermissions` `RJT` on(((`RJT`.`RoleId` = `BaseTable`.`Id`) and ((0 <> `RJT`.`RecordDeleted`) is not true)))) join `HBloxNTF_DEV01`.`H_AAA_Permissions` `PJT0` on(((`RJT`.`PermissionCodeUri` = `PJT0`.`CodeUri`) and ((0 <> `PJT0`.`RecordDeleted`) is not true)))) where (((0 <> `BaseTable`.`RecordDeleted`) is not true) and ((0 <> `BaseTable`.`IsDefault`) is not true))"
+  },
+  {
+   "view": "Vi_DPA_EntityRoleSummary",
+   "cell": "Vi_DPA_EntityRoleSummary",
+   "modelled": false,
+   "mode": "rule",
+   "tables": [
+    "H_AAA_EntityRolePermissions",
+    "H_AAA_EntityRoles",
+    "H_AAA_Synced_EntityProfile",
+    "H_AAA_UserEntityRoles"
+   ],
+   "unionBranches": 1,
+   "ctes": 0,
+   "groupBy": false,
+   "plainRows": true,
+   "definition": "select `BaseTable`.`Id` AS `Id`,`BaseTable`.`Title` AS `Title`,`BaseTable`.`EntityId` AS `EntityId`,`BaseTable`.`ActENUM` AS `ActENUM`,`BaseTable`.`IsDefault` AS `IsDefault`,`AP`.`Title` AS `EntityTitle`,`AP`.`Address_fsx` AS `EntityAddress_fsx`,`AP`.`City` AS `EntityCity`,`AP`.`Province` AS `EntityProvince`,`AP`.`Country` AS `EntityCountry`,`AP`.`PostalCode_fsx` AS `EntityPostalCode_fsx`,`AP`.`Phone_fsx` AS `EntityPhone_fsx`,`AP`.`Phone_hash` AS `EntityPhone_hash`,`AP`.`FaxNumber_fsx` AS `EntityFaxNumber_fsx`,`AP`.`Email_fsx` AS `EntityEmail_fsx`,`AP`.`Email_hash` AS `EntityEmail_hash`,`AP`.`BusinessReferenceNo` AS `EntityBusinessReferenceNo`,`TempQuery0`.`RelatedEntityCount` AS `PermissionsCount`,`TempQuery2`.`RelatedEntityCount` AS `UsersCount` from (((`HBloxNTF_DEV01`.`H_AAA_EntityRoles` `BaseTable` join `HBloxNTF_DEV01`.`H_AAA_Synced_EntityProfile` `AP` on(((`BaseTable`.`EntityId` = `AP`.`Id`) and ((0 <> `AP`.`RecordDeleted`) is not true)))) left join (select `RT0`.`RoleId` AS `RoleId`,count(`RT0`.`RoleId`) AS `RelatedEntityCount` from `HBloxNTF_DEV01`.`H_AAA_EntityRolePermissions` `RT0` where ((0 <> `RT0`.`RecordDeleted`) is not true) group by `RT0`.`RoleId`) `TempQuery0` on((`TempQuery0`.`RoleId` = `BaseTable`.`Id`))) left join (select `RT2`.`EntityRoleId` AS `EntityRoleId`,count(`RT2`.`EntityRoleId`) AS `RelatedEntityCount` from `HBloxNTF_DEV01`.`H_AAA_UserEntityRoles` `RT2` where ((0 <> `RT2`.`RecordDeleted`) is not true) group by `RT2`.`EntityRoleId`) `TempQuery2` on((`TempQuery2`.`EntityRoleId` = `BaseTable`.`Id`))) where (((0 <> `BaseTable`.`RecordDeleted`) is not true) and ((0 <> `BaseTable`.`IsDefault`) is not true))"
+  },
+  {
+   "view": "Vi_DPA_EntityScenariosSuperDetail",
+   "cell": "Vi_DPA_EntityScenariosSuperDetail",
+   "modelled": false,
+   "mode": "rule",
+   "tables": [
+    "H_AAA_EntityScenarios",
+    "H_AAA_Scenarios",
+    "H_AAA_Synced_EntityProfile"
+   ],
+   "unionBranches": 1,
+   "ctes": 0,
+   "groupBy": false,
+   "plainRows": true,
+   "definition": "select `BaseTable`.`Id` AS `ScenarioId`,`BaseTable`.`Description` AS `ScenarioDescription`,`BaseTable`.`ActivityClassENUM` AS `ScenarioActivityClassENUM`,`BaseTable`.`ClientEntityId` AS `ScenarioClientEntityId`,`AP`.`Title` AS `ScenarioEntityTitle`,`AP`.`Address_fsx` AS `ScenarioEntityAddress_fsx`,`AP`.`City` AS `ScenarioEntityCity`,`AP`.`Province` AS `ScenarioEntityProvince`,`AP`.`Country` AS `ScenarioEntityCountry`,`AP`.`PostalCode_fsx` AS `ScenarioEntityPostalCode_fsx`,`AP`.`Phone_fsx` AS `ScenarioEntityPhone_fsx`,`AP`.`Phone_hash` AS `ScenarioEntityPhone_hash`,`AP`.`FaxNumber_fsx` AS `ScenarioEntityFaxNumber_fsx`,`AP`.`Email_fsx` AS `ScenarioEntityEmail_fsx`,`AP`.`Email_hash` AS `ScenarioEntityEmail_hash`,`AP`.`BusinessReferenceNo` AS `ScenarioEntityBusinessReferenceNo`,`RJT`.`EntityId` AS `EntityId`,`RJT`.`PermittedActENUM` AS `PermittedActENUM`,`PJT0`.`Title` AS `EntityProfileTitle`,`PJT0`.`Address_fsx` AS `EntityProfileAddress_fsx`,`PJT0`.`City` AS `EntityProfileCity`,`PJT0`.`Province` AS `EntityProfileProvince`,`PJT0`.`Country` AS `EntityProfileCountry`,`PJT0`.`PostalCode_fsx` AS `EntityProfilePostalCode_fsx`,`PJT0`.`Phone_fsx` AS `EntityProfilePhone_fsx`,`PJT0`.`Phone_hash` AS `EntityProfilePhone_hash`,`PJT0`.`FaxNumber_fsx` AS `EntityProfileFaxNumber_fsx`,`PJT0`.`Email_fsx` AS `EntityProfileEmail_fsx`,`PJT0`.`Email_hash` AS `EntityProfileEmail_hash`,`PJT0`.`BusinessReferenceNo` AS `EntityProfileBusinessReferenceNo` from (((`HBloxNTF_DEV01`.`H_AAA_Scenarios` `BaseTable` join `HBloxNTF_DEV01`.`H_AAA_Synced_EntityProfile` `AP` on(((`BaseTable`.`ClientEntityId` = `AP`.`Id`) and ((0 <> `AP`.`RecordDeleted`) is not true)))) join `HBloxNTF_DEV01`.`H_AAA_EntityScenarios` `RJT` on(((`RJT`.`ScenarioId` = `BaseTable`.`Id`) and ((0 <> `RJT`.`RecordDeleted`) is not true)))) join `HBloxNTF_DEV01`.`H_AAA_Synced_EntityProfile` `PJT0` on(((`RJT`.`EntityId` = `PJT0`.`Id`) and ((0 <> `PJT0`.`RecordDeleted`) is not true)))) where ((0 <> `BaseTable`.`RecordDeleted`) is not true)"
+  },
+  {
+   "view": "Vi_DPA_NotificationQueuesSuperDetail",
+   "cell": "Vi_DPA_NotificationQueuesSuperDetail",
+   "modelled": false,
+   "mode": "rule",
+   "tables": [
+    "H_AAA_Synced_UserInfo",
+    "H_NotificationQueue",
+    "H_NotificationRequests"
+   ],
+   "unionBranches": 1,
+   "ctes": 0,
+   "groupBy": false,
+   "plainRows": true,
+   "definition": "select `BaseTable`.`Id` AS `NotificationRequestId`,`BaseTable`.`HasRule` AS `NotificationRequestHasRule`,`BaseTable`.`UserRecordKey` AS `NotificationRequestUserRecordKey`,`BaseTable`.`EntityRecordKey` AS `NotificationRequestEntityRecordKey`,`BaseTable`.`RuleRecordKey` AS `NotificationRequestRuleRecordKey`,`BaseTable`.`Body` AS `NotificationRequestBody`,`BaseTable`.`DigestStatusENUM` AS `NotificationRequestDigestStatusENUM`,`BaseTable`.`DigestAttempts` AS `NotificationRequestDigestAttempts`,`BaseTable`.`NextDigestAt_UTC` AS `NotificationRequestNextDigestAt_UTC`,`BaseTable`.`DigestReason` AS `NotificationRequestDigestReason`,`RJT`.`UserId` AS `UserId`,`RJT`.`EntityId` AS `EntityId`,`RJT`.`ChannelType` AS `ChannelType`,`RJT`.`Destination_fsx` AS `Destination_fsx`,`RJT`.`Status` AS `Status`,`RJT`.`Reason` AS `Reason`,`RJT`.`RetryCount` AS `RetryCount`,`RJT`.`BroadcastedAt_UTC` AS `BroadcastedAt_UTC`,`PJT0`.`Firstname_fsx` AS `UserInfoFirstname_fsx`,`PJT0`.`Lastname_fsx` AS `UserInfoLastname_fsx`,`PJT0`.`Username` AS `UserInfoUsername`,`PJT0`.`Email_fsx` AS `UserInfoEmail_fsx`,`PJT0`.`Email_hash` AS `UserInfoEmail_hash`,`PJT0`.`EmailConfirmed` AS `UserInfoEmailConfirmed`,`PJT0`.`CellPhone_fsx` AS `UserInfoCellPhone_fsx`,`PJT0`.`CellPhone_hash` AS `UserInfoCellPhone_hash`,`PJT0`.`CellPhoneConfirmed` AS `UserInfoCellPhoneConfirmed`,`PJT0`.`IssuedBy` AS `UserInfoIssuedBy`,`PJT0`.`IssuedVia` AS `UserInfoIssuedVia` from ((`HBloxNTF_DEV01`.`H_NotificationRequests` `BaseTable` join `HBloxNTF_DEV01`.`H_NotificationQueue` `RJT` on(((`RJT`.`NotificationRequestId` = `BaseTable`.`Id`) and ((0 <> `RJT`.`RecordDeleted`) is not true)))) join `HBloxNTF_DEV01`.`H_AAA_Synced_UserInfo` `PJT0` on(((`RJT`.`UserId` = `PJT0`.`Id`) and ((0 <> `PJT0`.`RecordDeleted`) is not true)))) where ((0 <> `BaseTable`.`RecordDeleted`) is not true)"
+  },
+  {
+   "view": "Vi_DPA_NotificationRequest",
+   "cell": "Vi_DPA_NotificationRequest",
+   "modelled": false,
+   "mode": "unscoped",
+   "tables": [
+    "H_NotificationRequests"
+   ],
+   "unionBranches": 1,
+   "ctes": 0,
+   "groupBy": false,
+   "plainRows": true,
+   "definition": "select `BaseTable`.`Id` AS `Id`,`BaseTable`.`HasRule` AS `HasRule`,`BaseTable`.`UserRecordKey` AS `UserRecordKey`,`BaseTable`.`EntityRecordKey` AS `EntityRecordKey`,`BaseTable`.`RuleRecordKey` AS `RuleRecordKey`,`BaseTable`.`Body` AS `Body`,`BaseTable`.`DigestStatusENUM` AS `DigestStatusENUM`,`BaseTable`.`DigestAttempts` AS `DigestAttempts`,`BaseTable`.`NextDigestAt_UTC` AS `NextDigestAt_UTC`,`BaseTable`.`DigestReason` AS `DigestReason` from `HBloxNTF_DEV01`.`H_NotificationRequests` `BaseTable` where ((0 <> `BaseTable`.`RecordDeleted`) is not true)"
+  },
+  {
+   "view": "Vi_DPA_NotificationRequestSummary",
+   "cell": "Vi_DPA_NotificationRequestSummary",
+   "modelled": false,
+   "mode": "rule",
+   "tables": [
+    "H_NotificationQueue",
+    "H_NotificationRequests"
+   ],
+   "unionBranches": 1,
+   "ctes": 0,
+   "groupBy": false,
+   "plainRows": true,
+   "definition": "select `BaseTable`.`Id` AS `Id`,`BaseTable`.`HasRule` AS `HasRule`,`BaseTable`.`UserRecordKey` AS `UserRecordKey`,`BaseTable`.`EntityRecordKey` AS `EntityRecordKey`,`BaseTable`.`RuleRecordKey` AS `RuleRecordKey`,`BaseTable`.`Body` AS `Body`,`BaseTable`.`DigestStatusENUM` AS `DigestStatusENUM`,`BaseTable`.`DigestAttempts` AS `DigestAttempts`,`BaseTable`.`NextDigestAt_UTC` AS `NextDigestAt_UTC`,`BaseTable`.`DigestReason` AS `DigestReason`,`TempQuery0`.`RelatedEntityCount` AS `NotificationQueueCount` from (`HBloxNTF_DEV01`.`H_NotificationRequests` `BaseTable` left join (select `RT0`.`NotificationRequestId` AS `NotificationRequestId`,count(`RT0`.`NotificationRequestId`) AS `RelatedEntityCount` from `HBloxNTF_DEV01`.`H_NotificationQueue` `RT0` where ((0 <> `RT0`.`RecordDeleted`) is not true) group by `RT0`.`NotificationRequestId`) `TempQuery0` on((`TempQuery0`.`NotificationRequestId` = `BaseTable`.`Id`))) where ((0 <> `BaseTable`.`RecordDeleted`) is not true)"
+  },
+  {
+   "view": "Vi_DPA_Permission",
+   "cell": "Vi_DPA_Permission",
+   "modelled": false,
+   "mode": "rule",
+   "tables": [
+    "H_AAA_Permissions"
+   ],
+   "unionBranches": 1,
+   "ctes": 0,
+   "groupBy": false,
+   "plainRows": true,
+   "definition": "select `BaseTable`.`Id` AS `Id`,`BaseTable`.`Title` AS `Title`,`BaseTable`.`CodeUri` AS `CodeUri` from `HBloxNTF_DEV01`.`H_AAA_Permissions` `BaseTable` where ((0 <> `BaseTable`.`RecordDeleted`) is not true)"
+  },
+  {
+   "view": "Vi_DPA_PermissionSummary",
+   "cell": "Vi_DPA_PermissionSummary",
+   "modelled": false,
+   "mode": "rule",
+   "tables": [
+    "H_AAA_EntityRolePermissions",
+    "H_AAA_Permissions"
+   ],
+   "unionBranches": 1,
+   "ctes": 0,
+   "groupBy": false,
+   "plainRows": true,
+   "definition": "select `BaseTable`.`Id` AS `Id`,`BaseTable`.`Title` AS `Title`,`BaseTable`.`CodeUri` AS `CodeUri`,`TempQuery0`.`RelatedEntityCount` AS `EntityRolesCount` from (`HBloxNTF_DEV01`.`H_AAA_Permissions` `BaseTable` left join (select `RT0`.`PermissionCodeUri` AS `PermissionCodeUri`,count(`RT0`.`PermissionCodeUri`) AS `RelatedEntityCount` from `HBloxNTF_DEV01`.`H_AAA_EntityRolePermissions` `RT0` where ((0 <> `RT0`.`RecordDeleted`) is not true) group by `RT0`.`PermissionCodeUri`) `TempQuery0` on((`TempQuery0`.`PermissionCodeUri` = `BaseTable`.`CodeUri`))) where ((0 <> `BaseTable`.`RecordDeleted`) is not true)"
+  },
+  {
+   "view": "Vi_DPA_Scenario",
+   "cell": "Vi_DPA_Scenario",
+   "modelled": false,
+   "mode": "rule",
+   "tables": [
+    "H_AAA_Scenarios",
+    "H_AAA_Synced_EntityProfile"
+   ],
+   "unionBranches": 1,
+   "ctes": 0,
+   "groupBy": false,
+   "plainRows": true,
+   "definition": "select `BaseTable`.`Id` AS `Id`,`BaseTable`.`Description` AS `Description`,`BaseTable`.`ActivityClassENUM` AS `ActivityClassENUM`,`BaseTable`.`ClientEntityId` AS `ClientEntityId`,`AP`.`Title` AS `EntityTitle`,`AP`.`Address_fsx` AS `EntityAddress_fsx`,`AP`.`City` AS `EntityCity`,`AP`.`Province` AS `EntityProvince`,`AP`.`Country` AS `EntityCountry`,`AP`.`PostalCode_fsx` AS `EntityPostalCode_fsx`,`AP`.`Phone_fsx` AS `EntityPhone_fsx`,`AP`.`Phone_hash` AS `EntityPhone_hash`,`AP`.`FaxNumber_fsx` AS `EntityFaxNumber_fsx`,`AP`.`Email_fsx` AS `EntityEmail_fsx`,`AP`.`Email_hash` AS `EntityEmail_hash`,`AP`.`BusinessReferenceNo` AS `EntityBusinessReferenceNo` from (`HBloxNTF_DEV01`.`H_AAA_Scenarios` `BaseTable` join `HBloxNTF_DEV01`.`H_AAA_Synced_EntityProfile` `AP` on(((`BaseTable`.`ClientEntityId` = `AP`.`Id`) and ((0 <> `AP`.`RecordDeleted`) is not true)))) where ((0 <> `BaseTable`.`RecordDeleted`) is not true)"
+  },
+  {
+   "view": "Vi_DPA_ScenarioDataMapsSuperDetail",
+   "cell": "Vi_DPA_ScenarioDataMapsSuperDetail",
+   "modelled": false,
+   "mode": "rule",
+   "tables": [
+    "H_AAA_ScenarioDataMap",
+    "H_AAA_Scenarios",
+    "H_AAA_Synced_EntityProfile"
+   ],
+   "unionBranches": 1,
+   "ctes": 0,
+   "groupBy": false,
+   "plainRows": true,
+   "definition": "select `BaseTable`.`Id` AS `ScenarioId`,`BaseTable`.`Description` AS `ScenarioDescription`,`BaseTable`.`ActivityClassENUM` AS `ScenarioActivityClassENUM`,`BaseTable`.`ClientEntityId` AS `ScenarioClientEntityId`,`AP`.`Title` AS `ScenarioEntityTitle`,`AP`.`Address_fsx` AS `ScenarioEntityAddress_fsx`,`AP`.`City` AS `ScenarioEntityCity`,`AP`.`Province` AS `ScenarioEntityProvince`,`AP`.`Country` AS `ScenarioEntityCountry`,`AP`.`PostalCode_fsx` AS `ScenarioEntityPostalCode_fsx`,`AP`.`Phone_fsx` AS `ScenarioEntityPhone_fsx`,`AP`.`Phone_hash` AS `ScenarioEntityPhone_hash`,`AP`.`FaxNumber_fsx` AS `ScenarioEntityFaxNumber_fsx`,`AP`.`Email_fsx` AS `ScenarioEntityEmail_fsx`,`AP`.`Email_hash` AS `ScenarioEntityEmail_hash`,`AP`.`BusinessReferenceNo` AS `ScenarioEntityBusinessReferenceNo`,`RJT`.`TargetActENUM` AS `TargetActENUM`,`RJT`.`PermitTableName` AS `PermitTableName`,`RJT`.`PermitEntityFieldName` AS `PermitEntityFieldName`,`RJT`.`IsPublicWithinScenario` AS `IsPublicWithinScenario`,`RJT`.`SourceDataType` AS `SourceDataType`,`RJT`.`EntityId` AS `EntityId`,`RJT`.`BaseTableName` AS `BaseTableName`,`RJT`.`BaseTargetColumn` AS `BaseTargetColumn`,`RJT`.`JoinerActENUM` AS `JoinerActENUM`,`RJT`.`BridgeTableName` AS `BridgeTableName`,`RJT`.`BridgeJoinerColumn` AS `BridgeJoinerColumn`,`RJT`.`BridgeTargetColumn` AS `BridgeTargetColumn`,`RJT`.`CachedQuerySQL` AS `CachedQuerySQL`,`RJT`.`CachedQueryHash` AS `CachedQueryHash`,`PJT0`.`Title` AS `EntityProfileTitle`,`PJT0`.`Address_fsx` AS `EntityProfileAddress_fsx`,`PJT0`.`City` AS `EntityProfileCity`,`PJT0`.`Province` AS `EntityProfileProvince`,`PJT0`.`Country` AS `EntityProfileCountry`,`PJT0`.`PostalCode_fsx` AS `EntityProfilePostalCode_fsx`,`PJT0`.`Phone_fsx` AS `EntityProfilePhone_fsx`,`PJT0`.`Phone_hash` AS `EntityProfilePhone_hash`,`PJT0`.`FaxNumber_fsx` AS `EntityProfileFaxNumber_fsx`,`PJT0`.`Email_fsx` AS `EntityProfileEmail_fsx`,`PJT0`.`Email_hash` AS `EntityProfileEmail_hash`,`PJT0`.`BusinessReferenceNo` AS `EntityProfileBusinessReferenceNo` from (((`HBloxNTF_DEV01`.`H_AAA_Scenarios` `BaseTable` join `HBloxNTF_DEV01`.`H_AAA_Synced_EntityProfile` `AP` on(((`BaseTable`.`ClientEntityId` = `AP`.`Id`) and ((0 <> `AP`.`RecordDeleted`) is not true)))) join `HBloxNTF_DEV01`.`H_AAA_ScenarioDataMap` `RJT` on(((`RJT`.`ScenarioId` = `BaseTable`.`Id`) and ((0 <> `RJT`.`RecordDeleted`) is not true)))) join `HBloxNTF_DEV01`.`H_AAA_Synced_EntityProfile` `PJT0` on(((`RJT`.`EntityId` = `PJT0`.`Id`) and ((0 <> `PJT0`.`RecordDeleted`) is not true)))) where ((0 <> `BaseTable`.`RecordDeleted`) is not true)"
+  },
+  {
+   "view": "Vi_DPA_ScenarioSummary",
+   "cell": "Vi_DPA_ScenarioSummary",
+   "modelled": false,
+   "mode": "rule",
+   "tables": [
+    "H_AAA_EntityScenarios",
+    "H_AAA_ScenarioDataMap",
+    "H_AAA_Scenarios",
+    "H_AAA_Synced_EntityProfile"
+   ],
+   "unionBranches": 1,
+   "ctes": 0,
+   "groupBy": false,
+   "plainRows": true,
+   "definition": "select `BaseTable`.`Id` AS `Id`,`BaseTable`.`Description` AS `Description`,`BaseTable`.`ActivityClassENUM` AS `ActivityClassENUM`,`BaseTable`.`ClientEntityId` AS `ClientEntityId`,`AP`.`Title` AS `EntityTitle`,`AP`.`Address_fsx` AS `EntityAddress_fsx`,`AP`.`City` AS `EntityCity`,`AP`.`Province` AS `EntityProvince`,`AP`.`Country` AS `EntityCountry`,`AP`.`PostalCode_fsx` AS `EntityPostalCode_fsx`,`AP`.`Phone_fsx` AS `EntityPhone_fsx`,`AP`.`Phone_hash` AS `EntityPhone_hash`,`AP`.`FaxNumber_fsx` AS `EntityFaxNumber_fsx`,`AP`.`Email_fsx` AS `EntityEmail_fsx`,`AP`.`Email_hash` AS `EntityEmail_hash`,`AP`.`BusinessReferenceNo` AS `EntityBusinessReferenceNo`,`TempQuery0`.`RelatedEntityCount` AS `EntitysCount`,`TempQuery1`.`RelatedEntityCount` AS `DataMapCount` from (((`HBloxNTF_DEV01`.`H_AAA_Scenarios` `BaseTable` join `HBloxNTF_DEV01`.`H_AAA_Synced_EntityProfile` `AP` on(((`BaseTable`.`ClientEntityId` = `AP`.`Id`) and ((0 <> `AP`.`RecordDeleted`) is not true)))) left join (select `RT0`.`ScenarioId` AS `ScenarioId`,count(`RT0`.`ScenarioId`) AS `RelatedEntityCount` from `HBloxNTF_DEV01`.`H_AAA_EntityScenarios` `RT0` where ((0 <> `RT0`.`RecordDeleted`) is not true) group by `RT0`.`ScenarioId`) `TempQuery0` on((`TempQuery0`.`ScenarioId` = `BaseTable`.`Id`))) left join (select `RT1`.`ScenarioId` AS `ScenarioId`,count(`RT1`.`ScenarioId`) AS `RelatedEntityCount` from `HBloxNTF_DEV01`.`H_AAA_ScenarioDataMap` `RT1` where ((0 <> `RT1`.`RecordDeleted`) is not true) group by `RT1`.`ScenarioId`) `TempQuery1` on((`TempQuery1`.`ScenarioId` = `BaseTable`.`Id`))) where ((0 <> `BaseTable`.`RecordDeleted`) is not true)"
+  },
+  {
+   "view": "Vi_DPA_UserAppSettingsSuperDetail",
+   "cell": "Vi_DPA_UserAppSettingsSuperDetail",
+   "modelled": false,
+   "mode": "dead",
+   "tables": [
+    "H_AAA_AppClients",
+    "H_AAA_Synced_UserInfo",
+    "H_AAA_UserAppSettings"
+   ],
+   "unionBranches": 1,
+   "ctes": 0,
+   "groupBy": false,
+   "plainRows": true,
+   "definition": "select `BaseTable`.`Id` AS `AppClientId`,`BaseTable`.`Title` AS `AppClientTitle`,`BaseTable`.`ClientId` AS `AppClientClientId`,`BaseTable`.`ClientSecret` AS `AppClientClientSecret`,`BaseTable`.`AppTypeId` AS `AppClientAppTypeId`,`BaseTable`.`IsActive` AS `AppClientIsActive`,`BaseTable`.`TimeZone` AS `AppClientTimeZone`,`RJT`.`UserId` AS `UserId`,`RJT`.`Setting_fsx` AS `Setting_fsx`,`PJT0`.`Firstname_fsx` AS `UserInfoFirstname_fsx`,`PJT0`.`Lastname_fsx` AS `UserInfoLastname_fsx`,`PJT0`.`Username` AS `UserInfoUsername`,`PJT0`.`Email_fsx` AS `UserInfoEmail_fsx`,`PJT0`.`Email_hash` AS `UserInfoEmail_hash`,`PJT0`.`EmailConfirmed` AS `UserInfoEmailConfirmed`,`PJT0`.`CellPhone_fsx` AS `UserInfoCellPhone_fsx`,`PJT0`.`CellPhone_hash` AS `UserInfoCellPhone_hash`,`PJT0`.`CellPhoneConfirmed` AS `UserInfoCellPhoneConfirmed`,`PJT0`.`IssuedBy` AS `UserInfoIssuedBy`,`PJT0`.`IssuedVia` AS `UserInfoIssuedVia` from ((`HBloxNTF_DEV01`.`H_AAA_AppClients` `BaseTable` join `HBloxNTF_DEV01`.`H_AAA_UserAppSettings` `RJT` on(((`RJT`.`AppClientId` = `BaseTable`.`Id`) and ((0 <> `RJT`.`RecordDeleted`) is not true)))) join `HBloxNTF_DEV01`.`H_AAA_Synced_UserInfo` `PJT0` on(((`RJT`.`UserId` = `PJT0`.`Id`) and ((0 <> `PJT0`.`RecordDeleted`) is not true)))) where ((0 <> `BaseTable`.`RecordDeleted`) is not true)"
+  },
+  {
+   "view": "Vi_DPA_UserEntityRolesSuperDetail",
+   "cell": "Vi_DPA_UserEntityRolesSuperDetail",
+   "modelled": false,
+   "mode": "rule",
+   "tables": [
+    "H_AAA_EntityRoles",
+    "H_AAA_Synced_EntityProfile",
+    "H_AAA_Synced_UserInfo",
+    "H_AAA_UserEntityRoles"
+   ],
+   "unionBranches": 1,
+   "ctes": 0,
+   "groupBy": false,
+   "plainRows": true,
+   "definition": "select `BaseTable`.`Id` AS `EntityRoleId`,`BaseTable`.`Title` AS `EntityRoleTitle`,`BaseTable`.`EntityId` AS `EntityRoleEntityId`,`BaseTable`.`ActENUM` AS `EntityRoleActENUM`,`BaseTable`.`IsDefault` AS `EntityRoleIsDefault`,`AP`.`Title` AS `EntityRoleEntityTitle`,`AP`.`Address_fsx` AS `EntityRoleEntityAddress_fsx`,`AP`.`City` AS `EntityRoleEntityCity`,`AP`.`Province` AS `EntityRoleEntityProvince`,`AP`.`Country` AS `EntityRoleEntityCountry`,`AP`.`PostalCode_fsx` AS `EntityRoleEntityPostalCode_fsx`,`AP`.`Phone_fsx` AS `EntityRoleEntityPhone_fsx`,`AP`.`Phone_hash` AS `EntityRoleEntityPhone_hash`,`AP`.`FaxNumber_fsx` AS `EntityRoleEntityFaxNumber_fsx`,`AP`.`Email_fsx` AS `EntityRoleEntityEmail_fsx`,`AP`.`Email_hash` AS `EntityRoleEntityEmail_hash`,`AP`.`BusinessReferenceNo` AS `EntityRoleEntityBusinessReferenceNo`,`RJT`.`UserId` AS `UserId`,`PJT0`.`Firstname_fsx` AS `UserInfoFirstname_fsx`,`PJT0`.`Lastname_fsx` AS `UserInfoLastname_fsx`,`PJT0`.`Username` AS `UserInfoUsername`,`PJT0`.`Email_fsx` AS `UserInfoEmail_fsx`,`PJT0`.`Email_hash` AS `UserInfoEmail_hash`,`PJT0`.`EmailConfirmed` AS `UserInfoEmailConfirmed`,`PJT0`.`CellPhone_fsx` AS `UserInfoCellPhone_fsx`,`PJT0`.`CellPhone_hash` AS `UserInfoCellPhone_hash`,`PJT0`.`CellPhoneConfirmed` AS `UserInfoCellPhoneConfirmed`,`PJT0`.`IssuedBy` AS `UserInfoIssuedBy`,`PJT0`.`IssuedVia` AS `UserInfoIssuedVia` from (((`HBloxNTF_DEV01`.`H_AAA_EntityRoles` `BaseTable` join `HBloxNTF_DEV01`.`H_AAA_Synced_EntityProfile` `AP` on(((`BaseTable`.`EntityId` = `AP`.`Id`) and ((0 <> `AP`.`RecordDeleted`) is not true)))) join `HBloxNTF_DEV01`.`H_AAA_UserEntityRoles` `RJT` on(((`RJT`.`EntityRoleId` = `BaseTable`.`Id`) and ((0 <> `RJT`.`RecordDeleted`) is not true)))) join `HBloxNTF_DEV01`.`H_AAA_Synced_UserInfo` `PJT0` on(((`RJT`.`UserId` = `PJT0`.`Id`) and ((0 <> `PJT0`.`RecordDeleted`) is not true)))) where (((0 <> `BaseTable`.`RecordDeleted`) is not true) and ((0 <> `BaseTable`.`IsDefault`) is not true))"
+  },
+  {
+   "view": "Vi_DPC_AAA_RolePermissionDetail",
+   "cell": "Vi_DPC_AAA_RolePermissionDetail",
+   "modelled": false,
+   "mode": "rule",
+   "tables": [
+    "H_AAA_EntityRolePermissions",
+    "H_AAA_EntityRoles",
+    "H_AAA_Permissions"
+   ],
+   "unionBranches": 1,
+   "ctes": 0,
+   "groupBy": false,
+   "plainRows": true,
+   "definition": "select `ER`.`Id` AS `RoleId`,(case when ((`ERP`.`PermissionCodeUri` is null) or ((0 <> `ERP`.`RecordDeleted`) is true)) then 'No' else 'Yes' end) AS `HasPermission`,`AllP`.`ActENUM` AS `ActENUM`,`AllP`.`PermissionCodeUri` AS `PermissionCodeUri`,`AllP`.`Title` AS `Title` from (((select distinct `HBloxNTF_DEV01`.`Vi_BK_AAA_AllowedActPermissions`.`ActENUM` AS `ActENUM`,`HBloxNTF_DEV01`.`Vi_BK_AAA_AllowedActPermissions`.`PermissionCodeUri` AS `PermissionCodeUri`,`HBloxNTF_DEV01`.`Vi_BK_AAA_AllowedActPermissions`.`Title` AS `Title` from `HBloxNTF_DEV01`.`Vi_BK_AAA_AllowedActPermissions`) `AllP` left join `HBloxNTF_DEV01`.`H_AAA_EntityRoles` `ER` on((`AllP`.`ActENUM` = `ER`.`ActENUM`))) left join `HBloxNTF_DEV01`.`H_AAA_EntityRolePermissions` `ERP` on(((`ERP`.`RoleId` = `ER`.`Id`) and (`ERP`.`PermissionCodeUri` = `AllP`.`PermissionCodeUri`)))) where (((0 <> `ER`.`IsDefault`) is not true) and ((0 <> `ER`.`RecordDeleted`) is not true))"
+  },
+  {
+   "view": "Vi_DPC_AAA_UserEntityRoleDetail",
+   "cell": "Vi_DPC_AAA_UserEntityRoleDetail",
+   "modelled": false,
+   "mode": "rule",
+   "tables": [
+    "H_AAA_EntityRoles",
+    "H_AAA_Synced_EntityProfile",
+    "H_AAA_Synced_UserInfo",
+    "H_AAA_UserEntityRoles",
+    "H_ENUM_Actors"
+   ],
+   "unionBranches": 1,
+   "ctes": 0,
+   "groupBy": false,
+   "plainRows": true,
+   "definition": "select `EP`.`Id` AS `EntityId`,`EP`.`Title` AS `EntityTitle`,`EP`.`RecordKey` AS `EntityRecordKey`,`ER`.`Id` AS `RoleId`,`ER`.`Title` AS `RoleTitle`,`UER`.`UserId` AS `UserId`,`SUI`.`RecordKey` AS `UserRecordKey`,`ER`.`ActENUM` AS `ActEnum`,`AE`.`Title` AS `ActTitle`,(case when (`ER`.`ActENUM` = 0) then 1 else 0 end) AS `IsReadOnly` from ((((`HBloxNTF_DEV01`.`H_AAA_UserEntityRoles` `UER` join `HBloxNTF_DEV01`.`H_AAA_EntityRoles` `ER` on(((`UER`.`EntityRoleId` = `ER`.`Id`) and ((0 <> `ER`.`RecordDeleted`) is not true)))) join `HBloxNTF_DEV01`.`H_AAA_Synced_EntityProfile` `EP` on(((`ER`.`EntityId` = `EP`.`Id`) and ((0 <> `EP`.`RecordDeleted`) is not true)))) join `HBloxNTF_DEV01`.`H_ENUM_Actors` `AE` on((`AE`.`ENUM` = `ER`.`ActENUM`))) join `HBloxNTF_DEV01`.`H_AAA_Synced_UserInfo` `SUI` on(((`UER`.`UserId` = `SUI`.`Id`) and ((0 <> `SUI`.`RecordDeleted`) is not true)))) where ((0 <> `UER`.`RecordDeleted`) is not true)"
+  },
+  {
+   "view": "Vi_DPC_ENUM_ComponentType",
+   "cell": "Vi_DPC_ENUM_ComponentType",
+   "modelled": false,
+   "mode": "unscoped",
+   "tables": [],
+   "unionBranches": 1,
+   "ctes": 0,
+   "groupBy": false,
+   "plainRows": true,
+   "definition": "select lpad((`Upto100`.`Sequence` - 1),2,'0') AS `id`,replace(substring_index(substring_index(substring_index(trim(trailing ')' from `information_schema`.`columns`.`COLUMN_TYPE`),'(',-(1)),',',`Upto100`.`Sequence`),',',-(1)),'\\'','') AS `title` from (`information_schema`.`COLUMNS` `columns` join (select (((`A`.`t` * 10) + `B`.`u`) + 1) AS `Sequence` from ((select 0 AS `t` union select 1 AS `1` union select 2 AS `2` union select 3 AS `3` union select 4 AS `4` union select 5 AS `5` union select 6 AS `6` union select 7 AS `7` union select 8 AS `8` union select 9 AS `9`) `A` join (select 0 AS `u` union select 1 AS `1` union select 2 AS `2` union select 3 AS `3` union select 4 AS `4` union select 5 AS `5` union select 6 AS `6` union select 7 AS `7` union select 8 AS `8` union select 9 AS `9`) `B`) order by `Sequence`) `Upto100` on(((char_length(`information_schema`.`columns`.`COLUMN_TYPE`) - char_length(replace(`information_schema`.`columns`.`COLUMN_TYPE`,',',''))) >= (`Upto100`.`Sequence` - 1)))) where ((`information_schema`.`columns`.`TABLE_NAME` = 'H_DP_Components') and (`information_schema`.`columns`.`COLUMN_NAME` = 'Type') and (`information_schema`.`columns`.`TABLE_SCHEMA` = 'HBloxNTF_DEV01')) order by `Upto100`.`Sequence`"
+  },
+  {
+   "view": "Vi_DPC_InAppNotifications",
+   "cell": "in-app-notifications",
+   "modelled": true,
+   "mode": "rule",
+   "tables": [
+    "H_AAA_Synced_EntityProfile",
+    "H_AAA_Synced_UserInfo",
+    "H_NotificationQueue",
+    "H_NotificationRequests"
+   ],
+   "unionBranches": 1,
+   "ctes": 0,
+   "groupBy": false,
+   "plainRows": true,
+   "definition": "select `NQ`.`Id` AS `Id`,`NQ`.`UserId` AS `UserId`,`NQ`.`EntityId` AS `EntityId`,`UI`.`RecordKey` AS `UserRecordKey`,`EP`.`RecordKey` AS `EntityRecordKey`,`NQ`.`Status` AS `Status`,`NR`.`Body` AS `Body`,json_unquote(json_extract(`NR`.`Body`,'$.text')) AS `Text`,json_unquote(json_extract(`NR`.`Body`,'$.subject')) AS `Subject`,`NQ`.`BroadcastedAt_UTC` AS `BroadcastedAt_UTC`,`NQ`.`CreatedAt_UTC` AS `CreatedAt_UTC` from (((`HBloxNTF_DEV01`.`H_NotificationQueue` `NQ` join `HBloxNTF_DEV01`.`H_NotificationRequests` `NR` on(((`NQ`.`NotificationRequestId` = `NR`.`Id`) and ((0 <> `NR`.`RecordDeleted`) is not true)))) left join `HBloxNTF_DEV01`.`H_AAA_Synced_UserInfo` `UI` on(((`NQ`.`UserId` = `UI`.`Id`) and ((0 <> `UI`.`RecordDeleted`) is not true)))) left join `HBloxNTF_DEV01`.`H_AAA_Synced_EntityProfile` `EP` on(((`NQ`.`EntityId` = `EP`.`Id`) and ((0 <> `EP`.`RecordDeleted`) is not true)))) where ((`NQ`.`ChannelType` = 1) and (`NQ`.`Status` in (3,5)) and ((0 <> `NQ`.`RecordDeleted`) is not true))"
+  },
+  {
+   "view": "Vi_DPC_UserNotificationSettingsKeyed",
+   "cell": "user-notification-settings-keyed",
+   "modelled": true,
+   "mode": "rule",
+   "tables": [
+    "H_AAA_Synced_UserInfo",
+    "H_UserNotificationSettings"
+   ],
+   "unionBranches": 1,
+   "ctes": 0,
+   "groupBy": false,
+   "plainRows": true,
+   "definition": "select `UNS`.`Id` AS `Id`,`UNS`.`UserId` AS `UserId`,`UNS`.`IsEnabledInApp` AS `IsEnabledInApp`,`UNS`.`IsEnabledEmail` AS `IsEnabledEmail`,`UNS`.`IsEnabledSMS` AS `IsEnabledSMS`,`UNS`.`IsEnabledPhone` AS `IsEnabledPhone`,`UNS`.`IsEnabledWhatsApp` AS `IsEnabledWhatsApp`,`UNS`.`CreatedAt_UTC` AS `CreatedAt_UTC`,`UNS`.`CreatedBy` AS `CreatedBy`,`UNS`.`ModifiedAt_UTC` AS `ModifiedAt_UTC`,`UNS`.`ModifiedBy` AS `ModifiedBy`,`UNS`.`RecordDeleted` AS `RecordDeleted`,`UI`.`RecordKey` AS `UserRecordKey` from (`HBloxNTF_DEV01`.`H_UserNotificationSettings` `UNS` join `HBloxNTF_DEV01`.`H_AAA_Synced_UserInfo` `UI` on((`UI`.`Id` = `UNS`.`UserId`))) where (((0 <> `UNS`.`RecordDeleted`) is not true) and ((0 <> `UI`.`RecordDeleted`) is not true))"
+  }
+ ],
+ "plans": {},
+ "subActors": {},
+ "layers": {
+  "CallerIdentityOnly:legal": {
+   "H_AAA_EntityRolePermissions": {
+    "n": 1,
+    "cols": [],
+    "hops": [
+     {
+      "col": "RoleId",
+      "to": "H_AAA_EntityRoles",
+      "toCol": "Id"
+     }
+    ]
+   },
+   "H_AAA_EntityRoles": {
+    "n": 0,
+    "cols": [
+     "EntityId"
+    ],
+    "hops": []
+   },
+   "H_AAA_EntityScenarios": {
+    "n": 0,
+    "cols": [
+     "EntityId"
+    ],
+    "hops": []
+   },
+   "H_AAA_Synced_EntityProfile": {
+    "n": 0,
+    "cols": [
+     "Id"
+    ],
+    "hops": []
+   },
+   "H_AAA_UserEntityRoles": {
+    "n": 1,
+    "cols": [],
+    "hops": [
+     {
+      "col": "EntityRoleId",
+      "to": "H_AAA_EntityRoles",
+      "toCol": "Id"
+     }
+    ]
+   },
+   "H_EntityNotificationSettings": {
+    "n": 0,
+    "cols": [
+     "EntityId"
+    ],
+    "hops": []
+   },
+   "H_EntityNotificationSettingsLog": {
+    "n": 0,
+    "cols": [
+     "EntityId"
+    ],
+    "hops": []
+   },
+   "H_NotificationQueue": {
+    "n": 0,
+    "cols": [
+     "EntityId"
+    ],
+    "hops": []
+   },
+   "H_NotificationRetryLog": {
+    "n": 1,
+    "cols": [],
+    "hops": [
+     {
+      "col": "NotificationQueueId",
+      "to": "H_NotificationQueue",
+      "toCol": "Id"
+     }
+    ]
+   }
+  },
+  "CallerIdentityOnly:personal": {
+   "H_AAA_Synced_UserInfo": {
+    "n": 0,
+    "cols": [
+     "Id"
+    ],
+    "hops": []
+   },
+   "H_AAA_Synced_UserProfile": {
+    "n": 0,
+    "cols": [
+     "UserId"
+    ],
+    "hops": []
+   },
+   "H_AAA_UserAppSettings": {
+    "n": 0,
+    "cols": [
+     "UserId"
+    ],
+    "hops": []
+   },
+   "H_AAA_UserEntityRoles": {
+    "n": 0,
+    "cols": [
+     "UserId"
+    ],
+    "hops": []
+   },
+   "H_NotificationQueue": {
+    "n": 0,
+    "cols": [
+     "UserId"
+    ],
+    "hops": []
+   },
+   "H_NotificationRetryLog": {
+    "n": 1,
+    "cols": [],
+    "hops": [
+     {
+      "col": "NotificationQueueId",
+      "to": "H_NotificationQueue",
+      "toCol": "Id"
+     }
+    ]
+   },
+   "H_UserNotificationSettings": {
+    "n": 0,
+    "cols": [
+     "UserId"
+    ],
+    "hops": []
+   },
+   "H_UserNotificationSettingsLog": {
+    "n": 0,
+    "cols": [
+     "UserId"
+    ],
+    "hops": []
+   }
+  }
+ },
+ "entries": {
+  "related": {
+   "H_AAA_EntityScenarios": [
+    {
+     "name": "RelatedDown",
+     "cols": [
+      "EntityId"
+     ],
+     "source": "H_AAA_Synced_EntityProfile",
+     "sourceCols": [
+      "Id"
+     ],
+     "output": "anchor"
+    }
+   ],
+   "H_AAA_Synced_EntityProfile": [
+    {
+     "name": "RelatedUp",
+     "cols": [
+      "Id"
+     ],
+     "source": "H_AAA_EntityScenarios",
+     "sourceCols": [
+      "EntityId"
+     ],
+     "output": "row"
+    },
+    {
+     "name": "RelatedUp",
+     "cols": [
+      "Id"
+     ],
+     "source": "H_EntityNotificationSettings",
+     "sourceCols": [
+      "EntityId"
+     ],
+     "output": "row"
+    },
+    {
+     "name": "RelatedUp",
+     "cols": [
+      "Id"
+     ],
+     "source": "H_EntityNotificationSettingsLog",
+     "sourceCols": [
+      "EntityId"
+     ],
+     "output": "row"
+    },
+    {
+     "name": "RelatedUp",
+     "cols": [
+      "Id"
+     ],
+     "source": "H_NotificationQueue",
+     "sourceCols": [
+      "EntityId"
+     ],
+     "output": "row"
+    }
+   ],
+   "H_AAA_Synced_UserInfo": [
+    {
+     "name": "RelatedUp",
+     "cols": [
+      "Id"
+     ],
+     "source": "H_AAA_Synced_UserProfile",
+     "sourceCols": [
+      "UserId"
+     ],
+     "output": "row"
+    },
+    {
+     "name": "RelatedUp",
+     "cols": [
+      "Id"
+     ],
+     "source": "H_AAA_UserAppSettings",
+     "sourceCols": [
+      "UserId"
+     ],
+     "output": "row"
+    },
+    {
+     "name": "RelatedUp",
+     "cols": [
+      "Id"
+     ],
+     "source": "H_NotificationQueue",
+     "sourceCols": [
+      "UserId"
+     ],
+     "output": "row"
+    },
+    {
+     "name": "RelatedUp",
+     "cols": [
+      "Id"
+     ],
+     "source": "H_UserNotificationSettings",
+     "sourceCols": [
+      "UserId"
+     ],
+     "output": "row"
+    },
+    {
+     "name": "RelatedUp",
+     "cols": [
+      "Id"
+     ],
+     "source": "H_UserNotificationSettingsLog",
+     "sourceCols": [
+      "UserId"
+     ],
+     "output": "row"
+    }
+   ],
+   "H_AAA_Synced_UserProfile": [
+    {
+     "name": "RelatedDown",
+     "cols": [
+      "UserId"
+     ],
+     "source": "H_AAA_Synced_UserInfo",
+     "sourceCols": [
+      "Id"
+     ],
+     "output": "anchor"
+    }
+   ],
+   "H_AAA_UserAppSettings": [
+    {
+     "name": "RelatedDown",
+     "cols": [
+      "UserId"
+     ],
+     "source": "H_AAA_Synced_UserInfo",
+     "sourceCols": [
+      "Id"
+     ],
+     "output": "anchor"
+    }
+   ],
+   "H_EntityNotificationSettings": [
+    {
+     "name": "RelatedDown",
+     "cols": [
+      "EntityId"
+     ],
+     "source": "H_AAA_Synced_EntityProfile",
+     "sourceCols": [
+      "Id"
+     ],
+     "output": "anchor"
+    },
+    {
+     "name": "RelatedUp",
+     "cols": [
+      "Id"
+     ],
+     "source": "H_EntityNotificationSettingsLog",
+     "sourceCols": [
+      "EntityNotificationSettingId"
+     ],
+     "output": "row"
+    }
+   ],
+   "H_EntityNotificationSettingsLog": [
+    {
+     "name": "RelatedDown",
+     "cols": [
+      "EntityId"
+     ],
+     "source": "H_AAA_Synced_EntityProfile",
+     "sourceCols": [
+      "Id"
+     ],
+     "output": "anchor"
+    },
+    {
+     "name": "RelatedDown",
+     "cols": [
+      "EntityNotificationSettingId"
+     ],
+     "source": "H_EntityNotificationSettings",
+     "sourceCols": [
+      "Id"
+     ],
+     "output": "anchor"
+    }
+   ],
+   "H_NotificationQueue": [
+    {
+     "name": "RelatedDown",
+     "cols": [
+      "EntityId"
+     ],
+     "source": "H_AAA_Synced_EntityProfile",
+     "sourceCols": [
+      "Id"
+     ],
+     "output": "anchor"
+    },
+    {
+     "name": "RelatedDown",
+     "cols": [
+      "UserId"
+     ],
+     "source": "H_AAA_Synced_UserInfo",
+     "sourceCols": [
+      "Id"
+     ],
+     "output": "anchor"
+    },
+    {
+     "name": "RelatedUp",
+     "cols": [
+      "Id"
+     ],
+     "source": "H_NotificationRetryLog",
+     "sourceCols": [
+      "NotificationQueueId"
+     ],
+     "output": "row"
+    }
+   ],
+   "H_NotificationRetryLog": [
+    {
+     "name": "RelatedDown",
+     "cols": [
+      "NotificationQueueId"
+     ],
+     "source": "H_NotificationQueue",
+     "sourceCols": [
+      "Id"
+     ],
+     "output": "anchor"
+    }
+   ],
+   "H_UserNotificationSettings": [
+    {
+     "name": "RelatedDown",
+     "cols": [
+      "UserId"
+     ],
+     "source": "H_AAA_Synced_UserInfo",
+     "sourceCols": [
+      "Id"
+     ],
+     "output": "anchor"
+    },
+    {
+     "name": "RelatedUp",
+     "cols": [
+      "Id"
+     ],
+     "source": "H_UserNotificationSettingsLog",
+     "sourceCols": [
+      "UserNotificationSettingId"
+     ],
+     "output": "row"
+    }
+   ],
+   "H_UserNotificationSettingsLog": [
+    {
+     "name": "RelatedDown",
+     "cols": [
+      "UserId"
+     ],
+     "source": "H_AAA_Synced_UserInfo",
+     "sourceCols": [
+      "Id"
+     ],
+     "output": "anchor"
+    },
+    {
+     "name": "RelatedDown",
+     "cols": [
+      "UserNotificationSettingId"
+     ],
+     "source": "H_UserNotificationSettings",
+     "sourceCols": [
+      "Id"
+     ],
+     "output": "anchor"
+    }
+   ]
+  },
+  "recorded": {
+   "H_AAA_EntityScenarios": [
+    [
+     "Id"
+    ],
+    [
+     "EntityId"
+    ]
+   ],
+   "H_AAA_Synced_EntityProfile": [
+    [
+     "Id"
+    ]
+   ],
+   "H_AAA_Synced_UserInfo": [
+    [
+     "Id"
+    ]
+   ],
+   "H_AAA_Synced_UserProfile": [
+    [
+     "Id"
+    ],
+    [
+     "UserId"
+    ]
+   ],
+   "H_AAA_UserAppSettings": [
+    [
+     "Id"
+    ],
+    [
+     "UserId"
+    ]
+   ],
+   "H_EntityNotificationSettings": [
+    [
+     "Id"
+    ],
+    [
+     "EntityId"
+    ]
+   ],
+   "H_EntityNotificationSettingsLog": [
+    [
+     "Id"
+    ],
+    [
+     "EntityId"
+    ],
+    [
+     "EntityNotificationSettingId"
+    ]
+   ],
+   "H_NotificationQueue": [
+    [
+     "Id"
+    ],
+    [
+     "EntityId"
+    ],
+    [
+     "UserId"
+    ]
+   ],
+   "H_NotificationRetryLog": [
+    [
+     "Id"
+    ],
+    [
+     "NotificationQueueId"
+    ]
+   ],
+   "H_UserNotificationSettings": [
+    [
+     "Id"
+    ],
+    [
+     "UserId"
+    ]
+   ],
+   "H_UserNotificationSettingsLog": [
+    [
+     "Id"
+    ],
+    [
+     "UserId"
+    ],
+    [
+     "UserNotificationSettingId"
+    ]
+   ]
+  }
+ },
+ "warnings": []
+}

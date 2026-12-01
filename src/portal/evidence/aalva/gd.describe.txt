@@ -1,0 +1,415 @@
+GENERATION 1 (fingerprint ["18","2026-10-18 22:35:01","0","2572488071"])
+  built in 0 ms: —
+
+ACTS
+  system act 0; hierarchy (rank: act) 0: 2, 1: 3, 2: 4, 3: 6, 4: 7
+  assignable to users 4, 7; to entities 1, 2, 3, 4
+  act 1: down modes Actor↔Actor Impersonate, Actor↔Identity Restricted; actor tables H_PermitIssuers
+  act 2: down modes Actor↔Actor Impersonate, Actor↔Identity Restricted; actor tables H_HUBs
+  act 3: down modes Actor↔Actor Impersonate, Actor↔Identity Restricted; actor tables H_Distributors
+  act 4: down modes Actor↔Actor Impersonate, Actor↔Identity Restricted; actor tables H_CVOs
+  act 6: down modes Actor↔Actor Impersonate, Actor↔Identity Restricted; actor tables H_VehicleProfile
+  act 7: down modes Actor↔Actor Impersonate, Actor↔Identity Restricted; actor tables H_Drivers
+
+DECLARED TABLES
+  identity: Personal H_AAA_Synced_UserInfo, Legal H_AAA_EntityProfile, Asset H_VehicleProfile
+  always visible H_AAA_Scenarios, H_AAA_ScenarioDataMap, H_AAA_Acts; permission family H_AAA_EntityRoles, H_AAA_UserEntityRoles, H_AAA_EntityRolePermissions, H_AAA_Permissions, H_AAA_AppTypes, H_AAA_AppTypePermissions, H_AAA_AppPermissions, H_AAA_AppClients; authentication gate H_AAA_AppTypes, H_AAA_AppTypePermissions, H_AAA_AppPermissions, H_AAA_AppClients
+  scenario table H_AAA_Scenarios; containers —; Private bridges —
+
+DATA MAP (18 rows)
+  scenario 1, act 1: BaseTable H_PermitIssuers.Id; issuer field PermitIssuerId; public within scenario
+  scenario 1, act 2: BaseTable H_HUBs.Id; permit table H_Permits.HUBId
+  scenario 1, act 3: BaseTable H_Distributors.Id; permit table H_Permits.DistributorId
+  scenario 1, act 4: BaseTable H_CVOs.Id; permit table H_Permits.CVOId
+  scenario 1, act 6: Join H_VehicleProfile.Id through H_CVOVehicles (CVOId → act 4, VehicleId); permit table H_Permits.VehicleId
+  scenario 1, act 7: BaseTable H_Drivers.Id; permit table H_Permits.DriverId
+  scenario 3, act 1: BaseTable H_PermitIssuers.Id; issuer field PermitIssuerId; public within scenario
+  scenario 3, act 2: BaseTable H_HUBs.Id; permit table H_Permits.HUBId
+  scenario 3, act 3: BaseTable H_Distributors.Id; permit table H_Permits.DistributorId
+  scenario 3, act 4: BaseTable H_CVOs.Id; permit table H_Permits.CVOId
+  scenario 3, act 6: Join H_VehicleProfile.Id through H_CVOVehicles (CVOId → act 4, VehicleId); permit table H_Permits.VehicleId
+  scenario 3, act 7: BaseTable H_Drivers.Id; permit table H_Permits.DriverId
+  scenario 5, act 1: BaseTable H_PermitIssuers.Id; issuer field PermitIssuerId; public within scenario
+  scenario 5, act 2: BaseTable H_HUBs.Id; permit table H_Permits.HUBId
+  scenario 5, act 3: BaseTable H_Distributors.Id; permit table H_Permits.DistributorId
+  scenario 5, act 4: BaseTable H_CVOs.Id; permit table H_Permits.CVOId
+  scenario 5, act 6: Join H_VehicleProfile.Id through H_CVOVehicles (CVOId → act 4, VehicleId); permit table H_Permits.VehicleId
+  scenario 5, act 7: BaseTable H_Drivers.Id; permit table H_Permits.DriverId
+
+PLAYMATES (per act)
+  act 1: own H_PermitIssuers.Id
+    down —
+    up —
+    UnPromoted —
+  act 2: own H_HUBs.Id
+    down act 3 (depth 1; H_HUBDistributors), act 4 (depth 2; H_DistributorCVOs), act 6 (depth 3; H_CVOVehicles), act 7 (depth 2; H_CVODrivers, H_DistributorDrivers, H_VehicleDrivers)
+    up —
+    UnPromoted —
+  act 3: own H_Distributors.Id
+    down act 4 (depth 1; H_DistributorCVOs), act 6 (depth 2; H_CVOVehicles), act 7 (depth 1; H_CVODrivers, H_DistributorDrivers, H_VehicleDrivers)
+    up act 2 (H_HUBDistributors)
+    UnPromoted —
+  act 4: own H_CVOs.Id
+    down act 6 (depth 1; H_CVOVehicles), act 7 (depth 1; H_CVODrivers, H_VehicleDrivers)
+    up act 3 (H_DistributorCVOs), act 2 (H_HUBDistributors)
+    UnPromoted —
+  act 6: own H_VehicleProfile.Id
+    down act 7 (depth 1; H_VehicleDrivers)
+    up act 4 (H_CVOVehicles), act 3 (H_DistributorCVOs), act 2 (H_HUBDistributors)
+    UnPromoted —
+  act 7: own H_Drivers.Id
+    down —
+    up act 6 (H_VehicleDrivers), act 4 (H_CVODrivers, H_CVOVehicles), act 3 (H_DistributorCVOs, H_DistributorDrivers), act 2 (H_HUBDistributors)
+    UnPromoted —
+  OpenSystem routes H_CVODrivers (through act 3), H_VehicleDrivers (through act 4)
+
+TABLES (74)
+  H_AAA_Acts [aaa.acts]: always
+    keywords: act ActENUM, deleted RecordDeleted
+  H_AAA_AppClients [aaa.app-clients]: permission, authentication gate
+    keywords: deleted RecordDeleted
+  H_AAA_AppPermissions [aaa.app-permissions]: permission, authentication gate
+    keywords: deleted RecordDeleted
+  H_AAA_AppTypePermissions [aaa.app-type-permissions]: permission, authentication gate
+    keywords: deleted RecordDeleted
+  H_AAA_AppTypes [aaa.app-types]: permission, authentication gate
+    keywords: deleted RecordDeleted
+  H_AAA_EntityProfile [aaa.entity-profile]: identity, scoped, identity legal
+    keywords: deleted RecordDeleted
+    layers: CallerIdentityOnly:legal 0 (Id)
+    tokens in: RelatedUp Id ← H_AAA_EntityScenarios.EntityId (row); RelatedUp Id ← H_CFG_ActorConfigs.EntityId (row); RelatedUp Id ← H_CVOs.EntityId (row); RelatedUp Id ← H_Distributors.EntityId (row); RelatedUp Id ← H_HUBs.EntityId (row); RelatedUp Id ← H_PermitIssuers.EntityId (row); RelatedUp Id ← H_Permits.EntityId (row); RelatedUp Id ← H_RequestBases.RequesterEntityId (row); RelatedUp Id ← H_RequestStatuses.RequesteeEntityId (row)
+    a read records: Id
+  H_AAA_EntityRolePermissions [aaa.entity-role-permissions]: permission
+    keywords: deleted RecordDeleted
+    layers: CallerIdentityOnly:legal 1 (hops RoleId → H_AAA_EntityRoles.Id)
+  H_AAA_EntityRoles [aaa.entity-roles]: permission
+    keywords: act ActENUM, deleted RecordDeleted
+    layers: CallerIdentityOnly:legal 0 (EntityId)
+  H_AAA_EntityScenarios [aaa.entity-scenarios]: ICT, AttributeICT, scoped
+    keywords: deleted RecordDeleted, scenario ScenarioId
+    columns: EntityId EIC legal (guaranteed); ScenarioId scenario
+    layers: CallerIdentityOnly:legal 0 (EntityId)
+    tokens in: RelatedDown EntityId ← H_AAA_EntityProfile.Id (anchor)
+    a read records: Id; EntityId
+  H_AAA_Permissions [aaa.permissions]: permission
+    keywords: deleted RecordDeleted
+  H_AAA_ScenarioDataMap [aaa.scenario-data-map]: always
+    keywords: deleted RecordDeleted, scenario ScenarioId
+  H_AAA_Scenarios [aaa.scenarios]: always
+    keywords: deleted RecordDeleted
+  H_AAA_Synced_RestrictedUserInfo [aaa.restricted-user-info]: ICT, AttributeICT, scoped
+    columns: UserId EIC personal (guaranteed)
+    layers: CallerIdentityOnly:personal 0 (UserId)
+    tokens in: RelatedDown UserId ← H_AAA_Synced_UserInfo.Id (anchor)
+    a read records: UserId
+  H_AAA_Synced_UserInfo [aaa.user-info]: identity, scoped, identity personal
+    keywords: deleted RecordDeleted
+    layers: CallerIdentityOnly:personal 0 (Id)
+    tokens in: RelatedUp Id ← H_AAA_Synced_RestrictedUserInfo.UserId (row); RelatedUp Id ← H_AAA_UserAppSettings.UserId (row); RelatedUp Id ← H_AAA_UserProfile.UserId (row); RelatedUp Id ← H_CFG_ActorConfigs.UserId (row); RelatedUp Id ← H_CVOs.UserId (row); RelatedUp Id ← H_Drivers.UserId (row); RelatedUp Id ← H_Permits.UserId (row); RelatedUp Id ← H_RequestBases.RequesterUserId (row); RelatedUp Id ← H_RequestStatuses.RequesteeUserId (row)
+    a read records: Id
+  H_AAA_TableAuditConfigs [aaa.table-audit-configs]: unowned
+    keywords: deleted RecordDeleted
+  H_AAA_TableAudits [aaa.table-audits]: unowned
+  H_AAA_UserAppSettings [aaa.user-app-settings]: ICT, AttributeICT, scoped
+    keywords: deleted RecordDeleted
+    columns: UserId EIC personal (guaranteed)
+    layers: CallerIdentityOnly:personal 0 (UserId)
+    tokens in: RelatedDown UserId ← H_AAA_Synced_UserInfo.Id (anchor)
+    a read records: Id; UserId
+  H_AAA_UserEntityRoles [aaa.user-entity-roles]: permission
+    keywords: deleted RecordDeleted
+    layers: CallerIdentityOnly:personal 0 (UserId); CallerIdentityOnly:legal 1 (hops EntityRoleId → H_AAA_EntityRoles.Id)
+  H_AAA_UserProfile [aaa.user-profile]: ICT, AttributeICT, scoped
+    keywords: deleted RecordDeleted
+    columns: UserId EIC personal (guaranteed)
+    layers: CallerIdentityOnly:personal 0 (UserId)
+    tokens in: RelatedDown UserId ← H_AAA_Synced_UserInfo.Id (anchor)
+    a read records: Id; UserId
+  H_APIs: unowned
+    keywords: deleted RecordDeleted
+  H_AppConfigs [app-configs]: unowned
+    keywords: deleted RecordDeleted
+  H_CFG_ActionConfigBases [cfg.action-config-bases]: unowned
+    keywords: deleted RecordDeleted
+  H_CFG_ActorConfigs [cfg.actor-configs]: ICT, ActICT, actor arc, scoped
+    keywords: act ActENUM, skip SkipsRowScoping, deleted RecordDeleted, scenario ScenarioId
+    columns: EntityId EIC legal (guaranteed); ScenarioId scenario; UserId EIC personal (guaranteed); VehicleId AIC act 6 → H_VehicleProfile (guaranteed, AND group 0)
+    layers: CallerAct:1 0 (EntityId); PromotedPlaymate:1 0 (EntityId); CallerAct:2 0 (EntityId); PromotedPlaymate:2 0 (EntityId); CallerAct:3 0 (EntityId); PromotedPlaymate:3 0 (EntityId); CallerAct:4 0 (EntityId, UserId); PromotedPlaymate:4 0 (EntityId, UserId); CallerAct:6 0 (VehicleId); PromotedPlaymate:6 0 (VehicleId); CallerAct:7 0 (UserId); PromotedPlaymate:7 0 (UserId)
+    tokens in: RelatedDown EntityId ← H_AAA_EntityProfile.Id (anchor); RelatedDown UserId ← H_AAA_Synced_UserInfo.Id (anchor); RelatedDown VehicleId ← H_VehicleProfile.Id (anchor)
+    a read records: Id; EntityId; UserId; VehicleId
+  H_CFG_GlobalConfigs [cfg.global-configs]: unowned
+    keywords: deleted RecordDeleted
+  H_CVODrivers [cvodrivers]: bridge, scoped
+    keywords: schedule ScheduleId, from IssuedDate, to ExpiryDate, deleted RecordDeleted
+    columns: CVOId AIC act 4 → H_CVOs (guaranteed, AND group 0); DriverId AIC act 7 → H_Drivers (guaranteed, AND group 0)
+    bridge actor-actor: CVOId → H_CVOs (actor), DriverId → H_Drivers (actor)
+    layers: CallerAct:4 0 (CVOId); PromotedPlaymate:4 0 (CVOId); CallerAct:7 0 (DriverId); PromotedPlaymate:7 0 (DriverId)
+    tokens in: RelatedDown CVOId ← H_CVOs.Id (anchor); RelatedDown DriverId ← H_Drivers.Id (anchor)
+    a read records: Id; CVOId; DriverId
+  H_CVOs [cvos]: ICT, AttributeICT, scoped, AIC target of act 4 (Id), Abstract Actor Table of act 4
+    keywords: deleted RecordDeleted
+    columns: EntityId EIC legal (guaranteed); UserId EIC personal (guaranteed)
+    layers: CallerAct:4 0 (Id); PromotedPlaymate:4 0 (Id)
+    tokens in: RelatedDown EntityId ← H_AAA_EntityProfile.Id (row); RelatedDown UserId ← H_AAA_Synced_UserInfo.Id (row); RelatedCross Id ← H_CVODrivers.CVOId (row); RelatedCross Id ← H_CVOVehicles.CVOId (row); RelatedCross Id ← H_DistributorCVOs.CVOId (row); RelatedUp Id ← H_Permits.CVOId (row)
+    a read records: Id; EntityId; UserId
+  H_CVOVehicles [cvovehicles]: bridge, scoped
+    keywords: schedule ScheduleId, from IssuedDate, to ExpiryDate, deleted RecordDeleted
+    columns: CVOId AIC act 4 → H_CVOs (guaranteed, AND group 0); VehicleId AIC act 6 → H_VehicleProfile (guaranteed, AND group 0)
+    bridge actor-actor: CVOId → H_CVOs (actor), VehicleId → H_VehicleProfile (actor)
+    layers: CallerAct:4 0 (CVOId); PromotedPlaymate:4 0 (CVOId); CallerAct:6 0 (VehicleId); PromotedPlaymate:6 0 (VehicleId)
+    tokens in: RelatedDown CVOId ← H_CVOs.Id (anchor); RelatedDown VehicleId ← H_VehicleProfile.Id (anchor)
+    a read records: Id; CVOId; VehicleId
+  H_DistributorCVOs [distributor-cvos]: bridge, scoped
+    keywords: schedule ScheduleId, from IssuedDate, to ExpiryDate, deleted RecordDeleted
+    columns: CVOId AIC act 4 → H_CVOs (guaranteed, AND group 0); DistributorId AIC act 3 → H_Distributors (guaranteed, AND group 0)
+    bridge actor-actor: CVOId → H_CVOs (actor), DistributorId → H_Distributors (actor)
+    layers: CallerAct:3 0 (DistributorId); PromotedPlaymate:3 0 (DistributorId); CallerAct:4 0 (CVOId); PromotedPlaymate:4 0 (CVOId)
+    tokens in: RelatedDown CVOId ← H_CVOs.Id (anchor); RelatedDown DistributorId ← H_Distributors.Id (anchor)
+    a read records: Id; CVOId; DistributorId
+  H_DistributorDrivers [distributor-drivers]: bridge, scoped
+    keywords: schedule ScheduleId, from IssuedDate, to ExpiryDate, deleted RecordDeleted
+    columns: DistributorId AIC act 3 → H_Distributors (guaranteed, AND group 0); DriverId AIC act 7 → H_Drivers (guaranteed, AND group 0)
+    bridge actor-actor: DistributorId → H_Distributors (actor), DriverId → H_Drivers (actor)
+    layers: CallerAct:3 0 (DistributorId); PromotedPlaymate:3 0 (DistributorId); CallerAct:7 0 (DriverId); PromotedPlaymate:7 0 (DriverId)
+    tokens in: RelatedDown DistributorId ← H_Distributors.Id (anchor); RelatedDown DriverId ← H_Drivers.Id (anchor)
+    a read records: Id; DistributorId; DriverId
+  H_Distributors [distributors]: ICT, AttributeICT, scoped, AIC target of act 3 (Id), Abstract Actor Table of act 3
+    keywords: deleted RecordDeleted
+    columns: EntityId EIC legal (guaranteed)
+    layers: CallerAct:3 0 (Id); PromotedPlaymate:3 0 (Id)
+    tokens in: RelatedDown EntityId ← H_AAA_EntityProfile.Id (row); RelatedCross Id ← H_DistributorCVOs.DistributorId (row); RelatedCross Id ← H_DistributorDrivers.DistributorId (row); RelatedCross Id ← H_HUBDistributors.DistributorId (row); RelatedUp Id ← H_Permits.DistributorId (row)
+    a read records: Id; EntityId
+  H_DP_ActorComponents: unowned
+    keywords: deleted RecordDeleted
+  H_DP_ComponentBases: unowned
+    keywords: deleted RecordDeleted
+  H_DP_ComponentChildren: unowned
+    keywords: deleted RecordDeleted
+  H_DP_Components: unowned
+    keywords: deleted RecordDeleted
+  H_DriverPermitVehicleTypes [driver-permit-vehicle-types]: NAT, scoped
+    keywords: deleted RecordDeleted
+    columns: PermitId parent → H_Permits
+    layers: CallerAct:1 1 (hops PermitId → H_Permits.Id); PromotedPlaymate:1 1 (hops PermitId → H_Permits.Id); CallerAct:2 1 (hops PermitId → H_Permits.Id); PromotedPlaymate:2 1 (hops PermitId → H_Permits.Id); CallerAct:3 1 (hops PermitId → H_Permits.Id); PromotedPlaymate:3 1 (hops PermitId → H_Permits.Id); CallerAct:4 1 (hops PermitId → H_Permits.Id); PromotedPlaymate:4 1 (hops PermitId → H_Permits.Id); CallerAct:6 1 (hops PermitId → H_Permits.Id); PromotedPlaymate:6 1 (hops PermitId → H_Permits.Id); CallerAct:7 1 (hops PermitId → H_Permits.Id); PromotedPlaymate:7 1 (hops PermitId → H_Permits.Id)
+    tokens in: RelatedDown PermitId ← H_Permits.Id (anchor)
+    a read records: Id; PermitId
+  H_Drivers [drivers]: ICT, AttributeICT, scoped, AIC target of act 7 (Id), Abstract Actor Table of act 7
+    keywords: deleted RecordDeleted
+    columns: UserId EIC personal (guaranteed)
+    layers: CallerAct:7 0 (Id); PromotedPlaymate:7 0 (Id)
+    tokens in: RelatedDown UserId ← H_AAA_Synced_UserInfo.Id (row); RelatedCross Id ← H_CVODrivers.DriverId (row); RelatedCross Id ← H_DistributorDrivers.DriverId (row); RelatedCross Id ← H_VehicleDrivers.DriverId (row); RelatedUp Id ← H_Permits.DriverId (row)
+    a read records: Id; UserId
+  H_ENUM_ActivityClasses [enum.activity-classes]: unowned
+  H_ENUM_Actors [enum.actors]: unowned
+  H_ENUM_ActorsSorts [enum.actors-sorts]: unowned
+  H_ENUM_BridgeDownModes [enum.bridge-down-modes]: unowned
+  H_ENUM_DataSourceTypes: unowned
+  H_ENUM_EventTypes: unowned
+  H_ENUM_ParticipationCategories [enum.participation-categories]: unowned
+  H_ENUM_PermitConditions [enum.permit-conditions]: unowned
+  H_ENUM_RequestStatuses [enum.request-statuses]: unowned
+  H_ENUM_RequestTypes [enum.request-types]: unowned
+  H_ENUM_ScenarioDataMapCheckingTypes [enum.scenario-data-map-checking-types]: unowned
+  H_ENUM_ServiceCategories [enum.service-categories]: unowned
+  H_ENUM_ServiceClasses [enum.service-classes]: unowned
+  H_ENUM_TransportCategories [enum.transport-categories]: unowned
+  H_ENUM_VehicleTypes [enum.vehicle-types]: unowned
+  H_ENUM_WalletProvisionState [enum.wallet-provision-state]: unowned
+  H_ErrorCodes: unowned
+    keywords: deleted RecordDeleted
+  H_Features [features]: unowned
+    keywords: deleted RecordDeleted
+  H_HUBDistributors [hubdistributors]: bridge, scoped
+    keywords: schedule ScheduleId, from IssuedDate, to ExpiryDate, deleted RecordDeleted
+    columns: DistributorId AIC act 3 → H_Distributors (guaranteed, AND group 0); HUBId AIC act 2 → H_HUBs (guaranteed, AND group 0)
+    bridge actor-actor: DistributorId → H_Distributors (actor), HUBId → H_HUBs (actor)
+    layers: CallerAct:2 0 (HUBId); PromotedPlaymate:2 0 (HUBId); CallerAct:3 0 (DistributorId); PromotedPlaymate:3 0 (DistributorId)
+    tokens in: RelatedDown DistributorId ← H_Distributors.Id (anchor); RelatedDown HUBId ← H_HUBs.Id (anchor)
+    a read records: Id; DistributorId; HUBId
+  H_HUBs [hubs]: ICT, AttributeICT, scoped, AIC target of act 2 (Id), Abstract Actor Table of act 2
+    keywords: deleted RecordDeleted
+    columns: EntityId EIC legal (guaranteed)
+    layers: CallerAct:2 0 (Id); PromotedPlaymate:2 0 (Id)
+    tokens in: RelatedDown EntityId ← H_AAA_EntityProfile.Id (row); RelatedCross Id ← H_HUBDistributors.HUBId (row); RelatedUp Id ← H_Permits.HUBId (row)
+    a read records: Id; EntityId
+  H_PermitIssuers [permit-issuers]: ICT, AttributeICT, scoped, AIC target of act 1 (Id), Abstract Actor Table of act 1, public in scenarios 1, 3, 5
+    keywords: deleted RecordDeleted
+    columns: EntityId EIC legal (guaranteed)
+    layers: CallerAct:1 0 (Id); PromotedPlaymate:1 0 (Id)
+    tokens in: RelatedDown EntityId ← H_AAA_EntityProfile.Id (row); RelatedUp Id ← H_PermitTypeIssuers.PermitIssuerId (row); RelatedUp Id ← H_Permits.PermitIssuerId (row)
+    a read records: Id; EntityId
+  H_Permits [permits]: PT, APT, actor arc, scoped
+    keywords: act ActENUM, from IssuedDate, deleted RecordDeleted
+    columns: EntityId EIC legal; UserId EIC personal; CVOId AIC act 4 → H_CVOs (nullable, single); DistributorId AIC act 3 → H_Distributors (nullable, single); DriverId AIC act 7 → H_Drivers (nullable, single); HUBId AIC act 2 → H_HUBs (nullable, single); PermitIssuerId AIC act 1 → H_PermitIssuers (guaranteed, AND group 0); VehicleId AIC act 6 → H_VehicleProfile (nullable, single)
+    permit table: holders act 2 in scenario 1 by HUBId, act 2 in scenario 1 by the actor arc, act 3 in scenario 1 by DistributorId, act 3 in scenario 1 by the actor arc, act 4 in scenario 1 by CVOId, act 4 in scenario 1 by the actor arc, act 6 in scenario 1 by VehicleId, act 7 in scenario 1 by DriverId, act 7 in scenario 1 by the actor arc, act 2 in scenario 3 by HUBId, act 2 in scenario 3 by the actor arc, act 3 in scenario 3 by DistributorId, act 3 in scenario 3 by the actor arc, act 4 in scenario 3 by CVOId, act 4 in scenario 3 by the actor arc, act 6 in scenario 3 by VehicleId, act 7 in scenario 3 by DriverId, act 7 in scenario 3 by the actor arc, act 2 in scenario 5 by HUBId, act 2 in scenario 5 by the actor arc, act 3 in scenario 5 by DistributorId, act 3 in scenario 5 by the actor arc, act 4 in scenario 5 by CVOId, act 4 in scenario 5 by the actor arc, act 6 in scenario 5 by VehicleId, act 7 in scenario 5 by DriverId, act 7 in scenario 5 by the actor arc; issuers act 1 in scenario 1 by PermitIssuerId, act 1 in scenario 3 by PermitIssuerId, act 1 in scenario 5 by PermitIssuerId
+    layers: CallerAct:1 0 (PermitIssuerId); PromotedPlaymate:1 0 (PermitIssuerId, EntityId); CallerAct:2 0 (HUBId, EntityId, UserId, DistributorId, CVOId, VehicleId, DriverId); PromotedPlaymate:2 0 (HUBId, EntityId, UserId); CallerAct:3 0 (HUBId, EntityId, UserId, DistributorId, CVOId, VehicleId, DriverId); PromotedPlaymate:3 0 (DistributorId, EntityId, UserId); CallerAct:4 0 (HUBId, EntityId, UserId, DistributorId, CVOId, VehicleId, DriverId); PromotedPlaymate:4 0 (CVOId, EntityId, UserId); CallerAct:6 0 (HUBId, EntityId, UserId, DistributorId, CVOId, VehicleId, DriverId); PromotedPlaymate:6 0 (VehicleId); CallerAct:7 0 (HUBId, EntityId, UserId, DistributorId, CVOId, VehicleId, DriverId); PromotedPlaymate:7 0 (DriverId, EntityId, UserId)
+    tokens in: RelatedDown EntityId ← H_AAA_EntityProfile.Id (anchor); RelatedDown UserId ← H_AAA_Synced_UserInfo.Id (anchor); RelatedDown CVOId ← H_CVOs.Id (anchor); RelatedDown DistributorId ← H_Distributors.Id (anchor); RelatedDown DriverId ← H_Drivers.Id (anchor); RelatedDown HUBId ← H_HUBs.Id (anchor); RelatedDown PermitIssuerId ← H_PermitIssuers.Id (anchor); RelatedDown VehicleId ← H_VehicleProfile.Id (anchor); RelatedUp Id ← H_DriverPermitVehicleTypes.PermitId (row); RelatedUp Id ← H_PermitStatuses.PermitId (row)
+    a read records: Id; EntityId; UserId; CVOId; DistributorId; DriverId; HUBId; PermitIssuerId; VehicleId
+  H_PermitStatuses [permit-statuses]: NAT, scoped
+    keywords: to ExpiryDate, deleted RecordDeleted
+    columns: PermitId parent → H_Permits
+    layers: CallerAct:1 1 (hops PermitId → H_Permits.Id); PromotedPlaymate:1 1 (hops PermitId → H_Permits.Id); CallerAct:2 1 (hops PermitId → H_Permits.Id); PromotedPlaymate:2 1 (hops PermitId → H_Permits.Id); CallerAct:3 1 (hops PermitId → H_Permits.Id); PromotedPlaymate:3 1 (hops PermitId → H_Permits.Id); CallerAct:4 1 (hops PermitId → H_Permits.Id); PromotedPlaymate:4 1 (hops PermitId → H_Permits.Id); CallerAct:6 1 (hops PermitId → H_Permits.Id); PromotedPlaymate:6 1 (hops PermitId → H_Permits.Id); CallerAct:7 1 (hops PermitId → H_Permits.Id); PromotedPlaymate:7 1 (hops PermitId → H_Permits.Id)
+    tokens in: RelatedDown PermitId ← H_Permits.Id (anchor); RelatedCross Id ← H_PermitStatusVerifications.PermitStatusId (anchor)
+    a read records: Id; PermitId
+  H_PermitStatusVerifications [permit-status-verifications]: bridge, scoped
+    keywords: deleted RecordDeleted
+    columns: PermitStatusId parent → H_PermitStatuses; RequestStatusId parent → H_RequestStatuses
+    bridge scoped-scoped: PermitStatusId → H_PermitStatuses (scoped), RequestStatusId → H_RequestStatuses (scoped)
+    tokens in: RelatedDown PermitStatusId ← H_PermitStatuses.Id (anchor); RelatedDown RequestStatusId ← H_RequestStatuses.Id (anchor)
+    a read records: Id; PermitStatusId; RequestStatusId
+  H_PermitTypeIssuers [permit-type-issuers]: ICT, ActICT, scoped, public bridge (PermitIssuerId → H_PermitIssuers)
+    keywords: deleted RecordDeleted
+    columns: PermitIssuerId AIC act 1 → H_PermitIssuers (guaranteed, AND group 0)
+    layers: CallerAct:1 0 (PermitIssuerId); PromotedPlaymate:1 0 (PermitIssuerId)
+    tokens in: RelatedDown PermitIssuerId ← H_PermitIssuers.Id (anchor)
+    a read records: Id; PermitIssuerId
+  H_PermitTypes [permit-types]: unowned
+    keywords: deleted RecordDeleted
+  H_RequestBases [request-bases]: ICT, AttributeICT, scoped
+    keywords: deleted RecordDeleted, scenario ScenarioId
+    columns: RequesterEntityId EIC legal (guaranteed); ScenarioId scenario; RequesterUserId EIC personal (guaranteed)
+    layers: CallerIdentityOnly:personal 0 (RequesterUserId); CallerIdentityOnly:legal 0 (RequesterEntityId)
+    tokens in: RelatedDown RequesterEntityId ← H_AAA_EntityProfile.Id (anchor); RelatedDown RequesterUserId ← H_AAA_Synced_UserInfo.Id (anchor); RelatedUp Id ← H_RequestStatuses.RequestId (row)
+    a read records: Id; RequesterEntityId; RequesterUserId
+  H_RequestStatuses [request-statuses]: ICT, AttributeICT, scoped
+    keywords: deleted RecordDeleted
+    columns: RequesteeEntityId EIC legal (guaranteed); RequesteeUserId EIC personal (guaranteed); RequestId parent → H_RequestBases
+    layers: CallerIdentityOnly:personal 0 (RequesteeUserId); CallerIdentityOnly:legal 0 (RequesteeEntityId)
+    tokens in: RelatedDown RequesteeEntityId ← H_AAA_EntityProfile.Id (anchor); RelatedDown RequesteeUserId ← H_AAA_Synced_UserInfo.Id (anchor); RelatedDown RequestId ← H_RequestBases.Id (anchor); RelatedCross Id ← H_PermitStatusVerifications.RequestStatusId (anchor)
+    a read records: Id; RequesteeEntityId; RequesteeUserId; RequestId
+  H_Schedule [schedule]: unowned
+    keywords: deleted RecordDeleted
+  H_ScheduleDetail [schedule-detail]: unowned
+    keywords: schedule ScheduleId, deleted RecordDeleted
+  H_SYNC_DataSyncSessionDetail: unowned
+    keywords: deleted RecordDeleted
+  H_SYNC_DataSyncSessions: unowned
+    keywords: deleted RecordDeleted
+  H_VehicleDrivers [vehicle-drivers]: bridge, scoped
+    keywords: schedule ScheduleId, from IssuedDate, to ExpiryDate, deleted RecordDeleted
+    columns: DriverId AIC act 7 → H_Drivers (guaranteed, AND group 0); VehicleId AIC act 6 → H_VehicleProfile (guaranteed, AND group 0)
+    bridge actor-actor: DriverId → H_Drivers (actor), VehicleId → H_VehicleProfile (actor)
+    layers: CallerAct:6 0 (VehicleId); PromotedPlaymate:6 0 (VehicleId); CallerAct:7 0 (DriverId); PromotedPlaymate:7 0 (DriverId)
+    tokens in: RelatedDown DriverId ← H_Drivers.Id (anchor); RelatedDown VehicleId ← H_VehicleProfile.Id (anchor)
+    a read records: Id; DriverId; VehicleId
+  H_VehicleFeatures [vehicle-features]: ICT, ActICT, scoped
+    keywords: schedule ScheduleId, from IssuedDate, to ExpiryDate, deleted RecordDeleted
+    columns: VehicleId AIC act 6 → H_VehicleProfile (guaranteed, AND group 0)
+    layers: CallerAct:6 0 (VehicleId); PromotedPlaymate:6 0 (VehicleId)
+    tokens in: RelatedDown VehicleId ← H_VehicleProfile.Id (anchor)
+    a read records: Id; VehicleId
+  H_VehicleProfile [vehicle-profile]: identity, scoped, identity asset, AIC target of act 6 (Id)
+    keywords: deleted RecordDeleted
+    layers: CallerAct:6 0 (Id); PromotedPlaymate:6 0 (Id)
+    tokens in: RelatedCross Id ← H_CVOVehicles.VehicleId (row); RelatedCross Id ← H_VehicleDrivers.VehicleId (row); RelatedUp Id ← H_CFG_ActorConfigs.VehicleId (row); RelatedUp Id ← H_Permits.VehicleId (row); RelatedUp Id ← H_VehicleFeatures.VehicleId (row)
+    a read records: Id
+  SequelizeMeta: unowned
+  SequelizeMeta_DP: unowned
+  SequelizeMeta_SYNC: unowned
+
+HISTORY TABLES (12)
+  H_AAA_EntityProfileLog → H_AAA_EntityProfile (EntityProfileId → Id)
+  H_AAA_UserProfileLog → H_AAA_UserProfile (UserProfileId → Id)
+  H_CVODriversLog → H_CVODrivers (CVODriverId → Id)
+  H_CVOVehiclesLog → H_CVOVehicles (CVOVehicleId → Id)
+  H_DP_ComponentsLog → H_DP_Components (ComponentId → Id)
+  H_DistributorCVOsLog → H_DistributorCVOs (DistributorCVOId → Id)
+  H_DistributorDriversLog → H_DistributorDrivers (DistributorDriverId → Id)
+  H_HUBDistributorsLog → H_HUBDistributors (HUBDistributorId → Id)
+  H_RequestStatusesLog → H_RequestStatuses (RequestStatusId → Id)
+  H_VehicleDriversLog → H_VehicleDrivers (VehicleDriverId → Id)
+  H_VehicleFeaturesLog → H_VehicleFeatures (VehicleFeatureId → Id)
+  H_VehicleProfileLog → H_VehicleProfile (VehicleProfileId → Id)
+
+VIEWS (89)
+  H_AAA_Synced_EntityProfile: rule
+  H_AAA_Synced_UserProfile: rule
+  Vi_BK_AAA_AllowedActPermissions: rule
+  Vi_BK_AAA_AppPermissionCheck: dead
+  Vi_BK_AAA_IdentifiedUserProfile: rule
+  Vi_BK_AAA_ScenarioDetails: rule
+  Vi_BK_AAA_UserEntityProfileCheck: rule
+  Vi_BK_AAA_UserEntityRoleCheck: rule
+  Vi_BK_AAA_UserPermissionCheck: rule
+  Vi_BK_CFG_ActorConfigsShared: rule
+  Vi_BK_EntityIncorporators: rule
+  Vi_BK_FacilityOwners: rule
+  Vi_BK_PermitStatusCheck: rule
+  Vi_BK_RequestStatusCheck: rule
+  Vi_BK_RequestSummary: rule
+  Vi_BKC_PermitStatusApprovals: rule
+  Vi_DP_ENUM_ComponentType: unscoped
+  Vi_DPA_ActionConfigBase: unscoped
+  Vi_DPA_ActionConfigBaseSummary: rule
+  Vi_DPA_ActorConfigsDetail: rule
+  Vi_DPA_AppClient: dead
+  Vi_DPA_AppClientsDetail: dead
+  Vi_DPA_AppClientSummary: dead
+  Vi_DPA_AppPermission: dead
+  Vi_DPA_AppPermissionSummary: dead
+  Vi_DPA_AppType: dead
+  Vi_DPA_AppTypePermissionsSuperDetail: dead
+  Vi_DPA_AppTypeSummary: dead
+  Vi_DPA_CVO: rule
+  Vi_DPA_CVODriversSuperDetail: rule
+  Vi_DPA_CVOPermitsExtraDetail: rule
+  Vi_DPA_CVOSummary: rule
+  Vi_DPA_CVOVehiclesSuperDetail: rule
+  Vi_DPA_Distributor: rule
+  Vi_DPA_DistributorCVOsSuperDetail: rule
+  Vi_DPA_DistributorDriversSuperDetail: rule
+  Vi_DPA_DistributorPermitsExtraDetail: rule
+  Vi_DPA_DistributorSummary: rule
+  Vi_DPA_Driver: rule
+  Vi_DPA_DriverPermitsExtraDetail: rule
+  Vi_DPA_DriverPermitVehicleTypesDetail: rule
+  Vi_DPA_DriverSummary: rule
+  Vi_DPA_EntityRole: rule
+  Vi_DPA_EntityRolePermissionsSuperDetail: rule
+  Vi_DPA_EntityRoleSummary: rule
+  Vi_DPA_Feature: unscoped
+  Vi_DPA_FeatureSummary: rule
+  Vi_DPA_HUB: rule
+  Vi_DPA_HUBDistributorsSuperDetail: rule
+  Vi_DPA_HUBPermitsExtraDetail: rule
+  Vi_DPA_HUBSummary: rule
+  Vi_DPA_Permission: rule
+  Vi_DPA_PermissionSummary: rule
+  Vi_DPA_Permit: rule
+  Vi_DPA_PermitIssuer: rule
+  Vi_DPA_PermitIssuerPermitsExtraDetail: rule
+  Vi_DPA_PermitIssuerSummary: rule
+  Vi_DPA_PermitSummary: rule
+  Vi_DPA_PermitType: unscoped
+  Vi_DPA_PermitTypeIssuersSuperDetail: rule
+  Vi_DPA_PermitTypePermitsExtraDetail: rule
+  Vi_DPA_PermitTypeSummary: rule
+  Vi_DPA_Schedule: unscoped
+  Vi_DPA_ScheduleDetailsDetail: unscoped
+  Vi_DPA_ScheduleSummary: unscoped
+  Vi_DPA_UserAppSettingsSuperDetail: dead
+  Vi_DPA_UserEntityRolesSuperDetail: rule
+  Vi_DPA_VehicleDriversSuperDetail: rule
+  Vi_DPA_VehicleFeaturesSuperDetail: rule
+  Vi_DPA_VehicleProfile: rule
+  Vi_DPA_VehicleProfilePermitsExtraDetail: rule
+  Vi_DPA_VehicleProfileSummary: rule
+  Vi_DPC_AAA_RolePermissionDetail: rule
+  Vi_DPC_AAA_ScenarioDetails: rule
+  Vi_DPC_AAA_UserEntityRoleDetail: rule
+  Vi_DPC_ClientEntityPermittedActs: rule
+  Vi_DPC_EntityRoleSummary: rule
+  Vi_DPC_ENUM_ActivityClasses: unscoped
+  Vi_DPC_ENUM_Actors: unscoped
+  Vi_DPC_ENUM_ComponentType: unscoped
+  Vi_DPC_PermitIssuersEntity: rule
+  Vi_DPC_RequestDetails: rule
+  Vi_DPC_UserEntityRoleDetail: rule
+  Vi_SYNC_AAA_FullUserInfo: rule
+  Vi_SYNC_ApprovedDrivers: rule
+  Vi_SYNC_ApprovedPermits: rule
+  Vi_SYNC_ApprovedPermitStatuses: rule
+  Vi_SYNC_ApprovedPermitStatusVerifications: rule
+  Vi_SYNC_PermitStatusVerifications: rule
+
+WARNINGS (0)
