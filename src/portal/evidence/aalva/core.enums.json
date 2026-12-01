@@ -1,0 +1,823 @@
+{
+ "source": "core",
+ "cells": {
+  "enum.activity-classes": {
+   "table": "H_ENUM_ActivityClasses",
+   "rows": [
+    {
+     "ENUM": 0,
+     "Title": "SYSTEM_ADMINISTRATION"
+    },
+    {
+     "ENUM": 1,
+     "Title": "PassengerTransportation"
+    },
+    {
+     "ENUM": 2,
+     "Title": "GoodsDelivery"
+    }
+   ]
+  },
+  "enum.actors": {
+   "table": "H_ENUM_Actors",
+   "rows": [
+    {
+     "ENUM": 0,
+     "Title": "SYSTEM_ADMIN"
+    },
+    {
+     "ENUM": 1,
+     "Title": "PermitIssuer"
+    },
+    {
+     "ENUM": 2,
+     "Title": "HUB"
+    },
+    {
+     "ENUM": 3,
+     "Title": "Distributor"
+    },
+    {
+     "ENUM": 4,
+     "Title": "CVO"
+    },
+    {
+     "ENUM": 5,
+     "Title": "Customer"
+    },
+    {
+     "ENUM": 6,
+     "Title": "Vehicle"
+    },
+    {
+     "ENUM": 7,
+     "Title": "Driver"
+    }
+   ]
+  },
+  "enum.actors-sorts": {
+   "table": "H_ENUM_ActorsSorts",
+   "rows": [
+    {
+     "ENUM": 0,
+     "Title": "SYSTEM_ADMIN"
+    },
+    {
+     "ENUM": 1,
+     "Title": "PermitIssuer"
+    },
+    {
+     "ENUM": 2,
+     "Title": "HUB"
+    },
+    {
+     "ENUM": 3,
+     "Title": "Distributor"
+    },
+    {
+     "ENUM": 4,
+     "Title": "CVO"
+    },
+    {
+     "ENUM": 5,
+     "Title": "Customer"
+    },
+    {
+     "ENUM": 6,
+     "Title": "Vehicle"
+    },
+    {
+     "ENUM": 7,
+     "Title": "Driver"
+    },
+    {
+     "ENUM": 8,
+     "Title": "SubjectPermit"
+    }
+   ]
+  },
+  "enum.bridge-down-modes": {
+   "table": "H_ENUM_BridgeDownModes",
+   "rows": [
+    {
+     "ENUM": 1,
+     "Title": "Impersonate"
+    },
+    {
+     "ENUM": 2,
+     "Title": "Restricted"
+    }
+   ]
+  },
+  "enum.calculate-methods": {
+   "table": "H_ENUM_CalculateMethods",
+   "rows": [
+    {
+     "ENUM": 1,
+     "Title": "Amount"
+    },
+    {
+     "ENUM": 2,
+     "Title": "Percent"
+    }
+   ]
+  },
+  "enum.calculation-types": {
+   "table": "H_ENUM_CalculationTypes",
+   "rows": [
+    {
+     "ENUM": 1,
+     "Title": "Fixed"
+    },
+    {
+     "ENUM": 2,
+     "Title": "PerUnit"
+    },
+    {
+     "ENUM": 3,
+     "Title": "PerGeoFence"
+    },
+    {
+     "ENUM": 4,
+     "Title": "PerZone"
+    }
+   ]
+  },
+  "enum.calculation-units": {
+   "table": "H_ENUM_CalculationUnits",
+   "rows": [
+    {
+     "ENUM": 1,
+     "Title": "Count"
+    },
+    {
+     "ENUM": 2,
+     "Title": "Person"
+    },
+    {
+     "ENUM": 3,
+     "Title": "Meter"
+    },
+    {
+     "ENUM": 4,
+     "Title": "Mile"
+    },
+    {
+     "ENUM": 5,
+     "Title": "Kg"
+    },
+    {
+     "ENUM": 6,
+     "Title": "Litre"
+    },
+    {
+     "ENUM": 7,
+     "Title": "Minute"
+    }
+   ]
+  },
+  "enum.event-types": {
+   "table": "H_ENUM_EventTypes",
+   "rows": [
+    {
+     "ENUM": 100,
+     "Title": "data-sync-sessions.delete"
+    }
+   ]
+  },
+  "enum.fin-hold-statuses": {
+   "table": "H_ENUM_FinHoldStatuses",
+   "rows": [
+    {
+     "ENUM": 1,
+     "Title": "Active"
+    },
+    {
+     "ENUM": 2,
+     "Title": "Collected"
+    },
+    {
+     "ENUM": 3,
+     "Title": "Released"
+    },
+    {
+     "ENUM": 4,
+     "Title": "Expired"
+    }
+   ]
+  },
+  "enum.fin-payment-providers": {
+   "table": "H_ENUM_FinPaymentProviders",
+   "rows": [
+    {
+     "ENUM": 1,
+     "Title": "Stripe"
+    },
+    {
+     "ENUM": 2,
+     "Title": "GlobalPayment"
+    },
+    {
+     "ENUM": 3,
+     "Title": "WellsFargo"
+    },
+    {
+     "ENUM": 4,
+     "Title": "Moneris"
+    }
+   ]
+  },
+  "enum.fin-transaction-methods": {
+   "table": "H_ENUM_FinTransactionMethods",
+   "rows": [
+    {
+     "ENUM": 101,
+     "Title": "Card_POS"
+    },
+    {
+     "ENUM": 102,
+     "Title": "Card_Manual"
+    },
+    {
+     "ENUM": 103,
+     "Title": "Card_Online_Interactive"
+    },
+    {
+     "ENUM": 104,
+     "Title": "Card_Online_SavedAccount"
+    },
+    {
+     "ENUM": 111,
+     "Title": "Card_POS_PrePaid"
+    },
+    {
+     "ENUM": 112,
+     "Title": "Card_Manual_PrePaid"
+    },
+    {
+     "ENUM": 113,
+     "Title": "Card_Online_Interactive_PrePaid"
+    },
+    {
+     "ENUM": 114,
+     "Title": "Card_Online_SavedAccount_PrePaid"
+    },
+    {
+     "ENUM": 201,
+     "Title": "StoredValueAccount"
+    },
+    {
+     "ENUM": 211,
+     "Title": "StoredValueAccount_PrePaid"
+    },
+    {
+     "ENUM": 221,
+     "Title": "SVA_Hold"
+    },
+    {
+     "ENUM": 222,
+     "Title": "SVA_UnHold"
+    },
+    {
+     "ENUM": 301,
+     "Title": "Cash"
+    },
+    {
+     "ENUM": 311,
+     "Title": "Cash_PrePaid"
+    },
+    {
+     "ENUM": 401,
+     "Title": "WireTransfer"
+    },
+    {
+     "ENUM": 411,
+     "Title": "WireTransfer_PrePaid"
+    }
+   ]
+  },
+  "enum.permit-conditions": {
+   "table": "H_ENUM_PermitConditions",
+   "rows": [
+    {
+     "ENUM": 0,
+     "Title": "Archived"
+    },
+    {
+     "ENUM": 1,
+     "Title": "TempSuspended"
+    },
+    {
+     "ENUM": 2,
+     "Title": "TempValid"
+    },
+    {
+     "ENUM": 3,
+     "Title": "TempExtended"
+    },
+    {
+     "ENUM": 4,
+     "Title": "Revoked"
+    }
+   ]
+  },
+  "enum.request-statuses": {
+   "table": "H_ENUM_RequestStatuses",
+   "rows": [
+    {
+     "ENUM": 1,
+     "Title": "Draft"
+    },
+    {
+     "ENUM": 2,
+     "Title": "Submitted"
+    },
+    {
+     "ENUM": 3,
+     "Title": "Cancelled"
+    },
+    {
+     "ENUM": 4,
+     "Title": "Rejected"
+    },
+    {
+     "ENUM": 5,
+     "Title": "Accepted"
+    }
+   ]
+  },
+  "enum.request-types": {
+   "table": "H_ENUM_RequestTypes",
+   "rows": [
+    {
+     "ENUM": 1,
+     "Title": "Invitation"
+    },
+    {
+     "ENUM": 2,
+     "Title": "SetPermit"
+    }
+   ]
+  },
+  "enum.requester-level": {
+   "table": "H_ENUM_RequesterLevel",
+   "rows": [
+    {
+     "ENUM": 0,
+     "Title": "Contact"
+    },
+    {
+     "ENUM": 1,
+     "Title": "User"
+    },
+    {
+     "ENUM": 2,
+     "Title": "Entity"
+    },
+    {
+     "ENUM": 3,
+     "Title": "Facility"
+    },
+    {
+     "ENUM": 4,
+     "Title": "Actor_Facilitator"
+    }
+   ]
+  },
+  "enum.scenario-data-map-checking-types": {
+   "table": "H_ENUM_ScenarioDataMapCheckingTypes",
+   "rows": [
+    {
+     "ENUM": 1,
+     "Title": "Actor"
+    },
+    {
+     "ENUM": 2,
+     "Title": "Permit"
+    }
+   ]
+  },
+  "enum.service-categories": {
+   "table": "H_ENUM_ServiceCategories",
+   "rows": [
+    {
+     "ENUM": 1,
+     "Title": "FidaRide"
+    },
+    {
+     "ENUM": 2,
+     "Title": "FidaDelivery"
+    },
+    {
+     "ENUM": 11,
+     "Title": "Taxi"
+    },
+    {
+     "ENUM": 12,
+     "Title": "Limo"
+    }
+   ]
+  },
+  "enum.service-classes": {
+   "table": "H_ENUM_ServiceClasses",
+   "rows": [
+    {
+     "ENUM": 1,
+     "Title": "Economy"
+    },
+    {
+     "ENUM": 2,
+     "Title": "Comfort"
+    },
+    {
+     "ENUM": 3,
+     "Title": "Business"
+    },
+    {
+     "ENUM": 4,
+     "Title": "VIP"
+    }
+   ]
+  },
+  "enum.service-delivery-failure-actions": {
+   "table": "H_ENUM_ServiceDeliveryFailureActions",
+   "rows": [
+    {
+     "ENUM": 1,
+     "Title": "Refund"
+    },
+    {
+     "ENUM": 2,
+     "Title": "Notify"
+    },
+    {
+     "ENUM": 3,
+     "Title": "Voucher"
+    }
+   ]
+  },
+  "enum.service-providers": {
+   "table": "H_ENUM_ServiceProviders",
+   "rows": [
+    {
+     "ENUM": 1,
+     "Title": "Sesame"
+    }
+   ]
+  },
+  "enum.service-request-statuses": {
+   "table": "H_ENUM_ServiceRequestStatuses",
+   "rows": [
+    {
+     "ENUM": 0,
+     "Title": "Draft"
+    },
+    {
+     "ENUM": 1,
+     "Title": "Submitted"
+    },
+    {
+     "ENUM": 3,
+     "Title": "Accepted"
+    },
+    {
+     "ENUM": 4,
+     "Title": "InProgress"
+    },
+    {
+     "ENUM": 5,
+     "Title": "Interrupted"
+    },
+    {
+     "ENUM": 7,
+     "Title": "Performed"
+    },
+    {
+     "ENUM": 8,
+     "Title": "Cancelled"
+    },
+    {
+     "ENUM": 9,
+     "Title": "Rejected"
+    }
+   ]
+  },
+  "enum.service-transact-item-statuses": {
+   "table": "H_ENUM_ServiceTransactItemStatuses",
+   "rows": [
+    {
+     "ENUM": 1,
+     "Title": "Pending"
+    },
+    {
+     "ENUM": 2,
+     "Title": "FundsHeld"
+    },
+    {
+     "ENUM": 3,
+     "Title": "FundsCollected"
+    },
+    {
+     "ENUM": 20,
+     "Title": "Cancelled"
+    },
+    {
+     "ENUM": 21,
+     "Title": "Rejected"
+    },
+    {
+     "ENUM": 22,
+     "Title": "FundsReleased"
+    },
+    {
+     "ENUM": 23,
+     "Title": "Refunded"
+    },
+    {
+     "ENUM": 50,
+     "Title": "Providing"
+    },
+    {
+     "ENUM": 51,
+     "Title": "Provided"
+    },
+    {
+     "ENUM": 52,
+     "Title": "Provided_Failed"
+    }
+   ]
+  },
+  "enum.service-types": {
+   "table": "H_ENUM_ServiceTypes",
+   "rows": [
+    {
+     "ENUM": 0,
+     "Title": "Master"
+    },
+    {
+     "ENUM": 1,
+     "Title": "Addon"
+    }
+   ]
+  },
+  "enum.transport-categories": {
+   "table": "H_ENUM_TransportCategories",
+   "rows": [
+    {
+     "ENUM": 0,
+     "Title": "Both"
+    },
+    {
+     "ENUM": 1,
+     "Title": "Passenger"
+    },
+    {
+     "ENUM": 2,
+     "Title": "Parcel"
+    },
+    {
+     "ENUM": 3,
+     "Title": "ServiceOnly"
+    }
+   ]
+  },
+  "enum.transport-request-statuses": {
+   "table": "H_ENUM_TransportRequestStatuses",
+   "rows": [
+    {
+     "ENUM": 0,
+     "Title": "Draft"
+    },
+    {
+     "ENUM": 1,
+     "Title": "Submitted"
+    },
+    {
+     "ENUM": 2,
+     "Title": "AssignWaiting"
+    },
+    {
+     "ENUM": 3,
+     "Title": "Assigned"
+    },
+    {
+     "ENUM": 4,
+     "Title": "InProgress"
+    },
+    {
+     "ENUM": 5,
+     "Title": "Interrupted"
+    },
+    {
+     "ENUM": 6,
+     "Title": "BatchInterrupted"
+    },
+    {
+     "ENUM": 7,
+     "Title": "Performed"
+    },
+    {
+     "ENUM": 8,
+     "Title": "Cancelled"
+    }
+   ]
+  },
+  "enum.transport-transact-item-statuses": {
+   "table": "H_ENUM_TransportTransactItemStatuses",
+   "rows": [
+    {
+     "ENUM": 1,
+     "Title": "Planned"
+    },
+    {
+     "ENUM": 2,
+     "Title": "Assigned"
+    },
+    {
+     "ENUM": 3,
+     "Title": "EnRoute_ToPickup"
+    },
+    {
+     "ENUM": 4,
+     "Title": "ArrivedPickup"
+    },
+    {
+     "ENUM": 5,
+     "Title": "PickedUp"
+    },
+    {
+     "ENUM": 6,
+     "Title": "EnRoute_ToDropOff"
+    },
+    {
+     "ENUM": 7,
+     "Title": "Stopped"
+    },
+    {
+     "ENUM": 8,
+     "Title": "ArrivedDestination"
+    },
+    {
+     "ENUM": 9,
+     "Title": "DroppedOff"
+    },
+    {
+     "ENUM": 10,
+     "Title": "Returning"
+    },
+    {
+     "ENUM": 11,
+     "Title": "Completed"
+    },
+    {
+     "ENUM": 12,
+     "Title": "Canceled"
+    }
+   ]
+  },
+  "enum.transport-transact-offer-statuses": {
+   "table": "H_ENUM_TransportTransactOfferStatuses",
+   "rows": [
+    {
+     "ENUM": 1,
+     "Title": "Drafted"
+    },
+    {
+     "ENUM": 2,
+     "Title": "Sent"
+    },
+    {
+     "ENUM": 3,
+     "Title": "Timedout"
+    },
+    {
+     "ENUM": 4,
+     "Title": "Accepted"
+    },
+    {
+     "ENUM": 5,
+     "Title": "Rejected"
+    },
+    {
+     "ENUM": 6,
+     "Title": "Revoked"
+    }
+   ]
+  },
+  "enum.transport-transact-offer-types": {
+   "table": "H_ENUM_TransportTransactOfferTypes",
+   "rows": [
+    {
+     "ENUM": 1,
+     "Title": "Advertise_MultiPrice"
+    },
+    {
+     "ENUM": 2,
+     "Title": "Advertise_NormalPrice"
+    },
+    {
+     "ENUM": 3,
+     "Title": "Advertise_HotPrice"
+    },
+    {
+     "ENUM": 4,
+     "Title": "Assignment_Ack"
+    },
+    {
+     "ENUM": 5,
+     "Title": "Assignment_YesNo"
+    },
+    {
+     "ENUM": 6,
+     "Title": "Assignment_TripSplit"
+    },
+    {
+     "ENUM": 7,
+     "Title": "Advertise_RollCall"
+    }
+   ]
+  },
+  "enum.transport-transact-statuses": {
+   "table": "H_ENUM_TransportTransactStatuses",
+   "rows": [
+    {
+     "ENUM": 1,
+     "Title": "Drafted"
+    },
+    {
+     "ENUM": 2,
+     "Title": "Sent"
+    },
+    {
+     "ENUM": 3,
+     "Title": "Timedout"
+    },
+    {
+     "ENUM": 4,
+     "Title": "Accepted"
+    },
+    {
+     "ENUM": 5,
+     "Title": "Rejected"
+    },
+    {
+     "ENUM": 6,
+     "Title": "Revoked"
+    },
+    {
+     "ENUM": 7,
+     "Title": "InTrip"
+    },
+    {
+     "ENUM": 8,
+     "Title": "Completed"
+    },
+    {
+     "ENUM": 9,
+     "Title": "Canceled"
+    }
+   ]
+  },
+  "enum.vehicle-types": {
+   "table": "H_ENUM_VehicleTypes",
+   "rows": [
+    {
+     "ENUM": 0,
+     "Title": "Unknown"
+    },
+    {
+     "ENUM": 1,
+     "Title": "Sedan"
+    },
+    {
+     "ENUM": 2,
+     "Title": "VAN"
+    },
+    {
+     "ENUM": 3,
+     "Title": "SUV"
+    },
+    {
+     "ENUM": 4,
+     "Title": "BUS"
+    },
+    {
+     "ENUM": 5,
+     "Title": "Bike"
+    },
+    {
+     "ENUM": 6,
+     "Title": "Motorbike"
+    },
+    {
+     "ENUM": 7,
+     "Title": "Truck"
+    },
+    {
+     "ENUM": 8,
+     "Title": "Boat"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,343 @@
+{
+ "source": "gd",
+ "cells": {
+  "enum.activity-classes": {
+   "table": "H_ENUM_ActivityClasses",
+   "rows": [
+    {
+     "ENUM": 0,
+     "Title": "SYSTEM_ADMINISTRATION"
+    },
+    {
+     "ENUM": 1,
+     "Title": "PassengerTransportation"
+    },
+    {
+     "ENUM": 2,
+     "Title": "GoodsDelivery"
+    }
+   ]
+  },
+  "enum.actors": {
+   "table": "H_ENUM_Actors",
+   "rows": [
+    {
+     "ENUM": 0,
+     "Title": "SYSTEM_ADMIN"
+    },
+    {
+     "ENUM": 1,
+     "Title": "PermitIssuer"
+    },
+    {
+     "ENUM": 2,
+     "Title": "HUB"
+    },
+    {
+     "ENUM": 3,
+     "Title": "Distributor"
+    },
+    {
+     "ENUM": 4,
+     "Title": "CVO"
+    },
+    {
+     "ENUM": 6,
+     "Title": "Vehicle"
+    },
+    {
+     "ENUM": 7,
+     "Title": "Driver"
+    }
+   ]
+  },
+  "enum.actors-sorts": {
+   "table": "H_ENUM_ActorsSorts",
+   "rows": [
+    {
+     "ENUM": 0,
+     "Title": "SYSTEM_ADMIN"
+    },
+    {
+     "ENUM": 1,
+     "Title": "PermitIssuer"
+    },
+    {
+     "ENUM": 2,
+     "Title": "HUB"
+    },
+    {
+     "ENUM": 3,
+     "Title": "Distributor"
+    },
+    {
+     "ENUM": 4,
+     "Title": "CVO"
+    },
+    {
+     "ENUM": 6,
+     "Title": "Vehicle"
+    },
+    {
+     "ENUM": 7,
+     "Title": "Driver"
+    },
+    {
+     "ENUM": 8,
+     "Title": "SubjectPermit"
+    }
+   ]
+  },
+  "enum.bridge-down-modes": {
+   "table": "H_ENUM_BridgeDownModes",
+   "rows": [
+    {
+     "ENUM": 1,
+     "Title": "Impersonate"
+    },
+    {
+     "ENUM": 2,
+     "Title": "Restricted"
+    }
+   ]
+  },
+  "enum.participation-categories": {
+   "table": "H_ENUM_ParticipationCategories",
+   "rows": [
+    {
+     "ENUM": 0,
+     "Title": "Shuttle"
+    },
+    {
+     "ENUM": 1,
+     "Title": "OnDemand"
+    },
+    {
+     "ENUM": 2,
+     "Title": "PreArranged"
+    },
+    {
+     "ENUM": 3,
+     "Title": "PeakPeriod"
+    },
+    {
+     "ENUM": 4,
+     "Title": "IrrOps"
+    }
+   ]
+  },
+  "enum.permit-conditions": {
+   "table": "H_ENUM_PermitConditions",
+   "rows": [
+    {
+     "ENUM": 0,
+     "Title": "Archived"
+    },
+    {
+     "ENUM": 1,
+     "Title": "TempSuspended"
+    },
+    {
+     "ENUM": 2,
+     "Title": "TempValid"
+    },
+    {
+     "ENUM": 3,
+     "Title": "TempExtended"
+    },
+    {
+     "ENUM": 4,
+     "Title": "Revoked"
+    }
+   ]
+  },
+  "enum.request-statuses": {
+   "table": "H_ENUM_RequestStatuses",
+   "rows": [
+    {
+     "ENUM": 1,
+     "Title": "Draft"
+    },
+    {
+     "ENUM": 2,
+     "Title": "Submitted"
+    },
+    {
+     "ENUM": 3,
+     "Title": "Cancelled"
+    },
+    {
+     "ENUM": 4,
+     "Title": "Rejected"
+    },
+    {
+     "ENUM": 5,
+     "Title": "Accepted"
+    }
+   ]
+  },
+  "enum.request-types": {
+   "table": "H_ENUM_RequestTypes",
+   "rows": [
+    {
+     "ENUM": 1,
+     "Title": "Invitation"
+    },
+    {
+     "ENUM": 2,
+     "Title": "SetPermit"
+    },
+    {
+     "ENUM": 3,
+     "Title": "UpdateProfile"
+    },
+    {
+     "ENUM": 4,
+     "Title": "AppIdRegistration"
+    },
+    {
+     "ENUM": 5,
+     "Title": "EntitySignup"
+    },
+    {
+     "ENUM": 6,
+     "Title": "PortalAccessRequest"
+    },
+    {
+     "ENUM": 7,
+     "Title": "ScheduleUpdate"
+    }
+   ]
+  },
+  "enum.scenario-data-map-checking-types": {
+   "table": "H_ENUM_ScenarioDataMapCheckingTypes",
+   "rows": [
+    {
+     "ENUM": 1,
+     "Title": "Actor"
+    },
+    {
+     "ENUM": 2,
+     "Title": "Permit"
+    }
+   ]
+  },
+  "enum.service-categories": {
+   "table": "H_ENUM_ServiceCategories",
+   "rows": [
+    {
+     "ENUM": 1,
+     "Title": "FidaRide"
+    },
+    {
+     "ENUM": 2,
+     "Title": "FidaDelivery"
+    },
+    {
+     "ENUM": 11,
+     "Title": "Taxi"
+    },
+    {
+     "ENUM": 12,
+     "Title": "Limo"
+    }
+   ]
+  },
+  "enum.service-classes": {
+   "table": "H_ENUM_ServiceClasses",
+   "rows": [
+    {
+     "ENUM": 1,
+     "Title": "Economy"
+    },
+    {
+     "ENUM": 2,
+     "Title": "Comfort"
+    },
+    {
+     "ENUM": 3,
+     "Title": "Business"
+    },
+    {
+     "ENUM": 4,
+     "Title": "VIP"
+    }
+   ]
+  },
+  "enum.transport-categories": {
+   "table": "H_ENUM_TransportCategories",
+   "rows": [
+    {
+     "ENUM": 0,
+     "Title": "Both"
+    },
+    {
+     "ENUM": 1,
+     "Title": "Passenger"
+    },
+    {
+     "ENUM": 2,
+     "Title": "Parcel"
+    }
+   ]
+  },
+  "enum.vehicle-types": {
+   "table": "H_ENUM_VehicleTypes",
+   "rows": [
+    {
+     "ENUM": 0,
+     "Title": "Unknown"
+    },
+    {
+     "ENUM": 1,
+     "Title": "Sedan"
+    },
+    {
+     "ENUM": 2,
+     "Title": "VAN"
+    },
+    {
+     "ENUM": 3,
+     "Title": "SUV"
+    },
+    {
+     "ENUM": 4,
+     "Title": "BUS"
+    },
+    {
+     "ENUM": 5,
+     "Title": "Bike"
+    },
+    {
+     "ENUM": 6,
+     "Title": "Motorbike"
+    },
+    {
+     "ENUM": 7,
+     "Title": "Truck"
+    },
+    {
+     "ENUM": 8,
+     "Title": "Boat"
+    }
+   ]
+  },
+  "enum.wallet-provision-state": {
+   "table": "H_ENUM_WalletProvisionState",
+   "rows": [
+    {
+     "ENUM": 0,
+     "Title": "NotApplicable"
+    },
+    {
+     "ENUM": 1,
+     "Title": "Pending"
+    },
+    {
+     "ENUM": 2,
+     "Title": "Provisioned"
+    }
+   ]
+  }
+ }
+}

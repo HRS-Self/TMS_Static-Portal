@@ -5296,6 +5296,21 @@
    "definition": "select `ER`.`Id` AS `RoleId`,(case when ((`ERP`.`PermissionCodeUri` is null) or ((0 <> `ERP`.`RecordDeleted`) is true)) then 'No' else 'Yes' end) AS `HasPermission`,`AllP`.`ActENUM` AS `ActENUM`,`AllP`.`PermissionCodeUri` AS `PermissionCodeUri`,`AllP`.`Title` AS `Title` from (((select distinct `HBloxNTF_DEV01`.`Vi_BK_AAA_AllowedActPermissions`.`ActENUM` AS `ActENUM`,`HBloxNTF_DEV01`.`Vi_BK_AAA_AllowedActPermissions`.`PermissionCodeUri` AS `PermissionCodeUri`,`HBloxNTF_DEV01`.`Vi_BK_AAA_AllowedActPermissions`.`Title` AS `Title` from `HBloxNTF_DEV01`.`Vi_BK_AAA_AllowedActPermissions`) `AllP` left join `HBloxNTF_DEV01`.`H_AAA_EntityRoles` `ER` on((`AllP`.`ActENUM` = `ER`.`ActENUM`))) left join `HBloxNTF_DEV01`.`H_AAA_EntityRolePermissions` `ERP` on(((`ERP`.`RoleId` = `ER`.`Id`) and (`ERP`.`PermissionCodeUri` = `AllP`.`PermissionCodeUri`)))) where (((0 <> `ER`.`IsDefault`) is not true) and ((0 <> `ER`.`RecordDeleted`) is not true))"
   },
   {
+   "view": "Vi_DPC_AAA_ScenarioDetails",
+   "cell": "Vi_DPC_AAA_ScenarioDetails",
+   "modelled": false,
+   "mode": "rule",
+   "tables": [
+    "H_AAA_EntityScenarios",
+    "H_AAA_Scenarios"
+   ],
+   "unionBranches": 1,
+   "ctes": 0,
+   "groupBy": false,
+   "plainRows": false,
+   "definition": "select distinct `EntityScenario`.`ScenarioId` AS `Id`,`EntityScenario`.`Id` AS `EntityScenarioId`,`EntityScenario`.`EntityId` AS `EntityId`,`S`.`ClientEntityId` AS `ClientEntityId`,`EntityScenario`.`PermittedActENUM` AS `ActENUM`,`S`.`ActivityClassENUM` AS `ActivityClassENUM`,`S`.`Description` AS `Description` from (`HBloxNTF_DEV01`.`H_AAA_EntityScenarios` `EntityScenario` join `HBloxNTF_DEV01`.`H_AAA_Scenarios` `S` on((`EntityScenario`.`ScenarioId` = `S`.`Id`))) where (((0 <> `EntityScenario`.`RecordDeleted`) is not true) and ((0 <> `S`.`RecordDeleted`) is not true))"
+  },
+  {
    "view": "Vi_DPC_AAA_UserEntityRoleDetail",
    "cell": "Vi_DPC_AAA_UserEntityRoleDetail",
    "modelled": false,

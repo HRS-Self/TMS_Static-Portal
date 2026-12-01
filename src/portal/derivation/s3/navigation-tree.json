@@ -60,9 +60,14 @@
   "Definitions": {
    "_": [
     {
-     "name": "Cvos",
+     "name": "CVOs",
      "route": "/definitions/cvos",
      "key": "definitions.cvos"
+    },
+    {
+     "name": "Customers",
+     "route": "/definitions/customers",
+     "key": "definitions.customers"
     },
     {
      "name": "Distributors",
@@ -75,19 +80,14 @@
      "key": "definitions.drivers"
     },
     {
-     "name": "Hubs",
+     "name": "HUBs",
      "route": "/definitions/hubs",
      "key": "definitions.hubs"
     },
     {
-     "name": "Transport Customers",
-     "route": "/definitions/transport-customers",
-     "key": "definitions.transport-customers"
-    },
-    {
-     "name": "Vehicle Profile",
-     "route": "/definitions/vehicle-profile",
-     "key": "definitions.vehicle-profile"
+     "name": "Vehicles",
+     "route": "/definitions/vehicles",
+     "key": "definitions.vehicles"
     }
    ],
    "Identity & Access": [

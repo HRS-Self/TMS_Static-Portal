@@ -3,7 +3,7 @@
   "acts": {
    "0": {
     "act": 0,
-    "label": null,
+    "label": "SYSTEM_ADMIN",
     "system": true,
     "rank": null,
     "assignableToUser": false,
@@ -12,7 +12,7 @@
    },
    "1": {
     "act": 1,
-    "label": null,
+    "label": "PermitIssuer",
     "system": false,
     "issuer": true,
     "rank": null,
@@ -47,7 +47,7 @@
    },
    "2": {
     "act": 2,
-    "label": null,
+    "label": "HUB",
     "system": false,
     "rank": 0,
     "assignableToUser": false,
@@ -126,7 +126,7 @@
    },
    "3": {
     "act": 3,
-    "label": null,
+    "label": "Distributor",
     "system": false,
     "rank": 1,
     "assignableToUser": false,
@@ -205,7 +205,7 @@
    },
    "4": {
     "act": 4,
-    "label": null,
+    "label": "CVO",
     "system": false,
     "rank": 3,
     "assignableToUser": true,
@@ -268,7 +268,7 @@
    },
    "5": {
     "act": 5,
-    "label": null,
+    "label": "Customer",
     "system": false,
     "rank": 2,
     "assignableToUser": true,
@@ -319,7 +319,7 @@
    },
    "6": {
     "act": 6,
-    "label": null,
+    "label": "Vehicle",
     "system": false,
     "rank": 4,
     "assignableToUser": false,
@@ -386,7 +386,7 @@
    },
    "7": {
     "act": 7,
-    "label": null,
+    "label": "Driver",
     "system": false,
     "rank": 5,
     "assignableToUser": true,
@@ -459,13 +459,13 @@
     4
    ]
   },
-  "labelsFrom": null
+  "labelsFrom": "enum.actors"
  },
  "gd": {
   "acts": {
    "0": {
     "act": 0,
-    "label": null,
+    "label": "SYSTEM_ADMIN",
     "system": true,
     "rank": null,
     "assignableToUser": false,
@@ -474,7 +474,7 @@
    },
    "1": {
     "act": 1,
-    "label": null,
+    "label": "PermitIssuer",
     "system": false,
     "issuer": true,
     "rank": null,
@@ -509,7 +509,7 @@
    },
    "2": {
     "act": 2,
-    "label": null,
+    "label": "HUB",
     "system": false,
     "rank": 0,
     "assignableToUser": false,
@@ -574,7 +574,7 @@
    },
    "3": {
     "act": 3,
-    "label": null,
+    "label": "Distributor",
     "system": false,
     "rank": 1,
     "assignableToUser": false,
@@ -639,7 +639,7 @@
    },
    "4": {
     "act": 4,
-    "label": null,
+    "label": "CVO",
     "system": false,
     "rank": 2,
     "assignableToUser": true,
@@ -702,7 +702,7 @@
    },
    "6": {
     "act": 6,
-    "label": null,
+    "label": "Vehicle",
     "system": false,
     "rank": 3,
     "assignableToUser": false,
@@ -769,7 +769,7 @@
    },
    "7": {
     "act": 7,
-    "label": null,
+    "label": "Driver",
     "system": false,
     "rank": 4,
     "assignableToUser": true,
@@ -842,13 +842,13 @@
     4
    ]
   },
-  "labelsFrom": null
+  "labelsFrom": "enum.actors"
  },
  "ntf": {
   "acts": {
    "0": {
     "act": 0,
-    "label": null,
+    "label": "SYSTEM_ADMIN",
     "system": true,
     "rank": null,
     "assignableToUser": false,
@@ -858,6 +858,6 @@
   },
   "scenarios": [],
   "openSystemRoutes": {},
-  "labelsFrom": null
+  "labelsFrom": "enum.actors"
  }
 }

@@ -28,41 +28,6 @@
    "subject": "aaa.user-info",
    "lead": "core",
    "note": "every backend holds a replica (IdP-sourced); no evidence names the backend that registers it, so the lead is the first home alphabetically"
-  },
-  {
-   "kind": "act-label-missing",
-   "act": 1,
-   "hint": "pin enum.actors (s1-aalva enums) — the subject name is used meanwhile"
-  },
-  {
-   "kind": "act-label-missing",
-   "act": 2,
-   "hint": "pin enum.actors (s1-aalva enums) — the subject name is used meanwhile"
-  },
-  {
-   "kind": "act-label-missing",
-   "act": 3,
-   "hint": "pin enum.actors (s1-aalva enums) — the subject name is used meanwhile"
-  },
-  {
-   "kind": "act-label-missing",
-   "act": 4,
-   "hint": "pin enum.actors (s1-aalva enums) — the subject name is used meanwhile"
-  },
-  {
-   "kind": "act-label-missing",
-   "act": 5,
-   "hint": "pin enum.actors (s1-aalva enums) — the subject name is used meanwhile"
-  },
-  {
-   "kind": "act-label-missing",
-   "act": 6,
-   "hint": "pin enum.actors (s1-aalva enums) — the subject name is used meanwhile"
-  },
-  {
-   "kind": "act-label-missing",
-   "act": 7,
-   "hint": "pin enum.actors (s1-aalva enums) — the subject name is used meanwhile"
   }
  ]
 }

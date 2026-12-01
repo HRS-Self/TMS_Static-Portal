@@ -148,7 +148,7 @@ TABLES (49)
 HISTORY TABLES (1)
   H_DP_ComponentsLog → H_DP_Components (ComponentId → Id)
 
-VIEWS (34)
+VIEWS (35)
   Vi_BK_AAA_AllowedActPermissions: rule
   Vi_BK_AAA_AppPermissionCheck: dead
   Vi_BK_AAA_IdentifiedUserProfile: rule
@@ -179,6 +179,7 @@ VIEWS (34)
   Vi_DPA_UserAppSettingsSuperDetail: dead
   Vi_DPA_UserEntityRolesSuperDetail: rule
   Vi_DPC_AAA_RolePermissionDetail: rule
+  Vi_DPC_AAA_ScenarioDetails: rule
   Vi_DPC_AAA_UserEntityRoleDetail: rule
   Vi_DPC_ENUM_ComponentType: unscoped
   Vi_DPC_InAppNotifications: rule

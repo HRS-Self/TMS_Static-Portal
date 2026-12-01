@@ -1,0 +1,186 @@
+{
+ "source": "ntf",
+ "cells": {
+  "enum.activity-classes": {
+   "table": "H_ENUM_ActivityClasses",
+   "rows": [
+    {
+     "ENUM": 0,
+     "Title": "SYSTEM_ADMINISTRATION"
+    }
+   ]
+  },
+  "enum.actors": {
+   "table": "H_ENUM_Actors",
+   "rows": [
+    {
+     "ENUM": 0,
+     "Title": "SYSTEM_ADMIN"
+    }
+   ]
+  },
+  "enum.actors-sorts": {
+   "table": "H_ENUM_ActorsSorts",
+   "rows": [
+    {
+     "ENUM": 0,
+     "Title": "SYSTEM_ADMIN"
+    }
+   ]
+  },
+  "enum.bridge-down-modes": {
+   "table": "H_ENUM_BridgeDownModes",
+   "rows": [
+    {
+     "ENUM": 1,
+     "Title": "Impersonate"
+    },
+    {
+     "ENUM": 2,
+     "Title": "Restricted"
+    }
+   ]
+  },
+  "enum.notification-channel-types": {
+   "table": "H_ENUM_NotificationChannelTypes",
+   "rows": [
+    {
+     "ENUM": 1,
+     "Title": "InApp"
+    },
+    {
+     "ENUM": 2,
+     "Title": "EMail"
+    },
+    {
+     "ENUM": 3,
+     "Title": "SMS"
+    },
+    {
+     "ENUM": 4,
+     "Title": "Phone"
+    },
+    {
+     "ENUM": 5,
+     "Title": "Whatsapp"
+    }
+   ]
+  },
+  "enum.notification-digest-statuses": {
+   "table": "H_ENUM_NotificationDigestStatuses",
+   "rows": [
+    {
+     "ENUM": 1,
+     "Title": "Pending"
+    },
+    {
+     "ENUM": 2,
+     "Title": "Digested"
+    },
+    {
+     "ENUM": 3,
+     "Title": "Failed"
+    }
+   ]
+  },
+  "enum.notification-platforms": {
+   "table": "H_ENUM_NotificationPlatforms",
+   "rows": [
+    {
+     "ENUM": 1,
+     "Title": "Sendgrid"
+    },
+    {
+     "ENUM": 2,
+     "Title": "Plivo"
+    },
+    {
+     "ENUM": 3,
+     "Title": "Smtp2go"
+    },
+    {
+     "ENUM": 4,
+     "Title": "Smtp"
+    }
+   ]
+  },
+  "enum.notification-statuses": {
+   "table": "H_ENUM_NotificationStatuses",
+   "rows": [
+    {
+     "ENUM": 1,
+     "Title": "Pending"
+    },
+    {
+     "ENUM": 2,
+     "Title": "InProcess"
+    },
+    {
+     "ENUM": 3,
+     "Title": "Sent"
+    },
+    {
+     "ENUM": 4,
+     "Title": "Failed"
+    },
+    {
+     "ENUM": 5,
+     "Title": "Read"
+    }
+   ]
+  },
+  "enum.notification-templates": {
+   "table": "H_ENUM_NotificationTemplates",
+   "rows": [
+    {
+     "ENUM": 1,
+     "Title": "SimpleText"
+    },
+    {
+     "ENUM": 2,
+     "Title": "Html"
+    },
+    {
+     "ENUM": 3,
+     "Title": "InvitationAccept"
+    },
+    {
+     "ENUM": 4,
+     "Title": "InvitationVerifyFirst"
+    },
+    {
+     "ENUM": 5,
+     "Title": "InvitationCreateAccount"
+    },
+    {
+     "ENUM": 6,
+     "Title": "InvitationOpen"
+    },
+    {
+     "ENUM": 7,
+     "Title": "InvitationTwoStep"
+    },
+    {
+     "ENUM": 8,
+     "Title": "EmailVerification"
+    },
+    {
+     "ENUM": 9,
+     "Title": "SmsVerification"
+    },
+    {
+     "ENUM": 10,
+     "Title": "WhatsAppVerification"
+    },
+    {
+     "ENUM": 11,
+     "Title": "PhoneVerification"
+    },
+    {
+     "ENUM": 12,
+     "Title": "VehicleTransferNotice"
+    }
+   ]
+  }
+ }
+}
