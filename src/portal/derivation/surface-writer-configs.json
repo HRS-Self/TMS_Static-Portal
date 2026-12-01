@@ -25,6 +25,58 @@
       "buttonId": "delete"
     }
   },
+  "definitions.catalog.action-config-bases": {
+    "new": {
+      "surfaceId": "definitions.catalog.action-config-bases",
+      "backend": "core",
+      "method": "POST",
+      "path": "/api/v5-m1/cfg.action-config-bases/Set",
+      "includeEntityId": true,
+      "buttonId": "new"
+    },
+    "manage": {
+      "surfaceId": "definitions.catalog.action-config-bases",
+      "backend": "core",
+      "method": "POST",
+      "path": "/api/v5-m1/cfg.action-config-bases/Set",
+      "includeEntityId": true,
+      "buttonId": "manage"
+    },
+    "delete": {
+      "surfaceId": "definitions.catalog.action-config-bases",
+      "backend": "core",
+      "method": "POST",
+      "path": "/api/v5-m1/cfg.action-config-bases/Set",
+      "includeEntityId": true,
+      "buttonId": "delete"
+    }
+  },
+  "definitions.catalog.transport-geo-fence-bases": {
+    "new": {
+      "surfaceId": "definitions.catalog.transport-geo-fence-bases",
+      "backend": "core",
+      "method": "POST",
+      "path": "/api/v5-m1/transport-geo-fence-bases/Set",
+      "includeEntityId": true,
+      "buttonId": "new"
+    },
+    "manage": {
+      "surfaceId": "definitions.catalog.transport-geo-fence-bases",
+      "backend": "core",
+      "method": "POST",
+      "path": "/api/v5-m1/transport-geo-fence-bases/Set",
+      "includeEntityId": true,
+      "buttonId": "manage"
+    },
+    "delete": {
+      "surfaceId": "definitions.catalog.transport-geo-fence-bases",
+      "backend": "core",
+      "method": "POST",
+      "path": "/api/v5-m1/transport-geo-fence-bases/Set",
+      "includeEntityId": true,
+      "buttonId": "delete"
+    }
+  },
   "definitions.catalog.transport-zone-bases": {
     "new": {
       "surfaceId": "definitions.catalog.transport-zone-bases",
@@ -281,32 +333,6 @@
       "backend": "core",
       "method": "POST",
       "path": "/api/v5-m1/aaa.scenarios/Set",
-      "includeEntityId": true,
-      "buttonId": "delete"
-    }
-  },
-  "system.cfg.action-config-bases": {
-    "new": {
-      "surfaceId": "system.cfg.action-config-bases",
-      "backend": "core",
-      "method": "POST",
-      "path": "/api/v5-m1/cfg.action-config-bases/Set",
-      "includeEntityId": true,
-      "buttonId": "new"
-    },
-    "manage": {
-      "surfaceId": "system.cfg.action-config-bases",
-      "backend": "core",
-      "method": "POST",
-      "path": "/api/v5-m1/cfg.action-config-bases/Set",
-      "includeEntityId": true,
-      "buttonId": "manage"
-    },
-    "delete": {
-      "surfaceId": "system.cfg.action-config-bases",
-      "backend": "core",
-      "method": "POST",
-      "path": "/api/v5-m1/cfg.action-config-bases/Set",
       "includeEntityId": true,
       "buttonId": "delete"
     }

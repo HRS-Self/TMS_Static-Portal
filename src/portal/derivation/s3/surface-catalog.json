@@ -29,13 +29,10 @@
   "embeddedChildren": [
    "H_EntityNotificationSettingsLog",
    "H_AAA_EntityScenarios",
-   "H_ActorServices",
-   "H_CFG_ActorConfigs",
    "H_EntityNotificationSettings",
    "H_FIN_ProviderCustomers",
    "H_FIN_StoredValueAccounts",
    "H_NotificationQueue",
-   "H_Permits",
    "H_RequestBases",
    "H_ServiceProviderAccounts",
    "H_TransportContactRegistry"
@@ -43,13 +40,10 @@
   "embeddedSubjects": [
    "H_EntityNotificationSettingsLog",
    "aaa.entity-scenarios",
-   "actor-services",
-   "cfg.actor-configs",
    "entity-notification-settings",
    "fin.provider-customers",
    "fin.stored-value-accounts",
    "notification-queue",
-   "permits",
    "request-bases",
    "service-provider-accounts",
    "transport-contact-registry"
@@ -85,12 +79,9 @@
    "H_AAA_Synced_RestrictedUserInfo",
    "H_AAA_UserAppSettings",
    "H_AAA_UserProfile",
-   "H_ActorServices",
-   "H_CFG_ActorConfigs",
    "H_FIN_ProviderCustomers",
    "H_FIN_StoredValueAccounts",
    "H_NotificationQueue",
-   "H_Permits",
    "H_RequestBases",
    "H_TransportContactRegistry",
    "H_UserNotificationSettings"
@@ -100,12 +91,9 @@
    "aaa.restricted-user-info",
    "aaa.user-app-settings",
    "aaa.user-profile",
-   "actor-services",
-   "cfg.actor-configs",
    "fin.provider-customers",
    "fin.stored-value-accounts",
    "notification-queue",
-   "permits",
    "request-bases",
    "transport-contact-registry",
    "user-notification-settings"
@@ -116,7 +104,7 @@
   "subject": "aaa.user-info",
   "primarySubject": "H_AAA_Synced_UserInfo",
   "sourceRecord": "H_AAA_Synced_UserInfo",
-  "backendOwner": "core",
+  "backendOwner": "gd",
   "homes": [
    "core",
    "gd",
@@ -133,17 +121,64 @@
   "archetype": "read-only-list",
   "pageWorthinessBasis": "S3-1 identity (personal)"
  },
+ "definitions.catalog.action-config-bases": {
+  "exceptionStatus": "default",
+  "menuSubgroup": "Catalog",
+  "embeddedChildren": [],
+  "embeddedSubjects": [],
+  "order": 0,
+  "origin": "derived",
+  "visibilityScope": null,
+  "subject": "cfg.action-config-bases",
+  "primarySubject": "H_CFG_ActionConfigBases",
+  "sourceRecord": "H_CFG_ActionConfigBases",
+  "backendOwner": "core",
+  "homes": [
+   "core",
+   "gd"
+  ],
+  "surfaceKey": "definitions.catalog.action-config-bases",
+  "displayName": "Action Config Bases",
+  "domainFamily": "Definition",
+  "layerScope": "catalog",
+  "shellRegion": "lower-sidebar",
+  "menuGroup": "Definitions",
+  "menuNodeType": "end",
+  "route": "/definitions/catalog/action-config-bases",
+  "archetype": "compact-catalog",
+  "pageWorthinessBasis": "S3-7 writable catalog anchoring its namespace"
+ },
+ "definitions.catalog.transport-geo-fence-bases": {
+  "exceptionStatus": "default",
+  "menuSubgroup": "Catalog",
+  "embeddedChildren": [],
+  "embeddedSubjects": [],
+  "order": 0,
+  "origin": "derived",
+  "visibilityScope": null,
+  "subject": "transport-geo-fence-bases",
+  "primarySubject": "H_TransportGeoFenceBases",
+  "sourceRecord": "H_TransportGeoFenceBases",
+  "backendOwner": "core",
+  "homes": [
+   "core"
+  ],
+  "surfaceKey": "definitions.catalog.transport-geo-fence-bases",
+  "displayName": "Transport Geo Fence Bases",
+  "domainFamily": "Definition",
+  "layerScope": "catalog",
+  "shellRegion": "lower-sidebar",
+  "menuGroup": "Definitions",
+  "menuNodeType": "end",
+  "route": "/definitions/catalog/transport-geo-fence-bases",
+  "archetype": "compact-catalog",
+  "pageWorthinessBasis": "S3-7 writable catalog referenced by a surface"
+ },
  "definitions.catalog.transport-zone-bases": {
   "exceptionStatus": "default",
   "menuSubgroup": "Catalog",
-  "embeddedChildren": [
-   "_AlivenessSessionLocationZoneDwell",
-   "_AlivenessSessionQueueZoneDwell"
-  ],
-  "embeddedSubjects": [
-   "_AlivenessSessionLocationZoneDwell",
-   "_AlivenessSessionQueueZoneDwell"
-  ],
+  "embeddedChildren": [],
+  "embeddedSubjects": [],
   "order": 0,
   "origin": "derived",
   "visibilityScope": null,
@@ -169,13 +204,17 @@
   "exceptionStatus": "default",
   "menuSubgroup": null,
   "embeddedChildren": [
-   "H_ServiceRequests",
+   "H_ActorServices",
+   "H_CFG_ActorConfigs",
+   "H_Permits",
    "H_TransportCustomerContacts",
    "H_TransportCustomerMasterGoods",
    "H_TransportDistributorCustomers"
   ],
   "embeddedSubjects": [
-   "service-requests",
+   "actor-services",
+   "cfg.actor-configs",
+   "permits",
    "transport-customer-contacts",
    "transport-customer-master-goods",
    "transport-distributor-customers"
@@ -205,24 +244,20 @@
   "exceptionStatus": "default",
   "menuSubgroup": null,
   "embeddedChildren": [
-   "_ActivitySessions",
-   "_ActivitySessions_TEMP",
+   "H_ActorServices",
+   "H_CFG_ActorConfigs",
    "H_CVODrivers",
    "H_CVOVehicles",
    "H_DistributorCVOs",
-   "H_Permits",
-   "H_ServiceRequests",
-   "H_ServiceTransacts"
+   "H_Permits"
   ],
   "embeddedSubjects": [
-   "_ActivitySessions",
-   "_ActivitySessions_TEMP",
+   "actor-services",
+   "cfg.actor-configs",
    "cvodrivers",
    "cvovehicles",
    "distributor-cvos",
-   "permits",
-   "service-requests",
-   "service-transacts"
+   "permits"
   ],
   "order": 0,
   "origin": "derived",
@@ -250,25 +285,21 @@
   "exceptionStatus": "default",
   "menuSubgroup": null,
   "embeddedChildren": [
-   "_ActivitySessions",
-   "_ActivitySessions_TEMP",
+   "H_ActorServices",
+   "H_CFG_ActorConfigs",
    "H_DistributorCVOs",
    "H_DistributorDrivers",
    "H_HUBDistributors",
    "H_Permits",
-   "H_ServiceRequests",
-   "H_ServiceTransacts",
    "H_TransportDistributorCustomers"
   ],
   "embeddedSubjects": [
-   "_ActivitySessions",
-   "_ActivitySessions_TEMP",
+   "actor-services",
+   "cfg.actor-configs",
    "distributor-cvos",
    "distributor-drivers",
    "hubdistributors",
    "permits",
-   "service-requests",
-   "service-transacts",
    "transport-distributor-customers"
   ],
   "order": 0,
@@ -297,23 +328,19 @@
   "exceptionStatus": "default",
   "menuSubgroup": null,
   "embeddedChildren": [
-   "_ActivitySessions",
-   "_ActivitySessions_TEMP",
+   "H_ActorServices",
+   "H_CFG_ActorConfigs",
    "H_CVODrivers",
    "H_DistributorDrivers",
    "H_Permits",
-   "H_ServiceRequests",
-   "H_ServiceTransacts",
    "H_VehicleDrivers"
   ],
   "embeddedSubjects": [
-   "_ActivitySessions",
-   "_ActivitySessions_TEMP",
+   "actor-services",
+   "cfg.actor-configs",
    "cvodrivers",
    "distributor-drivers",
    "permits",
-   "service-requests",
-   "service-transacts",
    "vehicle-drivers"
   ],
   "order": 0,
@@ -342,20 +369,16 @@
   "exceptionStatus": "default",
   "menuSubgroup": null,
   "embeddedChildren": [
-   "_ActivitySessions",
-   "_ActivitySessions_TEMP",
+   "H_ActorServices",
+   "H_CFG_ActorConfigs",
    "H_HUBDistributors",
-   "H_Permits",
-   "H_ServiceRequests",
-   "H_ServiceTransacts"
+   "H_Permits"
   ],
   "embeddedSubjects": [
-   "_ActivitySessions",
-   "_ActivitySessions_TEMP",
+   "actor-services",
+   "cfg.actor-configs",
    "hubdistributors",
-   "permits",
-   "service-requests",
-   "service-transacts"
+   "permits"
   ],
   "order": 0,
   "origin": "derived",
@@ -413,28 +436,18 @@
   "exceptionStatus": "default",
   "menuSubgroup": null,
   "embeddedChildren": [
-   "_ActivitySessions",
-   "_ActivitySessions_TEMP",
-   "_VehicleStatusLog",
    "H_ActorServices",
    "H_CFG_ActorConfigs",
    "H_CVOVehicles",
    "H_Permits",
-   "H_ServiceRequests",
-   "H_ServiceTransacts",
    "H_VehicleDrivers",
    "H_VehicleFeatures"
   ],
   "embeddedSubjects": [
-   "_ActivitySessions",
-   "_ActivitySessions_TEMP",
-   "_VehicleStatusLog",
    "actor-services",
    "cfg.actor-configs",
    "cvovehicles",
    "permits",
-   "service-requests",
-   "service-transacts",
    "vehicle-drivers",
    "vehicle-features"
   ],
@@ -483,72 +496,6 @@
   "route": "/reports",
   "archetype": "reports",
   "pageWorthinessBasis": "S3-8 global reporting"
- },
- "system.aaa.app-permissions": {
-  "exceptionStatus": "default",
-  "menuSubgroup": "AAA",
-  "embeddedChildren": [
-   "H_AAA_AppTypePermissions"
-  ],
-  "embeddedSubjects": [
-   "aaa.app-type-permissions"
-  ],
-  "order": 0,
-  "origin": "derived",
-  "visibilityScope": "system-admin",
-  "subject": "aaa.app-permissions",
-  "primarySubject": "H_AAA_AppPermissions",
-  "sourceRecord": "H_AAA_AppPermissions",
-  "backendOwner": "core",
-  "homes": [
-   "core",
-   "gd",
-   "ntf"
-  ],
-  "surfaceKey": "system.aaa.app-permissions",
-  "displayName": "App Permissions",
-  "domainFamily": "System",
-  "layerScope": "namespace:aaa",
-  "shellRegion": "lower-sidebar",
-  "menuGroup": "System",
-  "menuNodeType": "end",
-  "route": "/system/aaa/app-permissions",
-  "archetype": "read-only-list",
-  "pageWorthinessBasis": "S3-6 namespace anchor"
- },
- "system.aaa.app-types": {
-  "exceptionStatus": "default",
-  "menuSubgroup": "AAA",
-  "embeddedChildren": [
-   "H_AAA_AppClients",
-   "H_AAA_AppTypePermissions"
-  ],
-  "embeddedSubjects": [
-   "aaa.app-clients",
-   "aaa.app-type-permissions"
-  ],
-  "order": 0,
-  "origin": "derived",
-  "visibilityScope": "system-admin",
-  "subject": "aaa.app-types",
-  "primarySubject": "H_AAA_AppTypes",
-  "sourceRecord": "H_AAA_AppTypes",
-  "backendOwner": "core",
-  "homes": [
-   "core",
-   "gd",
-   "ntf"
-  ],
-  "surfaceKey": "system.aaa.app-types",
-  "displayName": "App Types",
-  "domainFamily": "System",
-  "layerScope": "namespace:aaa",
-  "shellRegion": "lower-sidebar",
-  "menuGroup": "System",
-  "menuNodeType": "end",
-  "route": "/system/aaa/app-types",
-  "archetype": "read-only-list",
-  "pageWorthinessBasis": "S3-6 namespace anchor"
  },
  "system.aaa.entity-roles": {
   "exceptionStatus": "default",
@@ -652,39 +599,6 @@
   "archetype": "managed-list",
   "pageWorthinessBasis": "S3-6 namespace anchor"
  },
- "system.cfg.action-config-bases": {
-  "exceptionStatus": "default",
-  "menuSubgroup": "CFG",
-  "embeddedChildren": [
-   "H_CFG_ActorConfigs",
-   "H_CFG_GlobalConfigs"
-  ],
-  "embeddedSubjects": [
-   "cfg.actor-configs",
-   "cfg.global-configs"
-  ],
-  "order": 0,
-  "origin": "derived",
-  "visibilityScope": "system-admin",
-  "subject": "cfg.action-config-bases",
-  "primarySubject": "H_CFG_ActionConfigBases",
-  "sourceRecord": "H_CFG_ActionConfigBases",
-  "backendOwner": "core",
-  "homes": [
-   "core",
-   "gd"
-  ],
-  "surfaceKey": "system.cfg.action-config-bases",
-  "displayName": "Action Config Bases",
-  "domainFamily": "System",
-  "layerScope": "namespace:cfg",
-  "shellRegion": "lower-sidebar",
-  "menuGroup": "System",
-  "menuNodeType": "end",
-  "route": "/system/cfg/action-config-bases",
-  "archetype": "managed-list",
-  "pageWorthinessBasis": "S3-6 namespace anchor"
- },
  "system.fin.payment-accounts": {
   "exceptionStatus": "default",
   "menuSubgroup": "FIN",
@@ -731,10 +645,14 @@
   "exceptionStatus": "default",
   "menuSubgroup": "Permit Management",
   "embeddedChildren": [
+   "H_ActorServices",
+   "H_CFG_ActorConfigs",
    "H_PermitTypeIssuers",
    "H_Permits"
   ],
   "embeddedSubjects": [
+   "actor-services",
+   "cfg.actor-configs",
    "permit-type-issuers",
    "permits"
   ],
@@ -815,7 +733,21 @@
   "menuNodeType": "direct",
   "route": "/transport/batches",
   "archetype": "production-workbench",
-  "pageWorthinessBasis": "S3-5 declared container"
+  "readOnly": false,
+  "pageWorthinessBasis": "S3-5 container (engine classification)",
+  "containerMembers": [
+   {
+    "subject": "transport-req-deliveries",
+    "through": "transport-batch-items"
+   },
+   {
+    "subject": "transport-req-rides",
+    "through": "transport-batch-items"
+   }
+  ],
+  "containerConsumers": [
+   "transport-transacts"
+  ]
  },
  "transport.fare-authorities": {
   "exceptionStatus": "default",
@@ -847,7 +779,8 @@
   "menuNodeType": "direct",
   "route": "/transport/fare-authorities",
   "archetype": "production-workbench",
-  "pageWorthinessBasis": "S3-5 writable multi-act record of the Action"
+  "readOnly": false,
+  "pageWorthinessBasis": "S3-5 Action record (APT, not the permit)"
  },
  "transport.mapview": {
   "exceptionStatus": "justified-exception",
@@ -906,7 +839,14 @@
   "menuNodeType": "direct",
   "route": "/transport/req-deliveries",
   "archetype": "production-workbench",
-  "pageWorthinessBasis": "S3-5 writable multi-act record of the Action"
+  "readOnly": false,
+  "pageWorthinessBasis": "S3-5 Action record (APT, not the permit)",
+  "inContainer": [
+   {
+    "subject": "transport-batches",
+    "through": "transport-batch-items"
+   }
+  ]
  },
  "transport.req-rides": {
   "exceptionStatus": "default",
@@ -940,7 +880,14 @@
   "menuNodeType": "direct",
   "route": "/transport/req-rides",
   "archetype": "production-workbench",
-  "pageWorthinessBasis": "S3-5 writable multi-act record of the Action"
+  "readOnly": false,
+  "pageWorthinessBasis": "S3-5 Action record (APT, not the permit)",
+  "inContainer": [
+   {
+    "subject": "transport-batches",
+    "through": "transport-batch-items"
+   }
+  ]
  },
  "transport.reservation": {
   "exceptionStatus": "justified-exception",
@@ -966,6 +913,68 @@
   "archetype": "production-workbench",
   "pageWorthinessBasis": "manual surface (overlay)",
   "contractIntent": "none"
+ },
+ "transport.service-requests": {
+  "exceptionStatus": "default",
+  "menuSubgroup": null,
+  "embeddedChildren": [
+   "H_ServiceRequestAddons"
+  ],
+  "embeddedSubjects": [
+   "service-request-addons"
+  ],
+  "order": 0,
+  "origin": "derived",
+  "visibilityScope": null,
+  "subject": "service-requests",
+  "primarySubject": "H_ServiceRequests",
+  "sourceRecord": "H_ServiceRequests",
+  "backendOwner": "core",
+  "homes": [
+   "core"
+  ],
+  "surfaceKey": "transport.service-requests",
+  "displayName": "Service Requests",
+  "domainFamily": "Production",
+  "layerScope": "action",
+  "shellRegion": "upper-sidebar",
+  "menuGroup": "Transport",
+  "menuNodeType": "direct",
+  "route": "/transport/service-requests",
+  "archetype": "production-workbench",
+  "readOnly": true,
+  "pageWorthinessBasis": "S3-5 Action record (APT, not the permit)"
+ },
+ "transport.service-transacts": {
+  "exceptionStatus": "default",
+  "menuSubgroup": null,
+  "embeddedChildren": [
+   "H_ServiceTransactItems"
+  ],
+  "embeddedSubjects": [
+   "service-transact-items"
+  ],
+  "order": 0,
+  "origin": "derived",
+  "visibilityScope": null,
+  "subject": "service-transacts",
+  "primarySubject": "H_ServiceTransacts",
+  "sourceRecord": "H_ServiceTransacts",
+  "backendOwner": "core",
+  "homes": [
+   "core"
+  ],
+  "surfaceKey": "transport.service-transacts",
+  "displayName": "Service Transacts",
+  "domainFamily": "Production",
+  "layerScope": "action",
+  "shellRegion": "upper-sidebar",
+  "menuGroup": "Transport",
+  "menuNodeType": "direct",
+  "route": "/transport/service-transacts",
+  "archetype": "production-workbench",
+  "readOnly": true,
+  "pageWorthinessBasis": "S3-5 Action record (APT, not the permit)"
  },
  "transport.tracking": {
   "exceptionStatus": "justified-exception",
@@ -996,16 +1005,12 @@
   "exceptionStatus": "default",
   "menuSubgroup": null,
   "embeddedChildren": [
-   "_DispatchOffers",
    "H_FIN_AccountTransactions",
-   "H_ServiceTransacts",
    "H_TransportTransactItems",
    "H_TransportTransactStages"
   ],
   "embeddedSubjects": [
-   "_DispatchOffers",
    "fin.account-transactions",
-   "service-transacts",
    "transport-transact-items",
    "transport-transact-stages"
   ],
@@ -1028,6 +1033,7 @@
   "menuNodeType": "direct",
   "route": "/transport/transacts",
   "archetype": "production-workbench",
-  "pageWorthinessBasis": "S3-5 writable multi-act record of the Action"
+  "readOnly": false,
+  "pageWorthinessBasis": "S3-5 Action record (APT, not the permit)"
  }
 }

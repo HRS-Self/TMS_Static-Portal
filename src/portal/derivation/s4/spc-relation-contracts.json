@@ -1,19 +1,12 @@
 {
-  "definitions.access.entities::ActorConfigs": {
-    "kind": "child",
-    "junctionSubject": "cfg.actor-configs",
-    "junctionTable": "H_CFG_ActorConfigs",
+  "definitions.access.entities::Audit": {
+    "kind": "audit",
+    "junctionSubject": "aaa.entity-profile",
+    "junctionTable": "H_AAA_EntityProfileLog",
     "backend": "gd",
-    "viewCode": null,
-    "parentFk": "EntityId"
-  },
-  "definitions.access.entities::ActorServices": {
-    "kind": "child",
-    "junctionSubject": "actor-services",
-    "junctionTable": "H_ActorServices",
-    "backend": "core",
-    "viewCode": null,
-    "parentFk": "EntityId"
+    "parentFk": "EntityProfileId",
+    "readOnly": true,
+    "visibilityScope": "system-admin"
   },
   "definitions.access.entities::Contact": {
     "kind": "child",
@@ -37,14 +30,6 @@
     "junctionTable": "H_EntityNotificationSettings",
     "backend": "ntf",
     "viewCode": "User.EntityNotificationSettings.Get",
-    "parentFk": "EntityId"
-  },
-  "definitions.access.entities::Permits": {
-    "kind": "child",
-    "junctionSubject": "permits",
-    "junctionTable": "H_Permits",
-    "backend": "gd",
-    "viewCode": "User.Permits.Get",
     "parentFk": "EntityId"
   },
   "definitions.access.entities::ProviderCustomers": {
@@ -87,29 +72,39 @@
     "viewCode": null,
     "parentFk": "EntityId"
   },
-  "definitions.access.users::ActorConfigs": {
-    "kind": "child",
-    "junctionSubject": "cfg.actor-configs",
-    "junctionTable": "H_CFG_ActorConfigs",
+  "definitions.access.entities::StoredValueAccountsAudit": {
+    "kind": "audit",
+    "junctionSubject": "fin.stored-value-accounts",
+    "junctionTable": "H_FIN_StoredValueAccountsLog",
     "backend": "core",
-    "viewCode": "User.CfgActorConfigs.Get",
-    "parentFk": "UserId"
-  },
-  "definitions.access.users::ActorServices": {
-    "kind": "child",
-    "junctionSubject": "actor-services",
-    "junctionTable": "H_ActorServices",
-    "backend": "core",
-    "viewCode": null,
-    "parentFk": "UserId"
+    "parentFk": "EntityId",
+    "readOnly": true,
+    "visibilityScope": "system-admin"
   },
   "definitions.access.users::AppSettings": {
     "kind": "child",
     "junctionSubject": "aaa.user-app-settings",
     "junctionTable": "H_AAA_UserAppSettings",
-    "backend": "core",
+    "backend": "gd",
     "viewCode": null,
     "parentFk": "UserId"
+  },
+  "definitions.access.users::ApplicationProfile": {
+    "kind": "child",
+    "junctionSubject": "aaa.user-profile",
+    "junctionTable": "H_AAA_UserProfile",
+    "backend": "gd",
+    "viewCode": "User.AaaUserProfile.Get",
+    "parentFk": "UserId"
+  },
+  "definitions.access.users::ApplicationProfileAudit": {
+    "kind": "audit",
+    "junctionSubject": "aaa.user-profile",
+    "junctionTable": "H_AAA_UserProfileLog",
+    "backend": "gd",
+    "parentFk": "UserId",
+    "readOnly": true,
+    "visibilityScope": "system-admin"
   },
   "definitions.access.users::Contact": {
     "kind": "child",
@@ -133,14 +128,6 @@
     "junctionTable": "H_UserNotificationSettings",
     "backend": "ntf",
     "viewCode": "User.UserNotificationSettings.Get",
-    "parentFk": "UserId"
-  },
-  "definitions.access.users::Permits": {
-    "kind": "child",
-    "junctionSubject": "permits",
-    "junctionTable": "H_Permits",
-    "backend": "gd",
-    "viewCode": "User.Permits.Get",
     "parentFk": "UserId"
   },
   "definitions.access.users::ProviderCustomers": {
@@ -167,6 +154,33 @@
     "viewCode": null,
     "parentFk": "UserId"
   },
+  "definitions.access.users::StoredValueAccountsAudit": {
+    "kind": "audit",
+    "junctionSubject": "fin.stored-value-accounts",
+    "junctionTable": "H_FIN_StoredValueAccountsLog",
+    "backend": "core",
+    "parentFk": "UserId",
+    "readOnly": true,
+    "visibilityScope": "system-admin"
+  },
+  "definitions.customers::ActorConfigs": {
+    "kind": "child",
+    "junctionSubject": "cfg.actor-configs",
+    "junctionTable": "H_CFG_ActorConfigs",
+    "backend": "core",
+    "viewCode": "User.CfgActorConfigs.Get",
+    "parentFk": "ActorId",
+    "capture": "actor-arc"
+  },
+  "definitions.customers::ActorServices": {
+    "kind": "child",
+    "junctionSubject": "actor-services",
+    "junctionTable": "H_ActorServices",
+    "backend": "core",
+    "viewCode": null,
+    "parentFk": "ActorId",
+    "capture": "actor-arc"
+  },
   "definitions.customers::Contact": {
     "kind": "bridge",
     "relationKind": "actor-identity",
@@ -190,11 +204,17 @@
       "mode": "recipe"
     },
     "unassignEndpoint": {
+      "mode": "PLACEHOLDER",
+      "note": "no Unassign endpoint for transport-customer-contacts"
+    },
+    "adminBackdoor": {
       "action": "Set",
       "method": "POST",
       "path": "/api/v5-m1/transport-customer-contacts/Set",
       "backend": "core",
-      "mode": "set-softdelete"
+      "mode": "admin-backdoor",
+      "visibilityScope": "system-admin",
+      "note": "only after a SYSTEM ADMIN verified a system error"
     },
     "assignableListSource": "H_TransportContactRegistry"
   },
@@ -214,18 +234,26 @@
     "assignableSurfaceKey": "definitions.distributors",
     "sensitiveLinkage": false,
     "assignEndpoint": {
-      "action": "Set",
+      "action": "invite",
       "method": "POST",
-      "path": "/api/v5-m1/transport-distributor-customers/Set",
-      "backend": "core",
-      "mode": "set"
+      "path": "/api/v5-m1/actor-onboarding/invite",
+      "backend": "gd",
+      "mode": "invite",
+      "intent": "Relate",
+      "invitedActEnum": 3
     },
     "unassignEndpoint": {
+      "mode": "PLACEHOLDER",
+      "note": "no Unassign endpoint for transport-distributor-customers"
+    },
+    "adminBackdoor": {
       "action": "Set",
       "method": "POST",
       "path": "/api/v5-m1/transport-distributor-customers/Set",
       "backend": "core",
-      "mode": "set-softdelete"
+      "mode": "admin-backdoor",
+      "visibilityScope": "system-admin",
+      "note": "only after a SYSTEM ADMIN verified a system error"
     },
     "assignableListSource": "Vi_SPC_DistributorListSummary"
   },
@@ -237,13 +265,23 @@
     "viewCode": "User.TransportCustomerMasterGoods.Get",
     "parentFk": "CustomerId"
   },
-  "definitions.customers::ServiceRequests": {
+  "definitions.cvos::ActorConfigs": {
     "kind": "child",
-    "junctionSubject": "service-requests",
-    "junctionTable": "H_ServiceRequests",
+    "junctionSubject": "cfg.actor-configs",
+    "junctionTable": "H_CFG_ActorConfigs",
+    "backend": "gd",
+    "viewCode": null,
+    "parentFk": "ActorId",
+    "capture": "actor-arc"
+  },
+  "definitions.cvos::ActorServices": {
+    "kind": "child",
+    "junctionSubject": "actor-services",
+    "junctionTable": "H_ActorServices",
     "backend": "core",
     "viewCode": null,
-    "parentFk": "CustomerId"
+    "parentFk": "ActorId",
+    "capture": "actor-arc"
   },
   "definitions.cvos::Distributors": {
     "kind": "bridge",
@@ -261,20 +299,37 @@
     "assignableSurfaceKey": "definitions.distributors",
     "sensitiveLinkage": false,
     "assignEndpoint": {
-      "action": "Set",
+      "action": "invite",
       "method": "POST",
-      "path": "/api/v5-m1/distributor-cvos/Set",
+      "path": "/api/v5-m1/actor-onboarding/invite",
       "backend": "gd",
-      "mode": "set"
+      "mode": "invite",
+      "intent": "Relate",
+      "invitedActEnum": 3
     },
     "unassignEndpoint": {
+      "mode": "PLACEHOLDER",
+      "note": "no Unassign endpoint for distributor-cvos"
+    },
+    "adminBackdoor": {
       "action": "Set",
       "method": "POST",
       "path": "/api/v5-m1/distributor-cvos/Set",
       "backend": "gd",
-      "mode": "set-softdelete"
+      "mode": "admin-backdoor",
+      "visibilityScope": "system-admin",
+      "note": "only after a SYSTEM ADMIN verified a system error"
     },
     "assignableListSource": "Vi_SPC_DistributorListSummary"
+  },
+  "definitions.cvos::DistributorsAudit": {
+    "kind": "audit",
+    "junctionSubject": "distributor-cvos",
+    "junctionTable": "H_DistributorCVOsLog",
+    "backend": "gd",
+    "parentFk": "CVOId",
+    "readOnly": true,
+    "visibilityScope": "system-admin"
   },
   "definitions.cvos::Drivers": {
     "kind": "bridge",
@@ -292,20 +347,47 @@
     "assignableSurfaceKey": "definitions.drivers",
     "sensitiveLinkage": true,
     "assignEndpoint": {
-      "action": "Set",
+      "action": "invite",
       "method": "POST",
-      "path": "/api/v5-m1/cvodrivers/Set",
+      "path": "/api/v5-m1/actor-onboarding/invite",
       "backend": "gd",
-      "mode": "set"
+      "mode": "invite",
+      "intent": "Relate",
+      "invitedActEnum": 7
     },
     "unassignEndpoint": {
+      "mode": "PLACEHOLDER",
+      "note": "no Unassign endpoint for cvodrivers"
+    },
+    "adminBackdoor": {
       "action": "Set",
       "method": "POST",
       "path": "/api/v5-m1/cvodrivers/Set",
       "backend": "gd",
-      "mode": "set-softdelete"
+      "mode": "admin-backdoor",
+      "visibilityScope": "system-admin",
+      "note": "only after a SYSTEM ADMIN verified a system error"
     },
     "assignableListSource": "Vi_SPC_DriverListSummary"
+  },
+  "definitions.cvos::DriversAudit": {
+    "kind": "audit",
+    "junctionSubject": "cvodrivers",
+    "junctionTable": "H_CVODriversLog",
+    "backend": "gd",
+    "parentFk": "CVOId",
+    "readOnly": true,
+    "visibilityScope": "system-admin"
+  },
+  "definitions.cvos::OpenSystem": {
+    "kind": "child",
+    "junctionSubject": "cfg.actor-configs",
+    "junctionTable": "H_CFG_ActorConfigs",
+    "backend": "gd",
+    "viewCode": null,
+    "parentFk": "ActorId",
+    "readOnly": true,
+    "capture": "actor-arc"
   },
   "definitions.cvos::Permits": {
     "kind": "child",
@@ -313,22 +395,6 @@
     "junctionTable": "H_Permits",
     "backend": "gd",
     "viewCode": "User.Permits.Get",
-    "parentFk": "CVOId"
-  },
-  "definitions.cvos::ServiceRequests": {
-    "kind": "child",
-    "junctionSubject": "service-requests",
-    "junctionTable": "H_ServiceRequests",
-    "backend": "core",
-    "viewCode": null,
-    "parentFk": "CVOId"
-  },
-  "definitions.cvos::ServiceTransacts": {
-    "kind": "child",
-    "junctionSubject": "service-transacts",
-    "junctionTable": "H_ServiceTransacts",
-    "backend": "core",
-    "viewCode": null,
     "parentFk": "CVOId"
   },
   "definitions.cvos::Vehicles": {
@@ -360,7 +426,43 @@
       "backend": "gd",
       "mode": "recipe"
     },
+    "adminBackdoor": {
+      "action": "Set",
+      "method": "POST",
+      "path": "/api/v5-m1/cvovehicles/Set",
+      "backend": "gd",
+      "mode": "admin-backdoor",
+      "visibilityScope": "system-admin",
+      "note": "only after a SYSTEM ADMIN verified a system error"
+    },
     "assignableListSource": "H_VehicleProfile"
+  },
+  "definitions.cvos::VehiclesAudit": {
+    "kind": "audit",
+    "junctionSubject": "cvovehicles",
+    "junctionTable": "H_CVOVehiclesLog",
+    "backend": "gd",
+    "parentFk": "CVOId",
+    "readOnly": true,
+    "visibilityScope": "system-admin"
+  },
+  "definitions.distributors::ActorConfigs": {
+    "kind": "child",
+    "junctionSubject": "cfg.actor-configs",
+    "junctionTable": "H_CFG_ActorConfigs",
+    "backend": "gd",
+    "viewCode": null,
+    "parentFk": "ActorId",
+    "capture": "actor-arc"
+  },
+  "definitions.distributors::ActorServices": {
+    "kind": "child",
+    "junctionSubject": "actor-services",
+    "junctionTable": "H_ActorServices",
+    "backend": "core",
+    "viewCode": null,
+    "parentFk": "ActorId",
+    "capture": "actor-arc"
   },
   "definitions.distributors::CVOs": {
     "kind": "bridge",
@@ -378,20 +480,37 @@
     "assignableSurfaceKey": "definitions.cvos",
     "sensitiveLinkage": true,
     "assignEndpoint": {
-      "action": "Set",
+      "action": "invite",
       "method": "POST",
-      "path": "/api/v5-m1/distributor-cvos/Set",
+      "path": "/api/v5-m1/actor-onboarding/invite",
       "backend": "gd",
-      "mode": "set"
+      "mode": "invite",
+      "intent": "Relate",
+      "invitedActEnum": 4
     },
     "unassignEndpoint": {
+      "mode": "PLACEHOLDER",
+      "note": "no Unassign endpoint for distributor-cvos"
+    },
+    "adminBackdoor": {
       "action": "Set",
       "method": "POST",
       "path": "/api/v5-m1/distributor-cvos/Set",
       "backend": "gd",
-      "mode": "set-softdelete"
+      "mode": "admin-backdoor",
+      "visibilityScope": "system-admin",
+      "note": "only after a SYSTEM ADMIN verified a system error"
     },
     "assignableListSource": "Vi_SPC_CVOListSummary"
+  },
+  "definitions.distributors::CVOsAudit": {
+    "kind": "audit",
+    "junctionSubject": "distributor-cvos",
+    "junctionTable": "H_DistributorCVOsLog",
+    "backend": "gd",
+    "parentFk": "DistributorId",
+    "readOnly": true,
+    "visibilityScope": "system-admin"
   },
   "definitions.distributors::Customers": {
     "kind": "bridge",
@@ -409,18 +528,26 @@
     "assignableSurfaceKey": "definitions.customers",
     "sensitiveLinkage": true,
     "assignEndpoint": {
-      "action": "Set",
+      "action": "invite",
       "method": "POST",
-      "path": "/api/v5-m1/transport-distributor-customers/Set",
-      "backend": "core",
-      "mode": "set"
+      "path": "/api/v5-m1/actor-onboarding/invite",
+      "backend": "gd",
+      "mode": "invite",
+      "intent": "Relate",
+      "invitedActEnum": 5
     },
     "unassignEndpoint": {
+      "mode": "PLACEHOLDER",
+      "note": "no Unassign endpoint for transport-distributor-customers"
+    },
+    "adminBackdoor": {
       "action": "Set",
       "method": "POST",
       "path": "/api/v5-m1/transport-distributor-customers/Set",
       "backend": "core",
-      "mode": "set-softdelete"
+      "mode": "admin-backdoor",
+      "visibilityScope": "system-admin",
+      "note": "only after a SYSTEM ADMIN verified a system error"
     },
     "assignableListSource": "Vi_SPC_CustomerListSummary"
   },
@@ -440,20 +567,37 @@
     "assignableSurfaceKey": "definitions.drivers",
     "sensitiveLinkage": true,
     "assignEndpoint": {
-      "action": "Set",
+      "action": "invite",
       "method": "POST",
-      "path": "/api/v5-m1/distributor-drivers/Set",
+      "path": "/api/v5-m1/actor-onboarding/invite",
       "backend": "gd",
-      "mode": "set"
+      "mode": "invite",
+      "intent": "Relate",
+      "invitedActEnum": 7
     },
     "unassignEndpoint": {
+      "mode": "PLACEHOLDER",
+      "note": "no Unassign endpoint for distributor-drivers"
+    },
+    "adminBackdoor": {
       "action": "Set",
       "method": "POST",
       "path": "/api/v5-m1/distributor-drivers/Set",
       "backend": "gd",
-      "mode": "set-softdelete"
+      "mode": "admin-backdoor",
+      "visibilityScope": "system-admin",
+      "note": "only after a SYSTEM ADMIN verified a system error"
     },
     "assignableListSource": "Vi_SPC_DriverListSummary"
+  },
+  "definitions.distributors::DriversAudit": {
+    "kind": "audit",
+    "junctionSubject": "distributor-drivers",
+    "junctionTable": "H_DistributorDriversLog",
+    "backend": "gd",
+    "parentFk": "DistributorId",
+    "readOnly": true,
+    "visibilityScope": "system-admin"
   },
   "definitions.distributors::HUBs": {
     "kind": "bridge",
@@ -471,20 +615,47 @@
     "assignableSurfaceKey": "definitions.hubs",
     "sensitiveLinkage": false,
     "assignEndpoint": {
-      "action": "Set",
+      "action": "invite",
       "method": "POST",
-      "path": "/api/v5-m1/hubdistributors/Set",
+      "path": "/api/v5-m1/actor-onboarding/invite",
       "backend": "gd",
-      "mode": "set"
+      "mode": "invite",
+      "intent": "Relate",
+      "invitedActEnum": 2
     },
     "unassignEndpoint": {
+      "mode": "PLACEHOLDER",
+      "note": "no Unassign endpoint for hubdistributors"
+    },
+    "adminBackdoor": {
       "action": "Set",
       "method": "POST",
       "path": "/api/v5-m1/hubdistributors/Set",
       "backend": "gd",
-      "mode": "set-softdelete"
+      "mode": "admin-backdoor",
+      "visibilityScope": "system-admin",
+      "note": "only after a SYSTEM ADMIN verified a system error"
     },
     "assignableListSource": "Vi_SPC_HUBListSummary"
+  },
+  "definitions.distributors::HUBsAudit": {
+    "kind": "audit",
+    "junctionSubject": "hubdistributors",
+    "junctionTable": "H_HUBDistributorsLog",
+    "backend": "gd",
+    "parentFk": "DistributorId",
+    "readOnly": true,
+    "visibilityScope": "system-admin"
+  },
+  "definitions.distributors::OpenSystem": {
+    "kind": "child",
+    "junctionSubject": "cfg.actor-configs",
+    "junctionTable": "H_CFG_ActorConfigs",
+    "backend": "gd",
+    "viewCode": null,
+    "parentFk": "ActorId",
+    "readOnly": true,
+    "capture": "actor-arc"
   },
   "definitions.distributors::Permits": {
     "kind": "child",
@@ -494,21 +665,23 @@
     "viewCode": "User.Permits.Get",
     "parentFk": "DistributorId"
   },
-  "definitions.distributors::ServiceRequests": {
+  "definitions.drivers::ActorConfigs": {
     "kind": "child",
-    "junctionSubject": "service-requests",
-    "junctionTable": "H_ServiceRequests",
-    "backend": "core",
+    "junctionSubject": "cfg.actor-configs",
+    "junctionTable": "H_CFG_ActorConfigs",
+    "backend": "gd",
     "viewCode": null,
-    "parentFk": "DistributorId"
+    "parentFk": "ActorId",
+    "capture": "actor-arc"
   },
-  "definitions.distributors::ServiceTransacts": {
+  "definitions.drivers::ActorServices": {
     "kind": "child",
-    "junctionSubject": "service-transacts",
-    "junctionTable": "H_ServiceTransacts",
+    "junctionSubject": "actor-services",
+    "junctionTable": "H_ActorServices",
     "backend": "core",
     "viewCode": null,
-    "parentFk": "DistributorId"
+    "parentFk": "ActorId",
+    "capture": "actor-arc"
   },
   "definitions.drivers::CVOs": {
     "kind": "bridge",
@@ -526,20 +699,37 @@
     "assignableSurfaceKey": "definitions.cvos",
     "sensitiveLinkage": true,
     "assignEndpoint": {
-      "action": "Set",
+      "action": "invite",
       "method": "POST",
-      "path": "/api/v5-m1/cvodrivers/Set",
+      "path": "/api/v5-m1/actor-onboarding/invite",
       "backend": "gd",
-      "mode": "set"
+      "mode": "invite",
+      "intent": "Relate",
+      "invitedActEnum": 4
     },
     "unassignEndpoint": {
+      "mode": "PLACEHOLDER",
+      "note": "no Unassign endpoint for cvodrivers"
+    },
+    "adminBackdoor": {
       "action": "Set",
       "method": "POST",
       "path": "/api/v5-m1/cvodrivers/Set",
       "backend": "gd",
-      "mode": "set-softdelete"
+      "mode": "admin-backdoor",
+      "visibilityScope": "system-admin",
+      "note": "only after a SYSTEM ADMIN verified a system error"
     },
     "assignableListSource": "Vi_SPC_CVOListSummary"
+  },
+  "definitions.drivers::CVOsAudit": {
+    "kind": "audit",
+    "junctionSubject": "cvodrivers",
+    "junctionTable": "H_CVODriversLog",
+    "backend": "gd",
+    "parentFk": "DriverId",
+    "readOnly": true,
+    "visibilityScope": "system-admin"
   },
   "definitions.drivers::Distributors": {
     "kind": "bridge",
@@ -557,20 +747,37 @@
     "assignableSurfaceKey": "definitions.distributors",
     "sensitiveLinkage": false,
     "assignEndpoint": {
-      "action": "Set",
+      "action": "invite",
       "method": "POST",
-      "path": "/api/v5-m1/distributor-drivers/Set",
+      "path": "/api/v5-m1/actor-onboarding/invite",
       "backend": "gd",
-      "mode": "set"
+      "mode": "invite",
+      "intent": "Relate",
+      "invitedActEnum": 3
     },
     "unassignEndpoint": {
+      "mode": "PLACEHOLDER",
+      "note": "no Unassign endpoint for distributor-drivers"
+    },
+    "adminBackdoor": {
       "action": "Set",
       "method": "POST",
       "path": "/api/v5-m1/distributor-drivers/Set",
       "backend": "gd",
-      "mode": "set-softdelete"
+      "mode": "admin-backdoor",
+      "visibilityScope": "system-admin",
+      "note": "only after a SYSTEM ADMIN verified a system error"
     },
     "assignableListSource": "Vi_SPC_DistributorListSummary"
+  },
+  "definitions.drivers::DistributorsAudit": {
+    "kind": "audit",
+    "junctionSubject": "distributor-drivers",
+    "junctionTable": "H_DistributorDriversLog",
+    "backend": "gd",
+    "parentFk": "DriverId",
+    "readOnly": true,
+    "visibilityScope": "system-admin"
   },
   "definitions.drivers::Permits": {
     "kind": "child",
@@ -578,22 +785,6 @@
     "junctionTable": "H_Permits",
     "backend": "gd",
     "viewCode": "User.Permits.Get",
-    "parentFk": "DriverId"
-  },
-  "definitions.drivers::ServiceRequests": {
-    "kind": "child",
-    "junctionSubject": "service-requests",
-    "junctionTable": "H_ServiceRequests",
-    "backend": "core",
-    "viewCode": null,
-    "parentFk": "DriverId"
-  },
-  "definitions.drivers::ServiceTransacts": {
-    "kind": "child",
-    "junctionSubject": "service-transacts",
-    "junctionTable": "H_ServiceTransacts",
-    "backend": "core",
-    "viewCode": null,
     "parentFk": "DriverId"
   },
   "definitions.drivers::Vehicles": {
@@ -612,20 +803,55 @@
     "assignableSurfaceKey": "definitions.vehicles",
     "sensitiveLinkage": false,
     "assignEndpoint": {
-      "action": "Set",
+      "action": "invite",
       "method": "POST",
-      "path": "/api/v5-m1/vehicle-drivers/Set",
+      "path": "/api/v5-m1/actor-onboarding/invite",
       "backend": "gd",
-      "mode": "set"
+      "mode": "invite",
+      "intent": "Relate",
+      "invitedActEnum": 6
     },
     "unassignEndpoint": {
+      "mode": "PLACEHOLDER",
+      "note": "no Unassign endpoint for vehicle-drivers"
+    },
+    "adminBackdoor": {
       "action": "Set",
       "method": "POST",
       "path": "/api/v5-m1/vehicle-drivers/Set",
       "backend": "gd",
-      "mode": "set-softdelete"
+      "mode": "admin-backdoor",
+      "visibilityScope": "system-admin",
+      "note": "only after a SYSTEM ADMIN verified a system error"
     },
     "assignableListSource": "H_VehicleProfile"
+  },
+  "definitions.drivers::VehiclesAudit": {
+    "kind": "audit",
+    "junctionSubject": "vehicle-drivers",
+    "junctionTable": "H_VehicleDriversLog",
+    "backend": "gd",
+    "parentFk": "DriverId",
+    "readOnly": true,
+    "visibilityScope": "system-admin"
+  },
+  "definitions.hubs::ActorConfigs": {
+    "kind": "child",
+    "junctionSubject": "cfg.actor-configs",
+    "junctionTable": "H_CFG_ActorConfigs",
+    "backend": "gd",
+    "viewCode": null,
+    "parentFk": "ActorId",
+    "capture": "actor-arc"
+  },
+  "definitions.hubs::ActorServices": {
+    "kind": "child",
+    "junctionSubject": "actor-services",
+    "junctionTable": "H_ActorServices",
+    "backend": "core",
+    "viewCode": null,
+    "parentFk": "ActorId",
+    "capture": "actor-arc"
   },
   "definitions.hubs::Distributors": {
     "kind": "bridge",
@@ -643,20 +869,37 @@
     "assignableSurfaceKey": "definitions.distributors",
     "sensitiveLinkage": false,
     "assignEndpoint": {
-      "action": "Set",
+      "action": "invite",
       "method": "POST",
-      "path": "/api/v5-m1/hubdistributors/Set",
+      "path": "/api/v5-m1/actor-onboarding/invite",
       "backend": "gd",
-      "mode": "set"
+      "mode": "invite",
+      "intent": "Relate",
+      "invitedActEnum": 3
     },
     "unassignEndpoint": {
+      "mode": "PLACEHOLDER",
+      "note": "no Unassign endpoint for hubdistributors"
+    },
+    "adminBackdoor": {
       "action": "Set",
       "method": "POST",
       "path": "/api/v5-m1/hubdistributors/Set",
       "backend": "gd",
-      "mode": "set-softdelete"
+      "mode": "admin-backdoor",
+      "visibilityScope": "system-admin",
+      "note": "only after a SYSTEM ADMIN verified a system error"
     },
     "assignableListSource": "Vi_SPC_DistributorListSummary"
+  },
+  "definitions.hubs::DistributorsAudit": {
+    "kind": "audit",
+    "junctionSubject": "hubdistributors",
+    "junctionTable": "H_HUBDistributorsLog",
+    "backend": "gd",
+    "parentFk": "HUBId",
+    "readOnly": true,
+    "visibilityScope": "system-admin"
   },
   "definitions.hubs::Permits": {
     "kind": "child",
@@ -666,21 +909,14 @@
     "viewCode": "User.Permits.Get",
     "parentFk": "HUBId"
   },
-  "definitions.hubs::ServiceRequests": {
-    "kind": "child",
-    "junctionSubject": "service-requests",
-    "junctionTable": "H_ServiceRequests",
-    "backend": "core",
-    "viewCode": null,
-    "parentFk": "HUBId"
-  },
-  "definitions.hubs::ServiceTransacts": {
-    "kind": "child",
-    "junctionSubject": "service-transacts",
-    "junctionTable": "H_ServiceTransacts",
-    "backend": "core",
-    "viewCode": null,
-    "parentFk": "HUBId"
+  "definitions.requests::Audit": {
+    "kind": "audit",
+    "junctionSubject": "request-statuses",
+    "junctionTable": "H_RequestStatusesLog",
+    "backend": "gd",
+    "parentFk": "RequestStatusId",
+    "readOnly": true,
+    "visibilityScope": "system-admin"
   },
   "definitions.requests::PermitStatuses": {
     "kind": "bridge",
@@ -729,6 +965,15 @@
     "viewCode": null,
     "parentFk": "VehicleId"
   },
+  "definitions.vehicles::Audit": {
+    "kind": "audit",
+    "junctionSubject": "vehicle-profile",
+    "junctionTable": "H_VehicleProfileLog",
+    "backend": "gd",
+    "parentFk": "VehicleProfileId",
+    "readOnly": true,
+    "visibilityScope": "system-admin"
+  },
   "definitions.vehicles::CVOs": {
     "kind": "bridge",
     "relationKind": "actor-actor",
@@ -758,7 +1003,25 @@
       "backend": "gd",
       "mode": "recipe"
     },
+    "adminBackdoor": {
+      "action": "Set",
+      "method": "POST",
+      "path": "/api/v5-m1/cvovehicles/Set",
+      "backend": "gd",
+      "mode": "admin-backdoor",
+      "visibilityScope": "system-admin",
+      "note": "only after a SYSTEM ADMIN verified a system error"
+    },
     "assignableListSource": "Vi_SPC_CVOListSummary"
+  },
+  "definitions.vehicles::CVOsAudit": {
+    "kind": "audit",
+    "junctionSubject": "cvovehicles",
+    "junctionTable": "H_CVOVehiclesLog",
+    "backend": "gd",
+    "parentFk": "VehicleId",
+    "readOnly": true,
+    "visibilityScope": "system-admin"
   },
   "definitions.vehicles::Drivers": {
     "kind": "bridge",
@@ -776,20 +1039,37 @@
     "assignableSurfaceKey": "definitions.drivers",
     "sensitiveLinkage": true,
     "assignEndpoint": {
-      "action": "Set",
+      "action": "invite",
       "method": "POST",
-      "path": "/api/v5-m1/vehicle-drivers/Set",
+      "path": "/api/v5-m1/actor-onboarding/invite",
       "backend": "gd",
-      "mode": "set"
+      "mode": "invite",
+      "intent": "Relate",
+      "invitedActEnum": 7
     },
     "unassignEndpoint": {
+      "mode": "PLACEHOLDER",
+      "note": "no Unassign endpoint for vehicle-drivers"
+    },
+    "adminBackdoor": {
       "action": "Set",
       "method": "POST",
       "path": "/api/v5-m1/vehicle-drivers/Set",
       "backend": "gd",
-      "mode": "set-softdelete"
+      "mode": "admin-backdoor",
+      "visibilityScope": "system-admin",
+      "note": "only after a SYSTEM ADMIN verified a system error"
     },
     "assignableListSource": "Vi_SPC_DriverListSummary"
+  },
+  "definitions.vehicles::DriversAudit": {
+    "kind": "audit",
+    "junctionSubject": "vehicle-drivers",
+    "junctionTable": "H_VehicleDriversLog",
+    "backend": "gd",
+    "parentFk": "VehicleId",
+    "readOnly": true,
+    "visibilityScope": "system-admin"
   },
   "definitions.vehicles::Features": {
     "kind": "child",
@@ -799,28 +1079,21 @@
     "viewCode": "User.VehicleFeatures.Get",
     "parentFk": "VehicleId"
   },
+  "definitions.vehicles::FeaturesAudit": {
+    "kind": "audit",
+    "junctionSubject": "vehicle-features",
+    "junctionTable": "H_VehicleFeaturesLog",
+    "backend": "gd",
+    "parentFk": "VehicleId",
+    "readOnly": true,
+    "visibilityScope": "system-admin"
+  },
   "definitions.vehicles::Permits": {
     "kind": "child",
     "junctionSubject": "permits",
     "junctionTable": "H_Permits",
     "backend": "gd",
     "viewCode": "User.Permits.Get",
-    "parentFk": "VehicleId"
-  },
-  "definitions.vehicles::ServiceRequests": {
-    "kind": "child",
-    "junctionSubject": "service-requests",
-    "junctionTable": "H_ServiceRequests",
-    "backend": "core",
-    "viewCode": null,
-    "parentFk": "VehicleId"
-  },
-  "definitions.vehicles::ServiceTransacts": {
-    "kind": "child",
-    "junctionSubject": "service-transacts",
-    "junctionTable": "H_ServiceTransacts",
-    "backend": "core",
-    "viewCode": null,
     "parentFk": "VehicleId"
   },
   "system.aaa.entity-roles::Permissions": {
@@ -888,22 +1161,6 @@
     },
     "assignableListSource": "Vi_SPC_PaymentAccountListSummary"
   },
-  "system.cfg.action-config-bases::ActorConfigs": {
-    "kind": "child",
-    "junctionSubject": "cfg.actor-configs",
-    "junctionTable": "H_CFG_ActorConfigs",
-    "backend": "core",
-    "viewCode": "User.CfgActorConfigs.Get",
-    "parentFk": "ConfigBaseId"
-  },
-  "system.cfg.action-config-bases::GlobalConfigs": {
-    "kind": "child",
-    "junctionSubject": "cfg.global-configs",
-    "junctionTable": "H_CFG_GlobalConfigs",
-    "backend": "core",
-    "viewCode": "User.CfgGlobalConfigs.Get",
-    "parentFk": "ConfigBaseId"
-  },
   "system.fin.payment-accounts::AccountTransactions": {
     "kind": "child",
     "junctionSubject": "fin.account-transactions",
@@ -911,6 +1168,15 @@
     "backend": "core",
     "viewCode": null,
     "parentFk": "PaymentAccountId"
+  },
+  "system.fin.payment-accounts::Audit": {
+    "kind": "audit",
+    "junctionSubject": "fin.payment-accounts",
+    "junctionTable": "H_FIN_PaymentAccountsLog",
+    "backend": "core",
+    "parentFk": "PaymentAccountId",
+    "readOnly": true,
+    "visibilityScope": "system-admin"
   },
   "system.fin.payment-accounts::GuestTransactionDetails": {
     "kind": "child",
@@ -969,6 +1235,33 @@
     "viewCode": null,
     "parentFk": "PaymentAccountId"
   },
+  "system.fin.payment-accounts::StoredValueAccountsAudit": {
+    "kind": "audit",
+    "junctionSubject": "fin.stored-value-accounts",
+    "junctionTable": "H_FIN_StoredValueAccountsLog",
+    "backend": "core",
+    "parentFk": "PaymentAccountId",
+    "readOnly": true,
+    "visibilityScope": "system-admin"
+  },
+  "system.permit-management.permit-issuers::ActorConfigs": {
+    "kind": "child",
+    "junctionSubject": "cfg.actor-configs",
+    "junctionTable": "H_CFG_ActorConfigs",
+    "backend": "gd",
+    "viewCode": null,
+    "parentFk": "ActorId",
+    "capture": "actor-arc"
+  },
+  "system.permit-management.permit-issuers::ActorServices": {
+    "kind": "child",
+    "junctionSubject": "actor-services",
+    "junctionTable": "H_ActorServices",
+    "backend": "core",
+    "viewCode": null,
+    "parentFk": "ActorId",
+    "capture": "actor-arc"
+  },
   "system.permit-management.permit-issuers::PermitTypeIssuers": {
     "kind": "child",
     "junctionSubject": "permit-type-issuers",
@@ -991,6 +1284,34 @@
     "junctionTable": "H_TransportBatchItems",
     "backend": "core",
     "viewCode": "User.TransportBatchItems.Get",
+    "parentFk": "BatchId"
+  },
+  "transport.batches::ReqDeliveries": {
+    "kind": "child",
+    "junctionSubject": "transport-req-deliveries",
+    "junctionTable": "H_TransportReqDeliveries",
+    "backend": "core",
+    "viewCode": "User.TransportReqDeliveries.Get",
+    "parentFk": "BatchId",
+    "readOnly": true,
+    "through": "H_TransportBatchItems"
+  },
+  "transport.batches::ReqRides": {
+    "kind": "child",
+    "junctionSubject": "transport-req-rides",
+    "junctionTable": "H_TransportReqRides",
+    "backend": "core",
+    "viewCode": "User.TransportReqRides.Get",
+    "parentFk": "BatchId",
+    "readOnly": true,
+    "through": "H_TransportBatchItems"
+  },
+  "transport.batches::Transacts": {
+    "kind": "child",
+    "junctionSubject": "transport-transacts",
+    "junctionTable": "H_TransportTransacts",
+    "backend": "core",
+    "viewCode": "User.TransportTransacts.Get",
     "parentFk": "BatchId"
   },
   "transport.fare-authorities::FareBaseInclusions": {
@@ -1016,6 +1337,15 @@
     "backend": "core",
     "viewCode": "User.TransportReqDeliveryAddons.Get",
     "parentFk": "TransportReqDeliveryId"
+  },
+  "transport.req-deliveries::Audit": {
+    "kind": "audit",
+    "junctionSubject": "transport-req-deliveries",
+    "junctionTable": "H_TransportReqDeliveriesLog",
+    "backend": "core",
+    "parentFk": "TransportReqDeliveryId",
+    "readOnly": true,
+    "visibilityScope": "system-admin"
   },
   "transport.req-deliveries::BatchItems": {
     "kind": "child",
@@ -1056,6 +1386,16 @@
     },
     "assignableListSource": "H_TransportCustomerMasterGoods"
   },
+  "transport.req-deliveries::InBatches": {
+    "kind": "child",
+    "junctionSubject": "transport-batches",
+    "junctionTable": "H_TransportBatches",
+    "backend": "core",
+    "viewCode": "User.TransportBatches.Get",
+    "parentFk": "TransportReqDeliveryId",
+    "readOnly": true,
+    "through": "H_TransportBatchItems"
+  },
   "transport.req-rides::Addons": {
     "kind": "child",
     "junctionSubject": "transport-req-ride-addons",
@@ -1063,6 +1403,15 @@
     "backend": "core",
     "viewCode": "User.TransportReqRideAddons.Get",
     "parentFk": "TransportReqRideId"
+  },
+  "transport.req-rides::Audit": {
+    "kind": "audit",
+    "junctionSubject": "transport-req-rides",
+    "junctionTable": "H_TransportReqRidesLog",
+    "backend": "core",
+    "parentFk": "TransportReqRideId",
+    "readOnly": true,
+    "visibilityScope": "system-admin"
   },
   "transport.req-rides::BatchItems": {
     "kind": "child",
@@ -1103,6 +1452,32 @@
     },
     "assignableListSource": "H_TransportCustomerContacts"
   },
+  "transport.req-rides::InBatches": {
+    "kind": "child",
+    "junctionSubject": "transport-batches",
+    "junctionTable": "H_TransportBatches",
+    "backend": "core",
+    "viewCode": "User.TransportBatches.Get",
+    "parentFk": "TransportReqRideId",
+    "readOnly": true,
+    "through": "H_TransportBatchItems"
+  },
+  "transport.service-requests::Addons": {
+    "kind": "child",
+    "junctionSubject": "service-request-addons",
+    "junctionTable": "H_ServiceRequestAddons",
+    "backend": "core",
+    "viewCode": null,
+    "parentFk": "ServiceRequestId"
+  },
+  "transport.service-transacts::Items": {
+    "kind": "child",
+    "junctionSubject": "service-transact-items",
+    "junctionTable": "H_ServiceTransactItems",
+    "backend": "core",
+    "viewCode": null,
+    "parentFk": "ServiceTransactId"
+  },
   "transport.transacts::AccountTransactions": {
     "kind": "child",
     "junctionSubject": "fin.account-transactions",
@@ -1117,14 +1492,6 @@
     "junctionTable": "H_TransportTransactItems",
     "backend": "core",
     "viewCode": "User.TransportTransactItems.Get",
-    "parentFk": "TransportTransactId"
-  },
-  "transport.transacts::ServiceTransacts": {
-    "kind": "child",
-    "junctionSubject": "service-transacts",
-    "junctionTable": "H_ServiceTransacts",
-    "backend": "core",
-    "viewCode": null,
     "parentFk": "TransportTransactId"
   },
   "transport.transacts::Stages": {

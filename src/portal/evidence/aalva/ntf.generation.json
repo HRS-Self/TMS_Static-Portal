@@ -5773,7 +5773,61 @@
    "table": "H_DP_ComponentsLog",
    "parent": "H_DP_Components",
    "column": "ComponentId",
-   "parentKey": "Id"
+   "parentKey": "Id",
+   "columns": [
+    {
+     "name": "Id",
+     "rawType": "bigint unsigned"
+    },
+    {
+     "name": "ComponentId",
+     "rawType": "bigint unsigned"
+    },
+    {
+     "name": "Type",
+     "rawType": "enum('breadcrumb','built-page','button','form','grid','header','footer','input-field','lookup-field','menu','modal','page','wizard','search-bar','label','select','radio-group','upload-files','take-photo','multiselect','signature','select-day','calendar','checkbox','select-color','report','container','chart','list','dpgv','date-picker','time-picker','role-builder','ui-config','blue-print','list-report','widget','autocomplete','country-select')"
+    },
+    {
+     "name": "CodeName",
+     "rawType": "bigint unsigned"
+    },
+    {
+     "name": "Version",
+     "rawType": "bigint unsigned"
+    },
+    {
+     "name": "Description",
+     "rawType": "mediumtext"
+    },
+    {
+     "name": "Data",
+     "rawType": "json"
+    },
+    {
+     "name": "DataExtra",
+     "rawType": "json"
+    },
+    {
+     "name": "CreatedAt_UTC",
+     "rawType": "datetime"
+    },
+    {
+     "name": "ModifiedAt_UTC",
+     "rawType": "datetime"
+    },
+    {
+     "name": "CreatedBy",
+     "rawType": "bigint unsigned"
+    },
+    {
+     "name": "ModifiedBy",
+     "rawType": "bigint unsigned"
+    },
+    {
+     "name": "RecordDeleted",
+     "rawType": "tinyint(1)"
+    }
+   ]
   }
  ],
  "views": [

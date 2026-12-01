@@ -50,6 +50,18 @@
    "key": "transport.req-rides"
   },
   {
+   "name": "Service Requests",
+   "route": "/transport/service-requests",
+   "node": "direct",
+   "key": "transport.service-requests"
+  },
+  {
+   "name": "Service Transacts",
+   "route": "/transport/service-transacts",
+   "node": "direct",
+   "key": "transport.service-transacts"
+  },
+  {
    "name": "Transacts",
    "route": "/transport/transacts",
    "node": "direct",
@@ -64,6 +76,23 @@
  ],
  "lowerSidebar": {
   "Definitions": {
+   "Catalog": [
+    {
+     "name": "Action Config Bases",
+     "route": "/definitions/catalog/action-config-bases",
+     "key": "definitions.catalog.action-config-bases"
+    },
+    {
+     "name": "Transport Geo Fence Bases",
+     "route": "/definitions/catalog/transport-geo-fence-bases",
+     "key": "definitions.catalog.transport-geo-fence-bases"
+    },
+    {
+     "name": "Transport Zone Bases",
+     "route": "/definitions/catalog/transport-zone-bases",
+     "key": "definitions.catalog.transport-zone-bases"
+    }
+   ],
    "_": [
     {
      "name": "CVOs",
@@ -114,34 +143,10 @@
      "route": "/definitions/requests",
      "key": "definitions.requests"
     }
-   ],
-   "Catalog": [
-    {
-     "name": "Transport Zone Bases",
-     "route": "/definitions/catalog/transport-zone-bases",
-     "key": "definitions.catalog.transport-zone-bases"
-    }
    ]
   },
   "System": {
-   "CFG": [
-    {
-     "name": "Action Config Bases",
-     "route": "/system/cfg/action-config-bases",
-     "key": "system.cfg.action-config-bases"
-    }
-   ],
    "AAA": [
-    {
-     "name": "App Permissions",
-     "route": "/system/aaa/app-permissions",
-     "key": "system.aaa.app-permissions"
-    },
-    {
-     "name": "App Types",
-     "route": "/system/aaa/app-types",
-     "key": "system.aaa.app-types"
-    },
     {
      "name": "Entity Roles",
      "route": "/system/aaa/entity-roles",

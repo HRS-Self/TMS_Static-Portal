@@ -6,16 +6,6 @@
       "approved": false
     },
     {
-      "area": "ActorConfigs",
-      "subject": "cfg.actor-configs",
-      "approved": false
-    },
-    {
-      "area": "Permits",
-      "subject": "permits",
-      "approved": false
-    },
-    {
       "area": "RequestBases",
       "subject": "request-bases",
       "approved": false
@@ -28,6 +18,18 @@
       "approved": false
     },
     {
+      "area": "ApplicationProfile",
+      "subject": "aaa.user-profile",
+      "approved": false
+    },
+    {
+      "area": "RequestBases",
+      "subject": "request-bases",
+      "approved": false
+    }
+  ],
+  "definitions.customers": [
+    {
       "area": "ActorServices",
       "subject": "actor-services",
       "approved": false
@@ -35,28 +37,6 @@
     {
       "area": "ActorConfigs",
       "subject": "cfg.actor-configs",
-      "approved": false
-    },
-    {
-      "area": "ProviderCustomers",
-      "subject": "fin.provider-customers",
-      "approved": false
-    },
-    {
-      "area": "StoredValueAccounts",
-      "subject": "fin.stored-value-accounts",
-      "approved": false
-    },
-    {
-      "area": "Contact",
-      "subject": "transport-contact-registry",
-      "approved": false
-    }
-  ],
-  "definitions.customers": [
-    {
-      "area": "ServiceRequests",
-      "subject": "service-requests",
       "approved": false
     },
     {
@@ -77,6 +57,11 @@
   ],
   "definitions.cvos": [
     {
+      "area": "ActorConfigs",
+      "subject": "cfg.actor-configs",
+      "approved": false
+    },
+    {
       "area": "Drivers",
       "subject": "cvodrivers",
       "approved": false
@@ -95,9 +80,19 @@
       "area": "Permits",
       "subject": "permits",
       "approved": false
+    },
+    {
+      "area": "OpenSystem",
+      "subject": "cfg.actor-configs",
+      "approved": false
     }
   ],
   "definitions.distributors": [
+    {
+      "area": "ActorConfigs",
+      "subject": "cfg.actor-configs",
+      "approved": false
+    },
     {
       "area": "CVOs",
       "subject": "distributor-cvos",
@@ -117,9 +112,19 @@
       "area": "Permits",
       "subject": "permits",
       "approved": false
+    },
+    {
+      "area": "OpenSystem",
+      "subject": "cfg.actor-configs",
+      "approved": false
     }
   ],
   "definitions.drivers": [
+    {
+      "area": "ActorConfigs",
+      "subject": "cfg.actor-configs",
+      "approved": false
+    },
     {
       "area": "CVOs",
       "subject": "cvodrivers",
@@ -142,6 +147,11 @@
     }
   ],
   "definitions.hubs": [
+    {
+      "area": "ActorConfigs",
+      "subject": "cfg.actor-configs",
+      "approved": false
+    },
     {
       "area": "Distributors",
       "subject": "hubdistributors",
@@ -223,18 +233,6 @@
       "approved": false
     }
   ],
-  "system.cfg.action-config-bases": [
-    {
-      "area": "ActorConfigs",
-      "subject": "cfg.actor-configs",
-      "approved": false
-    },
-    {
-      "area": "GlobalConfigs",
-      "subject": "cfg.global-configs",
-      "approved": false
-    }
-  ],
   "system.fin.payment-accounts": [
     {
       "area": "AccountTransactions",
@@ -269,6 +267,11 @@
   ],
   "system.permit-management.permit-issuers": [
     {
+      "area": "ActorConfigs",
+      "subject": "cfg.actor-configs",
+      "approved": false
+    },
+    {
       "area": "PermitTypeIssuers",
       "subject": "permit-type-issuers",
       "approved": false
@@ -283,6 +286,21 @@
     {
       "area": "Items",
       "subject": "transport-batch-items",
+      "approved": false
+    },
+    {
+      "area": "Transacts",
+      "subject": "transport-transacts",
+      "approved": false
+    },
+    {
+      "area": "ReqDeliveries",
+      "subject": "transport-req-deliveries",
+      "approved": false
+    },
+    {
+      "area": "ReqRides",
+      "subject": "transport-req-rides",
       "approved": false
     }
   ],
@@ -313,6 +331,11 @@
       "area": "CustomerMasterGoods",
       "subject": "transport-req-delivery-goods",
       "approved": false
+    },
+    {
+      "area": "InBatches",
+      "subject": "transport-batches",
+      "approved": false
     }
   ],
   "transport.req-rides": [
@@ -330,17 +353,31 @@
       "area": "CustomerContacts",
       "subject": "transport-req-ride-passengers",
       "approved": false
+    },
+    {
+      "area": "InBatches",
+      "subject": "transport-batches",
+      "approved": false
+    }
+  ],
+  "transport.service-requests": [
+    {
+      "area": "Addons",
+      "subject": "service-request-addons",
+      "approved": false
+    }
+  ],
+  "transport.service-transacts": [
+    {
+      "area": "Items",
+      "subject": "service-transact-items",
+      "approved": false
     }
   ],
   "transport.transacts": [
     {
       "area": "AccountTransactions",
       "subject": "fin.account-transactions",
-      "approved": false
-    },
-    {
-      "area": "ServiceTransacts",
-      "subject": "service-transacts",
       "approved": false
     },
     {

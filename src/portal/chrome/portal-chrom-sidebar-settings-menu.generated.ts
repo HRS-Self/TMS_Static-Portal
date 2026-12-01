@@ -6,6 +6,23 @@ export const generatedSidebarSettingsMenu: readonly PortalSidebarMenuNode[] = [
     "title": "Definitions",
     "items": [
       {
+        "title": "Catalog",
+        "items": [
+          {
+            "title": "Action Config Bases",
+            "href": "/definitions/catalog/action-config-bases"
+          },
+          {
+            "title": "Transport Geo Fence Bases",
+            "href": "/definitions/catalog/transport-geo-fence-bases"
+          },
+          {
+            "title": "Transport Zone Bases",
+            "href": "/definitions/catalog/transport-zone-bases"
+          }
+        ]
+      },
+      {
         "title": "CVOs",
         "href": "/definitions/cvos"
       },
@@ -50,15 +67,6 @@ export const generatedSidebarSettingsMenu: readonly PortalSidebarMenuNode[] = [
             "href": "/definitions/requests"
           }
         ]
-      },
-      {
-        "title": "Catalog",
-        "items": [
-          {
-            "title": "Transport Zone Bases",
-            "href": "/definitions/catalog/transport-zone-bases"
-          }
-        ]
       }
     ]
   },
@@ -66,25 +74,8 @@ export const generatedSidebarSettingsMenu: readonly PortalSidebarMenuNode[] = [
     "title": "System",
     "items": [
       {
-        "title": "CFG",
-        "items": [
-          {
-            "title": "Action Config Bases",
-            "href": "/system/cfg/action-config-bases"
-          }
-        ]
-      },
-      {
         "title": "AAA",
         "items": [
-          {
-            "title": "App Permissions",
-            "href": "/system/aaa/app-permissions"
-          },
-          {
-            "title": "App Types",
-            "href": "/system/aaa/app-types"
-          },
           {
             "title": "Entity Roles",
             "href": "/system/aaa/entity-roles"

@@ -1,11 +1,11 @@
 {
-  "views": 108,
-  "passthrough": 20,
+  "views": 130,
+  "passthrough": 27,
   "helpers": 1,
   "authored": 1,
   "viewsByBackend": {
-    "core": 64,
-    "gd": 41,
+    "core": 66,
+    "gd": 61,
     "ntf": 5
   },
   "findings": [
@@ -14,48 +14,6 @@
       "name": "Vi_SPC_DriverListSummary",
       "backend": "gd",
       "expr": "H_Permits.PermitTypeId = 5001"
-    },
-    {
-      "kind": "auth-gate-read",
-      "surfaceKey": "system.aaa.app-permissions",
-      "view": "Vi_SPC_AppPermissionListSummary",
-      "table": "H_AAA_AppPermissions"
-    },
-    {
-      "kind": "auth-gate-read",
-      "surfaceKey": "system.aaa.app-permissions",
-      "view": "Vi_SPC_AppPermissionProfile",
-      "table": "H_AAA_AppPermissions"
-    },
-    {
-      "kind": "auth-gate-read",
-      "surfaceKey": "system.aaa.app-permissions",
-      "view": "Vi_SPC_AppPermissionAppTypePermissions",
-      "table": "H_AAA_AppTypePermissions"
-    },
-    {
-      "kind": "auth-gate-read",
-      "surfaceKey": "system.aaa.app-types",
-      "view": "Vi_SPC_AppTypeListSummary",
-      "table": "H_AAA_AppTypes"
-    },
-    {
-      "kind": "auth-gate-read",
-      "surfaceKey": "system.aaa.app-types",
-      "view": "Vi_SPC_AppTypeProfile",
-      "table": "H_AAA_AppTypes"
-    },
-    {
-      "kind": "auth-gate-read",
-      "surfaceKey": "system.aaa.app-types",
-      "view": "Vi_SPC_AppTypeAppClients",
-      "table": "H_AAA_AppClients"
-    },
-    {
-      "kind": "auth-gate-read",
-      "surfaceKey": "system.aaa.app-types",
-      "view": "Vi_SPC_AppTypePermissions",
-      "table": "H_AAA_AppTypePermissions"
     }
   ]
 }

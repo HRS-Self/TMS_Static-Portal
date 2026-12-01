@@ -27,7 +27,7 @@
   },
   "definitions.access.users": {
     "kind": "list",
-    "backend": "core",
+    "backend": "gd",
     "dataSourceType": "table",
     "dataSourceValue": "H_AAA_Synced_UserInfo",
     "columns": [
@@ -42,6 +42,43 @@
       "IssuedBy",
       "IssuedVia",
       "RecordKey",
+      "CreatedAt_UTC",
+      "CreatedBy",
+      "ModifiedAt_UTC",
+      "ModifiedBy",
+      "RecordDeleted"
+    ]
+  },
+  "definitions.catalog.action-config-bases": {
+    "kind": "list",
+    "backend": "core",
+    "dataSourceType": "table",
+    "dataSourceValue": "H_CFG_ActionConfigBases",
+    "columns": [
+      "Id",
+      "Code",
+      "Description",
+      "DefaultSkipsRowScoping",
+      "IsInheritable",
+      "IsSystemManaged",
+      "CreatedAt_UTC",
+      "CreatedBy",
+      "ModifiedAt_UTC",
+      "ModifiedBy",
+      "RecordDeleted"
+    ]
+  },
+  "definitions.catalog.transport-geo-fence-bases": {
+    "kind": "list",
+    "backend": "core",
+    "dataSourceType": "table",
+    "dataSourceValue": "H_TransportGeoFenceBases",
+    "columns": [
+      "Id",
+      "Code",
+      "Title",
+      "Coordinates",
+      "SortOrder",
       "CreatedAt_UTC",
       "CreatedBy",
       "ModifiedAt_UTC",
@@ -229,22 +266,6 @@
       "RecordDeleted"
     ]
   },
-  "system.aaa.app-permissions": {
-    "kind": "list",
-    "backend": "core",
-    "dataSourceType": null,
-    "dataSourceValue": null,
-    "dead": true,
-    "columns": []
-  },
-  "system.aaa.app-types": {
-    "kind": "list",
-    "backend": "core",
-    "dataSourceType": null,
-    "dataSourceValue": null,
-    "dead": true,
-    "columns": []
-  },
   "system.aaa.entity-roles": {
     "kind": "list",
     "backend": "core",
@@ -296,25 +317,6 @@
       "ModifiedBy",
       "RecordDeleted",
       "ClientEntityTitle"
-    ]
-  },
-  "system.cfg.action-config-bases": {
-    "kind": "list",
-    "backend": "core",
-    "dataSourceType": "table",
-    "dataSourceValue": "H_CFG_ActionConfigBases",
-    "columns": [
-      "Id",
-      "Code",
-      "Description",
-      "DefaultSkipsRowScoping",
-      "IsInheritable",
-      "IsSystemManaged",
-      "CreatedAt_UTC",
-      "CreatedBy",
-      "ModifiedAt_UTC",
-      "ModifiedBy",
-      "RecordDeleted"
     ]
   },
   "system.fin.payment-accounts": {
@@ -527,6 +529,75 @@
       "RecordDeleted",
       "CVOTitle",
       "CustomerTitle",
+      "DistributorTitle",
+      "HUBTitle"
+    ]
+  },
+  "transport.service-requests": {
+    "kind": "list",
+    "backend": "core",
+    "dataSourceType": "view",
+    "dataSourceValue": "Vi_SPC_ServiceRequestListSummary",
+    "columns": [
+      "Id",
+      "ScenarioId",
+      "HUBId",
+      "DistributorId",
+      "CVOId",
+      "VehicleId",
+      "DriverId",
+      "CustomerId",
+      "GuestRef",
+      "Firstname_fsx",
+      "Lastname_fsx",
+      "Email_fsx",
+      "CellPhone_fsx",
+      "DriverLicence_fsx",
+      "ClaimedPlate",
+      "DetectedApproachingPlate",
+      "RequestedLatitude",
+      "RequestedLongitude",
+      "GeoFenceId",
+      "FareAtSubmission",
+      "Currency",
+      "BaseFareCalculationId",
+      "Status",
+      "IsEditable",
+      "CreatedAt_UTC",
+      "CreatedBy",
+      "ModifiedAt_UTC",
+      "ModifiedBy",
+      "RecordDeleted",
+      "CVOTitle",
+      "CustomerTitle",
+      "DistributorTitle",
+      "GeoFenceTitle",
+      "HUBTitle",
+      "ScenarioTitle"
+    ]
+  },
+  "transport.service-transacts": {
+    "kind": "list",
+    "backend": "core",
+    "dataSourceType": "view",
+    "dataSourceValue": "Vi_SPC_ServiceTransactListSummary",
+    "columns": [
+      "Id",
+      "ServiceRequestId",
+      "TransportTransactId",
+      "HUBId",
+      "DistributorId",
+      "CVOId",
+      "VehicleId",
+      "DriverId",
+      "DetectedAtGatePlate",
+      "GuestTransactionId",
+      "CreatedAt_UTC",
+      "CreatedBy",
+      "ModifiedAt_UTC",
+      "ModifiedBy",
+      "RecordDeleted",
+      "CVOTitle",
       "DistributorTitle",
       "HUBTitle"
     ]

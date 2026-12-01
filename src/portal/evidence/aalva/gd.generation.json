@@ -10546,73 +10546,869 @@
    "table": "H_AAA_EntityProfileLog",
    "parent": "H_AAA_EntityProfile",
    "column": "EntityProfileId",
-   "parentKey": "Id"
+   "parentKey": "Id",
+   "columns": [
+    {
+     "name": "Id",
+     "rawType": "bigint unsigned"
+    },
+    {
+     "name": "EntityProfileId",
+     "rawType": "bigint unsigned"
+    },
+    {
+     "name": "PartyCode",
+     "rawType": "varchar(48)"
+    },
+    {
+     "name": "Title",
+     "rawType": "varchar(128)"
+    },
+    {
+     "name": "Address_fsx",
+     "rawType": "varchar(256)"
+    },
+    {
+     "name": "City",
+     "rawType": "varchar(64)"
+    },
+    {
+     "name": "Province",
+     "rawType": "varchar(64)"
+    },
+    {
+     "name": "Country",
+     "rawType": "varchar(64)"
+    },
+    {
+     "name": "PostalCode_fsx",
+     "rawType": "varchar(128)"
+    },
+    {
+     "name": "Phone_fsx",
+     "rawType": "varchar(128)"
+    },
+    {
+     "name": "Phone_hash",
+     "rawType": "varchar(256)"
+    },
+    {
+     "name": "FaxNumber_fsx",
+     "rawType": "varchar(128)"
+    },
+    {
+     "name": "Email_fsx",
+     "rawType": "varchar(256)"
+    },
+    {
+     "name": "Email_hash",
+     "rawType": "varchar(256)"
+    },
+    {
+     "name": "BusinessReferenceNo",
+     "rawType": "varchar(64)"
+    },
+    {
+     "name": "RecordKey",
+     "rawType": "char(36)"
+    },
+    {
+     "name": "CreatedAt_UTC",
+     "rawType": "datetime"
+    },
+    {
+     "name": "CreatedBy",
+     "rawType": "bigint unsigned"
+    },
+    {
+     "name": "ModifiedAt_UTC",
+     "rawType": "datetime"
+    },
+    {
+     "name": "ModifiedBy",
+     "rawType": "bigint unsigned"
+    },
+    {
+     "name": "RecordDeleted",
+     "rawType": "tinyint(1)"
+    }
+   ]
   },
   {
    "table": "H_AAA_UserProfileLog",
    "parent": "H_AAA_UserProfile",
    "column": "UserProfileId",
-   "parentKey": "Id"
+   "parentKey": "Id",
+   "columns": [
+    {
+     "name": "Id",
+     "rawType": "bigint unsigned"
+    },
+    {
+     "name": "UserProfileId",
+     "rawType": "bigint unsigned"
+    },
+    {
+     "name": "UserId",
+     "rawType": "bigint unsigned"
+    },
+    {
+     "name": "Address_fsx",
+     "rawType": "varchar(256)"
+    },
+    {
+     "name": "City",
+     "rawType": "varchar(64)"
+    },
+    {
+     "name": "Province",
+     "rawType": "varchar(64)"
+    },
+    {
+     "name": "Country",
+     "rawType": "varchar(64)"
+    },
+    {
+     "name": "Language",
+     "rawType": "varchar(32)"
+    },
+    {
+     "name": "TimeZone",
+     "rawType": "varchar(32)"
+    },
+    {
+     "name": "Currency",
+     "rawType": "char(3)"
+    },
+    {
+     "name": "SignatureUri",
+     "rawType": "varchar(256)"
+    },
+    {
+     "name": "PhotoUri",
+     "rawType": "varchar(256)"
+    },
+    {
+     "name": "PostalCode_fsx",
+     "rawType": "varchar(128)"
+    },
+    {
+     "name": "BirthDate_fsx",
+     "rawType": "varchar(128)"
+    },
+    {
+     "name": "Notification_SMS_fsx",
+     "rawType": "varchar(128)"
+    },
+    {
+     "name": "Notification_SMS_hash",
+     "rawType": "varchar(256)"
+    },
+    {
+     "name": "Notification_SMSConfirmed",
+     "rawType": "tinyint(1)"
+    },
+    {
+     "name": "Notification_Phone_fsx",
+     "rawType": "varchar(128)"
+    },
+    {
+     "name": "Notification_Phone_hash",
+     "rawType": "varchar(256)"
+    },
+    {
+     "name": "Notification_PhoneConfirmed",
+     "rawType": "tinyint(1)"
+    },
+    {
+     "name": "Notification_Email_fsx",
+     "rawType": "varchar(256)"
+    },
+    {
+     "name": "Notification_Email_hash",
+     "rawType": "varchar(256)"
+    },
+    {
+     "name": "Notification_EmailConfirmed",
+     "rawType": "tinyint(1)"
+    },
+    {
+     "name": "Notification_WhatsApp_fsx",
+     "rawType": "varchar(128)"
+    },
+    {
+     "name": "Notification_WhatsApp_hash",
+     "rawType": "varchar(256)"
+    },
+    {
+     "name": "Notification_WhatsAppConfirmed",
+     "rawType": "tinyint(1)"
+    },
+    {
+     "name": "RecordKey",
+     "rawType": "char(36)"
+    },
+    {
+     "name": "CreatedAt_UTC",
+     "rawType": "datetime"
+    },
+    {
+     "name": "CreatedBy",
+     "rawType": "bigint unsigned"
+    },
+    {
+     "name": "ModifiedAt_UTC",
+     "rawType": "datetime"
+    },
+    {
+     "name": "ModifiedBy",
+     "rawType": "bigint unsigned"
+    },
+    {
+     "name": "RecordDeleted",
+     "rawType": "tinyint(1)"
+    }
+   ]
   },
   {
    "table": "H_CVODriversLog",
    "parent": "H_CVODrivers",
    "column": "CVODriverId",
-   "parentKey": "Id"
+   "parentKey": "Id",
+   "columns": [
+    {
+     "name": "Id",
+     "rawType": "bigint unsigned"
+    },
+    {
+     "name": "CVODriverId",
+     "rawType": "bigint unsigned"
+    },
+    {
+     "name": "CVOId",
+     "rawType": "bigint unsigned"
+    },
+    {
+     "name": "DriverId",
+     "rawType": "bigint unsigned"
+    },
+    {
+     "name": "ScheduleId",
+     "rawType": "bigint unsigned"
+    },
+    {
+     "name": "IssuedDate",
+     "rawType": "datetime"
+    },
+    {
+     "name": "ExpiryDate",
+     "rawType": "datetime"
+    },
+    {
+     "name": "RecordKey",
+     "rawType": "char(36)"
+    },
+    {
+     "name": "CreatedAt_UTC",
+     "rawType": "datetime"
+    },
+    {
+     "name": "CreatedBy",
+     "rawType": "bigint unsigned"
+    },
+    {
+     "name": "ModifiedAt_UTC",
+     "rawType": "datetime"
+    },
+    {
+     "name": "ModifiedBy",
+     "rawType": "bigint unsigned"
+    },
+    {
+     "name": "RecordDeleted",
+     "rawType": "tinyint(1)"
+    }
+   ]
   },
   {
    "table": "H_CVOVehiclesLog",
    "parent": "H_CVOVehicles",
    "column": "CVOVehicleId",
-   "parentKey": "Id"
+   "parentKey": "Id",
+   "columns": [
+    {
+     "name": "Id",
+     "rawType": "bigint unsigned"
+    },
+    {
+     "name": "CVOVehicleId",
+     "rawType": "bigint unsigned"
+    },
+    {
+     "name": "CVOId",
+     "rawType": "bigint unsigned"
+    },
+    {
+     "name": "VehicleId",
+     "rawType": "bigint unsigned"
+    },
+    {
+     "name": "ScheduleId",
+     "rawType": "bigint unsigned"
+    },
+    {
+     "name": "IssuedDate",
+     "rawType": "datetime"
+    },
+    {
+     "name": "ExpiryDate",
+     "rawType": "datetime"
+    },
+    {
+     "name": "RecordKey",
+     "rawType": "char(36)"
+    },
+    {
+     "name": "CreatedAt_UTC",
+     "rawType": "datetime"
+    },
+    {
+     "name": "CreatedBy",
+     "rawType": "bigint unsigned"
+    },
+    {
+     "name": "ModifiedAt_UTC",
+     "rawType": "datetime"
+    },
+    {
+     "name": "ModifiedBy",
+     "rawType": "bigint unsigned"
+    },
+    {
+     "name": "RecordDeleted",
+     "rawType": "tinyint(1)"
+    }
+   ]
   },
   {
    "table": "H_DistributorCVOsLog",
    "parent": "H_DistributorCVOs",
    "column": "DistributorCVOId",
-   "parentKey": "Id"
+   "parentKey": "Id",
+   "columns": [
+    {
+     "name": "Id",
+     "rawType": "bigint unsigned"
+    },
+    {
+     "name": "DistributorCVOId",
+     "rawType": "bigint unsigned"
+    },
+    {
+     "name": "DistributorId",
+     "rawType": "bigint unsigned"
+    },
+    {
+     "name": "CVOId",
+     "rawType": "bigint unsigned"
+    },
+    {
+     "name": "ScheduleId",
+     "rawType": "bigint unsigned"
+    },
+    {
+     "name": "IssuedDate",
+     "rawType": "datetime"
+    },
+    {
+     "name": "ExpiryDate",
+     "rawType": "datetime"
+    },
+    {
+     "name": "RecordKey",
+     "rawType": "char(36)"
+    },
+    {
+     "name": "CreatedAt_UTC",
+     "rawType": "datetime"
+    },
+    {
+     "name": "CreatedBy",
+     "rawType": "bigint unsigned"
+    },
+    {
+     "name": "ModifiedAt_UTC",
+     "rawType": "datetime"
+    },
+    {
+     "name": "ModifiedBy",
+     "rawType": "bigint unsigned"
+    },
+    {
+     "name": "RecordDeleted",
+     "rawType": "tinyint(1)"
+    }
+   ]
   },
   {
    "table": "H_DistributorDriversLog",
    "parent": "H_DistributorDrivers",
    "column": "DistributorDriverId",
-   "parentKey": "Id"
+   "parentKey": "Id",
+   "columns": [
+    {
+     "name": "Id",
+     "rawType": "bigint unsigned"
+    },
+    {
+     "name": "DistributorDriverId",
+     "rawType": "bigint unsigned"
+    },
+    {
+     "name": "DistributorId",
+     "rawType": "bigint unsigned"
+    },
+    {
+     "name": "DriverId",
+     "rawType": "bigint unsigned"
+    },
+    {
+     "name": "ScheduleId",
+     "rawType": "bigint unsigned"
+    },
+    {
+     "name": "IssuedDate",
+     "rawType": "datetime"
+    },
+    {
+     "name": "ExpiryDate",
+     "rawType": "datetime"
+    },
+    {
+     "name": "RecordKey",
+     "rawType": "char(36)"
+    },
+    {
+     "name": "CreatedAt_UTC",
+     "rawType": "datetime"
+    },
+    {
+     "name": "CreatedBy",
+     "rawType": "bigint unsigned"
+    },
+    {
+     "name": "ModifiedAt_UTC",
+     "rawType": "datetime"
+    },
+    {
+     "name": "ModifiedBy",
+     "rawType": "bigint unsigned"
+    },
+    {
+     "name": "RecordDeleted",
+     "rawType": "tinyint(1)"
+    }
+   ]
   },
   {
    "table": "H_DP_ComponentsLog",
    "parent": "H_DP_Components",
    "column": "ComponentId",
-   "parentKey": "Id"
+   "parentKey": "Id",
+   "columns": [
+    {
+     "name": "Id",
+     "rawType": "bigint unsigned"
+    },
+    {
+     "name": "ComponentId",
+     "rawType": "bigint unsigned"
+    },
+    {
+     "name": "Type",
+     "rawType": "enum('breadcrumb','built-page','button','form','grid','header','footer','input-field','lookup-field','menu','modal','page','wizard','search-bar','label','select','radio-group','upload-files','take-photo','multiselect','signature','select-day','calendar','checkbox','select-color','report','container','chart','list','dpgv','date-picker','time-picker','role-builder','ui-config','blue-print','list-report','widget','autocomplete','country-select')"
+    },
+    {
+     "name": "CodeName",
+     "rawType": "bigint unsigned"
+    },
+    {
+     "name": "Version",
+     "rawType": "bigint unsigned"
+    },
+    {
+     "name": "Description",
+     "rawType": "mediumtext"
+    },
+    {
+     "name": "Data",
+     "rawType": "json"
+    },
+    {
+     "name": "DataExtra",
+     "rawType": "json"
+    },
+    {
+     "name": "CreatedAt_UTC",
+     "rawType": "datetime"
+    },
+    {
+     "name": "ModifiedAt_UTC",
+     "rawType": "datetime"
+    },
+    {
+     "name": "CreatedBy",
+     "rawType": "bigint unsigned"
+    },
+    {
+     "name": "ModifiedBy",
+     "rawType": "bigint unsigned"
+    },
+    {
+     "name": "RecordDeleted",
+     "rawType": "tinyint(1)"
+    }
+   ]
   },
   {
    "table": "H_HUBDistributorsLog",
    "parent": "H_HUBDistributors",
    "column": "HUBDistributorId",
-   "parentKey": "Id"
+   "parentKey": "Id",
+   "columns": [
+    {
+     "name": "Id",
+     "rawType": "bigint unsigned"
+    },
+    {
+     "name": "HUBDistributorId",
+     "rawType": "bigint unsigned"
+    },
+    {
+     "name": "DistributorId",
+     "rawType": "bigint unsigned"
+    },
+    {
+     "name": "HUBId",
+     "rawType": "bigint unsigned"
+    },
+    {
+     "name": "ParticipationCategory",
+     "rawType": "tinyint"
+    },
+    {
+     "name": "ScheduleId",
+     "rawType": "bigint unsigned"
+    },
+    {
+     "name": "IssuedDate",
+     "rawType": "datetime"
+    },
+    {
+     "name": "ExpiryDate",
+     "rawType": "datetime"
+    },
+    {
+     "name": "RecordKey",
+     "rawType": "char(36)"
+    },
+    {
+     "name": "CreatedAt_UTC",
+     "rawType": "datetime"
+    },
+    {
+     "name": "CreatedBy",
+     "rawType": "bigint unsigned"
+    },
+    {
+     "name": "ModifiedAt_UTC",
+     "rawType": "datetime"
+    },
+    {
+     "name": "ModifiedBy",
+     "rawType": "bigint unsigned"
+    },
+    {
+     "name": "RecordDeleted",
+     "rawType": "tinyint(1)"
+    }
+   ]
   },
   {
    "table": "H_RequestStatusesLog",
    "parent": "H_RequestStatuses",
    "column": "RequestStatusId",
-   "parentKey": "Id"
+   "parentKey": "Id",
+   "columns": [
+    {
+     "name": "Id",
+     "rawType": "bigint unsigned"
+    },
+    {
+     "name": "RequestStatusId",
+     "rawType": "bigint unsigned"
+    },
+    {
+     "name": "RequestId",
+     "rawType": "bigint unsigned"
+    },
+    {
+     "name": "RequesteeUserId",
+     "rawType": "bigint unsigned"
+    },
+    {
+     "name": "RequesteeEntityId",
+     "rawType": "bigint unsigned"
+    },
+    {
+     "name": "Status",
+     "rawType": "tinyint"
+    },
+    {
+     "name": "StatusReason",
+     "rawType": "tinytext"
+    },
+    {
+     "name": "CreatedAt_UTC",
+     "rawType": "datetime"
+    },
+    {
+     "name": "CreatedBy",
+     "rawType": "bigint unsigned"
+    },
+    {
+     "name": "ModifiedAt_UTC",
+     "rawType": "datetime"
+    },
+    {
+     "name": "ModifiedBy",
+     "rawType": "bigint unsigned"
+    },
+    {
+     "name": "RecordDeleted",
+     "rawType": "tinyint(1)"
+    }
+   ]
   },
   {
    "table": "H_VehicleDriversLog",
    "parent": "H_VehicleDrivers",
    "column": "VehicleDriverId",
-   "parentKey": "Id"
+   "parentKey": "Id",
+   "columns": [
+    {
+     "name": "Id",
+     "rawType": "bigint unsigned"
+    },
+    {
+     "name": "VehicleDriverId",
+     "rawType": "bigint unsigned"
+    },
+    {
+     "name": "VehicleId",
+     "rawType": "bigint unsigned"
+    },
+    {
+     "name": "DriverId",
+     "rawType": "bigint unsigned"
+    },
+    {
+     "name": "ScheduleId",
+     "rawType": "bigint unsigned"
+    },
+    {
+     "name": "IssuedDate",
+     "rawType": "datetime"
+    },
+    {
+     "name": "ExpiryDate",
+     "rawType": "datetime"
+    },
+    {
+     "name": "RecordKey",
+     "rawType": "char(36)"
+    },
+    {
+     "name": "CreatedAt_UTC",
+     "rawType": "datetime"
+    },
+    {
+     "name": "CreatedBy",
+     "rawType": "bigint unsigned"
+    },
+    {
+     "name": "ModifiedAt_UTC",
+     "rawType": "datetime"
+    },
+    {
+     "name": "ModifiedBy",
+     "rawType": "bigint unsigned"
+    },
+    {
+     "name": "RecordDeleted",
+     "rawType": "tinyint(1)"
+    }
+   ]
   },
   {
    "table": "H_VehicleFeaturesLog",
    "parent": "H_VehicleFeatures",
    "column": "VehicleFeatureId",
-   "parentKey": "Id"
+   "parentKey": "Id",
+   "columns": [
+    {
+     "name": "Id",
+     "rawType": "bigint unsigned"
+    },
+    {
+     "name": "VehicleFeatureId",
+     "rawType": "bigint unsigned"
+    },
+    {
+     "name": "FeatureId",
+     "rawType": "bigint unsigned"
+    },
+    {
+     "name": "VehicleId",
+     "rawType": "bigint unsigned"
+    },
+    {
+     "name": "ScheduleId",
+     "rawType": "bigint unsigned"
+    },
+    {
+     "name": "IssuedDate",
+     "rawType": "datetime"
+    },
+    {
+     "name": "ExpiryDate",
+     "rawType": "datetime"
+    },
+    {
+     "name": "RecordKey",
+     "rawType": "char(36)"
+    },
+    {
+     "name": "CreatedAt_UTC",
+     "rawType": "datetime"
+    },
+    {
+     "name": "CreatedBy",
+     "rawType": "bigint unsigned"
+    },
+    {
+     "name": "ModifiedAt_UTC",
+     "rawType": "datetime"
+    },
+    {
+     "name": "ModifiedBy",
+     "rawType": "bigint unsigned"
+    },
+    {
+     "name": "RecordDeleted",
+     "rawType": "tinyint(1)"
+    }
+   ]
   },
   {
    "table": "H_VehicleProfileLog",
    "parent": "H_VehicleProfile",
    "column": "VehicleProfileId",
-   "parentKey": "Id"
+   "parentKey": "Id",
+   "columns": [
+    {
+     "name": "Id",
+     "rawType": "bigint unsigned"
+    },
+    {
+     "name": "VehicleProfileId",
+     "rawType": "bigint unsigned"
+    },
+    {
+     "name": "Plate",
+     "rawType": "varchar(10)"
+    },
+    {
+     "name": "VIN",
+     "rawType": "varchar(36)"
+    },
+    {
+     "name": "Make",
+     "rawType": "varchar(50)"
+    },
+    {
+     "name": "Model",
+     "rawType": "varchar(50)"
+    },
+    {
+     "name": "Province",
+     "rawType": "varchar(64)"
+    },
+    {
+     "name": "Color",
+     "rawType": "varchar(128)"
+    },
+    {
+     "name": "Year",
+     "rawType": "int"
+    },
+    {
+     "name": "TransportCategory",
+     "rawType": "tinyint"
+    },
+    {
+     "name": "Cargo_Height",
+     "rawType": "decimal(5,2)"
+    },
+    {
+     "name": "Cargo_Weight",
+     "rawType": "decimal(7,2)"
+    },
+    {
+     "name": "Cargo_Length",
+     "rawType": "decimal(5,2)"
+    },
+    {
+     "name": "Cargo_Width",
+     "rawType": "decimal(5,2)"
+    },
+    {
+     "name": "Capacity_Passengers",
+     "rawType": "int unsigned"
+    },
+    {
+     "name": "Capacity_Luggage",
+     "rawType": "int unsigned"
+    },
+    {
+     "name": "VehicleType",
+     "rawType": "tinyint"
+    },
+    {
+     "name": "RecordKey",
+     "rawType": "char(36)"
+    },
+    {
+     "name": "CreatedAt_UTC",
+     "rawType": "datetime"
+    },
+    {
+     "name": "CreatedBy",
+     "rawType": "bigint unsigned"
+    },
+    {
+     "name": "ModifiedAt_UTC",
+     "rawType": "datetime"
+    },
+    {
+     "name": "ModifiedBy",
+     "rawType": "bigint unsigned"
+    },
+    {
+     "name": "RecordDeleted",
+     "rawType": "tinyint(1)"
+    }
+   ]
   }
  ],
  "views": [
@@ -13654,6 +14450,52 @@
    "definition": "select `EP`.`Id` AS `EntityId`,`EP`.`Title` AS `EntityTitle`,`ER`.`Id` AS `RoleId`,`ER`.`Title` AS `RoleTitle`,`UER`.`UserId` AS `UserId`,`ER`.`ActENUM` AS `ActEnum`,`AE`.`Title` AS `ActTitle`,(case when (`ER`.`ActENUM` = 0) then 1 else 0 end) AS `IsReadOnly` from (((`HBloxTMSGD_DEV01`.`H_AAA_UserEntityRoles` `UER` join `HBloxTMSGD_DEV01`.`H_AAA_EntityRoles` `ER` on((`UER`.`EntityRoleId` = `ER`.`Id`))) join `HBloxTMSGD_DEV01`.`H_AAA_EntityProfile` `EP` on((`ER`.`EntityId` = `EP`.`Id`))) join `HBloxTMSGD_DEV01`.`H_ENUM_Actors` `AE` on((`AE`.`ENUM` = `ER`.`ActENUM`))) where (((0 <> `UER`.`RecordDeleted`) is not true) and ((0 <> `ER`.`RecordDeleted`) is not true) and ((0 <> `EP`.`RecordDeleted`) is not true))"
   },
   {
+   "view": "Vi_SPC_CVOActorConfigs",
+   "cell": "Vi_SPC_CVOActorConfigs",
+   "modelled": false,
+   "mode": "rule",
+   "tables": [
+    "H_AAA_EntityProfile",
+    "H_AAA_Scenarios",
+    "H_AAA_Synced_UserInfo",
+    "H_CFG_ActionConfigBases",
+    "H_CFG_ActorConfigs",
+    "H_CVOs"
+   ],
+   "columns": [
+    "ActorId",
+    "Id",
+    "EntityId",
+    "VehicleId",
+    "UserId",
+    "ActENUM",
+    "ScenarioId",
+    "ConfigBaseId",
+    "Value",
+    "IsOverridable",
+    "SkipsRowScoping",
+    "Signature",
+    "CreatedAt_UTC",
+    "CreatedBy",
+    "ModifiedAt_UTC",
+    "ModifiedBy",
+    "RecordDeleted",
+    "ConfigBaseCode",
+    "EntityTitle",
+    "ScenarioTitle",
+    "Firstname_fsx",
+    "Lastname_fsx",
+    "Username",
+    "Email_fsx",
+    "CellPhone_fsx"
+   ],
+   "unionBranches": 1,
+   "ctes": 0,
+   "groupBy": false,
+   "plainRows": true,
+   "definition": "select `r`.`Id` AS `ActorId`,`j`.`Id` AS `Id`,`j`.`EntityId` AS `EntityId`,`j`.`VehicleId` AS `VehicleId`,`j`.`UserId` AS `UserId`,`j`.`ActENUM` AS `ActENUM`,`j`.`ScenarioId` AS `ScenarioId`,`j`.`ConfigBaseId` AS `ConfigBaseId`,`j`.`Value` AS `Value`,`j`.`IsOverridable` AS `IsOverridable`,`j`.`SkipsRowScoping` AS `SkipsRowScoping`,`j`.`Signature` AS `Signature`,`j`.`CreatedAt_UTC` AS `CreatedAt_UTC`,`j`.`CreatedBy` AS `CreatedBy`,`j`.`ModifiedAt_UTC` AS `ModifiedAt_UTC`,`j`.`ModifiedBy` AS `ModifiedBy`,`j`.`RecordDeleted` AS `RecordDeleted`,`h0`.`Code` AS `ConfigBaseCode`,`h1`.`Title` AS `EntityTitle`,`h2e`.`Title` AS `ScenarioTitle`,`h3`.`Firstname_fsx` AS `Firstname_fsx`,`h3`.`Lastname_fsx` AS `Lastname_fsx`,`h3`.`Username` AS `Username`,`h3`.`Email_fsx` AS `Email_fsx`,`h3`.`CellPhone_fsx` AS `CellPhone_fsx` from ((((((`HBloxTMSGD_DEV01`.`H_CFG_ActorConfigs` `j` join `HBloxTMSGD_DEV01`.`H_CVOs` `r` on(((`r`.`EntityId` = `j`.`EntityId`) and (`j`.`ActENUM` = 4)))) left join `HBloxTMSGD_DEV01`.`H_CFG_ActionConfigBases` `h0` on((`h0`.`Id` = `j`.`ConfigBaseId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_EntityProfile` `h1` on((`h1`.`Id` = `j`.`EntityId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_Scenarios` `h2` on((`h2`.`Id` = `j`.`ScenarioId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_EntityProfile` `h2e` on((`h2e`.`Id` = `h2`.`ClientEntityId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_Synced_UserInfo` `h3` on((`h3`.`Id` = `j`.`UserId`))) where (((0 <> `j`.`RecordDeleted`) is not true) and ((0 <> `r`.`RecordDeleted`) is not true))"
+  },
+  {
    "view": "Vi_SPC_CVODistributors",
    "cell": "Vi_SPC_CVODistributors",
    "modelled": false,
@@ -13686,6 +14528,36 @@
    "groupBy": false,
    "plainRows": true,
    "definition": "select `j`.`Id` AS `LinkId`,`j`.`DistributorId` AS `DistributorId`,`j`.`CVOId` AS `CVOId`,`j`.`ScheduleId` AS `ScheduleId`,`j`.`IssuedDate` AS `IssuedDate`,`j`.`ExpiryDate` AS `ExpiryDate`,`j`.`RecordKey` AS `LinkRecordKey`,`rel`.`Id` AS `Id`,`rel`.`EntityId` AS `EntityId`,`rel`.`RecordKey` AS `RecordKey`,`rel`.`CreatedAt_UTC` AS `CreatedAt_UTC`,`rel`.`CreatedBy` AS `CreatedBy`,`rel`.`ModifiedAt_UTC` AS `ModifiedAt_UTC`,`rel`.`ModifiedBy` AS `ModifiedBy`,`rel`.`RecordDeleted` AS `RecordDeleted`,`rh0`.`Title` AS `EntityTitle` from ((`HBloxTMSGD_DEV01`.`H_DistributorCVOs` `j` join `HBloxTMSGD_DEV01`.`H_Distributors` `rel` on((`rel`.`Id` = `j`.`DistributorId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_EntityProfile` `rh0` on((`rh0`.`Id` = `rel`.`EntityId`))) where (((0 <> `j`.`RecordDeleted`) is not true) and ((0 <> `rel`.`RecordDeleted`) is not true))"
+  },
+  {
+   "view": "Vi_SPC_CVODistributorsAudit",
+   "cell": "Vi_SPC_CVODistributorsAudit",
+   "modelled": false,
+   "mode": "rule",
+   "tables": [
+    "H_DistributorCVOs"
+   ],
+   "columns": [
+    "CVOId",
+    "Id",
+    "DistributorCVOId",
+    "DistributorId",
+    "jCVOId",
+    "ScheduleId",
+    "IssuedDate",
+    "ExpiryDate",
+    "RecordKey",
+    "CreatedAt_UTC",
+    "CreatedBy",
+    "ModifiedAt_UTC",
+    "ModifiedBy",
+    "RecordDeleted"
+   ],
+   "unionBranches": 1,
+   "ctes": 0,
+   "groupBy": false,
+   "plainRows": true,
+   "definition": "select `x`.`CVOId` AS `CVOId`,`j`.`Id` AS `Id`,`j`.`DistributorCVOId` AS `DistributorCVOId`,`j`.`DistributorId` AS `DistributorId`,`j`.`CVOId` AS `jCVOId`,`j`.`ScheduleId` AS `ScheduleId`,`j`.`IssuedDate` AS `IssuedDate`,`j`.`ExpiryDate` AS `ExpiryDate`,`j`.`RecordKey` AS `RecordKey`,`j`.`CreatedAt_UTC` AS `CreatedAt_UTC`,`j`.`CreatedBy` AS `CreatedBy`,`j`.`ModifiedAt_UTC` AS `ModifiedAt_UTC`,`j`.`ModifiedBy` AS `ModifiedBy`,`j`.`RecordDeleted` AS `RecordDeleted` from (`HBloxTMSGD_DEV01`.`H_DistributorCVOsLog` `j` join `HBloxTMSGD_DEV01`.`H_DistributorCVOs` `x` on((`x`.`Id` = `j`.`DistributorCVOId`))) where ((0 <> `x`.`RecordDeleted`) is not true)"
   },
   {
    "view": "Vi_SPC_CVODrivers",
@@ -13726,6 +14598,36 @@
    "definition": "select `j`.`Id` AS `LinkId`,`j`.`CVOId` AS `CVOId`,`j`.`DriverId` AS `DriverId`,`j`.`ScheduleId` AS `ScheduleId`,`j`.`IssuedDate` AS `IssuedDate`,`j`.`ExpiryDate` AS `ExpiryDate`,`j`.`RecordKey` AS `LinkRecordKey`,`rel`.`Id` AS `Id`,`rel`.`UserId` AS `UserId`,`rel`.`RecordKey` AS `RecordKey`,`rel`.`CreatedAt_UTC` AS `CreatedAt_UTC`,`rel`.`CreatedBy` AS `CreatedBy`,`rel`.`ModifiedAt_UTC` AS `ModifiedAt_UTC`,`rel`.`ModifiedBy` AS `ModifiedBy`,`rel`.`RecordDeleted` AS `RecordDeleted`,`rh0`.`Firstname_fsx` AS `Firstname_fsx`,`rh0`.`Lastname_fsx` AS `Lastname_fsx`,`rh0`.`Username` AS `Username`,`rh0`.`Email_fsx` AS `Email_fsx`,`rh0`.`CellPhone_fsx` AS `CellPhone_fsx` from ((`HBloxTMSGD_DEV01`.`H_CVODrivers` `j` join `HBloxTMSGD_DEV01`.`H_Drivers` `rel` on((`rel`.`Id` = `j`.`DriverId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_Synced_UserInfo` `rh0` on((`rh0`.`Id` = `rel`.`UserId`))) where (((0 <> `j`.`RecordDeleted`) is not true) and ((0 <> `rel`.`RecordDeleted`) is not true))"
   },
   {
+   "view": "Vi_SPC_CVODriversAudit",
+   "cell": "Vi_SPC_CVODriversAudit",
+   "modelled": false,
+   "mode": "rule",
+   "tables": [
+    "H_CVODrivers"
+   ],
+   "columns": [
+    "CVOId",
+    "Id",
+    "CVODriverId",
+    "jCVOId",
+    "DriverId",
+    "ScheduleId",
+    "IssuedDate",
+    "ExpiryDate",
+    "RecordKey",
+    "CreatedAt_UTC",
+    "CreatedBy",
+    "ModifiedAt_UTC",
+    "ModifiedBy",
+    "RecordDeleted"
+   ],
+   "unionBranches": 1,
+   "ctes": 0,
+   "groupBy": false,
+   "plainRows": true,
+   "definition": "select `x`.`CVOId` AS `CVOId`,`j`.`Id` AS `Id`,`j`.`CVODriverId` AS `CVODriverId`,`j`.`CVOId` AS `jCVOId`,`j`.`DriverId` AS `DriverId`,`j`.`ScheduleId` AS `ScheduleId`,`j`.`IssuedDate` AS `IssuedDate`,`j`.`ExpiryDate` AS `ExpiryDate`,`j`.`RecordKey` AS `RecordKey`,`j`.`CreatedAt_UTC` AS `CreatedAt_UTC`,`j`.`CreatedBy` AS `CreatedBy`,`j`.`ModifiedAt_UTC` AS `ModifiedAt_UTC`,`j`.`ModifiedBy` AS `ModifiedBy`,`j`.`RecordDeleted` AS `RecordDeleted` from (`HBloxTMSGD_DEV01`.`H_CVODriversLog` `j` join `HBloxTMSGD_DEV01`.`H_CVODrivers` `x` on((`x`.`Id` = `j`.`CVODriverId`))) where ((0 <> `x`.`RecordDeleted`) is not true)"
+  },
+  {
    "view": "Vi_SPC_CVOListSummary",
    "cell": "Vi_SPC_CVOListSummary",
    "modelled": false,
@@ -13757,6 +14659,52 @@
    "groupBy": false,
    "plainRows": true,
    "definition": "select `m`.`Id` AS `Id`,`m`.`EntityId` AS `EntityId`,`m`.`UserId` AS `UserId`,`m`.`RecordKey` AS `RecordKey`,`m`.`CreatedAt_UTC` AS `CreatedAt_UTC`,`m`.`CreatedBy` AS `CreatedBy`,`m`.`ModifiedAt_UTC` AS `ModifiedAt_UTC`,`m`.`ModifiedBy` AS `ModifiedBy`,`m`.`RecordDeleted` AS `RecordDeleted`,`h0`.`Title` AS `EntityTitle`,`h1`.`Firstname_fsx` AS `Firstname_fsx`,`h1`.`Lastname_fsx` AS `Lastname_fsx`,`h1`.`Username` AS `Username`,`h1`.`Email_fsx` AS `Email_fsx`,`h1`.`CellPhone_fsx` AS `CellPhone_fsx` from ((`HBloxTMSGD_DEV01`.`H_CVOs` `m` left join `HBloxTMSGD_DEV01`.`H_AAA_EntityProfile` `h0` on((`h0`.`Id` = `m`.`EntityId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_Synced_UserInfo` `h1` on((`h1`.`Id` = `m`.`UserId`))) where ((0 <> `m`.`RecordDeleted`) is not true)"
+  },
+  {
+   "view": "Vi_SPC_CVOOpenSystem",
+   "cell": "Vi_SPC_CVOOpenSystem",
+   "modelled": false,
+   "mode": "rule",
+   "tables": [
+    "H_AAA_EntityProfile",
+    "H_AAA_Scenarios",
+    "H_AAA_Synced_UserInfo",
+    "H_CFG_ActionConfigBases",
+    "H_CFG_ActorConfigs",
+    "H_CVOs"
+   ],
+   "columns": [
+    "ActorId",
+    "Id",
+    "EntityId",
+    "VehicleId",
+    "UserId",
+    "ActENUM",
+    "ScenarioId",
+    "ConfigBaseId",
+    "Value",
+    "IsOverridable",
+    "SkipsRowScoping",
+    "Signature",
+    "CreatedAt_UTC",
+    "CreatedBy",
+    "ModifiedAt_UTC",
+    "ModifiedBy",
+    "RecordDeleted",
+    "ConfigBaseCode",
+    "EntityTitle",
+    "ScenarioTitle",
+    "Firstname_fsx",
+    "Lastname_fsx",
+    "Username",
+    "Email_fsx",
+    "CellPhone_fsx"
+   ],
+   "unionBranches": 1,
+   "ctes": 0,
+   "groupBy": false,
+   "plainRows": true,
+   "definition": "select `r`.`Id` AS `ActorId`,`j`.`Id` AS `Id`,`j`.`EntityId` AS `EntityId`,`j`.`VehicleId` AS `VehicleId`,`j`.`UserId` AS `UserId`,`j`.`ActENUM` AS `ActENUM`,`j`.`ScenarioId` AS `ScenarioId`,`j`.`ConfigBaseId` AS `ConfigBaseId`,`j`.`Value` AS `Value`,`j`.`IsOverridable` AS `IsOverridable`,`j`.`SkipsRowScoping` AS `SkipsRowScoping`,`j`.`Signature` AS `Signature`,`j`.`CreatedAt_UTC` AS `CreatedAt_UTC`,`j`.`CreatedBy` AS `CreatedBy`,`j`.`ModifiedAt_UTC` AS `ModifiedAt_UTC`,`j`.`ModifiedBy` AS `ModifiedBy`,`j`.`RecordDeleted` AS `RecordDeleted`,`h0`.`Code` AS `ConfigBaseCode`,`h1`.`Title` AS `EntityTitle`,`h2e`.`Title` AS `ScenarioTitle`,`h3`.`Firstname_fsx` AS `Firstname_fsx`,`h3`.`Lastname_fsx` AS `Lastname_fsx`,`h3`.`Username` AS `Username`,`h3`.`Email_fsx` AS `Email_fsx`,`h3`.`CellPhone_fsx` AS `CellPhone_fsx` from (((((((`HBloxTMSGD_DEV01`.`H_CFG_ActorConfigs` `j` join `HBloxTMSGD_DEV01`.`H_CVOs` `r` on(((`r`.`EntityId` = `j`.`EntityId`) and (`j`.`ActENUM` = 4)))) join `HBloxTMSGD_DEV01`.`H_CFG_ActionConfigBases` `b` on((`b`.`Id` = `j`.`ConfigBaseId`))) left join `HBloxTMSGD_DEV01`.`H_CFG_ActionConfigBases` `h0` on((`h0`.`Id` = `j`.`ConfigBaseId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_EntityProfile` `h1` on((`h1`.`Id` = `j`.`EntityId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_Scenarios` `h2` on((`h2`.`Id` = `j`.`ScenarioId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_EntityProfile` `h2e` on((`h2e`.`Id` = `h2`.`ClientEntityId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_Synced_UserInfo` `h3` on((`h3`.`Id` = `j`.`UserId`))) where (((0 <> `j`.`RecordDeleted`) is not true) and ((0 <> `r`.`RecordDeleted`) is not true) and (`b`.`Code` in ('IgnoreSubActorBridge','UnpairedSubActorOperation')))"
   },
   {
    "view": "Vi_SPC_CVOPermits",
@@ -13891,6 +14839,82 @@
    "definition": "select `j`.`Id` AS `LinkId`,`j`.`CVOId` AS `CVOId`,`j`.`VehicleId` AS `VehicleId`,`j`.`ScheduleId` AS `ScheduleId`,`j`.`IssuedDate` AS `IssuedDate`,`j`.`ExpiryDate` AS `ExpiryDate`,`j`.`RecordKey` AS `LinkRecordKey`,`rel`.`Id` AS `Id`,`rel`.`Plate` AS `Plate`,`rel`.`VIN` AS `VIN`,`rel`.`Make` AS `Make`,`rel`.`Model` AS `Model`,`rel`.`Province` AS `Province`,`rel`.`Color` AS `Color`,`rel`.`Year` AS `Year`,`rel`.`TransportCategory` AS `TransportCategory`,`rel`.`Cargo_Height` AS `Cargo_Height`,`rel`.`Cargo_Weight` AS `Cargo_Weight`,`rel`.`Cargo_Length` AS `Cargo_Length`,`rel`.`Cargo_Width` AS `Cargo_Width`,`rel`.`Capacity_Passengers` AS `Capacity_Passengers`,`rel`.`Capacity_Luggage` AS `Capacity_Luggage`,`rel`.`VehicleType` AS `VehicleType`,`rel`.`RecordKey` AS `RecordKey`,`rel`.`CreatedAt_UTC` AS `CreatedAt_UTC`,`rel`.`CreatedBy` AS `CreatedBy`,`rel`.`ModifiedAt_UTC` AS `ModifiedAt_UTC`,`rel`.`ModifiedBy` AS `ModifiedBy`,`rel`.`RecordDeleted` AS `RecordDeleted` from (`HBloxTMSGD_DEV01`.`H_CVOVehicles` `j` join `HBloxTMSGD_DEV01`.`H_VehicleProfile` `rel` on((`rel`.`Id` = `j`.`VehicleId`))) where (((0 <> `j`.`RecordDeleted`) is not true) and ((0 <> `rel`.`RecordDeleted`) is not true))"
   },
   {
+   "view": "Vi_SPC_CVOVehiclesAudit",
+   "cell": "Vi_SPC_CVOVehiclesAudit",
+   "modelled": false,
+   "mode": "rule",
+   "tables": [
+    "H_CVOVehicles"
+   ],
+   "columns": [
+    "CVOId",
+    "Id",
+    "CVOVehicleId",
+    "jCVOId",
+    "VehicleId",
+    "ScheduleId",
+    "IssuedDate",
+    "ExpiryDate",
+    "RecordKey",
+    "CreatedAt_UTC",
+    "CreatedBy",
+    "ModifiedAt_UTC",
+    "ModifiedBy",
+    "RecordDeleted"
+   ],
+   "unionBranches": 1,
+   "ctes": 0,
+   "groupBy": false,
+   "plainRows": true,
+   "definition": "select `x`.`CVOId` AS `CVOId`,`j`.`Id` AS `Id`,`j`.`CVOVehicleId` AS `CVOVehicleId`,`j`.`CVOId` AS `jCVOId`,`j`.`VehicleId` AS `VehicleId`,`j`.`ScheduleId` AS `ScheduleId`,`j`.`IssuedDate` AS `IssuedDate`,`j`.`ExpiryDate` AS `ExpiryDate`,`j`.`RecordKey` AS `RecordKey`,`j`.`CreatedAt_UTC` AS `CreatedAt_UTC`,`j`.`CreatedBy` AS `CreatedBy`,`j`.`ModifiedAt_UTC` AS `ModifiedAt_UTC`,`j`.`ModifiedBy` AS `ModifiedBy`,`j`.`RecordDeleted` AS `RecordDeleted` from (`HBloxTMSGD_DEV01`.`H_CVOVehiclesLog` `j` join `HBloxTMSGD_DEV01`.`H_CVOVehicles` `x` on((`x`.`Id` = `j`.`CVOVehicleId`))) where ((0 <> `x`.`RecordDeleted`) is not true)"
+  },
+  {
+   "view": "Vi_SPC_DistributorActorConfigs",
+   "cell": "Vi_SPC_DistributorActorConfigs",
+   "modelled": false,
+   "mode": "rule",
+   "tables": [
+    "H_AAA_EntityProfile",
+    "H_AAA_Scenarios",
+    "H_AAA_Synced_UserInfo",
+    "H_CFG_ActionConfigBases",
+    "H_CFG_ActorConfigs",
+    "H_Distributors"
+   ],
+   "columns": [
+    "ActorId",
+    "Id",
+    "EntityId",
+    "VehicleId",
+    "UserId",
+    "ActENUM",
+    "ScenarioId",
+    "ConfigBaseId",
+    "Value",
+    "IsOverridable",
+    "SkipsRowScoping",
+    "Signature",
+    "CreatedAt_UTC",
+    "CreatedBy",
+    "ModifiedAt_UTC",
+    "ModifiedBy",
+    "RecordDeleted",
+    "ConfigBaseCode",
+    "EntityTitle",
+    "ScenarioTitle",
+    "Firstname_fsx",
+    "Lastname_fsx",
+    "Username",
+    "Email_fsx",
+    "CellPhone_fsx"
+   ],
+   "unionBranches": 1,
+   "ctes": 0,
+   "groupBy": false,
+   "plainRows": true,
+   "definition": "select `r`.`Id` AS `ActorId`,`j`.`Id` AS `Id`,`j`.`EntityId` AS `EntityId`,`j`.`VehicleId` AS `VehicleId`,`j`.`UserId` AS `UserId`,`j`.`ActENUM` AS `ActENUM`,`j`.`ScenarioId` AS `ScenarioId`,`j`.`ConfigBaseId` AS `ConfigBaseId`,`j`.`Value` AS `Value`,`j`.`IsOverridable` AS `IsOverridable`,`j`.`SkipsRowScoping` AS `SkipsRowScoping`,`j`.`Signature` AS `Signature`,`j`.`CreatedAt_UTC` AS `CreatedAt_UTC`,`j`.`CreatedBy` AS `CreatedBy`,`j`.`ModifiedAt_UTC` AS `ModifiedAt_UTC`,`j`.`ModifiedBy` AS `ModifiedBy`,`j`.`RecordDeleted` AS `RecordDeleted`,`h0`.`Code` AS `ConfigBaseCode`,`h1`.`Title` AS `EntityTitle`,`h2e`.`Title` AS `ScenarioTitle`,`h3`.`Firstname_fsx` AS `Firstname_fsx`,`h3`.`Lastname_fsx` AS `Lastname_fsx`,`h3`.`Username` AS `Username`,`h3`.`Email_fsx` AS `Email_fsx`,`h3`.`CellPhone_fsx` AS `CellPhone_fsx` from ((((((`HBloxTMSGD_DEV01`.`H_CFG_ActorConfigs` `j` join `HBloxTMSGD_DEV01`.`H_Distributors` `r` on(((`r`.`EntityId` = `j`.`EntityId`) and (`j`.`ActENUM` = 3)))) left join `HBloxTMSGD_DEV01`.`H_CFG_ActionConfigBases` `h0` on((`h0`.`Id` = `j`.`ConfigBaseId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_EntityProfile` `h1` on((`h1`.`Id` = `j`.`EntityId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_Scenarios` `h2` on((`h2`.`Id` = `j`.`ScenarioId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_EntityProfile` `h2e` on((`h2e`.`Id` = `h2`.`ClientEntityId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_Synced_UserInfo` `h3` on((`h3`.`Id` = `j`.`UserId`))) where (((0 <> `j`.`RecordDeleted`) is not true) and ((0 <> `r`.`RecordDeleted`) is not true))"
+  },
+  {
    "view": "Vi_SPC_DistributorCVOs",
    "cell": "Vi_SPC_DistributorCVOs",
    "modelled": false,
@@ -13932,6 +14956,36 @@
    "definition": "select `j`.`Id` AS `LinkId`,`j`.`DistributorId` AS `DistributorId`,`j`.`CVOId` AS `CVOId`,`j`.`ScheduleId` AS `ScheduleId`,`j`.`IssuedDate` AS `IssuedDate`,`j`.`ExpiryDate` AS `ExpiryDate`,`j`.`RecordKey` AS `LinkRecordKey`,`rel`.`Id` AS `Id`,`rel`.`EntityId` AS `EntityId`,`rel`.`UserId` AS `UserId`,`rel`.`RecordKey` AS `RecordKey`,`rel`.`CreatedAt_UTC` AS `CreatedAt_UTC`,`rel`.`CreatedBy` AS `CreatedBy`,`rel`.`ModifiedAt_UTC` AS `ModifiedAt_UTC`,`rel`.`ModifiedBy` AS `ModifiedBy`,`rel`.`RecordDeleted` AS `RecordDeleted`,`rh0`.`Title` AS `EntityTitle`,`rh1`.`Firstname_fsx` AS `Firstname_fsx`,`rh1`.`Lastname_fsx` AS `Lastname_fsx`,`rh1`.`Username` AS `Username`,`rh1`.`Email_fsx` AS `Email_fsx`,`rh1`.`CellPhone_fsx` AS `CellPhone_fsx` from (((`HBloxTMSGD_DEV01`.`H_DistributorCVOs` `j` join `HBloxTMSGD_DEV01`.`H_CVOs` `rel` on((`rel`.`Id` = `j`.`CVOId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_EntityProfile` `rh0` on((`rh0`.`Id` = `rel`.`EntityId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_Synced_UserInfo` `rh1` on((`rh1`.`Id` = `rel`.`UserId`))) where (((0 <> `j`.`RecordDeleted`) is not true) and ((0 <> `rel`.`RecordDeleted`) is not true))"
   },
   {
+   "view": "Vi_SPC_DistributorCVOsAudit",
+   "cell": "Vi_SPC_DistributorCVOsAudit",
+   "modelled": false,
+   "mode": "rule",
+   "tables": [
+    "H_DistributorCVOs"
+   ],
+   "columns": [
+    "DistributorId",
+    "Id",
+    "DistributorCVOId",
+    "jDistributorId",
+    "CVOId",
+    "ScheduleId",
+    "IssuedDate",
+    "ExpiryDate",
+    "RecordKey",
+    "CreatedAt_UTC",
+    "CreatedBy",
+    "ModifiedAt_UTC",
+    "ModifiedBy",
+    "RecordDeleted"
+   ],
+   "unionBranches": 1,
+   "ctes": 0,
+   "groupBy": false,
+   "plainRows": true,
+   "definition": "select `x`.`DistributorId` AS `DistributorId`,`j`.`Id` AS `Id`,`j`.`DistributorCVOId` AS `DistributorCVOId`,`j`.`DistributorId` AS `jDistributorId`,`j`.`CVOId` AS `CVOId`,`j`.`ScheduleId` AS `ScheduleId`,`j`.`IssuedDate` AS `IssuedDate`,`j`.`ExpiryDate` AS `ExpiryDate`,`j`.`RecordKey` AS `RecordKey`,`j`.`CreatedAt_UTC` AS `CreatedAt_UTC`,`j`.`CreatedBy` AS `CreatedBy`,`j`.`ModifiedAt_UTC` AS `ModifiedAt_UTC`,`j`.`ModifiedBy` AS `ModifiedBy`,`j`.`RecordDeleted` AS `RecordDeleted` from (`HBloxTMSGD_DEV01`.`H_DistributorCVOsLog` `j` join `HBloxTMSGD_DEV01`.`H_DistributorCVOs` `x` on((`x`.`Id` = `j`.`DistributorCVOId`))) where ((0 <> `x`.`RecordDeleted`) is not true)"
+  },
+  {
    "view": "Vi_SPC_DistributorDrivers",
    "cell": "Vi_SPC_DistributorDrivers",
    "modelled": false,
@@ -13970,6 +15024,36 @@
    "definition": "select `j`.`Id` AS `LinkId`,`j`.`DistributorId` AS `DistributorId`,`j`.`DriverId` AS `DriverId`,`j`.`ScheduleId` AS `ScheduleId`,`j`.`IssuedDate` AS `IssuedDate`,`j`.`ExpiryDate` AS `ExpiryDate`,`j`.`RecordKey` AS `LinkRecordKey`,`rel`.`Id` AS `Id`,`rel`.`UserId` AS `UserId`,`rel`.`RecordKey` AS `RecordKey`,`rel`.`CreatedAt_UTC` AS `CreatedAt_UTC`,`rel`.`CreatedBy` AS `CreatedBy`,`rel`.`ModifiedAt_UTC` AS `ModifiedAt_UTC`,`rel`.`ModifiedBy` AS `ModifiedBy`,`rel`.`RecordDeleted` AS `RecordDeleted`,`rh0`.`Firstname_fsx` AS `Firstname_fsx`,`rh0`.`Lastname_fsx` AS `Lastname_fsx`,`rh0`.`Username` AS `Username`,`rh0`.`Email_fsx` AS `Email_fsx`,`rh0`.`CellPhone_fsx` AS `CellPhone_fsx` from ((`HBloxTMSGD_DEV01`.`H_DistributorDrivers` `j` join `HBloxTMSGD_DEV01`.`H_Drivers` `rel` on((`rel`.`Id` = `j`.`DriverId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_Synced_UserInfo` `rh0` on((`rh0`.`Id` = `rel`.`UserId`))) where (((0 <> `j`.`RecordDeleted`) is not true) and ((0 <> `rel`.`RecordDeleted`) is not true))"
   },
   {
+   "view": "Vi_SPC_DistributorDriversAudit",
+   "cell": "Vi_SPC_DistributorDriversAudit",
+   "modelled": false,
+   "mode": "rule",
+   "tables": [
+    "H_DistributorDrivers"
+   ],
+   "columns": [
+    "DistributorId",
+    "Id",
+    "DistributorDriverId",
+    "jDistributorId",
+    "DriverId",
+    "ScheduleId",
+    "IssuedDate",
+    "ExpiryDate",
+    "RecordKey",
+    "CreatedAt_UTC",
+    "CreatedBy",
+    "ModifiedAt_UTC",
+    "ModifiedBy",
+    "RecordDeleted"
+   ],
+   "unionBranches": 1,
+   "ctes": 0,
+   "groupBy": false,
+   "plainRows": true,
+   "definition": "select `x`.`DistributorId` AS `DistributorId`,`j`.`Id` AS `Id`,`j`.`DistributorDriverId` AS `DistributorDriverId`,`j`.`DistributorId` AS `jDistributorId`,`j`.`DriverId` AS `DriverId`,`j`.`ScheduleId` AS `ScheduleId`,`j`.`IssuedDate` AS `IssuedDate`,`j`.`ExpiryDate` AS `ExpiryDate`,`j`.`RecordKey` AS `RecordKey`,`j`.`CreatedAt_UTC` AS `CreatedAt_UTC`,`j`.`CreatedBy` AS `CreatedBy`,`j`.`ModifiedAt_UTC` AS `ModifiedAt_UTC`,`j`.`ModifiedBy` AS `ModifiedBy`,`j`.`RecordDeleted` AS `RecordDeleted` from (`HBloxTMSGD_DEV01`.`H_DistributorDriversLog` `j` join `HBloxTMSGD_DEV01`.`H_DistributorDrivers` `x` on((`x`.`Id` = `j`.`DistributorDriverId`))) where ((0 <> `x`.`RecordDeleted`) is not true)"
+  },
+  {
    "view": "Vi_SPC_DistributorHUBs",
    "cell": "Vi_SPC_DistributorHUBs",
    "modelled": false,
@@ -14005,6 +15089,37 @@
    "definition": "select `j`.`Id` AS `LinkId`,`j`.`DistributorId` AS `DistributorId`,`j`.`HUBId` AS `HUBId`,`j`.`ParticipationCategory` AS `ParticipationCategory`,`j`.`ScheduleId` AS `ScheduleId`,`j`.`IssuedDate` AS `IssuedDate`,`j`.`ExpiryDate` AS `ExpiryDate`,`j`.`RecordKey` AS `LinkRecordKey`,`rel`.`Id` AS `Id`,`rel`.`EntityId` AS `EntityId`,`rel`.`RecordKey` AS `RecordKey`,`rel`.`CreatedAt_UTC` AS `CreatedAt_UTC`,`rel`.`CreatedBy` AS `CreatedBy`,`rel`.`ModifiedAt_UTC` AS `ModifiedAt_UTC`,`rel`.`ModifiedBy` AS `ModifiedBy`,`rel`.`RecordDeleted` AS `RecordDeleted`,`rh0`.`Title` AS `EntityTitle` from ((`HBloxTMSGD_DEV01`.`H_HUBDistributors` `j` join `HBloxTMSGD_DEV01`.`H_HUBs` `rel` on((`rel`.`Id` = `j`.`HUBId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_EntityProfile` `rh0` on((`rh0`.`Id` = `rel`.`EntityId`))) where (((0 <> `j`.`RecordDeleted`) is not true) and ((0 <> `rel`.`RecordDeleted`) is not true))"
   },
   {
+   "view": "Vi_SPC_DistributorHUBsAudit",
+   "cell": "Vi_SPC_DistributorHUBsAudit",
+   "modelled": false,
+   "mode": "rule",
+   "tables": [
+    "H_HUBDistributors"
+   ],
+   "columns": [
+    "DistributorId",
+    "Id",
+    "HUBDistributorId",
+    "jDistributorId",
+    "HUBId",
+    "ParticipationCategory",
+    "ScheduleId",
+    "IssuedDate",
+    "ExpiryDate",
+    "RecordKey",
+    "CreatedAt_UTC",
+    "CreatedBy",
+    "ModifiedAt_UTC",
+    "ModifiedBy",
+    "RecordDeleted"
+   ],
+   "unionBranches": 1,
+   "ctes": 0,
+   "groupBy": false,
+   "plainRows": true,
+   "definition": "select `x`.`DistributorId` AS `DistributorId`,`j`.`Id` AS `Id`,`j`.`HUBDistributorId` AS `HUBDistributorId`,`j`.`DistributorId` AS `jDistributorId`,`j`.`HUBId` AS `HUBId`,`j`.`ParticipationCategory` AS `ParticipationCategory`,`j`.`ScheduleId` AS `ScheduleId`,`j`.`IssuedDate` AS `IssuedDate`,`j`.`ExpiryDate` AS `ExpiryDate`,`j`.`RecordKey` AS `RecordKey`,`j`.`CreatedAt_UTC` AS `CreatedAt_UTC`,`j`.`CreatedBy` AS `CreatedBy`,`j`.`ModifiedAt_UTC` AS `ModifiedAt_UTC`,`j`.`ModifiedBy` AS `ModifiedBy`,`j`.`RecordDeleted` AS `RecordDeleted` from (`HBloxTMSGD_DEV01`.`H_HUBDistributorsLog` `j` join `HBloxTMSGD_DEV01`.`H_HUBDistributors` `x` on((`x`.`Id` = `j`.`HUBDistributorId`))) where ((0 <> `x`.`RecordDeleted`) is not true)"
+  },
+  {
    "view": "Vi_SPC_DistributorListSummary",
    "cell": "Vi_SPC_DistributorListSummary",
    "modelled": false,
@@ -14029,6 +15144,52 @@
    "groupBy": false,
    "plainRows": true,
    "definition": "select `m`.`Id` AS `Id`,`m`.`EntityId` AS `EntityId`,`m`.`RecordKey` AS `RecordKey`,`m`.`CreatedAt_UTC` AS `CreatedAt_UTC`,`m`.`CreatedBy` AS `CreatedBy`,`m`.`ModifiedAt_UTC` AS `ModifiedAt_UTC`,`m`.`ModifiedBy` AS `ModifiedBy`,`m`.`RecordDeleted` AS `RecordDeleted`,`h0`.`Title` AS `EntityTitle` from (`HBloxTMSGD_DEV01`.`H_Distributors` `m` left join `HBloxTMSGD_DEV01`.`H_AAA_EntityProfile` `h0` on((`h0`.`Id` = `m`.`EntityId`))) where ((0 <> `m`.`RecordDeleted`) is not true)"
+  },
+  {
+   "view": "Vi_SPC_DistributorOpenSystem",
+   "cell": "Vi_SPC_DistributorOpenSystem",
+   "modelled": false,
+   "mode": "rule",
+   "tables": [
+    "H_AAA_EntityProfile",
+    "H_AAA_Scenarios",
+    "H_AAA_Synced_UserInfo",
+    "H_CFG_ActionConfigBases",
+    "H_CFG_ActorConfigs",
+    "H_Distributors"
+   ],
+   "columns": [
+    "ActorId",
+    "Id",
+    "EntityId",
+    "VehicleId",
+    "UserId",
+    "ActENUM",
+    "ScenarioId",
+    "ConfigBaseId",
+    "Value",
+    "IsOverridable",
+    "SkipsRowScoping",
+    "Signature",
+    "CreatedAt_UTC",
+    "CreatedBy",
+    "ModifiedAt_UTC",
+    "ModifiedBy",
+    "RecordDeleted",
+    "ConfigBaseCode",
+    "EntityTitle",
+    "ScenarioTitle",
+    "Firstname_fsx",
+    "Lastname_fsx",
+    "Username",
+    "Email_fsx",
+    "CellPhone_fsx"
+   ],
+   "unionBranches": 1,
+   "ctes": 0,
+   "groupBy": false,
+   "plainRows": true,
+   "definition": "select `r`.`Id` AS `ActorId`,`j`.`Id` AS `Id`,`j`.`EntityId` AS `EntityId`,`j`.`VehicleId` AS `VehicleId`,`j`.`UserId` AS `UserId`,`j`.`ActENUM` AS `ActENUM`,`j`.`ScenarioId` AS `ScenarioId`,`j`.`ConfigBaseId` AS `ConfigBaseId`,`j`.`Value` AS `Value`,`j`.`IsOverridable` AS `IsOverridable`,`j`.`SkipsRowScoping` AS `SkipsRowScoping`,`j`.`Signature` AS `Signature`,`j`.`CreatedAt_UTC` AS `CreatedAt_UTC`,`j`.`CreatedBy` AS `CreatedBy`,`j`.`ModifiedAt_UTC` AS `ModifiedAt_UTC`,`j`.`ModifiedBy` AS `ModifiedBy`,`j`.`RecordDeleted` AS `RecordDeleted`,`h0`.`Code` AS `ConfigBaseCode`,`h1`.`Title` AS `EntityTitle`,`h2e`.`Title` AS `ScenarioTitle`,`h3`.`Firstname_fsx` AS `Firstname_fsx`,`h3`.`Lastname_fsx` AS `Lastname_fsx`,`h3`.`Username` AS `Username`,`h3`.`Email_fsx` AS `Email_fsx`,`h3`.`CellPhone_fsx` AS `CellPhone_fsx` from (((((((`HBloxTMSGD_DEV01`.`H_CFG_ActorConfigs` `j` join `HBloxTMSGD_DEV01`.`H_Distributors` `r` on(((`r`.`EntityId` = `j`.`EntityId`) and (`j`.`ActENUM` = 3)))) join `HBloxTMSGD_DEV01`.`H_CFG_ActionConfigBases` `b` on((`b`.`Id` = `j`.`ConfigBaseId`))) left join `HBloxTMSGD_DEV01`.`H_CFG_ActionConfigBases` `h0` on((`h0`.`Id` = `j`.`ConfigBaseId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_EntityProfile` `h1` on((`h1`.`Id` = `j`.`EntityId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_Scenarios` `h2` on((`h2`.`Id` = `j`.`ScenarioId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_EntityProfile` `h2e` on((`h2e`.`Id` = `h2`.`ClientEntityId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_Synced_UserInfo` `h3` on((`h3`.`Id` = `j`.`UserId`))) where (((0 <> `j`.`RecordDeleted`) is not true) and ((0 <> `r`.`RecordDeleted`) is not true) and (`b`.`Code` in ('IgnoreSubActorBridge','UnpairedSubActorOperation')))"
   },
   {
    "view": "Vi_SPC_DistributorPermits",
@@ -14110,6 +15271,52 @@
    "definition": "select `m`.`Id` AS `Id`,`m`.`EntityId` AS `EntityId`,`m`.`RecordKey` AS `RecordKey`,`m`.`CreatedAt_UTC` AS `CreatedAt_UTC`,`m`.`CreatedBy` AS `CreatedBy`,`m`.`ModifiedAt_UTC` AS `ModifiedAt_UTC`,`m`.`ModifiedBy` AS `ModifiedBy`,`m`.`RecordDeleted` AS `RecordDeleted`,`h0`.`Title` AS `EntityTitle` from (`HBloxTMSGD_DEV01`.`H_Distributors` `m` left join `HBloxTMSGD_DEV01`.`H_AAA_EntityProfile` `h0` on((`h0`.`Id` = `m`.`EntityId`))) where ((0 <> `m`.`RecordDeleted`) is not true)"
   },
   {
+   "view": "Vi_SPC_DriverActorConfigs",
+   "cell": "Vi_SPC_DriverActorConfigs",
+   "modelled": false,
+   "mode": "rule",
+   "tables": [
+    "H_AAA_EntityProfile",
+    "H_AAA_Scenarios",
+    "H_AAA_Synced_UserInfo",
+    "H_CFG_ActionConfigBases",
+    "H_CFG_ActorConfigs",
+    "H_Drivers"
+   ],
+   "columns": [
+    "ActorId",
+    "Id",
+    "EntityId",
+    "VehicleId",
+    "UserId",
+    "ActENUM",
+    "ScenarioId",
+    "ConfigBaseId",
+    "Value",
+    "IsOverridable",
+    "SkipsRowScoping",
+    "Signature",
+    "CreatedAt_UTC",
+    "CreatedBy",
+    "ModifiedAt_UTC",
+    "ModifiedBy",
+    "RecordDeleted",
+    "ConfigBaseCode",
+    "EntityTitle",
+    "ScenarioTitle",
+    "Firstname_fsx",
+    "Lastname_fsx",
+    "Username",
+    "Email_fsx",
+    "CellPhone_fsx"
+   ],
+   "unionBranches": 1,
+   "ctes": 0,
+   "groupBy": false,
+   "plainRows": true,
+   "definition": "select `r`.`Id` AS `ActorId`,`j`.`Id` AS `Id`,`j`.`EntityId` AS `EntityId`,`j`.`VehicleId` AS `VehicleId`,`j`.`UserId` AS `UserId`,`j`.`ActENUM` AS `ActENUM`,`j`.`ScenarioId` AS `ScenarioId`,`j`.`ConfigBaseId` AS `ConfigBaseId`,`j`.`Value` AS `Value`,`j`.`IsOverridable` AS `IsOverridable`,`j`.`SkipsRowScoping` AS `SkipsRowScoping`,`j`.`Signature` AS `Signature`,`j`.`CreatedAt_UTC` AS `CreatedAt_UTC`,`j`.`CreatedBy` AS `CreatedBy`,`j`.`ModifiedAt_UTC` AS `ModifiedAt_UTC`,`j`.`ModifiedBy` AS `ModifiedBy`,`j`.`RecordDeleted` AS `RecordDeleted`,`h0`.`Code` AS `ConfigBaseCode`,`h1`.`Title` AS `EntityTitle`,`h2e`.`Title` AS `ScenarioTitle`,`h3`.`Firstname_fsx` AS `Firstname_fsx`,`h3`.`Lastname_fsx` AS `Lastname_fsx`,`h3`.`Username` AS `Username`,`h3`.`Email_fsx` AS `Email_fsx`,`h3`.`CellPhone_fsx` AS `CellPhone_fsx` from ((((((`HBloxTMSGD_DEV01`.`H_CFG_ActorConfigs` `j` join `HBloxTMSGD_DEV01`.`H_Drivers` `r` on(((`r`.`UserId` = `j`.`UserId`) and (`j`.`ActENUM` = 7)))) left join `HBloxTMSGD_DEV01`.`H_CFG_ActionConfigBases` `h0` on((`h0`.`Id` = `j`.`ConfigBaseId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_EntityProfile` `h1` on((`h1`.`Id` = `j`.`EntityId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_Scenarios` `h2` on((`h2`.`Id` = `j`.`ScenarioId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_EntityProfile` `h2e` on((`h2e`.`Id` = `h2`.`ClientEntityId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_Synced_UserInfo` `h3` on((`h3`.`Id` = `j`.`UserId`))) where (((0 <> `j`.`RecordDeleted`) is not true) and ((0 <> `r`.`RecordDeleted`) is not true))"
+  },
+  {
    "view": "Vi_SPC_DriverCVOs",
    "cell": "Vi_SPC_DriverCVOs",
    "modelled": false,
@@ -14151,6 +15358,36 @@
    "definition": "select `j`.`Id` AS `LinkId`,`j`.`CVOId` AS `CVOId`,`j`.`DriverId` AS `DriverId`,`j`.`ScheduleId` AS `ScheduleId`,`j`.`IssuedDate` AS `IssuedDate`,`j`.`ExpiryDate` AS `ExpiryDate`,`j`.`RecordKey` AS `LinkRecordKey`,`rel`.`Id` AS `Id`,`rel`.`EntityId` AS `EntityId`,`rel`.`UserId` AS `UserId`,`rel`.`RecordKey` AS `RecordKey`,`rel`.`CreatedAt_UTC` AS `CreatedAt_UTC`,`rel`.`CreatedBy` AS `CreatedBy`,`rel`.`ModifiedAt_UTC` AS `ModifiedAt_UTC`,`rel`.`ModifiedBy` AS `ModifiedBy`,`rel`.`RecordDeleted` AS `RecordDeleted`,`rh0`.`Title` AS `EntityTitle`,`rh1`.`Firstname_fsx` AS `Firstname_fsx`,`rh1`.`Lastname_fsx` AS `Lastname_fsx`,`rh1`.`Username` AS `Username`,`rh1`.`Email_fsx` AS `Email_fsx`,`rh1`.`CellPhone_fsx` AS `CellPhone_fsx` from (((`HBloxTMSGD_DEV01`.`H_CVODrivers` `j` join `HBloxTMSGD_DEV01`.`H_CVOs` `rel` on((`rel`.`Id` = `j`.`CVOId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_EntityProfile` `rh0` on((`rh0`.`Id` = `rel`.`EntityId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_Synced_UserInfo` `rh1` on((`rh1`.`Id` = `rel`.`UserId`))) where (((0 <> `j`.`RecordDeleted`) is not true) and ((0 <> `rel`.`RecordDeleted`) is not true))"
   },
   {
+   "view": "Vi_SPC_DriverCVOsAudit",
+   "cell": "Vi_SPC_DriverCVOsAudit",
+   "modelled": false,
+   "mode": "rule",
+   "tables": [
+    "H_CVODrivers"
+   ],
+   "columns": [
+    "DriverId",
+    "Id",
+    "CVODriverId",
+    "CVOId",
+    "jDriverId",
+    "ScheduleId",
+    "IssuedDate",
+    "ExpiryDate",
+    "RecordKey",
+    "CreatedAt_UTC",
+    "CreatedBy",
+    "ModifiedAt_UTC",
+    "ModifiedBy",
+    "RecordDeleted"
+   ],
+   "unionBranches": 1,
+   "ctes": 0,
+   "groupBy": false,
+   "plainRows": true,
+   "definition": "select `x`.`DriverId` AS `DriverId`,`j`.`Id` AS `Id`,`j`.`CVODriverId` AS `CVODriverId`,`j`.`CVOId` AS `CVOId`,`j`.`DriverId` AS `jDriverId`,`j`.`ScheduleId` AS `ScheduleId`,`j`.`IssuedDate` AS `IssuedDate`,`j`.`ExpiryDate` AS `ExpiryDate`,`j`.`RecordKey` AS `RecordKey`,`j`.`CreatedAt_UTC` AS `CreatedAt_UTC`,`j`.`CreatedBy` AS `CreatedBy`,`j`.`ModifiedAt_UTC` AS `ModifiedAt_UTC`,`j`.`ModifiedBy` AS `ModifiedBy`,`j`.`RecordDeleted` AS `RecordDeleted` from (`HBloxTMSGD_DEV01`.`H_CVODriversLog` `j` join `HBloxTMSGD_DEV01`.`H_CVODrivers` `x` on((`x`.`Id` = `j`.`CVODriverId`))) where ((0 <> `x`.`RecordDeleted`) is not true)"
+  },
+  {
    "view": "Vi_SPC_DriverDistributors",
    "cell": "Vi_SPC_DriverDistributors",
    "modelled": false,
@@ -14183,6 +15420,36 @@
    "groupBy": false,
    "plainRows": true,
    "definition": "select `j`.`Id` AS `LinkId`,`j`.`DistributorId` AS `DistributorId`,`j`.`DriverId` AS `DriverId`,`j`.`ScheduleId` AS `ScheduleId`,`j`.`IssuedDate` AS `IssuedDate`,`j`.`ExpiryDate` AS `ExpiryDate`,`j`.`RecordKey` AS `LinkRecordKey`,`rel`.`Id` AS `Id`,`rel`.`EntityId` AS `EntityId`,`rel`.`RecordKey` AS `RecordKey`,`rel`.`CreatedAt_UTC` AS `CreatedAt_UTC`,`rel`.`CreatedBy` AS `CreatedBy`,`rel`.`ModifiedAt_UTC` AS `ModifiedAt_UTC`,`rel`.`ModifiedBy` AS `ModifiedBy`,`rel`.`RecordDeleted` AS `RecordDeleted`,`rh0`.`Title` AS `EntityTitle` from ((`HBloxTMSGD_DEV01`.`H_DistributorDrivers` `j` join `HBloxTMSGD_DEV01`.`H_Distributors` `rel` on((`rel`.`Id` = `j`.`DistributorId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_EntityProfile` `rh0` on((`rh0`.`Id` = `rel`.`EntityId`))) where (((0 <> `j`.`RecordDeleted`) is not true) and ((0 <> `rel`.`RecordDeleted`) is not true))"
+  },
+  {
+   "view": "Vi_SPC_DriverDistributorsAudit",
+   "cell": "Vi_SPC_DriverDistributorsAudit",
+   "modelled": false,
+   "mode": "rule",
+   "tables": [
+    "H_DistributorDrivers"
+   ],
+   "columns": [
+    "DriverId",
+    "Id",
+    "DistributorDriverId",
+    "DistributorId",
+    "jDriverId",
+    "ScheduleId",
+    "IssuedDate",
+    "ExpiryDate",
+    "RecordKey",
+    "CreatedAt_UTC",
+    "CreatedBy",
+    "ModifiedAt_UTC",
+    "ModifiedBy",
+    "RecordDeleted"
+   ],
+   "unionBranches": 1,
+   "ctes": 0,
+   "groupBy": false,
+   "plainRows": true,
+   "definition": "select `x`.`DriverId` AS `DriverId`,`j`.`Id` AS `Id`,`j`.`DistributorDriverId` AS `DistributorDriverId`,`j`.`DistributorId` AS `DistributorId`,`j`.`DriverId` AS `jDriverId`,`j`.`ScheduleId` AS `ScheduleId`,`j`.`IssuedDate` AS `IssuedDate`,`j`.`ExpiryDate` AS `ExpiryDate`,`j`.`RecordKey` AS `RecordKey`,`j`.`CreatedAt_UTC` AS `CreatedAt_UTC`,`j`.`CreatedBy` AS `CreatedBy`,`j`.`ModifiedAt_UTC` AS `ModifiedAt_UTC`,`j`.`ModifiedBy` AS `ModifiedBy`,`j`.`RecordDeleted` AS `RecordDeleted` from (`HBloxTMSGD_DEV01`.`H_DistributorDriversLog` `j` join `HBloxTMSGD_DEV01`.`H_DistributorDrivers` `x` on((`x`.`Id` = `j`.`DistributorDriverId`))) where ((0 <> `x`.`RecordDeleted`) is not true)"
   },
   {
    "view": "Vi_SPC_DriverListSummary",
@@ -14354,101 +15621,34 @@
    "definition": "select `j`.`Id` AS `LinkId`,`j`.`VehicleId` AS `VehicleId`,`j`.`DriverId` AS `DriverId`,`j`.`ScheduleId` AS `ScheduleId`,`j`.`IssuedDate` AS `IssuedDate`,`j`.`ExpiryDate` AS `ExpiryDate`,`j`.`RecordKey` AS `LinkRecordKey`,`rel`.`Id` AS `Id`,`rel`.`Plate` AS `Plate`,`rel`.`VIN` AS `VIN`,`rel`.`Make` AS `Make`,`rel`.`Model` AS `Model`,`rel`.`Province` AS `Province`,`rel`.`Color` AS `Color`,`rel`.`Year` AS `Year`,`rel`.`TransportCategory` AS `TransportCategory`,`rel`.`Cargo_Height` AS `Cargo_Height`,`rel`.`Cargo_Weight` AS `Cargo_Weight`,`rel`.`Cargo_Length` AS `Cargo_Length`,`rel`.`Cargo_Width` AS `Cargo_Width`,`rel`.`Capacity_Passengers` AS `Capacity_Passengers`,`rel`.`Capacity_Luggage` AS `Capacity_Luggage`,`rel`.`VehicleType` AS `VehicleType`,`rel`.`RecordKey` AS `RecordKey`,`rel`.`CreatedAt_UTC` AS `CreatedAt_UTC`,`rel`.`CreatedBy` AS `CreatedBy`,`rel`.`ModifiedAt_UTC` AS `ModifiedAt_UTC`,`rel`.`ModifiedBy` AS `ModifiedBy`,`rel`.`RecordDeleted` AS `RecordDeleted` from (`HBloxTMSGD_DEV01`.`H_VehicleDrivers` `j` join `HBloxTMSGD_DEV01`.`H_VehicleProfile` `rel` on((`rel`.`Id` = `j`.`VehicleId`))) where (((0 <> `j`.`RecordDeleted`) is not true) and ((0 <> `rel`.`RecordDeleted`) is not true))"
   },
   {
-   "view": "Vi_SPC_EntityActorConfigs",
-   "cell": "Vi_SPC_EntityActorConfigs",
+   "view": "Vi_SPC_DriverVehiclesAudit",
+   "cell": "Vi_SPC_DriverVehiclesAudit",
    "modelled": false,
    "mode": "rule",
    "tables": [
-    "H_AAA_EntityProfile",
-    "H_AAA_Scenarios",
-    "H_AAA_Synced_UserInfo",
-    "H_CFG_ActionConfigBases",
-    "H_CFG_ActorConfigs"
+    "H_VehicleDrivers"
    ],
    "columns": [
-    "Id",
-    "EntityId",
-    "VehicleId",
-    "UserId",
-    "ActENUM",
-    "ScenarioId",
-    "ConfigBaseId",
-    "Value",
-    "IsOverridable",
-    "SkipsRowScoping",
-    "Signature",
-    "CreatedAt_UTC",
-    "CreatedBy",
-    "ModifiedAt_UTC",
-    "ModifiedBy",
-    "RecordDeleted",
-    "ConfigBaseCode",
-    "EntityTitle",
-    "ScenarioTitle",
-    "Firstname_fsx",
-    "Lastname_fsx",
-    "Username",
-    "Email_fsx",
-    "CellPhone_fsx"
-   ],
-   "unionBranches": 1,
-   "ctes": 0,
-   "groupBy": false,
-   "plainRows": true,
-   "definition": "select `j`.`Id` AS `Id`,`j`.`EntityId` AS `EntityId`,`j`.`VehicleId` AS `VehicleId`,`j`.`UserId` AS `UserId`,`j`.`ActENUM` AS `ActENUM`,`j`.`ScenarioId` AS `ScenarioId`,`j`.`ConfigBaseId` AS `ConfigBaseId`,`j`.`Value` AS `Value`,`j`.`IsOverridable` AS `IsOverridable`,`j`.`SkipsRowScoping` AS `SkipsRowScoping`,`j`.`Signature` AS `Signature`,`j`.`CreatedAt_UTC` AS `CreatedAt_UTC`,`j`.`CreatedBy` AS `CreatedBy`,`j`.`ModifiedAt_UTC` AS `ModifiedAt_UTC`,`j`.`ModifiedBy` AS `ModifiedBy`,`j`.`RecordDeleted` AS `RecordDeleted`,`h0`.`Code` AS `ConfigBaseCode`,`h1`.`Title` AS `EntityTitle`,`h2e`.`Title` AS `ScenarioTitle`,`h3`.`Firstname_fsx` AS `Firstname_fsx`,`h3`.`Lastname_fsx` AS `Lastname_fsx`,`h3`.`Username` AS `Username`,`h3`.`Email_fsx` AS `Email_fsx`,`h3`.`CellPhone_fsx` AS `CellPhone_fsx` from (((((`HBloxTMSGD_DEV01`.`H_CFG_ActorConfigs` `j` left join `HBloxTMSGD_DEV01`.`H_CFG_ActionConfigBases` `h0` on((`h0`.`Id` = `j`.`ConfigBaseId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_EntityProfile` `h1` on((`h1`.`Id` = `j`.`EntityId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_Scenarios` `h2` on((`h2`.`Id` = `j`.`ScenarioId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_EntityProfile` `h2e` on((`h2e`.`Id` = `h2`.`ClientEntityId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_Synced_UserInfo` `h3` on((`h3`.`Id` = `j`.`UserId`))) where ((0 <> `j`.`RecordDeleted`) is not true)"
-  },
-  {
-   "view": "Vi_SPC_EntityPermits",
-   "cell": "Vi_SPC_EntityPermits",
-   "modelled": false,
-   "mode": "rule",
-   "tables": [
-    "H_AAA_EntityProfile",
-    "H_AAA_Synced_UserInfo",
-    "H_CVOs",
-    "H_Distributors",
-    "H_HUBs",
-    "H_PermitIssuers",
-    "H_PermitTypes",
-    "H_Permits"
-   ],
-   "columns": [
-    "Id",
-    "HUBId",
-    "DistributorId",
-    "CVOId",
-    "VehicleId",
     "DriverId",
-    "EntityId",
-    "UserId",
-    "ActENUM",
-    "PermitIssuerId",
-    "PermitTypeId",
-    "Code",
+    "Id",
+    "VehicleDriverId",
+    "VehicleId",
+    "jDriverId",
+    "ScheduleId",
     "IssuedDate",
+    "ExpiryDate",
     "RecordKey",
     "CreatedAt_UTC",
     "CreatedBy",
     "ModifiedAt_UTC",
     "ModifiedBy",
-    "RecordDeleted",
-    "CVOTitle",
-    "DistributorTitle",
-    "EntityTitle",
-    "HUBTitle",
-    "PermitIssuerTitle",
-    "PermitTypeTitle",
-    "Firstname_fsx",
-    "Lastname_fsx",
-    "Username",
-    "Email_fsx",
-    "CellPhone_fsx"
+    "RecordDeleted"
    ],
    "unionBranches": 1,
    "ctes": 0,
    "groupBy": false,
    "plainRows": true,
-   "definition": "select `j`.`Id` AS `Id`,`j`.`HUBId` AS `HUBId`,`j`.`DistributorId` AS `DistributorId`,`j`.`CVOId` AS `CVOId`,`j`.`VehicleId` AS `VehicleId`,`j`.`DriverId` AS `DriverId`,`j`.`EntityId` AS `EntityId`,`j`.`UserId` AS `UserId`,`j`.`ActENUM` AS `ActENUM`,`j`.`PermitIssuerId` AS `PermitIssuerId`,`j`.`PermitTypeId` AS `PermitTypeId`,`j`.`Code` AS `Code`,`j`.`IssuedDate` AS `IssuedDate`,`j`.`RecordKey` AS `RecordKey`,`j`.`CreatedAt_UTC` AS `CreatedAt_UTC`,`j`.`CreatedBy` AS `CreatedBy`,`j`.`ModifiedAt_UTC` AS `ModifiedAt_UTC`,`j`.`ModifiedBy` AS `ModifiedBy`,`j`.`RecordDeleted` AS `RecordDeleted`,`h0e`.`Title` AS `CVOTitle`,`h1e`.`Title` AS `DistributorTitle`,`h3`.`Title` AS `EntityTitle`,`h4e`.`Title` AS `HUBTitle`,`h5e`.`Title` AS `PermitIssuerTitle`,`h6`.`Title` AS `PermitTypeTitle`,`h7`.`Firstname_fsx` AS `Firstname_fsx`,`h7`.`Lastname_fsx` AS `Lastname_fsx`,`h7`.`Username` AS `Username`,`h7`.`Email_fsx` AS `Email_fsx`,`h7`.`CellPhone_fsx` AS `CellPhone_fsx` from (((((((((((`HBloxTMSGD_DEV01`.`H_Permits` `j` left join `HBloxTMSGD_DEV01`.`H_CVOs` `h0` on((`h0`.`Id` = `j`.`CVOId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_EntityProfile` `h0e` on((`h0e`.`Id` = `h0`.`EntityId`))) left join `HBloxTMSGD_DEV01`.`H_Distributors` `h1` on((`h1`.`Id` = `j`.`DistributorId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_EntityProfile` `h1e` on((`h1e`.`Id` = `h1`.`EntityId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_EntityProfile` `h3` on((`h3`.`Id` = `j`.`EntityId`))) left join `HBloxTMSGD_DEV01`.`H_HUBs` `h4` on((`h4`.`Id` = `j`.`HUBId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_EntityProfile` `h4e` on((`h4e`.`Id` = `h4`.`EntityId`))) left join `HBloxTMSGD_DEV01`.`H_PermitIssuers` `h5` on((`h5`.`Id` = `j`.`PermitIssuerId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_EntityProfile` `h5e` on((`h5e`.`Id` = `h5`.`EntityId`))) left join `HBloxTMSGD_DEV01`.`H_PermitTypes` `h6` on((`h6`.`Id` = `j`.`PermitTypeId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_Synced_UserInfo` `h7` on((`h7`.`Id` = `j`.`UserId`))) where ((0 <> `j`.`RecordDeleted`) is not true)"
+   "definition": "select `x`.`DriverId` AS `DriverId`,`j`.`Id` AS `Id`,`j`.`VehicleDriverId` AS `VehicleDriverId`,`j`.`VehicleId` AS `VehicleId`,`j`.`DriverId` AS `jDriverId`,`j`.`ScheduleId` AS `ScheduleId`,`j`.`IssuedDate` AS `IssuedDate`,`j`.`ExpiryDate` AS `ExpiryDate`,`j`.`RecordKey` AS `RecordKey`,`j`.`CreatedAt_UTC` AS `CreatedAt_UTC`,`j`.`CreatedBy` AS `CreatedBy`,`j`.`ModifiedAt_UTC` AS `ModifiedAt_UTC`,`j`.`ModifiedBy` AS `ModifiedBy`,`j`.`RecordDeleted` AS `RecordDeleted` from (`HBloxTMSGD_DEV01`.`H_VehicleDriversLog` `j` join `HBloxTMSGD_DEV01`.`H_VehicleDrivers` `x` on((`x`.`Id` = `j`.`VehicleDriverId`))) where ((0 <> `x`.`RecordDeleted`) is not true)"
   },
   {
    "view": "Vi_SPC_EntityRequestBases",
@@ -14521,6 +15721,52 @@
    "definition": "select `j`.`Id` AS `Id`,`j`.`EntityId` AS `EntityId`,`j`.`PermittedActENUM` AS `PermittedActENUM`,`j`.`ScenarioId` AS `ScenarioId`,`j`.`RecordKey` AS `RecordKey`,`j`.`CreatedAt_UTC` AS `CreatedAt_UTC`,`j`.`CreatedBy` AS `CreatedBy`,`j`.`ModifiedAt_UTC` AS `ModifiedAt_UTC`,`j`.`ModifiedBy` AS `ModifiedBy`,`j`.`RecordDeleted` AS `RecordDeleted`,`h0`.`Title` AS `EntityTitle`,`h1e`.`Title` AS `ScenarioTitle` from (((`HBloxTMSGD_DEV01`.`H_AAA_EntityScenarios` `j` left join `HBloxTMSGD_DEV01`.`H_AAA_EntityProfile` `h0` on((`h0`.`Id` = `j`.`EntityId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_Scenarios` `h1` on((`h1`.`Id` = `j`.`ScenarioId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_EntityProfile` `h1e` on((`h1e`.`Id` = `h1`.`ClientEntityId`))) where ((0 <> `j`.`RecordDeleted`) is not true)"
   },
   {
+   "view": "Vi_SPC_HUBActorConfigs",
+   "cell": "Vi_SPC_HUBActorConfigs",
+   "modelled": false,
+   "mode": "rule",
+   "tables": [
+    "H_AAA_EntityProfile",
+    "H_AAA_Scenarios",
+    "H_AAA_Synced_UserInfo",
+    "H_CFG_ActionConfigBases",
+    "H_CFG_ActorConfigs",
+    "H_HUBs"
+   ],
+   "columns": [
+    "ActorId",
+    "Id",
+    "EntityId",
+    "VehicleId",
+    "UserId",
+    "ActENUM",
+    "ScenarioId",
+    "ConfigBaseId",
+    "Value",
+    "IsOverridable",
+    "SkipsRowScoping",
+    "Signature",
+    "CreatedAt_UTC",
+    "CreatedBy",
+    "ModifiedAt_UTC",
+    "ModifiedBy",
+    "RecordDeleted",
+    "ConfigBaseCode",
+    "EntityTitle",
+    "ScenarioTitle",
+    "Firstname_fsx",
+    "Lastname_fsx",
+    "Username",
+    "Email_fsx",
+    "CellPhone_fsx"
+   ],
+   "unionBranches": 1,
+   "ctes": 0,
+   "groupBy": false,
+   "plainRows": true,
+   "definition": "select `r`.`Id` AS `ActorId`,`j`.`Id` AS `Id`,`j`.`EntityId` AS `EntityId`,`j`.`VehicleId` AS `VehicleId`,`j`.`UserId` AS `UserId`,`j`.`ActENUM` AS `ActENUM`,`j`.`ScenarioId` AS `ScenarioId`,`j`.`ConfigBaseId` AS `ConfigBaseId`,`j`.`Value` AS `Value`,`j`.`IsOverridable` AS `IsOverridable`,`j`.`SkipsRowScoping` AS `SkipsRowScoping`,`j`.`Signature` AS `Signature`,`j`.`CreatedAt_UTC` AS `CreatedAt_UTC`,`j`.`CreatedBy` AS `CreatedBy`,`j`.`ModifiedAt_UTC` AS `ModifiedAt_UTC`,`j`.`ModifiedBy` AS `ModifiedBy`,`j`.`RecordDeleted` AS `RecordDeleted`,`h0`.`Code` AS `ConfigBaseCode`,`h1`.`Title` AS `EntityTitle`,`h2e`.`Title` AS `ScenarioTitle`,`h3`.`Firstname_fsx` AS `Firstname_fsx`,`h3`.`Lastname_fsx` AS `Lastname_fsx`,`h3`.`Username` AS `Username`,`h3`.`Email_fsx` AS `Email_fsx`,`h3`.`CellPhone_fsx` AS `CellPhone_fsx` from ((((((`HBloxTMSGD_DEV01`.`H_CFG_ActorConfigs` `j` join `HBloxTMSGD_DEV01`.`H_HUBs` `r` on(((`r`.`EntityId` = `j`.`EntityId`) and (`j`.`ActENUM` = 2)))) left join `HBloxTMSGD_DEV01`.`H_CFG_ActionConfigBases` `h0` on((`h0`.`Id` = `j`.`ConfigBaseId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_EntityProfile` `h1` on((`h1`.`Id` = `j`.`EntityId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_Scenarios` `h2` on((`h2`.`Id` = `j`.`ScenarioId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_EntityProfile` `h2e` on((`h2e`.`Id` = `h2`.`ClientEntityId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_Synced_UserInfo` `h3` on((`h3`.`Id` = `j`.`UserId`))) where (((0 <> `j`.`RecordDeleted`) is not true) and ((0 <> `r`.`RecordDeleted`) is not true))"
+  },
+  {
    "view": "Vi_SPC_HUBDistributors",
    "cell": "Vi_SPC_HUBDistributors",
    "modelled": false,
@@ -14554,6 +15800,37 @@
    "groupBy": false,
    "plainRows": true,
    "definition": "select `j`.`Id` AS `LinkId`,`j`.`DistributorId` AS `DistributorId`,`j`.`HUBId` AS `HUBId`,`j`.`ParticipationCategory` AS `ParticipationCategory`,`j`.`ScheduleId` AS `ScheduleId`,`j`.`IssuedDate` AS `IssuedDate`,`j`.`ExpiryDate` AS `ExpiryDate`,`j`.`RecordKey` AS `LinkRecordKey`,`rel`.`Id` AS `Id`,`rel`.`EntityId` AS `EntityId`,`rel`.`RecordKey` AS `RecordKey`,`rel`.`CreatedAt_UTC` AS `CreatedAt_UTC`,`rel`.`CreatedBy` AS `CreatedBy`,`rel`.`ModifiedAt_UTC` AS `ModifiedAt_UTC`,`rel`.`ModifiedBy` AS `ModifiedBy`,`rel`.`RecordDeleted` AS `RecordDeleted`,`rh0`.`Title` AS `EntityTitle` from ((`HBloxTMSGD_DEV01`.`H_HUBDistributors` `j` join `HBloxTMSGD_DEV01`.`H_Distributors` `rel` on((`rel`.`Id` = `j`.`DistributorId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_EntityProfile` `rh0` on((`rh0`.`Id` = `rel`.`EntityId`))) where (((0 <> `j`.`RecordDeleted`) is not true) and ((0 <> `rel`.`RecordDeleted`) is not true))"
+  },
+  {
+   "view": "Vi_SPC_HUBDistributorsAudit",
+   "cell": "Vi_SPC_HUBDistributorsAudit",
+   "modelled": false,
+   "mode": "rule",
+   "tables": [
+    "H_HUBDistributors"
+   ],
+   "columns": [
+    "HUBId",
+    "Id",
+    "HUBDistributorId",
+    "DistributorId",
+    "jHUBId",
+    "ParticipationCategory",
+    "ScheduleId",
+    "IssuedDate",
+    "ExpiryDate",
+    "RecordKey",
+    "CreatedAt_UTC",
+    "CreatedBy",
+    "ModifiedAt_UTC",
+    "ModifiedBy",
+    "RecordDeleted"
+   ],
+   "unionBranches": 1,
+   "ctes": 0,
+   "groupBy": false,
+   "plainRows": true,
+   "definition": "select `x`.`HUBId` AS `HUBId`,`j`.`Id` AS `Id`,`j`.`HUBDistributorId` AS `HUBDistributorId`,`j`.`DistributorId` AS `DistributorId`,`j`.`HUBId` AS `jHUBId`,`j`.`ParticipationCategory` AS `ParticipationCategory`,`j`.`ScheduleId` AS `ScheduleId`,`j`.`IssuedDate` AS `IssuedDate`,`j`.`ExpiryDate` AS `ExpiryDate`,`j`.`RecordKey` AS `RecordKey`,`j`.`CreatedAt_UTC` AS `CreatedAt_UTC`,`j`.`CreatedBy` AS `CreatedBy`,`j`.`ModifiedAt_UTC` AS `ModifiedAt_UTC`,`j`.`ModifiedBy` AS `ModifiedBy`,`j`.`RecordDeleted` AS `RecordDeleted` from (`HBloxTMSGD_DEV01`.`H_HUBDistributorsLog` `j` join `HBloxTMSGD_DEV01`.`H_HUBDistributors` `x` on((`x`.`Id` = `j`.`HUBDistributorId`))) where ((0 <> `x`.`RecordDeleted`) is not true)"
   },
   {
    "view": "Vi_SPC_HUBListSummary",
@@ -14659,6 +15936,52 @@
    "groupBy": false,
    "plainRows": true,
    "definition": "select `m`.`Id` AS `Id`,`m`.`EntityId` AS `EntityId`,`m`.`RecordKey` AS `RecordKey`,`m`.`CreatedAt_UTC` AS `CreatedAt_UTC`,`m`.`CreatedBy` AS `CreatedBy`,`m`.`ModifiedAt_UTC` AS `ModifiedAt_UTC`,`m`.`ModifiedBy` AS `ModifiedBy`,`m`.`RecordDeleted` AS `RecordDeleted`,`h0`.`Title` AS `EntityTitle` from (`HBloxTMSGD_DEV01`.`H_HUBs` `m` left join `HBloxTMSGD_DEV01`.`H_AAA_EntityProfile` `h0` on((`h0`.`Id` = `m`.`EntityId`))) where ((0 <> `m`.`RecordDeleted`) is not true)"
+  },
+  {
+   "view": "Vi_SPC_PermitIssuerActorConfigs",
+   "cell": "Vi_SPC_PermitIssuerActorConfigs",
+   "modelled": false,
+   "mode": "rule",
+   "tables": [
+    "H_AAA_EntityProfile",
+    "H_AAA_Scenarios",
+    "H_AAA_Synced_UserInfo",
+    "H_CFG_ActionConfigBases",
+    "H_CFG_ActorConfigs",
+    "H_PermitIssuers"
+   ],
+   "columns": [
+    "ActorId",
+    "Id",
+    "EntityId",
+    "VehicleId",
+    "UserId",
+    "ActENUM",
+    "ScenarioId",
+    "ConfigBaseId",
+    "Value",
+    "IsOverridable",
+    "SkipsRowScoping",
+    "Signature",
+    "CreatedAt_UTC",
+    "CreatedBy",
+    "ModifiedAt_UTC",
+    "ModifiedBy",
+    "RecordDeleted",
+    "ConfigBaseCode",
+    "EntityTitle",
+    "ScenarioTitle",
+    "Firstname_fsx",
+    "Lastname_fsx",
+    "Username",
+    "Email_fsx",
+    "CellPhone_fsx"
+   ],
+   "unionBranches": 1,
+   "ctes": 0,
+   "groupBy": false,
+   "plainRows": true,
+   "definition": "select `r`.`Id` AS `ActorId`,`j`.`Id` AS `Id`,`j`.`EntityId` AS `EntityId`,`j`.`VehicleId` AS `VehicleId`,`j`.`UserId` AS `UserId`,`j`.`ActENUM` AS `ActENUM`,`j`.`ScenarioId` AS `ScenarioId`,`j`.`ConfigBaseId` AS `ConfigBaseId`,`j`.`Value` AS `Value`,`j`.`IsOverridable` AS `IsOverridable`,`j`.`SkipsRowScoping` AS `SkipsRowScoping`,`j`.`Signature` AS `Signature`,`j`.`CreatedAt_UTC` AS `CreatedAt_UTC`,`j`.`CreatedBy` AS `CreatedBy`,`j`.`ModifiedAt_UTC` AS `ModifiedAt_UTC`,`j`.`ModifiedBy` AS `ModifiedBy`,`j`.`RecordDeleted` AS `RecordDeleted`,`h0`.`Code` AS `ConfigBaseCode`,`h1`.`Title` AS `EntityTitle`,`h2e`.`Title` AS `ScenarioTitle`,`h3`.`Firstname_fsx` AS `Firstname_fsx`,`h3`.`Lastname_fsx` AS `Lastname_fsx`,`h3`.`Username` AS `Username`,`h3`.`Email_fsx` AS `Email_fsx`,`h3`.`CellPhone_fsx` AS `CellPhone_fsx` from ((((((`HBloxTMSGD_DEV01`.`H_CFG_ActorConfigs` `j` join `HBloxTMSGD_DEV01`.`H_PermitIssuers` `r` on(((`r`.`EntityId` = `j`.`EntityId`) and (`j`.`ActENUM` = 1)))) left join `HBloxTMSGD_DEV01`.`H_CFG_ActionConfigBases` `h0` on((`h0`.`Id` = `j`.`ConfigBaseId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_EntityProfile` `h1` on((`h1`.`Id` = `j`.`EntityId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_Scenarios` `h2` on((`h2`.`Id` = `j`.`ScenarioId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_EntityProfile` `h2e` on((`h2e`.`Id` = `h2`.`ClientEntityId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_Synced_UserInfo` `h3` on((`h3`.`Id` = `j`.`UserId`))) where (((0 <> `j`.`RecordDeleted`) is not true) and ((0 <> `r`.`RecordDeleted`) is not true))"
   },
   {
    "view": "Vi_SPC_PermitIssuerListSummary",
@@ -14938,46 +16261,42 @@
    "definition": "select `m`.`Id` AS `Id`,`m`.`RequestId` AS `RequestId`,`m`.`RequesteeUserId` AS `RequesteeUserId`,`m`.`RequesteeEntityId` AS `RequesteeEntityId`,`m`.`Status` AS `Status`,`m`.`StatusReason` AS `StatusReason`,`m`.`CreatedAt_UTC` AS `CreatedAt_UTC`,`m`.`CreatedBy` AS `CreatedBy`,`m`.`ModifiedAt_UTC` AS `ModifiedAt_UTC`,`m`.`ModifiedBy` AS `ModifiedBy`,`m`.`RecordDeleted` AS `RecordDeleted`,`h0e`.`Title` AS `RequestTitle`,`h1`.`Title` AS `RequesteeEntityTitle`,`h2`.`Firstname_fsx` AS `Firstname_fsx`,`h2`.`Lastname_fsx` AS `Lastname_fsx`,`h2`.`Username` AS `Username`,`h2`.`Email_fsx` AS `Email_fsx`,`h2`.`CellPhone_fsx` AS `CellPhone_fsx` from ((((`HBloxTMSGD_DEV01`.`H_RequestStatuses` `m` left join `HBloxTMSGD_DEV01`.`H_RequestBases` `h0` on((`h0`.`Id` = `m`.`RequestId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_EntityProfile` `h0e` on((`h0e`.`Id` = `h0`.`RequesterEntityId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_EntityProfile` `h1` on((`h1`.`Id` = `m`.`RequesteeEntityId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_Synced_UserInfo` `h2` on((`h2`.`Id` = `m`.`RequesteeUserId`))) where ((0 <> `m`.`RecordDeleted`) is not true)"
   },
   {
-   "view": "Vi_SPC_UserPermits",
-   "cell": "Vi_SPC_UserPermits",
+   "view": "Vi_SPC_UserApplicationProfile",
+   "cell": "Vi_SPC_UserApplicationProfile",
    "modelled": false,
    "mode": "rule",
    "tables": [
-    "H_AAA_EntityProfile",
     "H_AAA_Synced_UserInfo",
-    "H_CVOs",
-    "H_Distributors",
-    "H_HUBs",
-    "H_PermitIssuers",
-    "H_PermitTypes",
-    "H_Permits"
+    "H_AAA_UserProfile"
    ],
    "columns": [
     "Id",
-    "HUBId",
-    "DistributorId",
-    "CVOId",
-    "VehicleId",
-    "DriverId",
-    "EntityId",
     "UserId",
-    "ActENUM",
-    "PermitIssuerId",
-    "PermitTypeId",
-    "Code",
-    "IssuedDate",
+    "Address_fsx",
+    "City",
+    "Province",
+    "Country",
+    "Language",
+    "TimeZone",
+    "Currency",
+    "SignatureUri",
+    "PhotoUri",
+    "PostalCode_fsx",
+    "BirthDate_fsx",
+    "Notification_SMS_fsx",
+    "Notification_SMSConfirmed",
+    "Notification_Phone_fsx",
+    "Notification_PhoneConfirmed",
+    "Notification_Email_fsx",
+    "Notification_EmailConfirmed",
+    "Notification_WhatsApp_fsx",
+    "Notification_WhatsAppConfirmed",
     "RecordKey",
     "CreatedAt_UTC",
     "CreatedBy",
     "ModifiedAt_UTC",
     "ModifiedBy",
     "RecordDeleted",
-    "CVOTitle",
-    "DistributorTitle",
-    "EntityTitle",
-    "HUBTitle",
-    "PermitIssuerTitle",
-    "PermitTypeTitle",
     "Firstname_fsx",
     "Lastname_fsx",
     "Username",
@@ -14988,7 +16307,83 @@
    "ctes": 0,
    "groupBy": false,
    "plainRows": true,
-   "definition": "select `j`.`Id` AS `Id`,`j`.`HUBId` AS `HUBId`,`j`.`DistributorId` AS `DistributorId`,`j`.`CVOId` AS `CVOId`,`j`.`VehicleId` AS `VehicleId`,`j`.`DriverId` AS `DriverId`,`j`.`EntityId` AS `EntityId`,`j`.`UserId` AS `UserId`,`j`.`ActENUM` AS `ActENUM`,`j`.`PermitIssuerId` AS `PermitIssuerId`,`j`.`PermitTypeId` AS `PermitTypeId`,`j`.`Code` AS `Code`,`j`.`IssuedDate` AS `IssuedDate`,`j`.`RecordKey` AS `RecordKey`,`j`.`CreatedAt_UTC` AS `CreatedAt_UTC`,`j`.`CreatedBy` AS `CreatedBy`,`j`.`ModifiedAt_UTC` AS `ModifiedAt_UTC`,`j`.`ModifiedBy` AS `ModifiedBy`,`j`.`RecordDeleted` AS `RecordDeleted`,`h0e`.`Title` AS `CVOTitle`,`h1e`.`Title` AS `DistributorTitle`,`h3`.`Title` AS `EntityTitle`,`h4e`.`Title` AS `HUBTitle`,`h5e`.`Title` AS `PermitIssuerTitle`,`h6`.`Title` AS `PermitTypeTitle`,`h7`.`Firstname_fsx` AS `Firstname_fsx`,`h7`.`Lastname_fsx` AS `Lastname_fsx`,`h7`.`Username` AS `Username`,`h7`.`Email_fsx` AS `Email_fsx`,`h7`.`CellPhone_fsx` AS `CellPhone_fsx` from (((((((((((`HBloxTMSGD_DEV01`.`H_Permits` `j` left join `HBloxTMSGD_DEV01`.`H_CVOs` `h0` on((`h0`.`Id` = `j`.`CVOId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_EntityProfile` `h0e` on((`h0e`.`Id` = `h0`.`EntityId`))) left join `HBloxTMSGD_DEV01`.`H_Distributors` `h1` on((`h1`.`Id` = `j`.`DistributorId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_EntityProfile` `h1e` on((`h1e`.`Id` = `h1`.`EntityId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_EntityProfile` `h3` on((`h3`.`Id` = `j`.`EntityId`))) left join `HBloxTMSGD_DEV01`.`H_HUBs` `h4` on((`h4`.`Id` = `j`.`HUBId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_EntityProfile` `h4e` on((`h4e`.`Id` = `h4`.`EntityId`))) left join `HBloxTMSGD_DEV01`.`H_PermitIssuers` `h5` on((`h5`.`Id` = `j`.`PermitIssuerId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_EntityProfile` `h5e` on((`h5e`.`Id` = `h5`.`EntityId`))) left join `HBloxTMSGD_DEV01`.`H_PermitTypes` `h6` on((`h6`.`Id` = `j`.`PermitTypeId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_Synced_UserInfo` `h7` on((`h7`.`Id` = `j`.`UserId`))) where ((0 <> `j`.`RecordDeleted`) is not true)"
+   "definition": "select `j`.`Id` AS `Id`,`j`.`UserId` AS `UserId`,`j`.`Address_fsx` AS `Address_fsx`,`j`.`City` AS `City`,`j`.`Province` AS `Province`,`j`.`Country` AS `Country`,`j`.`Language` AS `Language`,`j`.`TimeZone` AS `TimeZone`,`j`.`Currency` AS `Currency`,`j`.`SignatureUri` AS `SignatureUri`,`j`.`PhotoUri` AS `PhotoUri`,`j`.`PostalCode_fsx` AS `PostalCode_fsx`,`j`.`BirthDate_fsx` AS `BirthDate_fsx`,`j`.`Notification_SMS_fsx` AS `Notification_SMS_fsx`,`j`.`Notification_SMSConfirmed` AS `Notification_SMSConfirmed`,`j`.`Notification_Phone_fsx` AS `Notification_Phone_fsx`,`j`.`Notification_PhoneConfirmed` AS `Notification_PhoneConfirmed`,`j`.`Notification_Email_fsx` AS `Notification_Email_fsx`,`j`.`Notification_EmailConfirmed` AS `Notification_EmailConfirmed`,`j`.`Notification_WhatsApp_fsx` AS `Notification_WhatsApp_fsx`,`j`.`Notification_WhatsAppConfirmed` AS `Notification_WhatsAppConfirmed`,`j`.`RecordKey` AS `RecordKey`,`j`.`CreatedAt_UTC` AS `CreatedAt_UTC`,`j`.`CreatedBy` AS `CreatedBy`,`j`.`ModifiedAt_UTC` AS `ModifiedAt_UTC`,`j`.`ModifiedBy` AS `ModifiedBy`,`j`.`RecordDeleted` AS `RecordDeleted`,`h0`.`Firstname_fsx` AS `Firstname_fsx`,`h0`.`Lastname_fsx` AS `Lastname_fsx`,`h0`.`Username` AS `Username`,`h0`.`Email_fsx` AS `Email_fsx`,`h0`.`CellPhone_fsx` AS `CellPhone_fsx` from (`HBloxTMSGD_DEV01`.`H_AAA_UserProfile` `j` left join `HBloxTMSGD_DEV01`.`H_AAA_Synced_UserInfo` `h0` on((`h0`.`Id` = `j`.`UserId`))) where ((0 <> `j`.`RecordDeleted`) is not true)"
+  },
+  {
+   "view": "Vi_SPC_UserApplicationProfileAudit",
+   "cell": "Vi_SPC_UserApplicationProfileAudit",
+   "modelled": false,
+   "mode": "rule",
+   "tables": [
+    "H_AAA_UserProfile"
+   ],
+   "columns": [
+    "UserId",
+    "Id",
+    "UserProfileId",
+    "jUserId",
+    "Address_fsx",
+    "City",
+    "Province",
+    "Country",
+    "Language",
+    "TimeZone",
+    "Currency",
+    "SignatureUri",
+    "PhotoUri",
+    "PostalCode_fsx",
+    "BirthDate_fsx",
+    "Notification_SMS_fsx",
+    "Notification_SMSConfirmed",
+    "Notification_Phone_fsx",
+    "Notification_PhoneConfirmed",
+    "Notification_Email_fsx",
+    "Notification_EmailConfirmed",
+    "Notification_WhatsApp_fsx",
+    "Notification_WhatsAppConfirmed",
+    "RecordKey",
+    "CreatedAt_UTC",
+    "CreatedBy",
+    "ModifiedAt_UTC",
+    "ModifiedBy",
+    "RecordDeleted"
+   ],
+   "unionBranches": 1,
+   "ctes": 0,
+   "groupBy": false,
+   "plainRows": true,
+   "definition": "select `x`.`UserId` AS `UserId`,`j`.`Id` AS `Id`,`j`.`UserProfileId` AS `UserProfileId`,`j`.`UserId` AS `jUserId`,`j`.`Address_fsx` AS `Address_fsx`,`j`.`City` AS `City`,`j`.`Province` AS `Province`,`j`.`Country` AS `Country`,`j`.`Language` AS `Language`,`j`.`TimeZone` AS `TimeZone`,`j`.`Currency` AS `Currency`,`j`.`SignatureUri` AS `SignatureUri`,`j`.`PhotoUri` AS `PhotoUri`,`j`.`PostalCode_fsx` AS `PostalCode_fsx`,`j`.`BirthDate_fsx` AS `BirthDate_fsx`,`j`.`Notification_SMS_fsx` AS `Notification_SMS_fsx`,`j`.`Notification_SMSConfirmed` AS `Notification_SMSConfirmed`,`j`.`Notification_Phone_fsx` AS `Notification_Phone_fsx`,`j`.`Notification_PhoneConfirmed` AS `Notification_PhoneConfirmed`,`j`.`Notification_Email_fsx` AS `Notification_Email_fsx`,`j`.`Notification_EmailConfirmed` AS `Notification_EmailConfirmed`,`j`.`Notification_WhatsApp_fsx` AS `Notification_WhatsApp_fsx`,`j`.`Notification_WhatsAppConfirmed` AS `Notification_WhatsAppConfirmed`,`j`.`RecordKey` AS `RecordKey`,`j`.`CreatedAt_UTC` AS `CreatedAt_UTC`,`j`.`CreatedBy` AS `CreatedBy`,`j`.`ModifiedAt_UTC` AS `ModifiedAt_UTC`,`j`.`ModifiedBy` AS `ModifiedBy`,`j`.`RecordDeleted` AS `RecordDeleted` from (`HBloxTMSGD_DEV01`.`H_AAA_UserProfileLog` `j` join `HBloxTMSGD_DEV01`.`H_AAA_UserProfile` `x` on((`x`.`Id` = `j`.`UserProfileId`))) where ((0 <> `x`.`RecordDeleted`) is not true)"
+  },
+  {
+   "view": "Vi_SPC_UserAppSettings",
+   "cell": "Vi_SPC_UserAppSettings",
+   "modelled": false,
+   "mode": "rule",
+   "tables": [
+    "H_AAA_Synced_UserInfo",
+    "H_AAA_UserAppSettings"
+   ],
+   "columns": [
+    "Id",
+    "UserId",
+    "AppClientId",
+    "Setting_fsx",
+    "CreatedAt_UTC",
+    "CreatedBy",
+    "ModifiedAt_UTC",
+    "ModifiedBy",
+    "RecordDeleted",
+    "Firstname_fsx",
+    "Lastname_fsx",
+    "Username",
+    "Email_fsx",
+    "CellPhone_fsx"
+   ],
+   "unionBranches": 1,
+   "ctes": 0,
+   "groupBy": false,
+   "plainRows": true,
+   "definition": "select `j`.`Id` AS `Id`,`j`.`UserId` AS `UserId`,`j`.`AppClientId` AS `AppClientId`,`j`.`Setting_fsx` AS `Setting_fsx`,`j`.`CreatedAt_UTC` AS `CreatedAt_UTC`,`j`.`CreatedBy` AS `CreatedBy`,`j`.`ModifiedAt_UTC` AS `ModifiedAt_UTC`,`j`.`ModifiedBy` AS `ModifiedBy`,`j`.`RecordDeleted` AS `RecordDeleted`,`h1`.`Firstname_fsx` AS `Firstname_fsx`,`h1`.`Lastname_fsx` AS `Lastname_fsx`,`h1`.`Username` AS `Username`,`h1`.`Email_fsx` AS `Email_fsx`,`h1`.`CellPhone_fsx` AS `CellPhone_fsx` from (`HBloxTMSGD_DEV01`.`H_AAA_UserAppSettings` `j` left join `HBloxTMSGD_DEV01`.`H_AAA_Synced_UserInfo` `h1` on((`h1`.`Id` = `j`.`UserId`))) where ((0 <> `j`.`RecordDeleted`) is not true)"
   },
   {
    "view": "Vi_SPC_UserRequestBases",
@@ -15116,6 +16511,36 @@
    "definition": "select `j`.`Id` AS `LinkId`,`j`.`CVOId` AS `CVOId`,`j`.`VehicleId` AS `VehicleId`,`j`.`ScheduleId` AS `ScheduleId`,`j`.`IssuedDate` AS `IssuedDate`,`j`.`ExpiryDate` AS `ExpiryDate`,`j`.`RecordKey` AS `LinkRecordKey`,`rel`.`Id` AS `Id`,`rel`.`EntityId` AS `EntityId`,`rel`.`UserId` AS `UserId`,`rel`.`RecordKey` AS `RecordKey`,`rel`.`CreatedAt_UTC` AS `CreatedAt_UTC`,`rel`.`CreatedBy` AS `CreatedBy`,`rel`.`ModifiedAt_UTC` AS `ModifiedAt_UTC`,`rel`.`ModifiedBy` AS `ModifiedBy`,`rel`.`RecordDeleted` AS `RecordDeleted`,`rh0`.`Title` AS `EntityTitle`,`rh1`.`Firstname_fsx` AS `Firstname_fsx`,`rh1`.`Lastname_fsx` AS `Lastname_fsx`,`rh1`.`Username` AS `Username`,`rh1`.`Email_fsx` AS `Email_fsx`,`rh1`.`CellPhone_fsx` AS `CellPhone_fsx` from (((`HBloxTMSGD_DEV01`.`H_CVOVehicles` `j` join `HBloxTMSGD_DEV01`.`H_CVOs` `rel` on((`rel`.`Id` = `j`.`CVOId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_EntityProfile` `rh0` on((`rh0`.`Id` = `rel`.`EntityId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_Synced_UserInfo` `rh1` on((`rh1`.`Id` = `rel`.`UserId`))) where (((0 <> `j`.`RecordDeleted`) is not true) and ((0 <> `rel`.`RecordDeleted`) is not true))"
   },
   {
+   "view": "Vi_SPC_VehicleCVOsAudit",
+   "cell": "Vi_SPC_VehicleCVOsAudit",
+   "modelled": false,
+   "mode": "rule",
+   "tables": [
+    "H_CVOVehicles"
+   ],
+   "columns": [
+    "VehicleId",
+    "Id",
+    "CVOVehicleId",
+    "CVOId",
+    "jVehicleId",
+    "ScheduleId",
+    "IssuedDate",
+    "ExpiryDate",
+    "RecordKey",
+    "CreatedAt_UTC",
+    "CreatedBy",
+    "ModifiedAt_UTC",
+    "ModifiedBy",
+    "RecordDeleted"
+   ],
+   "unionBranches": 1,
+   "ctes": 0,
+   "groupBy": false,
+   "plainRows": true,
+   "definition": "select `x`.`VehicleId` AS `VehicleId`,`j`.`Id` AS `Id`,`j`.`CVOVehicleId` AS `CVOVehicleId`,`j`.`CVOId` AS `CVOId`,`j`.`VehicleId` AS `jVehicleId`,`j`.`ScheduleId` AS `ScheduleId`,`j`.`IssuedDate` AS `IssuedDate`,`j`.`ExpiryDate` AS `ExpiryDate`,`j`.`RecordKey` AS `RecordKey`,`j`.`CreatedAt_UTC` AS `CreatedAt_UTC`,`j`.`CreatedBy` AS `CreatedBy`,`j`.`ModifiedAt_UTC` AS `ModifiedAt_UTC`,`j`.`ModifiedBy` AS `ModifiedBy`,`j`.`RecordDeleted` AS `RecordDeleted` from (`HBloxTMSGD_DEV01`.`H_CVOVehiclesLog` `j` join `HBloxTMSGD_DEV01`.`H_CVOVehicles` `x` on((`x`.`Id` = `j`.`CVOVehicleId`))) where ((0 <> `x`.`RecordDeleted`) is not true)"
+  },
+  {
    "view": "Vi_SPC_VehicleDrivers",
    "cell": "Vi_SPC_VehicleDrivers",
    "modelled": false,
@@ -15154,6 +16579,36 @@
    "definition": "select `j`.`Id` AS `LinkId`,`j`.`VehicleId` AS `VehicleId`,`j`.`DriverId` AS `DriverId`,`j`.`ScheduleId` AS `ScheduleId`,`j`.`IssuedDate` AS `IssuedDate`,`j`.`ExpiryDate` AS `ExpiryDate`,`j`.`RecordKey` AS `LinkRecordKey`,`rel`.`Id` AS `Id`,`rel`.`UserId` AS `UserId`,`rel`.`RecordKey` AS `RecordKey`,`rel`.`CreatedAt_UTC` AS `CreatedAt_UTC`,`rel`.`CreatedBy` AS `CreatedBy`,`rel`.`ModifiedAt_UTC` AS `ModifiedAt_UTC`,`rel`.`ModifiedBy` AS `ModifiedBy`,`rel`.`RecordDeleted` AS `RecordDeleted`,`rh0`.`Firstname_fsx` AS `Firstname_fsx`,`rh0`.`Lastname_fsx` AS `Lastname_fsx`,`rh0`.`Username` AS `Username`,`rh0`.`Email_fsx` AS `Email_fsx`,`rh0`.`CellPhone_fsx` AS `CellPhone_fsx` from ((`HBloxTMSGD_DEV01`.`H_VehicleDrivers` `j` join `HBloxTMSGD_DEV01`.`H_Drivers` `rel` on((`rel`.`Id` = `j`.`DriverId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_Synced_UserInfo` `rh0` on((`rh0`.`Id` = `rel`.`UserId`))) where (((0 <> `j`.`RecordDeleted`) is not true) and ((0 <> `rel`.`RecordDeleted`) is not true))"
   },
   {
+   "view": "Vi_SPC_VehicleDriversAudit",
+   "cell": "Vi_SPC_VehicleDriversAudit",
+   "modelled": false,
+   "mode": "rule",
+   "tables": [
+    "H_VehicleDrivers"
+   ],
+   "columns": [
+    "VehicleId",
+    "Id",
+    "VehicleDriverId",
+    "jVehicleId",
+    "DriverId",
+    "ScheduleId",
+    "IssuedDate",
+    "ExpiryDate",
+    "RecordKey",
+    "CreatedAt_UTC",
+    "CreatedBy",
+    "ModifiedAt_UTC",
+    "ModifiedBy",
+    "RecordDeleted"
+   ],
+   "unionBranches": 1,
+   "ctes": 0,
+   "groupBy": false,
+   "plainRows": true,
+   "definition": "select `x`.`VehicleId` AS `VehicleId`,`j`.`Id` AS `Id`,`j`.`VehicleDriverId` AS `VehicleDriverId`,`j`.`VehicleId` AS `jVehicleId`,`j`.`DriverId` AS `DriverId`,`j`.`ScheduleId` AS `ScheduleId`,`j`.`IssuedDate` AS `IssuedDate`,`j`.`ExpiryDate` AS `ExpiryDate`,`j`.`RecordKey` AS `RecordKey`,`j`.`CreatedAt_UTC` AS `CreatedAt_UTC`,`j`.`CreatedBy` AS `CreatedBy`,`j`.`ModifiedAt_UTC` AS `ModifiedAt_UTC`,`j`.`ModifiedBy` AS `ModifiedBy`,`j`.`RecordDeleted` AS `RecordDeleted` from (`HBloxTMSGD_DEV01`.`H_VehicleDriversLog` `j` join `HBloxTMSGD_DEV01`.`H_VehicleDrivers` `x` on((`x`.`Id` = `j`.`VehicleDriverId`))) where ((0 <> `x`.`RecordDeleted`) is not true)"
+  },
+  {
    "view": "Vi_SPC_VehicleFeatures",
    "cell": "Vi_SPC_VehicleFeatures",
    "modelled": false,
@@ -15182,6 +16637,36 @@
    "groupBy": false,
    "plainRows": true,
    "definition": "select `j`.`Id` AS `Id`,`j`.`FeatureId` AS `FeatureId`,`j`.`VehicleId` AS `VehicleId`,`j`.`ScheduleId` AS `ScheduleId`,`j`.`IssuedDate` AS `IssuedDate`,`j`.`ExpiryDate` AS `ExpiryDate`,`j`.`RecordKey` AS `RecordKey`,`j`.`CreatedAt_UTC` AS `CreatedAt_UTC`,`j`.`CreatedBy` AS `CreatedBy`,`j`.`ModifiedAt_UTC` AS `ModifiedAt_UTC`,`j`.`ModifiedBy` AS `ModifiedBy`,`j`.`RecordDeleted` AS `RecordDeleted`,`h0`.`Title` AS `FeatureTitle` from (`HBloxTMSGD_DEV01`.`H_VehicleFeatures` `j` left join `HBloxTMSGD_DEV01`.`H_Features` `h0` on((`h0`.`Id` = `j`.`FeatureId`))) where ((0 <> `j`.`RecordDeleted`) is not true)"
+  },
+  {
+   "view": "Vi_SPC_VehicleFeaturesAudit",
+   "cell": "Vi_SPC_VehicleFeaturesAudit",
+   "modelled": false,
+   "mode": "rule",
+   "tables": [
+    "H_VehicleFeatures"
+   ],
+   "columns": [
+    "VehicleId",
+    "Id",
+    "VehicleFeatureId",
+    "FeatureId",
+    "jVehicleId",
+    "ScheduleId",
+    "IssuedDate",
+    "ExpiryDate",
+    "RecordKey",
+    "CreatedAt_UTC",
+    "CreatedBy",
+    "ModifiedAt_UTC",
+    "ModifiedBy",
+    "RecordDeleted"
+   ],
+   "unionBranches": 1,
+   "ctes": 0,
+   "groupBy": false,
+   "plainRows": true,
+   "definition": "select `x`.`VehicleId` AS `VehicleId`,`j`.`Id` AS `Id`,`j`.`VehicleFeatureId` AS `VehicleFeatureId`,`j`.`FeatureId` AS `FeatureId`,`j`.`VehicleId` AS `jVehicleId`,`j`.`ScheduleId` AS `ScheduleId`,`j`.`IssuedDate` AS `IssuedDate`,`j`.`ExpiryDate` AS `ExpiryDate`,`j`.`RecordKey` AS `RecordKey`,`j`.`CreatedAt_UTC` AS `CreatedAt_UTC`,`j`.`CreatedBy` AS `CreatedBy`,`j`.`ModifiedAt_UTC` AS `ModifiedAt_UTC`,`j`.`ModifiedBy` AS `ModifiedBy`,`j`.`RecordDeleted` AS `RecordDeleted` from (`HBloxTMSGD_DEV01`.`H_VehicleFeaturesLog` `j` join `HBloxTMSGD_DEV01`.`H_VehicleFeatures` `x` on((`x`.`Id` = `j`.`VehicleFeatureId`))) where ((0 <> `x`.`RecordDeleted`) is not true)"
   },
   {
    "view": "Vi_SPC_VehiclePermits",

@@ -2,5 +2,5 @@
 import { SurfacePage } from "@/src/portal/surface-renderers/surface-page";
 
 export default function Page() {
-  return <SurfacePage surfaceId="system.cfg.action-config-bases" />;
+  return <SurfacePage surfaceId="transport.service-transacts" />;
 }

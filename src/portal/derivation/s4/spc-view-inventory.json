@@ -7,7 +7,7 @@
       "table": "H_AAA_EntityProfile",
       "archetype": "managed-list",
       "visibilityScope": null,
-      "viewCount": 13,
+      "viewCount": 12,
       "views": [
         {
           "view": "Vi_SPC_EntityListSummary",
@@ -24,27 +24,43 @@
           "table": "H_AAA_EntityProfile"
         },
         {
+          "view": "Vi_SPC_EntityAudit",
+          "kind": "audit",
+          "subject": "aaa.entity-profile",
+          "backend": "gd",
+          "table": "H_AAA_EntityProfileLog",
+          "parentCol": "EntityProfileId",
+          "columns": [
+            "Id",
+            "EntityProfileId",
+            "PartyCode",
+            "Title",
+            "Address_fsx",
+            "City",
+            "Province",
+            "Country",
+            "PostalCode_fsx",
+            "Phone_fsx",
+            "Phone_hash",
+            "FaxNumber_fsx",
+            "Email_fsx",
+            "Email_hash",
+            "BusinessReferenceNo",
+            "RecordKey",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "RecordDeleted"
+          ],
+          "visibilityScope": "system-admin"
+        },
+        {
           "view": "Vi_SPC_EntityScenarios",
           "kind": "tab",
           "subject": "aaa.entity-scenarios",
           "backend": "gd",
           "table": "H_AAA_EntityScenarios",
-          "parentCol": "EntityId"
-        },
-        {
-          "view": "Vi_SPC_EntityActorServices",
-          "kind": "tab",
-          "subject": "actor-services",
-          "backend": "core",
-          "table": "H_ActorServices",
-          "parentCol": "EntityId"
-        },
-        {
-          "view": "Vi_SPC_EntityActorConfigs",
-          "kind": "tab",
-          "subject": "cfg.actor-configs",
-          "backend": "gd",
-          "table": "H_CFG_ActorConfigs",
           "parentCol": "EntityId"
         },
         {
@@ -72,19 +88,42 @@
           "parentCol": "EntityId"
         },
         {
+          "view": "Vi_SPC_EntityStoredValueAccountsAudit",
+          "kind": "audit",
+          "subject": "fin.stored-value-accounts",
+          "backend": "core",
+          "table": "H_FIN_StoredValueAccountsLog",
+          "parentCol": "EntityId",
+          "columns": [
+            "Id",
+            "StoredValueAccountId",
+            "PaymentAccountId",
+            "EntityId",
+            "UserId",
+            "Description",
+            "Comment",
+            "Balance",
+            "CreditLimit",
+            "Currency",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "IsFrozen"
+          ],
+          "visibilityScope": "system-admin",
+          "through": {
+            "table": "H_FIN_StoredValueAccounts",
+            "col": "Id",
+            "key": "StoredValueAccountId"
+          }
+        },
+        {
           "view": "Vi_SPC_EntityNotificationQueue",
           "kind": "tab",
           "subject": "notification-queue",
           "backend": "ntf",
           "table": "H_NotificationQueue",
-          "parentCol": "EntityId"
-        },
-        {
-          "view": "Vi_SPC_EntityPermits",
-          "kind": "tab",
-          "subject": "permits",
-          "backend": "gd",
-          "table": "H_Permits",
           "parentCol": "EntityId"
         },
         {
@@ -122,7 +161,7 @@
     "definitions.access.users": {
       "surfaceKey": "definitions.access.users",
       "subject": "aaa.user-info",
-      "backend": "core",
+      "backend": "gd",
       "table": "H_AAA_Synced_UserInfo",
       "archetype": "read-only-list",
       "visibilityScope": null,
@@ -132,39 +171,79 @@
           "view": "Vi_SPC_UserListSummary",
           "kind": "list",
           "subject": "aaa.user-info",
-          "backend": "core",
+          "backend": "gd",
           "table": "H_AAA_Synced_UserInfo"
         },
         {
           "view": "Vi_SPC_UserProfile",
           "kind": "profile",
           "subject": "aaa.user-info",
-          "backend": "core",
+          "backend": "gd",
           "table": "H_AAA_Synced_UserInfo"
         },
         {
           "view": "Vi_SPC_UserAppSettings",
           "kind": "tab",
           "subject": "aaa.user-app-settings",
-          "backend": "core",
+          "backend": "gd",
           "table": "H_AAA_UserAppSettings",
           "parentCol": "UserId"
         },
         {
-          "view": "Vi_SPC_UserActorServices",
+          "view": "Vi_SPC_UserApplicationProfile",
           "kind": "tab",
-          "subject": "actor-services",
-          "backend": "core",
-          "table": "H_ActorServices",
+          "subject": "aaa.user-profile",
+          "backend": "gd",
+          "table": "H_AAA_UserProfile",
           "parentCol": "UserId"
         },
         {
-          "view": "Vi_SPC_UserActorConfigs",
-          "kind": "tab",
-          "subject": "cfg.actor-configs",
-          "backend": "core",
-          "table": "H_CFG_ActorConfigs",
-          "parentCol": "UserId"
+          "view": "Vi_SPC_UserApplicationProfileAudit",
+          "kind": "audit",
+          "subject": "aaa.user-profile",
+          "backend": "gd",
+          "table": "H_AAA_UserProfileLog",
+          "parentCol": "UserId",
+          "columns": [
+            "Id",
+            "UserProfileId",
+            "UserId",
+            "Address_fsx",
+            "City",
+            "Province",
+            "Country",
+            "Language",
+            "TimeZone",
+            "Currency",
+            "SignatureUri",
+            "PhotoUri",
+            "PostalCode_fsx",
+            "BirthDate_fsx",
+            "Notification_SMS_fsx",
+            "Notification_SMS_hash",
+            "Notification_SMSConfirmed",
+            "Notification_Phone_fsx",
+            "Notification_Phone_hash",
+            "Notification_PhoneConfirmed",
+            "Notification_Email_fsx",
+            "Notification_Email_hash",
+            "Notification_EmailConfirmed",
+            "Notification_WhatsApp_fsx",
+            "Notification_WhatsApp_hash",
+            "Notification_WhatsAppConfirmed",
+            "RecordKey",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "RecordDeleted"
+          ],
+          "visibilityScope": "system-admin",
+          "through": {
+            "table": "H_AAA_UserProfile",
+            "col": "Id",
+            "key": "UserProfileId"
+          }
         },
         {
           "view": "Vi_SPC_UserProviderCustomers",
@@ -183,19 +262,42 @@
           "parentCol": "UserId"
         },
         {
+          "view": "Vi_SPC_UserStoredValueAccountsAudit",
+          "kind": "audit",
+          "subject": "fin.stored-value-accounts",
+          "backend": "core",
+          "table": "H_FIN_StoredValueAccountsLog",
+          "parentCol": "UserId",
+          "columns": [
+            "Id",
+            "StoredValueAccountId",
+            "PaymentAccountId",
+            "EntityId",
+            "UserId",
+            "Description",
+            "Comment",
+            "Balance",
+            "CreditLimit",
+            "Currency",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "IsFrozen"
+          ],
+          "visibilityScope": "system-admin",
+          "through": {
+            "table": "H_FIN_StoredValueAccounts",
+            "col": "Id",
+            "key": "StoredValueAccountId"
+          }
+        },
+        {
           "view": "Vi_SPC_UserNotificationQueue",
           "kind": "tab",
           "subject": "notification-queue",
           "backend": "ntf",
           "table": "H_NotificationQueue",
-          "parentCol": "UserId"
-        },
-        {
-          "view": "Vi_SPC_UserPermits",
-          "kind": "tab",
-          "subject": "permits",
-          "backend": "gd",
-          "table": "H_Permits",
           "parentCol": "UserId"
         },
         {
@@ -230,13 +332,47 @@
         },
         {
           "subject": "aaa.restricted-user-info",
-          "why": "1:1 extension (unique UserId) → Profile"
-        },
-        {
-          "subject": "aaa.user-profile",
-          "why": "1:1 extension (unique UserId) → Profile"
+          "why": "1:1 extension (unique UserId), not a profile → hidden"
         }
       ]
+    },
+    "definitions.catalog.action-config-bases": {
+      "surfaceKey": "definitions.catalog.action-config-bases",
+      "subject": "cfg.action-config-bases",
+      "backend": "core",
+      "table": "H_CFG_ActionConfigBases",
+      "archetype": "compact-catalog",
+      "visibilityScope": null,
+      "viewCount": 1,
+      "views": [
+        {
+          "view": "Vi_SPC_ActionConfigBaseListSummary",
+          "kind": "list",
+          "subject": "cfg.action-config-bases",
+          "backend": "core",
+          "table": "H_CFG_ActionConfigBases"
+        }
+      ],
+      "dropped": []
+    },
+    "definitions.catalog.transport-geo-fence-bases": {
+      "surfaceKey": "definitions.catalog.transport-geo-fence-bases",
+      "subject": "transport-geo-fence-bases",
+      "backend": "core",
+      "table": "H_TransportGeoFenceBases",
+      "archetype": "compact-catalog",
+      "visibilityScope": null,
+      "viewCount": 1,
+      "views": [
+        {
+          "view": "Vi_SPC_GeoFenceBaseListSummary",
+          "kind": "list",
+          "subject": "transport-geo-fence-bases",
+          "backend": "core",
+          "table": "H_TransportGeoFenceBases"
+        }
+      ],
+      "dropped": []
     },
     "definitions.catalog.transport-zone-bases": {
       "surfaceKey": "definitions.catalog.transport-zone-bases",
@@ -264,7 +400,7 @@
       "table": "H_TransportCustomers",
       "archetype": "managed-list",
       "visibilityScope": null,
-      "viewCount": 6,
+      "viewCount": 7,
       "views": [
         {
           "view": "Vi_SPC_CustomerListSummary",
@@ -281,12 +417,36 @@
           "table": "H_TransportCustomers"
         },
         {
-          "view": "Vi_SPC_CustomerServiceRequests",
+          "view": "Vi_SPC_CustomerActorServices",
           "kind": "tab",
-          "subject": "service-requests",
+          "subject": "actor-services",
           "backend": "core",
-          "table": "H_ServiceRequests",
-          "parentCol": "CustomerId"
+          "table": "H_ActorServices",
+          "parentCol": "ActorId",
+          "arc": {
+            "rosterTable": "H_TransportCustomers",
+            "rosterKey": "Id",
+            "col": "EntityId",
+            "rosterCol": "EntityId",
+            "actCol": "ActENUM",
+            "act": 5
+          }
+        },
+        {
+          "view": "Vi_SPC_CustomerActorConfigs",
+          "kind": "tab",
+          "subject": "cfg.actor-configs",
+          "backend": "core",
+          "table": "H_CFG_ActorConfigs",
+          "parentCol": "ActorId",
+          "arc": {
+            "rosterTable": "H_TransportCustomers",
+            "rosterKey": "Id",
+            "col": "EntityId",
+            "rosterCol": "EntityId",
+            "actCol": "ActENUM",
+            "act": 5
+          }
         },
         {
           "view": "Vi_SPC_CustomerContact",
@@ -323,7 +483,12 @@
           }
         }
       ],
-      "dropped": []
+      "dropped": [
+        {
+          "subject": "permits",
+          "why": "no FK to transport-customers in core, gd"
+        }
+      ]
     },
     "definitions.cvos": {
       "surfaceKey": "definitions.cvos",
@@ -332,7 +497,7 @@
       "table": "H_CVOs",
       "archetype": "managed-list",
       "visibilityScope": null,
-      "viewCount": 8,
+      "viewCount": 12,
       "views": [
         {
           "view": "Vi_SPC_CVOListSummary",
@@ -349,6 +514,38 @@
           "table": "H_CVOs"
         },
         {
+          "view": "Vi_SPC_CVOActorServices",
+          "kind": "tab",
+          "subject": "actor-services",
+          "backend": "core",
+          "table": "H_ActorServices",
+          "parentCol": "ActorId",
+          "arc": {
+            "rosterTable": "H_Synced_CVOs",
+            "rosterKey": "Id",
+            "col": "EntityId",
+            "rosterCol": "EntityId",
+            "actCol": "ActENUM",
+            "act": 4
+          }
+        },
+        {
+          "view": "Vi_SPC_CVOActorConfigs",
+          "kind": "tab",
+          "subject": "cfg.actor-configs",
+          "backend": "gd",
+          "table": "H_CFG_ActorConfigs",
+          "parentCol": "ActorId",
+          "arc": {
+            "rosterTable": "H_CVOs",
+            "rosterKey": "Id",
+            "col": "EntityId",
+            "rosterCol": "EntityId",
+            "actCol": "ActENUM",
+            "act": 4
+          }
+        },
+        {
           "view": "Vi_SPC_CVODrivers",
           "kind": "tab",
           "subject": "cvodrivers",
@@ -359,6 +556,35 @@
             "kind": "actor-actor",
             "col": "DriverId",
             "subject": "drivers"
+          }
+        },
+        {
+          "view": "Vi_SPC_CVODriversAudit",
+          "kind": "audit",
+          "subject": "cvodrivers",
+          "backend": "gd",
+          "table": "H_CVODriversLog",
+          "parentCol": "CVOId",
+          "columns": [
+            "Id",
+            "CVODriverId",
+            "CVOId",
+            "DriverId",
+            "ScheduleId",
+            "IssuedDate",
+            "ExpiryDate",
+            "RecordKey",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "RecordDeleted"
+          ],
+          "visibilityScope": "system-admin",
+          "through": {
+            "table": "H_CVODrivers",
+            "col": "Id",
+            "key": "CVODriverId"
           }
         },
         {
@@ -375,6 +601,35 @@
           }
         },
         {
+          "view": "Vi_SPC_CVOVehiclesAudit",
+          "kind": "audit",
+          "subject": "cvovehicles",
+          "backend": "gd",
+          "table": "H_CVOVehiclesLog",
+          "parentCol": "CVOId",
+          "columns": [
+            "Id",
+            "CVOVehicleId",
+            "CVOId",
+            "VehicleId",
+            "ScheduleId",
+            "IssuedDate",
+            "ExpiryDate",
+            "RecordKey",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "RecordDeleted"
+          ],
+          "visibilityScope": "system-admin",
+          "through": {
+            "table": "H_CVOVehicles",
+            "col": "Id",
+            "key": "CVOVehicleId"
+          }
+        },
+        {
           "view": "Vi_SPC_CVODistributors",
           "kind": "tab",
           "subject": "distributor-cvos",
@@ -388,6 +643,35 @@
           }
         },
         {
+          "view": "Vi_SPC_CVODistributorsAudit",
+          "kind": "audit",
+          "subject": "distributor-cvos",
+          "backend": "gd",
+          "table": "H_DistributorCVOsLog",
+          "parentCol": "CVOId",
+          "columns": [
+            "Id",
+            "DistributorCVOId",
+            "DistributorId",
+            "CVOId",
+            "ScheduleId",
+            "IssuedDate",
+            "ExpiryDate",
+            "RecordKey",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "RecordDeleted"
+          ],
+          "visibilityScope": "system-admin",
+          "through": {
+            "table": "H_DistributorCVOs",
+            "col": "Id",
+            "key": "DistributorCVOId"
+          }
+        },
+        {
           "view": "Vi_SPC_CVOPermits",
           "kind": "tab",
           "subject": "permits",
@@ -396,32 +680,34 @@
           "parentCol": "CVOId"
         },
         {
-          "view": "Vi_SPC_CVOServiceRequests",
+          "view": "Vi_SPC_CVOOpenSystem",
           "kind": "tab",
-          "subject": "service-requests",
-          "backend": "core",
-          "table": "H_ServiceRequests",
-          "parentCol": "CVOId"
-        },
-        {
-          "view": "Vi_SPC_CVOServiceTransacts",
-          "kind": "tab",
-          "subject": "service-transacts",
-          "backend": "core",
-          "table": "H_ServiceTransacts",
-          "parentCol": "CVOId"
+          "subject": "cfg.actor-configs",
+          "backend": "gd",
+          "table": "H_CFG_ActorConfigs",
+          "parentCol": "ActorId",
+          "arc": {
+            "rosterTable": "H_CVOs",
+            "rosterKey": "Id",
+            "col": "EntityId",
+            "rosterCol": "EntityId",
+            "actCol": "ActENUM",
+            "act": 4
+          },
+          "readOnly": true,
+          "filter": {
+            "col": "ConfigBaseId",
+            "table": "H_CFG_ActionConfigBases",
+            "key": "Id",
+            "codeCol": "Code",
+            "codes": [
+              "IgnoreSubActorBridge",
+              "UnpairedSubActorOperation"
+            ]
+          }
         }
       ],
-      "dropped": [
-        {
-          "subject": "_ActivitySessions",
-          "why": "unmodelled (no host model; DataGateway only)"
-        },
-        {
-          "subject": "_ActivitySessions_TEMP",
-          "why": "unmodelled (no host model; DataGateway only)"
-        }
-      ]
+      "dropped": []
     },
     "definitions.distributors": {
       "surfaceKey": "definitions.distributors",
@@ -430,7 +716,7 @@
       "table": "H_Distributors",
       "archetype": "managed-list",
       "visibilityScope": null,
-      "viewCount": 9,
+      "viewCount": 13,
       "views": [
         {
           "view": "Vi_SPC_DistributorListSummary",
@@ -447,6 +733,38 @@
           "table": "H_Distributors"
         },
         {
+          "view": "Vi_SPC_DistributorActorServices",
+          "kind": "tab",
+          "subject": "actor-services",
+          "backend": "core",
+          "table": "H_ActorServices",
+          "parentCol": "ActorId",
+          "arc": {
+            "rosterTable": "H_Synced_Distributors",
+            "rosterKey": "Id",
+            "col": "EntityId",
+            "rosterCol": "EntityId",
+            "actCol": "ActENUM",
+            "act": 3
+          }
+        },
+        {
+          "view": "Vi_SPC_DistributorActorConfigs",
+          "kind": "tab",
+          "subject": "cfg.actor-configs",
+          "backend": "gd",
+          "table": "H_CFG_ActorConfigs",
+          "parentCol": "ActorId",
+          "arc": {
+            "rosterTable": "H_Distributors",
+            "rosterKey": "Id",
+            "col": "EntityId",
+            "rosterCol": "EntityId",
+            "actCol": "ActENUM",
+            "act": 3
+          }
+        },
+        {
           "view": "Vi_SPC_DistributorCVOs",
           "kind": "tab",
           "subject": "distributor-cvos",
@@ -457,6 +775,35 @@
             "kind": "actor-actor",
             "col": "CVOId",
             "subject": "cvos"
+          }
+        },
+        {
+          "view": "Vi_SPC_DistributorCVOsAudit",
+          "kind": "audit",
+          "subject": "distributor-cvos",
+          "backend": "gd",
+          "table": "H_DistributorCVOsLog",
+          "parentCol": "DistributorId",
+          "columns": [
+            "Id",
+            "DistributorCVOId",
+            "DistributorId",
+            "CVOId",
+            "ScheduleId",
+            "IssuedDate",
+            "ExpiryDate",
+            "RecordKey",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "RecordDeleted"
+          ],
+          "visibilityScope": "system-admin",
+          "through": {
+            "table": "H_DistributorCVOs",
+            "col": "Id",
+            "key": "DistributorCVOId"
           }
         },
         {
@@ -473,6 +820,35 @@
           }
         },
         {
+          "view": "Vi_SPC_DistributorDriversAudit",
+          "kind": "audit",
+          "subject": "distributor-drivers",
+          "backend": "gd",
+          "table": "H_DistributorDriversLog",
+          "parentCol": "DistributorId",
+          "columns": [
+            "Id",
+            "DistributorDriverId",
+            "DistributorId",
+            "DriverId",
+            "ScheduleId",
+            "IssuedDate",
+            "ExpiryDate",
+            "RecordKey",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "RecordDeleted"
+          ],
+          "visibilityScope": "system-admin",
+          "through": {
+            "table": "H_DistributorDrivers",
+            "col": "Id",
+            "key": "DistributorDriverId"
+          }
+        },
+        {
           "view": "Vi_SPC_DistributorHUBs",
           "kind": "tab",
           "subject": "hubdistributors",
@@ -486,27 +862,41 @@
           }
         },
         {
+          "view": "Vi_SPC_DistributorHUBsAudit",
+          "kind": "audit",
+          "subject": "hubdistributors",
+          "backend": "gd",
+          "table": "H_HUBDistributorsLog",
+          "parentCol": "DistributorId",
+          "columns": [
+            "Id",
+            "HUBDistributorId",
+            "DistributorId",
+            "HUBId",
+            "ParticipationCategory",
+            "ScheduleId",
+            "IssuedDate",
+            "ExpiryDate",
+            "RecordKey",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "RecordDeleted"
+          ],
+          "visibilityScope": "system-admin",
+          "through": {
+            "table": "H_HUBDistributors",
+            "col": "Id",
+            "key": "HUBDistributorId"
+          }
+        },
+        {
           "view": "Vi_SPC_DistributorPermits",
           "kind": "tab",
           "subject": "permits",
           "backend": "gd",
           "table": "H_Permits",
-          "parentCol": "DistributorId"
-        },
-        {
-          "view": "Vi_SPC_DistributorServiceRequests",
-          "kind": "tab",
-          "subject": "service-requests",
-          "backend": "core",
-          "table": "H_ServiceRequests",
-          "parentCol": "DistributorId"
-        },
-        {
-          "view": "Vi_SPC_DistributorServiceTransacts",
-          "kind": "tab",
-          "subject": "service-transacts",
-          "backend": "core",
-          "table": "H_ServiceTransacts",
           "parentCol": "DistributorId"
         },
         {
@@ -521,18 +911,36 @@
             "col": "CustomerId",
             "subject": "transport-customers"
           }
-        }
-      ],
-      "dropped": [
-        {
-          "subject": "_ActivitySessions",
-          "why": "unmodelled (no host model; DataGateway only)"
         },
         {
-          "subject": "_ActivitySessions_TEMP",
-          "why": "unmodelled (no host model; DataGateway only)"
+          "view": "Vi_SPC_DistributorOpenSystem",
+          "kind": "tab",
+          "subject": "cfg.actor-configs",
+          "backend": "gd",
+          "table": "H_CFG_ActorConfigs",
+          "parentCol": "ActorId",
+          "arc": {
+            "rosterTable": "H_Distributors",
+            "rosterKey": "Id",
+            "col": "EntityId",
+            "rosterCol": "EntityId",
+            "actCol": "ActENUM",
+            "act": 3
+          },
+          "readOnly": true,
+          "filter": {
+            "col": "ConfigBaseId",
+            "table": "H_CFG_ActionConfigBases",
+            "key": "Id",
+            "codeCol": "Code",
+            "codes": [
+              "IgnoreSubActorBridge",
+              "UnpairedSubActorOperation"
+            ]
+          }
         }
-      ]
+      ],
+      "dropped": []
     },
     "definitions.drivers": {
       "surfaceKey": "definitions.drivers",
@@ -541,7 +949,7 @@
       "table": "H_Drivers",
       "archetype": "managed-list",
       "visibilityScope": null,
-      "viewCount": 8,
+      "viewCount": 11,
       "views": [
         {
           "view": "Vi_SPC_DriverListSummary",
@@ -558,6 +966,38 @@
           "table": "H_Drivers"
         },
         {
+          "view": "Vi_SPC_DriverActorServices",
+          "kind": "tab",
+          "subject": "actor-services",
+          "backend": "core",
+          "table": "H_ActorServices",
+          "parentCol": "ActorId",
+          "arc": {
+            "rosterTable": "H_Synced_Drivers",
+            "rosterKey": "Id",
+            "col": "UserId",
+            "rosterCol": "UserId",
+            "actCol": "ActENUM",
+            "act": 7
+          }
+        },
+        {
+          "view": "Vi_SPC_DriverActorConfigs",
+          "kind": "tab",
+          "subject": "cfg.actor-configs",
+          "backend": "gd",
+          "table": "H_CFG_ActorConfigs",
+          "parentCol": "ActorId",
+          "arc": {
+            "rosterTable": "H_Drivers",
+            "rosterKey": "Id",
+            "col": "UserId",
+            "rosterCol": "UserId",
+            "actCol": "ActENUM",
+            "act": 7
+          }
+        },
+        {
           "view": "Vi_SPC_DriverCVOs",
           "kind": "tab",
           "subject": "cvodrivers",
@@ -568,6 +1008,35 @@
             "kind": "actor-actor",
             "col": "CVOId",
             "subject": "cvos"
+          }
+        },
+        {
+          "view": "Vi_SPC_DriverCVOsAudit",
+          "kind": "audit",
+          "subject": "cvodrivers",
+          "backend": "gd",
+          "table": "H_CVODriversLog",
+          "parentCol": "DriverId",
+          "columns": [
+            "Id",
+            "CVODriverId",
+            "CVOId",
+            "DriverId",
+            "ScheduleId",
+            "IssuedDate",
+            "ExpiryDate",
+            "RecordKey",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "RecordDeleted"
+          ],
+          "visibilityScope": "system-admin",
+          "through": {
+            "table": "H_CVODrivers",
+            "col": "Id",
+            "key": "CVODriverId"
           }
         },
         {
@@ -584,27 +1053,40 @@
           }
         },
         {
+          "view": "Vi_SPC_DriverDistributorsAudit",
+          "kind": "audit",
+          "subject": "distributor-drivers",
+          "backend": "gd",
+          "table": "H_DistributorDriversLog",
+          "parentCol": "DriverId",
+          "columns": [
+            "Id",
+            "DistributorDriverId",
+            "DistributorId",
+            "DriverId",
+            "ScheduleId",
+            "IssuedDate",
+            "ExpiryDate",
+            "RecordKey",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "RecordDeleted"
+          ],
+          "visibilityScope": "system-admin",
+          "through": {
+            "table": "H_DistributorDrivers",
+            "col": "Id",
+            "key": "DistributorDriverId"
+          }
+        },
+        {
           "view": "Vi_SPC_DriverPermits",
           "kind": "tab",
           "subject": "permits",
           "backend": "gd",
           "table": "H_Permits",
-          "parentCol": "DriverId"
-        },
-        {
-          "view": "Vi_SPC_DriverServiceRequests",
-          "kind": "tab",
-          "subject": "service-requests",
-          "backend": "core",
-          "table": "H_ServiceRequests",
-          "parentCol": "DriverId"
-        },
-        {
-          "view": "Vi_SPC_DriverServiceTransacts",
-          "kind": "tab",
-          "subject": "service-transacts",
-          "backend": "core",
-          "table": "H_ServiceTransacts",
           "parentCol": "DriverId"
         },
         {
@@ -619,18 +1101,38 @@
             "col": "VehicleId",
             "subject": "vehicle-profile"
           }
-        }
-      ],
-      "dropped": [
-        {
-          "subject": "_ActivitySessions",
-          "why": "unmodelled (no host model; DataGateway only)"
         },
         {
-          "subject": "_ActivitySessions_TEMP",
-          "why": "unmodelled (no host model; DataGateway only)"
+          "view": "Vi_SPC_DriverVehiclesAudit",
+          "kind": "audit",
+          "subject": "vehicle-drivers",
+          "backend": "gd",
+          "table": "H_VehicleDriversLog",
+          "parentCol": "DriverId",
+          "columns": [
+            "Id",
+            "VehicleDriverId",
+            "VehicleId",
+            "DriverId",
+            "ScheduleId",
+            "IssuedDate",
+            "ExpiryDate",
+            "RecordKey",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "RecordDeleted"
+          ],
+          "visibilityScope": "system-admin",
+          "through": {
+            "table": "H_VehicleDrivers",
+            "col": "Id",
+            "key": "VehicleDriverId"
+          }
         }
-      ]
+      ],
+      "dropped": []
     },
     "definitions.hubs": {
       "surfaceKey": "definitions.hubs",
@@ -639,7 +1141,7 @@
       "table": "H_HUBs",
       "archetype": "managed-list",
       "visibilityScope": null,
-      "viewCount": 6,
+      "viewCount": 7,
       "views": [
         {
           "view": "Vi_SPC_HUBListSummary",
@@ -656,6 +1158,38 @@
           "table": "H_HUBs"
         },
         {
+          "view": "Vi_SPC_HUBActorServices",
+          "kind": "tab",
+          "subject": "actor-services",
+          "backend": "core",
+          "table": "H_ActorServices",
+          "parentCol": "ActorId",
+          "arc": {
+            "rosterTable": "H_Synced_HUBs",
+            "rosterKey": "Id",
+            "col": "EntityId",
+            "rosterCol": "EntityId",
+            "actCol": "ActENUM",
+            "act": 2
+          }
+        },
+        {
+          "view": "Vi_SPC_HUBActorConfigs",
+          "kind": "tab",
+          "subject": "cfg.actor-configs",
+          "backend": "gd",
+          "table": "H_CFG_ActorConfigs",
+          "parentCol": "ActorId",
+          "arc": {
+            "rosterTable": "H_HUBs",
+            "rosterKey": "Id",
+            "col": "EntityId",
+            "rosterCol": "EntityId",
+            "actCol": "ActENUM",
+            "act": 2
+          }
+        },
+        {
           "view": "Vi_SPC_HUBDistributors",
           "kind": "tab",
           "subject": "hubdistributors",
@@ -669,40 +1203,45 @@
           }
         },
         {
+          "view": "Vi_SPC_HUBDistributorsAudit",
+          "kind": "audit",
+          "subject": "hubdistributors",
+          "backend": "gd",
+          "table": "H_HUBDistributorsLog",
+          "parentCol": "HUBId",
+          "columns": [
+            "Id",
+            "HUBDistributorId",
+            "DistributorId",
+            "HUBId",
+            "ParticipationCategory",
+            "ScheduleId",
+            "IssuedDate",
+            "ExpiryDate",
+            "RecordKey",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "RecordDeleted"
+          ],
+          "visibilityScope": "system-admin",
+          "through": {
+            "table": "H_HUBDistributors",
+            "col": "Id",
+            "key": "HUBDistributorId"
+          }
+        },
+        {
           "view": "Vi_SPC_HUBPermits",
           "kind": "tab",
           "subject": "permits",
           "backend": "gd",
           "table": "H_Permits",
           "parentCol": "HUBId"
-        },
-        {
-          "view": "Vi_SPC_HUBServiceRequests",
-          "kind": "tab",
-          "subject": "service-requests",
-          "backend": "core",
-          "table": "H_ServiceRequests",
-          "parentCol": "HUBId"
-        },
-        {
-          "view": "Vi_SPC_HUBServiceTransacts",
-          "kind": "tab",
-          "subject": "service-transacts",
-          "backend": "core",
-          "table": "H_ServiceTransacts",
-          "parentCol": "HUBId"
         }
       ],
-      "dropped": [
-        {
-          "subject": "_ActivitySessions",
-          "why": "unmodelled (no host model; DataGateway only)"
-        },
-        {
-          "subject": "_ActivitySessions_TEMP",
-          "why": "unmodelled (no host model; DataGateway only)"
-        }
-      ]
+      "dropped": []
     },
     "definitions.requests": {
       "surfaceKey": "definitions.requests",
@@ -711,7 +1250,7 @@
       "table": "H_RequestStatuses",
       "archetype": "requests-control-plane",
       "visibilityScope": null,
-      "viewCount": 3,
+      "viewCount": 4,
       "views": [
         {
           "view": "Vi_SPC_RequestStatusListSummary",
@@ -726,6 +1265,29 @@
           "subject": "request-statuses",
           "backend": "gd",
           "table": "H_RequestStatuses"
+        },
+        {
+          "view": "Vi_SPC_RequestStatusAudit",
+          "kind": "audit",
+          "subject": "request-statuses",
+          "backend": "gd",
+          "table": "H_RequestStatusesLog",
+          "parentCol": "RequestStatusId",
+          "columns": [
+            "Id",
+            "RequestStatusId",
+            "RequestId",
+            "RequesteeUserId",
+            "RequesteeEntityId",
+            "Status",
+            "StatusReason",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "RecordDeleted"
+          ],
+          "visibilityScope": "system-admin"
         },
         {
           "view": "Vi_SPC_RequestStatusPermitStatuses",
@@ -750,7 +1312,7 @@
       "table": "H_VehicleProfile",
       "archetype": "managed-list",
       "visibilityScope": null,
-      "viewCount": 10,
+      "viewCount": 12,
       "views": [
         {
           "view": "Vi_SPC_VehicleListSummary",
@@ -765,6 +1327,40 @@
           "subject": "vehicle-profile",
           "backend": "gd",
           "table": "H_VehicleProfile"
+        },
+        {
+          "view": "Vi_SPC_VehicleAudit",
+          "kind": "audit",
+          "subject": "vehicle-profile",
+          "backend": "gd",
+          "table": "H_VehicleProfileLog",
+          "parentCol": "VehicleProfileId",
+          "columns": [
+            "Id",
+            "VehicleProfileId",
+            "Plate",
+            "VIN",
+            "Make",
+            "Model",
+            "Province",
+            "Color",
+            "Year",
+            "TransportCategory",
+            "Cargo_Height",
+            "Cargo_Weight",
+            "Cargo_Length",
+            "Cargo_Width",
+            "Capacity_Passengers",
+            "Capacity_Luggage",
+            "VehicleType",
+            "RecordKey",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "RecordDeleted"
+          ],
+          "visibilityScope": "system-admin"
         },
         {
           "view": "Vi_SPC_VehicleActorServices",
@@ -796,27 +1392,40 @@
           }
         },
         {
+          "view": "Vi_SPC_VehicleCVOsAudit",
+          "kind": "audit",
+          "subject": "cvovehicles",
+          "backend": "gd",
+          "table": "H_CVOVehiclesLog",
+          "parentCol": "VehicleId",
+          "columns": [
+            "Id",
+            "CVOVehicleId",
+            "CVOId",
+            "VehicleId",
+            "ScheduleId",
+            "IssuedDate",
+            "ExpiryDate",
+            "RecordKey",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "RecordDeleted"
+          ],
+          "visibilityScope": "system-admin",
+          "through": {
+            "table": "H_CVOVehicles",
+            "col": "Id",
+            "key": "CVOVehicleId"
+          }
+        },
+        {
           "view": "Vi_SPC_VehiclePermits",
           "kind": "tab",
           "subject": "permits",
           "backend": "gd",
           "table": "H_Permits",
-          "parentCol": "VehicleId"
-        },
-        {
-          "view": "Vi_SPC_VehicleServiceRequests",
-          "kind": "tab",
-          "subject": "service-requests",
-          "backend": "core",
-          "table": "H_ServiceRequests",
-          "parentCol": "VehicleId"
-        },
-        {
-          "view": "Vi_SPC_VehicleServiceTransacts",
-          "kind": "tab",
-          "subject": "service-transacts",
-          "backend": "core",
-          "table": "H_ServiceTransacts",
           "parentCol": "VehicleId"
         },
         {
@@ -833,101 +1442,70 @@
           }
         },
         {
+          "view": "Vi_SPC_VehicleDriversAudit",
+          "kind": "audit",
+          "subject": "vehicle-drivers",
+          "backend": "gd",
+          "table": "H_VehicleDriversLog",
+          "parentCol": "VehicleId",
+          "columns": [
+            "Id",
+            "VehicleDriverId",
+            "VehicleId",
+            "DriverId",
+            "ScheduleId",
+            "IssuedDate",
+            "ExpiryDate",
+            "RecordKey",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "RecordDeleted"
+          ],
+          "visibilityScope": "system-admin",
+          "through": {
+            "table": "H_VehicleDrivers",
+            "col": "Id",
+            "key": "VehicleDriverId"
+          }
+        },
+        {
           "view": "Vi_SPC_VehicleFeatures",
           "kind": "tab",
           "subject": "vehicle-features",
           "backend": "gd",
           "table": "H_VehicleFeatures",
           "parentCol": "VehicleId"
-        }
-      ],
-      "dropped": [
-        {
-          "subject": "_ActivitySessions",
-          "why": "unmodelled (no host model; DataGateway only)"
         },
         {
-          "subject": "_ActivitySessions_TEMP",
-          "why": "unmodelled (no host model; DataGateway only)"
-        },
-        {
-          "subject": "_VehicleStatusLog",
-          "why": "unmodelled (no host model; DataGateway only)"
-        }
-      ]
-    },
-    "system.aaa.app-permissions": {
-      "surfaceKey": "system.aaa.app-permissions",
-      "subject": "aaa.app-permissions",
-      "backend": "core",
-      "table": "H_AAA_AppPermissions",
-      "archetype": "read-only-list",
-      "visibilityScope": "system-admin",
-      "viewCount": 3,
-      "views": [
-        {
-          "view": "Vi_SPC_AppPermissionListSummary",
-          "kind": "list",
-          "subject": "aaa.app-permissions",
-          "backend": "core",
-          "table": "H_AAA_AppPermissions"
-        },
-        {
-          "view": "Vi_SPC_AppPermissionProfile",
-          "kind": "profile",
-          "subject": "aaa.app-permissions",
-          "backend": "core",
-          "table": "H_AAA_AppPermissions"
-        },
-        {
-          "view": "Vi_SPC_AppPermissionAppTypePermissions",
-          "kind": "tab",
-          "subject": "aaa.app-type-permissions",
-          "backend": "core",
-          "table": "H_AAA_AppTypePermissions",
-          "parentCol": "AppPermissionCodeUri"
-        }
-      ],
-      "dropped": []
-    },
-    "system.aaa.app-types": {
-      "surfaceKey": "system.aaa.app-types",
-      "subject": "aaa.app-types",
-      "backend": "core",
-      "table": "H_AAA_AppTypes",
-      "archetype": "read-only-list",
-      "visibilityScope": "system-admin",
-      "viewCount": 4,
-      "views": [
-        {
-          "view": "Vi_SPC_AppTypeListSummary",
-          "kind": "list",
-          "subject": "aaa.app-types",
-          "backend": "core",
-          "table": "H_AAA_AppTypes"
-        },
-        {
-          "view": "Vi_SPC_AppTypeProfile",
-          "kind": "profile",
-          "subject": "aaa.app-types",
-          "backend": "core",
-          "table": "H_AAA_AppTypes"
-        },
-        {
-          "view": "Vi_SPC_AppTypeAppClients",
-          "kind": "tab",
-          "subject": "aaa.app-clients",
-          "backend": "core",
-          "table": "H_AAA_AppClients",
-          "parentCol": "AppTypeId"
-        },
-        {
-          "view": "Vi_SPC_AppTypePermissions",
-          "kind": "tab",
-          "subject": "aaa.app-type-permissions",
-          "backend": "core",
-          "table": "H_AAA_AppTypePermissions",
-          "parentCol": "AppTypeId"
+          "view": "Vi_SPC_VehicleFeaturesAudit",
+          "kind": "audit",
+          "subject": "vehicle-features",
+          "backend": "gd",
+          "table": "H_VehicleFeaturesLog",
+          "parentCol": "VehicleId",
+          "columns": [
+            "Id",
+            "VehicleFeatureId",
+            "FeatureId",
+            "VehicleId",
+            "ScheduleId",
+            "IssuedDate",
+            "ExpiryDate",
+            "RecordKey",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "RecordDeleted"
+          ],
+          "visibilityScope": "system-admin",
+          "through": {
+            "table": "H_VehicleFeatures",
+            "col": "Id",
+            "key": "VehicleFeatureId"
+          }
         }
       ],
       "dropped": []
@@ -1063,48 +1641,6 @@
       ],
       "dropped": []
     },
-    "system.cfg.action-config-bases": {
-      "surfaceKey": "system.cfg.action-config-bases",
-      "subject": "cfg.action-config-bases",
-      "backend": "core",
-      "table": "H_CFG_ActionConfigBases",
-      "archetype": "managed-list",
-      "visibilityScope": "system-admin",
-      "viewCount": 4,
-      "views": [
-        {
-          "view": "Vi_SPC_ActionConfigBaseListSummary",
-          "kind": "list",
-          "subject": "cfg.action-config-bases",
-          "backend": "core",
-          "table": "H_CFG_ActionConfigBases"
-        },
-        {
-          "view": "Vi_SPC_ActionConfigBaseProfile",
-          "kind": "profile",
-          "subject": "cfg.action-config-bases",
-          "backend": "core",
-          "table": "H_CFG_ActionConfigBases"
-        },
-        {
-          "view": "Vi_SPC_ActionConfigBaseActorConfigs",
-          "kind": "tab",
-          "subject": "cfg.actor-configs",
-          "backend": "core",
-          "table": "H_CFG_ActorConfigs",
-          "parentCol": "ConfigBaseId"
-        },
-        {
-          "view": "Vi_SPC_ActionConfigBaseGlobalConfigs",
-          "kind": "tab",
-          "subject": "cfg.global-configs",
-          "backend": "core",
-          "table": "H_CFG_GlobalConfigs",
-          "parentCol": "ConfigBaseId"
-        }
-      ],
-      "dropped": []
-    },
     "system.fin.payment-accounts": {
       "surfaceKey": "system.fin.payment-accounts",
       "subject": "fin.payment-accounts",
@@ -1112,7 +1648,7 @@
       "table": "H_FIN_PaymentAccounts",
       "archetype": "read-only-list",
       "visibilityScope": "system-admin",
-      "viewCount": 8,
+      "viewCount": 10,
       "views": [
         {
           "view": "Vi_SPC_PaymentAccountListSummary",
@@ -1127,6 +1663,28 @@
           "subject": "fin.payment-accounts",
           "backend": "core",
           "table": "H_FIN_PaymentAccounts"
+        },
+        {
+          "view": "Vi_SPC_PaymentAccountAudit",
+          "kind": "audit",
+          "subject": "fin.payment-accounts",
+          "backend": "core",
+          "table": "H_FIN_PaymentAccountsLog",
+          "parentCol": "PaymentAccountId",
+          "columns": [
+            "Id",
+            "PaymentAccountId",
+            "OwnerEntityId",
+            "ProviderENUM",
+            "NonCredentialData_fsx",
+            "Description",
+            "Signature",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy"
+          ],
+          "visibilityScope": "system-admin"
         },
         {
           "view": "Vi_SPC_PaymentAccountAccountTransactions",
@@ -1180,12 +1738,43 @@
           "backend": "core",
           "table": "H_FIN_StoredValueAccounts",
           "parentCol": "PaymentAccountId"
+        },
+        {
+          "view": "Vi_SPC_PaymentAccountStoredValueAccountsAudit",
+          "kind": "audit",
+          "subject": "fin.stored-value-accounts",
+          "backend": "core",
+          "table": "H_FIN_StoredValueAccountsLog",
+          "parentCol": "PaymentAccountId",
+          "columns": [
+            "Id",
+            "StoredValueAccountId",
+            "PaymentAccountId",
+            "EntityId",
+            "UserId",
+            "Description",
+            "Comment",
+            "Balance",
+            "CreditLimit",
+            "Currency",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "IsFrozen"
+          ],
+          "visibilityScope": "system-admin",
+          "through": {
+            "table": "H_FIN_StoredValueAccounts",
+            "col": "Id",
+            "key": "StoredValueAccountId"
+          }
         }
       ],
       "dropped": [
         {
           "subject": "fin.restricted-payment-account-info",
-          "why": "1:1 extension (unique PaymentAccountId) → Profile"
+          "why": "1:1 extension (unique PaymentAccountId), not a profile → hidden"
         }
       ]
     },
@@ -1196,7 +1785,7 @@
       "table": "H_PermitIssuers",
       "archetype": "managed-list",
       "visibilityScope": null,
-      "viewCount": 4,
+      "viewCount": 6,
       "views": [
         {
           "view": "Vi_SPC_PermitIssuerListSummary",
@@ -1211,6 +1800,38 @@
           "subject": "permit-issuers",
           "backend": "gd",
           "table": "H_PermitIssuers"
+        },
+        {
+          "view": "Vi_SPC_PermitIssuerActorServices",
+          "kind": "tab",
+          "subject": "actor-services",
+          "backend": "core",
+          "table": "H_ActorServices",
+          "parentCol": "ActorId",
+          "arc": {
+            "rosterTable": "H_Synced_PermitIssuers",
+            "rosterKey": "Id",
+            "col": "EntityId",
+            "rosterCol": "EntityId",
+            "actCol": "ActENUM",
+            "act": 1
+          }
+        },
+        {
+          "view": "Vi_SPC_PermitIssuerActorConfigs",
+          "kind": "tab",
+          "subject": "cfg.actor-configs",
+          "backend": "gd",
+          "table": "H_CFG_ActorConfigs",
+          "parentCol": "ActorId",
+          "arc": {
+            "rosterTable": "H_PermitIssuers",
+            "rosterKey": "Id",
+            "col": "EntityId",
+            "rosterCol": "EntityId",
+            "actCol": "ActENUM",
+            "act": 1
+          }
         },
         {
           "view": "Vi_SPC_PermitIssuerPermitTypeIssuers",
@@ -1257,7 +1878,7 @@
       "table": "H_TransportBatches",
       "archetype": "production-workbench",
       "visibilityScope": null,
-      "viewCount": 3,
+      "viewCount": 6,
       "views": [
         {
           "view": "Vi_SPC_BatchListSummary",
@@ -1280,6 +1901,42 @@
           "backend": "core",
           "table": "H_TransportBatchItems",
           "parentCol": "BatchId"
+        },
+        {
+          "view": "Vi_SPC_BatchTransacts",
+          "kind": "tab",
+          "subject": "transport-transacts",
+          "backend": "core",
+          "table": "H_TransportTransacts",
+          "parentCol": "BatchId"
+        },
+        {
+          "view": "Vi_SPC_BatchReqDeliveries",
+          "kind": "tab",
+          "subject": "transport-req-deliveries",
+          "backend": "core",
+          "table": "H_TransportReqDeliveries",
+          "parentCol": "BatchId",
+          "through": {
+            "table": "H_TransportBatchItems",
+            "col": "TransportReqDeliveryId",
+            "key": "Id"
+          },
+          "readOnly": true
+        },
+        {
+          "view": "Vi_SPC_BatchReqRides",
+          "kind": "tab",
+          "subject": "transport-req-rides",
+          "backend": "core",
+          "table": "H_TransportReqRides",
+          "parentCol": "BatchId",
+          "through": {
+            "table": "H_TransportBatchItems",
+            "col": "TransportReqRideId",
+            "key": "Id"
+          },
+          "readOnly": true
         }
       ],
       "dropped": []
@@ -1333,7 +1990,7 @@
       "table": "H_TransportReqDeliveries",
       "archetype": "production-workbench",
       "visibilityScope": null,
-      "viewCount": 5,
+      "viewCount": 7,
       "views": [
         {
           "view": "Vi_SPC_ReqDeliveryListSummary",
@@ -1348,6 +2005,54 @@
           "subject": "transport-req-deliveries",
           "backend": "core",
           "table": "H_TransportReqDeliveries"
+        },
+        {
+          "view": "Vi_SPC_ReqDeliveryAudit",
+          "kind": "audit",
+          "subject": "transport-req-deliveries",
+          "backend": "core",
+          "table": "H_TransportReqDeliveriesLog",
+          "parentCol": "TransportReqDeliveryId",
+          "columns": [
+            "Id",
+            "TransportReqDeliveryId",
+            "IsEditable",
+            "CustomerId",
+            "HUBId",
+            "DistributorId",
+            "CVOId",
+            "VehicleId",
+            "DriverId",
+            "FromContactLocationId",
+            "ToContactLocationId",
+            "PickupAfterDateTime",
+            "PickupAfterDateTime_UTC",
+            "PickupBeforeDateTime",
+            "PickupBeforeDateTime_UTC",
+            "DropOffAfterDateTime",
+            "DropOffAfterDateTime_UTC",
+            "DropOffBeforeDateTime",
+            "DropOffBeforeDateTime_UTC",
+            "VehicleType",
+            "VehicleProfileSubType",
+            "ServiceClass",
+            "ActionOnAbsentReceiver",
+            "Comments",
+            "FareAtSubmission",
+            "Currency",
+            "BaseFareCalculationId",
+            "PromoCode",
+            "PaymentCategory",
+            "PaymentMethod",
+            "PaidAt_UTC",
+            "Status",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "RecordDeleted"
+          ],
+          "visibilityScope": "system-admin"
         },
         {
           "view": "Vi_SPC_ReqDeliveryBatchItems",
@@ -1377,6 +2082,20 @@
             "col": "CustomerGoodId",
             "subject": "transport-customer-master-goods"
           }
+        },
+        {
+          "view": "Vi_SPC_ReqDeliveryInBatches",
+          "kind": "tab",
+          "subject": "transport-batches",
+          "backend": "core",
+          "table": "H_TransportBatches",
+          "parentCol": "TransportReqDeliveryId",
+          "through": {
+            "table": "H_TransportBatchItems",
+            "col": "BatchId",
+            "key": "Id"
+          },
+          "readOnly": true
         }
       ],
       "dropped": []
@@ -1388,7 +2107,7 @@
       "table": "H_TransportReqRides",
       "archetype": "production-workbench",
       "visibilityScope": null,
-      "viewCount": 5,
+      "viewCount": 7,
       "views": [
         {
           "view": "Vi_SPC_ReqRideListSummary",
@@ -1403,6 +2122,58 @@
           "subject": "transport-req-rides",
           "backend": "core",
           "table": "H_TransportReqRides"
+        },
+        {
+          "view": "Vi_SPC_ReqRideAudit",
+          "kind": "audit",
+          "subject": "transport-req-rides",
+          "backend": "core",
+          "table": "H_TransportReqRidesLog",
+          "parentCol": "TransportReqRideId",
+          "columns": [
+            "Id",
+            "TransportReqRideId",
+            "IsEditable",
+            "CustomerId",
+            "HUBId",
+            "DistributorId",
+            "CVOId",
+            "VehicleId",
+            "DriverId",
+            "FromContactLocationId",
+            "ToContactLocationId",
+            "PickupAfterDateTime",
+            "PickupAfterDateTime_UTC",
+            "PickupBeforeDateTime",
+            "PickupBeforeDateTime_UTC",
+            "DropOffAfterDateTime",
+            "DropOffAfterDateTime_UTC",
+            "DropOffBeforeDateTime",
+            "DropOffBeforeDateTime_UTC",
+            "VehicleType",
+            "VehicleProfileSubType",
+            "ServiceClass",
+            "ServiceCategory",
+            "TotalRequiredSeats",
+            "NumberOfLuggages",
+            "FeaturesJSON",
+            "Comments",
+            "FareAtSubmission",
+            "Currency",
+            "BaseFareCalculationId",
+            "PromoCode",
+            "PaymentCategory",
+            "PaymentMethod",
+            "PaidAt_UTC",
+            "HubCarrierInfo",
+            "Status",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "RecordDeleted"
+          ],
+          "visibilityScope": "system-admin"
         },
         {
           "view": "Vi_SPC_ReqRideBatchItems",
@@ -1432,6 +2203,88 @@
             "col": "PassengerId",
             "subject": "transport-customer-contacts"
           }
+        },
+        {
+          "view": "Vi_SPC_ReqRideInBatches",
+          "kind": "tab",
+          "subject": "transport-batches",
+          "backend": "core",
+          "table": "H_TransportBatches",
+          "parentCol": "TransportReqRideId",
+          "through": {
+            "table": "H_TransportBatchItems",
+            "col": "BatchId",
+            "key": "Id"
+          },
+          "readOnly": true
+        }
+      ],
+      "dropped": []
+    },
+    "transport.service-requests": {
+      "surfaceKey": "transport.service-requests",
+      "subject": "service-requests",
+      "backend": "core",
+      "table": "H_ServiceRequests",
+      "archetype": "production-workbench",
+      "visibilityScope": null,
+      "viewCount": 3,
+      "views": [
+        {
+          "view": "Vi_SPC_ServiceRequestListSummary",
+          "kind": "list",
+          "subject": "service-requests",
+          "backend": "core",
+          "table": "H_ServiceRequests"
+        },
+        {
+          "view": "Vi_SPC_ServiceRequestProfile",
+          "kind": "profile",
+          "subject": "service-requests",
+          "backend": "core",
+          "table": "H_ServiceRequests"
+        },
+        {
+          "view": "Vi_SPC_ServiceRequestAddons",
+          "kind": "tab",
+          "subject": "service-request-addons",
+          "backend": "core",
+          "table": "H_ServiceRequestAddons",
+          "parentCol": "ServiceRequestId"
+        }
+      ],
+      "dropped": []
+    },
+    "transport.service-transacts": {
+      "surfaceKey": "transport.service-transacts",
+      "subject": "service-transacts",
+      "backend": "core",
+      "table": "H_ServiceTransacts",
+      "archetype": "production-workbench",
+      "visibilityScope": null,
+      "viewCount": 3,
+      "views": [
+        {
+          "view": "Vi_SPC_ServiceTransactListSummary",
+          "kind": "list",
+          "subject": "service-transacts",
+          "backend": "core",
+          "table": "H_ServiceTransacts"
+        },
+        {
+          "view": "Vi_SPC_ServiceTransactProfile",
+          "kind": "profile",
+          "subject": "service-transacts",
+          "backend": "core",
+          "table": "H_ServiceTransacts"
+        },
+        {
+          "view": "Vi_SPC_ServiceTransactItems",
+          "kind": "tab",
+          "subject": "service-transact-items",
+          "backend": "core",
+          "table": "H_ServiceTransactItems",
+          "parentCol": "ServiceTransactId"
         }
       ],
       "dropped": []
@@ -1443,7 +2296,7 @@
       "table": "H_TransportTransacts",
       "archetype": "production-workbench",
       "visibilityScope": null,
-      "viewCount": 6,
+      "viewCount": 5,
       "views": [
         {
           "view": "Vi_SPC_TransactListSummary",
@@ -1468,14 +2321,6 @@
           "parentCol": "TransportTransactId"
         },
         {
-          "view": "Vi_SPC_TransactServiceTransacts",
-          "kind": "tab",
-          "subject": "service-transacts",
-          "backend": "core",
-          "table": "H_ServiceTransacts",
-          "parentCol": "TransportTransactId"
-        },
-        {
           "view": "Vi_SPC_TransactItems",
           "kind": "tab",
           "subject": "transport-transact-items",
@@ -1492,22 +2337,10 @@
           "parentCol": "TransportTransactId"
         }
       ],
-      "dropped": [
-        {
-          "subject": "_DispatchOffers",
-          "why": "unmodelled (no host model; DataGateway only)"
-        }
-      ]
+      "dropped": []
     }
   },
   "findings": [
-    {
-      "kind": "tab-in-other-backend",
-      "surfaceKey": "definitions.access.entities",
-      "view": "Vi_SPC_EntityActorServices",
-      "surfaceBackend": "gd",
-      "tabBackend": "core"
-    },
     {
       "kind": "tab-in-other-backend",
       "surfaceKey": "definitions.access.entities",
@@ -1559,29 +2392,36 @@
     {
       "kind": "tab-in-other-backend",
       "surfaceKey": "definitions.access.users",
+      "view": "Vi_SPC_UserProviderCustomers",
+      "surfaceBackend": "gd",
+      "tabBackend": "core"
+    },
+    {
+      "kind": "tab-in-other-backend",
+      "surfaceKey": "definitions.access.users",
+      "view": "Vi_SPC_UserStoredValueAccounts",
+      "surfaceBackend": "gd",
+      "tabBackend": "core"
+    },
+    {
+      "kind": "tab-in-other-backend",
+      "surfaceKey": "definitions.access.users",
       "view": "Vi_SPC_UserNotificationQueue",
-      "surfaceBackend": "core",
+      "surfaceBackend": "gd",
       "tabBackend": "ntf"
     },
     {
       "kind": "tab-in-other-backend",
       "surfaceKey": "definitions.access.users",
-      "view": "Vi_SPC_UserPermits",
-      "surfaceBackend": "core",
-      "tabBackend": "gd"
-    },
-    {
-      "kind": "tab-in-other-backend",
-      "surfaceKey": "definitions.access.users",
-      "view": "Vi_SPC_UserRequestBases",
-      "surfaceBackend": "core",
-      "tabBackend": "gd"
+      "view": "Vi_SPC_UserContact",
+      "surfaceBackend": "gd",
+      "tabBackend": "core"
     },
     {
       "kind": "tab-in-other-backend",
       "surfaceKey": "definitions.access.users",
       "view": "Vi_SPC_UserNotificationSettings",
-      "surfaceBackend": "core",
+      "surfaceBackend": "gd",
       "tabBackend": "ntf"
     },
     {
@@ -1594,51 +2434,25 @@
       "kind": "embedded-not-a-tab",
       "surfaceKey": "definitions.access.users",
       "subject": "aaa.restricted-user-info",
-      "why": "1:1 extension (unique UserId) → Profile"
+      "why": "1:1 extension (unique UserId), not a profile → hidden"
     },
     {
       "kind": "embedded-not-a-tab",
-      "surfaceKey": "definitions.access.users",
-      "subject": "aaa.user-profile",
-      "why": "1:1 extension (unique UserId) → Profile"
+      "surfaceKey": "definitions.customers",
+      "subject": "permits",
+      "why": "no FK to transport-customers in core, gd"
     },
     {
       "kind": "tab-in-other-backend",
       "surfaceKey": "definitions.cvos",
-      "view": "Vi_SPC_CVOServiceRequests",
-      "surfaceBackend": "gd",
-      "tabBackend": "core"
-    },
-    {
-      "kind": "tab-in-other-backend",
-      "surfaceKey": "definitions.cvos",
-      "view": "Vi_SPC_CVOServiceTransacts",
-      "surfaceBackend": "gd",
-      "tabBackend": "core"
-    },
-    {
-      "kind": "embedded-not-a-tab",
-      "surfaceKey": "definitions.cvos",
-      "subject": "_ActivitySessions",
-      "why": "unmodelled (no host model; DataGateway only)"
-    },
-    {
-      "kind": "embedded-not-a-tab",
-      "surfaceKey": "definitions.cvos",
-      "subject": "_ActivitySessions_TEMP",
-      "why": "unmodelled (no host model; DataGateway only)"
-    },
-    {
-      "kind": "tab-in-other-backend",
-      "surfaceKey": "definitions.distributors",
-      "view": "Vi_SPC_DistributorServiceRequests",
+      "view": "Vi_SPC_CVOActorServices",
       "surfaceBackend": "gd",
       "tabBackend": "core"
     },
     {
       "kind": "tab-in-other-backend",
       "surfaceKey": "definitions.distributors",
-      "view": "Vi_SPC_DistributorServiceTransacts",
+      "view": "Vi_SPC_DistributorActorServices",
       "surfaceBackend": "gd",
       "tabBackend": "core"
     },
@@ -1650,68 +2464,18 @@
       "tabBackend": "core"
     },
     {
-      "kind": "embedded-not-a-tab",
-      "surfaceKey": "definitions.distributors",
-      "subject": "_ActivitySessions",
-      "why": "unmodelled (no host model; DataGateway only)"
-    },
-    {
-      "kind": "embedded-not-a-tab",
-      "surfaceKey": "definitions.distributors",
-      "subject": "_ActivitySessions_TEMP",
-      "why": "unmodelled (no host model; DataGateway only)"
-    },
-    {
       "kind": "tab-in-other-backend",
       "surfaceKey": "definitions.drivers",
-      "view": "Vi_SPC_DriverServiceRequests",
-      "surfaceBackend": "gd",
-      "tabBackend": "core"
-    },
-    {
-      "kind": "tab-in-other-backend",
-      "surfaceKey": "definitions.drivers",
-      "view": "Vi_SPC_DriverServiceTransacts",
-      "surfaceBackend": "gd",
-      "tabBackend": "core"
-    },
-    {
-      "kind": "embedded-not-a-tab",
-      "surfaceKey": "definitions.drivers",
-      "subject": "_ActivitySessions",
-      "why": "unmodelled (no host model; DataGateway only)"
-    },
-    {
-      "kind": "embedded-not-a-tab",
-      "surfaceKey": "definitions.drivers",
-      "subject": "_ActivitySessions_TEMP",
-      "why": "unmodelled (no host model; DataGateway only)"
-    },
-    {
-      "kind": "tab-in-other-backend",
-      "surfaceKey": "definitions.hubs",
-      "view": "Vi_SPC_HUBServiceRequests",
+      "view": "Vi_SPC_DriverActorServices",
       "surfaceBackend": "gd",
       "tabBackend": "core"
     },
     {
       "kind": "tab-in-other-backend",
       "surfaceKey": "definitions.hubs",
-      "view": "Vi_SPC_HUBServiceTransacts",
+      "view": "Vi_SPC_HUBActorServices",
       "surfaceBackend": "gd",
       "tabBackend": "core"
-    },
-    {
-      "kind": "embedded-not-a-tab",
-      "surfaceKey": "definitions.hubs",
-      "subject": "_ActivitySessions",
-      "why": "unmodelled (no host model; DataGateway only)"
-    },
-    {
-      "kind": "embedded-not-a-tab",
-      "surfaceKey": "definitions.hubs",
-      "subject": "_ActivitySessions_TEMP",
-      "why": "unmodelled (no host model; DataGateway only)"
     },
     {
       "kind": "tab-in-other-backend",
@@ -1721,48 +2485,17 @@
       "tabBackend": "core"
     },
     {
-      "kind": "tab-in-other-backend",
-      "surfaceKey": "definitions.vehicles",
-      "view": "Vi_SPC_VehicleServiceRequests",
-      "surfaceBackend": "gd",
-      "tabBackend": "core"
-    },
-    {
-      "kind": "tab-in-other-backend",
-      "surfaceKey": "definitions.vehicles",
-      "view": "Vi_SPC_VehicleServiceTransacts",
-      "surfaceBackend": "gd",
-      "tabBackend": "core"
-    },
-    {
-      "kind": "embedded-not-a-tab",
-      "surfaceKey": "definitions.vehicles",
-      "subject": "_ActivitySessions",
-      "why": "unmodelled (no host model; DataGateway only)"
-    },
-    {
-      "kind": "embedded-not-a-tab",
-      "surfaceKey": "definitions.vehicles",
-      "subject": "_ActivitySessions_TEMP",
-      "why": "unmodelled (no host model; DataGateway only)"
-    },
-    {
-      "kind": "embedded-not-a-tab",
-      "surfaceKey": "definitions.vehicles",
-      "subject": "_VehicleStatusLog",
-      "why": "unmodelled (no host model; DataGateway only)"
-    },
-    {
       "kind": "embedded-not-a-tab",
       "surfaceKey": "system.fin.payment-accounts",
       "subject": "fin.restricted-payment-account-info",
-      "why": "1:1 extension (unique PaymentAccountId) → Profile"
+      "why": "1:1 extension (unique PaymentAccountId), not a profile → hidden"
     },
     {
-      "kind": "embedded-not-a-tab",
-      "surfaceKey": "transport.transacts",
-      "subject": "_DispatchOffers",
-      "why": "unmodelled (no host model; DataGateway only)"
+      "kind": "tab-in-other-backend",
+      "surfaceKey": "system.permit-management.permit-issuers",
+      "view": "Vi_SPC_PermitIssuerActorServices",
+      "surfaceBackend": "gd",
+      "tabBackend": "core"
     }
   ],
   "cites": {

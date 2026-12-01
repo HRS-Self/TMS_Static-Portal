@@ -6,47 +6,6 @@
 
 
 -- ===== definitions.access.entities (aaa.entity-profile) =====
-DROP VIEW IF EXISTS Vi_SPC_EntityActorServices;
-CREATE OR REPLACE VIEW Vi_SPC_EntityActorServices AS
-SELECT
-  j.Id,
-  j.ScenarioId,
-  j.EntityId,
-  j.UserId,
-  j.ActENUM,
-  j.VehicleId,
-  j.ServiceBaseId,
-  j.ServiceCategory,
-  j.ServiceClass,
-  j.IsPrePaymentRequired,
-  j.IsTransportIndependent,
-  j.ServiceProviderAccountId,
-  j.DeliveryFailureActionENUM,
-  j.Signature,
-  j.CreatedAt_UTC,
-  j.CreatedBy,
-  j.ModifiedAt_UTC,
-  j.ModifiedBy,
-  j.RecordDeleted,
-  h0.Title AS EntityTitle,
-  h1e.Title AS ScenarioTitle,
-  h2.Title AS ServiceBaseTitle,
-  h3e.Title AS ServiceProviderAccountTitle,
-  h4.Firstname_fsx,
-  h4.Lastname_fsx,
-  h4.Username,
-  h4.Email_fsx,
-  h4.CellPhone_fsx
-FROM H_ActorServices j
-  LEFT JOIN H_AAA_Synced_EntityProfile h0 ON h0.Id = j.EntityId
-  LEFT JOIN H_AAA_Scenarios h1 ON h1.Id = j.ScenarioId
-  LEFT JOIN H_AAA_Synced_EntityProfile h1e ON h1e.Id = h1.ClientEntityId
-  LEFT JOIN H_ServiceBases h2 ON h2.Id = j.ServiceBaseId
-  LEFT JOIN H_ServiceProviderAccounts h3 ON h3.Id = j.ServiceProviderAccountId
-  LEFT JOIN H_AAA_Synced_EntityProfile h3e ON h3e.Id = h3.OwnerEntityId
-  LEFT JOIN H_AAA_Synced_UserInfo h4 ON h4.Id = j.UserId
-WHERE j.RecordDeleted IS NOT TRUE;
-
 DROP VIEW IF EXISTS Vi_SPC_EntityProviderCustomers;
 CREATE OR REPLACE VIEW Vi_SPC_EntityProviderCustomers AS
 SELECT
@@ -102,6 +61,28 @@ FROM H_FIN_StoredValueAccounts j
   LEFT JOIN H_FIN_PaymentAccounts h1 ON h1.Id = j.PaymentAccountId
   LEFT JOIN H_AAA_Synced_EntityProfile h1e ON h1e.Id = h1.OwnerEntityId
   LEFT JOIN H_AAA_Synced_UserInfo h2 ON h2.Id = j.UserId;
+
+DROP VIEW IF EXISTS Vi_SPC_EntityStoredValueAccountsAudit;
+CREATE OR REPLACE VIEW Vi_SPC_EntityStoredValueAccountsAudit AS
+SELECT
+  x.EntityId AS EntityId,
+  j.Id,
+  j.StoredValueAccountId,
+  j.PaymentAccountId,
+  j.EntityId AS jEntityId,
+  j.UserId,
+  j.Description,
+  j.Comment,
+  j.Balance,
+  j.CreditLimit,
+  j.Currency,
+  j.CreatedAt_UTC,
+  j.CreatedBy,
+  j.ModifiedAt_UTC,
+  j.ModifiedBy,
+  j.IsFrozen
+FROM H_FIN_StoredValueAccountsLog j
+  JOIN H_FIN_StoredValueAccounts x ON x.Id = j.StoredValueAccountId;
 
 DROP VIEW IF EXISTS Vi_SPC_EntityServiceProviderAccounts;
 CREATE OR REPLACE VIEW Vi_SPC_EntityServiceProviderAccounts AS
@@ -162,103 +143,6 @@ FROM H_TransportContactRegistry j
 WHERE j.RecordDeleted IS NOT TRUE;
 
 -- ===== definitions.access.users (aaa.user-info) =====
-DROP VIEW IF EXISTS Vi_SPC_UserAppSettings;
-CREATE OR REPLACE VIEW Vi_SPC_UserAppSettings AS
-SELECT
-  j.Id,
-  j.UserId,
-  j.AppClientId,
-  j.Setting_fsx,
-  j.CreatedAt_UTC,
-  j.CreatedBy,
-  j.ModifiedAt_UTC,
-  j.ModifiedBy,
-  j.RecordDeleted,
-  h1.Firstname_fsx,
-  h1.Lastname_fsx,
-  h1.Username,
-  h1.Email_fsx,
-  h1.CellPhone_fsx
-FROM H_AAA_UserAppSettings j
-  LEFT JOIN H_AAA_Synced_UserInfo h1 ON h1.Id = j.UserId
-WHERE j.RecordDeleted IS NOT TRUE;
-
-DROP VIEW IF EXISTS Vi_SPC_UserActorServices;
-CREATE OR REPLACE VIEW Vi_SPC_UserActorServices AS
-SELECT
-  j.Id,
-  j.ScenarioId,
-  j.EntityId,
-  j.UserId,
-  j.ActENUM,
-  j.VehicleId,
-  j.ServiceBaseId,
-  j.ServiceCategory,
-  j.ServiceClass,
-  j.IsPrePaymentRequired,
-  j.IsTransportIndependent,
-  j.ServiceProviderAccountId,
-  j.DeliveryFailureActionENUM,
-  j.Signature,
-  j.CreatedAt_UTC,
-  j.CreatedBy,
-  j.ModifiedAt_UTC,
-  j.ModifiedBy,
-  j.RecordDeleted,
-  h0.Title AS EntityTitle,
-  h1e.Title AS ScenarioTitle,
-  h2.Title AS ServiceBaseTitle,
-  h3e.Title AS ServiceProviderAccountTitle,
-  h4.Firstname_fsx,
-  h4.Lastname_fsx,
-  h4.Username,
-  h4.Email_fsx,
-  h4.CellPhone_fsx
-FROM H_ActorServices j
-  LEFT JOIN H_AAA_Synced_EntityProfile h0 ON h0.Id = j.EntityId
-  LEFT JOIN H_AAA_Scenarios h1 ON h1.Id = j.ScenarioId
-  LEFT JOIN H_AAA_Synced_EntityProfile h1e ON h1e.Id = h1.ClientEntityId
-  LEFT JOIN H_ServiceBases h2 ON h2.Id = j.ServiceBaseId
-  LEFT JOIN H_ServiceProviderAccounts h3 ON h3.Id = j.ServiceProviderAccountId
-  LEFT JOIN H_AAA_Synced_EntityProfile h3e ON h3e.Id = h3.OwnerEntityId
-  LEFT JOIN H_AAA_Synced_UserInfo h4 ON h4.Id = j.UserId
-WHERE j.RecordDeleted IS NOT TRUE;
-
-DROP VIEW IF EXISTS Vi_SPC_UserActorConfigs;
-CREATE OR REPLACE VIEW Vi_SPC_UserActorConfigs AS
-SELECT
-  j.Id,
-  j.EntityId,
-  j.VehicleId,
-  j.UserId,
-  j.ActENUM,
-  j.ScenarioId,
-  j.ConfigBaseId,
-  j.Value,
-  j.IsOverridable,
-  j.SkipsRowScoping,
-  j.Signature,
-  j.CreatedAt_UTC,
-  j.CreatedBy,
-  j.ModifiedAt_UTC,
-  j.ModifiedBy,
-  j.RecordDeleted,
-  h0.Code AS ConfigBaseCode,
-  h1.Title AS EntityTitle,
-  h2e.Title AS ScenarioTitle,
-  h3.Firstname_fsx,
-  h3.Lastname_fsx,
-  h3.Username,
-  h3.Email_fsx,
-  h3.CellPhone_fsx
-FROM H_CFG_ActorConfigs j
-  LEFT JOIN H_CFG_ActionConfigBases h0 ON h0.Id = j.ConfigBaseId
-  LEFT JOIN H_AAA_Synced_EntityProfile h1 ON h1.Id = j.EntityId
-  LEFT JOIN H_AAA_Scenarios h2 ON h2.Id = j.ScenarioId
-  LEFT JOIN H_AAA_Synced_EntityProfile h2e ON h2e.Id = h2.ClientEntityId
-  LEFT JOIN H_AAA_Synced_UserInfo h3 ON h3.Id = j.UserId
-WHERE j.RecordDeleted IS NOT TRUE;
-
 DROP VIEW IF EXISTS Vi_SPC_UserProviderCustomers;
 CREATE OR REPLACE VIEW Vi_SPC_UserProviderCustomers AS
 SELECT
@@ -314,6 +198,28 @@ FROM H_FIN_StoredValueAccounts j
   LEFT JOIN H_FIN_PaymentAccounts h1 ON h1.Id = j.PaymentAccountId
   LEFT JOIN H_AAA_Synced_EntityProfile h1e ON h1e.Id = h1.OwnerEntityId
   LEFT JOIN H_AAA_Synced_UserInfo h2 ON h2.Id = j.UserId;
+
+DROP VIEW IF EXISTS Vi_SPC_UserStoredValueAccountsAudit;
+CREATE OR REPLACE VIEW Vi_SPC_UserStoredValueAccountsAudit AS
+SELECT
+  x.UserId AS UserId,
+  j.Id,
+  j.StoredValueAccountId,
+  j.PaymentAccountId,
+  j.EntityId,
+  j.UserId AS jUserId,
+  j.Description,
+  j.Comment,
+  j.Balance,
+  j.CreditLimit,
+  j.Currency,
+  j.CreatedAt_UTC,
+  j.CreatedBy,
+  j.ModifiedAt_UTC,
+  j.ModifiedBy,
+  j.IsFrozen
+FROM H_FIN_StoredValueAccountsLog j
+  JOIN H_FIN_StoredValueAccounts x ON x.Id = j.StoredValueAccountId;
 
 DROP VIEW IF EXISTS Vi_SPC_UserContact;
 CREATE OR REPLACE VIEW Vi_SPC_UserContact AS
@@ -401,57 +307,85 @@ FROM H_TransportCustomers m
   LEFT JOIN H_AAA_Synced_UserInfo h1 ON h1.Id = m.UserId
 WHERE m.RecordDeleted IS NOT TRUE;
 
-DROP VIEW IF EXISTS Vi_SPC_CustomerServiceRequests;
-CREATE OR REPLACE VIEW Vi_SPC_CustomerServiceRequests AS
+DROP VIEW IF EXISTS Vi_SPC_CustomerActorServices;
+CREATE OR REPLACE VIEW Vi_SPC_CustomerActorServices AS
 SELECT
+  r.Id AS ActorId,
   j.Id,
   j.ScenarioId,
-  j.HUBId,
-  j.DistributorId,
-  j.CVOId,
+  j.EntityId,
+  j.UserId,
+  j.ActENUM,
   j.VehicleId,
-  j.DriverId,
-  j.CustomerId,
-  j.GuestRef,
-  j.Firstname_fsx,
-  j.Lastname_fsx,
-  j.Email_fsx,
-  j.CellPhone_fsx,
-  j.DriverLicence_fsx,
-  j.ClaimedPlate,
-  j.DetectedApproachingPlate,
-  j.RequestedLatitude,
-  j.RequestedLongitude,
-  j.GeoFenceId,
-  j.FareAtSubmission,
-  j.Currency,
-  j.BaseFareCalculationId,
-  j.Status,
-  j.IsEditable,
+  j.ServiceBaseId,
+  j.ServiceCategory,
+  j.ServiceClass,
+  j.IsPrePaymentRequired,
+  j.IsTransportIndependent,
+  j.ServiceProviderAccountId,
+  j.DeliveryFailureActionENUM,
+  j.Signature,
   j.CreatedAt_UTC,
   j.CreatedBy,
   j.ModifiedAt_UTC,
   j.ModifiedBy,
   j.RecordDeleted,
-  h1e.Title AS CVOTitle,
-  h2e.Title AS CustomerTitle,
-  h3e.Title AS DistributorTitle,
-  h5.Title AS GeoFenceTitle,
-  h6e.Title AS HUBTitle,
-  h7e.Title AS ScenarioTitle
-FROM H_ServiceRequests j
-  LEFT JOIN H_Synced_CVOs h1 ON h1.Id = j.CVOId
-  LEFT JOIN H_AAA_Synced_EntityProfile h1e ON h1e.Id = h1.EntityId
-  LEFT JOIN H_TransportCustomers h2 ON h2.Id = j.CustomerId
-  LEFT JOIN H_AAA_Synced_EntityProfile h2e ON h2e.Id = h2.EntityId
-  LEFT JOIN H_Synced_Distributors h3 ON h3.Id = j.DistributorId
-  LEFT JOIN H_AAA_Synced_EntityProfile h3e ON h3e.Id = h3.EntityId
-  LEFT JOIN H_TransportGeoFenceBases h5 ON h5.Id = j.GeoFenceId
-  LEFT JOIN H_Synced_HUBs h6 ON h6.Id = j.HUBId
-  LEFT JOIN H_AAA_Synced_EntityProfile h6e ON h6e.Id = h6.EntityId
-  LEFT JOIN H_AAA_Scenarios h7 ON h7.Id = j.ScenarioId
-  LEFT JOIN H_AAA_Synced_EntityProfile h7e ON h7e.Id = h7.ClientEntityId
-WHERE j.RecordDeleted IS NOT TRUE;
+  h0.Title AS EntityTitle,
+  h1e.Title AS ScenarioTitle,
+  h2.Title AS ServiceBaseTitle,
+  h3e.Title AS ServiceProviderAccountTitle,
+  h4.Firstname_fsx,
+  h4.Lastname_fsx,
+  h4.Username,
+  h4.Email_fsx,
+  h4.CellPhone_fsx
+FROM H_ActorServices j
+  JOIN H_TransportCustomers r ON r.EntityId = j.EntityId AND j.ActENUM = 5
+  LEFT JOIN H_AAA_Synced_EntityProfile h0 ON h0.Id = j.EntityId
+  LEFT JOIN H_AAA_Scenarios h1 ON h1.Id = j.ScenarioId
+  LEFT JOIN H_AAA_Synced_EntityProfile h1e ON h1e.Id = h1.ClientEntityId
+  LEFT JOIN H_ServiceBases h2 ON h2.Id = j.ServiceBaseId
+  LEFT JOIN H_ServiceProviderAccounts h3 ON h3.Id = j.ServiceProviderAccountId
+  LEFT JOIN H_AAA_Synced_EntityProfile h3e ON h3e.Id = h3.OwnerEntityId
+  LEFT JOIN H_AAA_Synced_UserInfo h4 ON h4.Id = j.UserId
+WHERE j.RecordDeleted IS NOT TRUE AND r.RecordDeleted IS NOT TRUE;
+
+DROP VIEW IF EXISTS Vi_SPC_CustomerActorConfigs;
+CREATE OR REPLACE VIEW Vi_SPC_CustomerActorConfigs AS
+SELECT
+  r.Id AS ActorId,
+  j.Id,
+  j.EntityId,
+  j.VehicleId,
+  j.UserId,
+  j.ActENUM,
+  j.ScenarioId,
+  j.ConfigBaseId,
+  j.Value,
+  j.IsOverridable,
+  j.SkipsRowScoping,
+  j.Signature,
+  j.CreatedAt_UTC,
+  j.CreatedBy,
+  j.ModifiedAt_UTC,
+  j.ModifiedBy,
+  j.RecordDeleted,
+  h0.Code AS ConfigBaseCode,
+  h1.Title AS EntityTitle,
+  h2e.Title AS ScenarioTitle,
+  h3.Firstname_fsx,
+  h3.Lastname_fsx,
+  h3.Username,
+  h3.Email_fsx,
+  h3.CellPhone_fsx
+FROM H_CFG_ActorConfigs j
+  JOIN H_TransportCustomers r ON r.EntityId = j.EntityId AND j.ActENUM = 5
+  LEFT JOIN H_CFG_ActionConfigBases h0 ON h0.Id = j.ConfigBaseId
+  LEFT JOIN H_AAA_Synced_EntityProfile h1 ON h1.Id = j.EntityId
+  LEFT JOIN H_AAA_Scenarios h2 ON h2.Id = j.ScenarioId
+  LEFT JOIN H_AAA_Synced_EntityProfile h2e ON h2e.Id = h2.ClientEntityId
+  LEFT JOIN H_AAA_Synced_UserInfo h3 ON h3.Id = j.UserId
+WHERE j.RecordDeleted IS NOT TRUE AND r.RecordDeleted IS NOT TRUE;
 
 DROP VIEW IF EXISTS Vi_SPC_CustomerContact;
 CREATE OR REPLACE VIEW Vi_SPC_CustomerContact AS
@@ -538,170 +472,92 @@ FROM H_TransportDistributorCustomers j
 WHERE j.RecordDeleted IS NOT TRUE AND rel.RecordDeleted IS NOT TRUE;
 
 -- ===== definitions.cvos (cvos) =====
-DROP VIEW IF EXISTS Vi_SPC_CVOServiceRequests;
-CREATE OR REPLACE VIEW Vi_SPC_CVOServiceRequests AS
+DROP VIEW IF EXISTS Vi_SPC_CVOActorServices;
+CREATE OR REPLACE VIEW Vi_SPC_CVOActorServices AS
 SELECT
+  r.Id AS ActorId,
   j.Id,
   j.ScenarioId,
-  j.HUBId,
-  j.DistributorId,
-  j.CVOId,
+  j.EntityId,
+  j.UserId,
+  j.ActENUM,
   j.VehicleId,
-  j.DriverId,
-  j.CustomerId,
-  j.GuestRef,
-  j.Firstname_fsx,
-  j.Lastname_fsx,
-  j.Email_fsx,
-  j.CellPhone_fsx,
-  j.DriverLicence_fsx,
-  j.ClaimedPlate,
-  j.DetectedApproachingPlate,
-  j.RequestedLatitude,
-  j.RequestedLongitude,
-  j.GeoFenceId,
-  j.FareAtSubmission,
-  j.Currency,
-  j.BaseFareCalculationId,
-  j.Status,
-  j.IsEditable,
+  j.ServiceBaseId,
+  j.ServiceCategory,
+  j.ServiceClass,
+  j.IsPrePaymentRequired,
+  j.IsTransportIndependent,
+  j.ServiceProviderAccountId,
+  j.DeliveryFailureActionENUM,
+  j.Signature,
   j.CreatedAt_UTC,
   j.CreatedBy,
   j.ModifiedAt_UTC,
   j.ModifiedBy,
   j.RecordDeleted,
-  h1e.Title AS CVOTitle,
-  h2e.Title AS CustomerTitle,
-  h3e.Title AS DistributorTitle,
-  h5.Title AS GeoFenceTitle,
-  h6e.Title AS HUBTitle,
-  h7e.Title AS ScenarioTitle
-FROM H_ServiceRequests j
-  LEFT JOIN H_Synced_CVOs h1 ON h1.Id = j.CVOId
-  LEFT JOIN H_AAA_Synced_EntityProfile h1e ON h1e.Id = h1.EntityId
-  LEFT JOIN H_TransportCustomers h2 ON h2.Id = j.CustomerId
-  LEFT JOIN H_AAA_Synced_EntityProfile h2e ON h2e.Id = h2.EntityId
-  LEFT JOIN H_Synced_Distributors h3 ON h3.Id = j.DistributorId
-  LEFT JOIN H_AAA_Synced_EntityProfile h3e ON h3e.Id = h3.EntityId
-  LEFT JOIN H_TransportGeoFenceBases h5 ON h5.Id = j.GeoFenceId
-  LEFT JOIN H_Synced_HUBs h6 ON h6.Id = j.HUBId
-  LEFT JOIN H_AAA_Synced_EntityProfile h6e ON h6e.Id = h6.EntityId
-  LEFT JOIN H_AAA_Scenarios h7 ON h7.Id = j.ScenarioId
-  LEFT JOIN H_AAA_Synced_EntityProfile h7e ON h7e.Id = h7.ClientEntityId
-WHERE j.RecordDeleted IS NOT TRUE;
-
-DROP VIEW IF EXISTS Vi_SPC_CVOServiceTransacts;
-CREATE OR REPLACE VIEW Vi_SPC_CVOServiceTransacts AS
-SELECT
-  j.Id,
-  j.ServiceRequestId,
-  j.TransportTransactId,
-  j.HUBId,
-  j.DistributorId,
-  j.CVOId,
-  j.VehicleId,
-  j.DriverId,
-  j.DetectedAtGatePlate,
-  j.GuestTransactionId,
-  j.CreatedAt_UTC,
-  j.CreatedBy,
-  j.ModifiedAt_UTC,
-  j.ModifiedBy,
-  j.RecordDeleted,
-  h0e.Title AS CVOTitle,
-  h1e.Title AS DistributorTitle,
-  h4e.Title AS HUBTitle
-FROM H_ServiceTransacts j
-  LEFT JOIN H_Synced_CVOs h0 ON h0.Id = j.CVOId
-  LEFT JOIN H_AAA_Synced_EntityProfile h0e ON h0e.Id = h0.EntityId
-  LEFT JOIN H_Synced_Distributors h1 ON h1.Id = j.DistributorId
-  LEFT JOIN H_AAA_Synced_EntityProfile h1e ON h1e.Id = h1.EntityId
-  LEFT JOIN H_Synced_HUBs h4 ON h4.Id = j.HUBId
-  LEFT JOIN H_AAA_Synced_EntityProfile h4e ON h4e.Id = h4.EntityId
-WHERE j.RecordDeleted IS NOT TRUE;
+  h0.Title AS EntityTitle,
+  h1e.Title AS ScenarioTitle,
+  h2.Title AS ServiceBaseTitle,
+  h3e.Title AS ServiceProviderAccountTitle,
+  h4.Firstname_fsx,
+  h4.Lastname_fsx,
+  h4.Username,
+  h4.Email_fsx,
+  h4.CellPhone_fsx
+FROM H_ActorServices j
+  JOIN H_Synced_CVOs r ON r.EntityId = j.EntityId AND j.ActENUM = 4
+  LEFT JOIN H_AAA_Synced_EntityProfile h0 ON h0.Id = j.EntityId
+  LEFT JOIN H_AAA_Scenarios h1 ON h1.Id = j.ScenarioId
+  LEFT JOIN H_AAA_Synced_EntityProfile h1e ON h1e.Id = h1.ClientEntityId
+  LEFT JOIN H_ServiceBases h2 ON h2.Id = j.ServiceBaseId
+  LEFT JOIN H_ServiceProviderAccounts h3 ON h3.Id = j.ServiceProviderAccountId
+  LEFT JOIN H_AAA_Synced_EntityProfile h3e ON h3e.Id = h3.OwnerEntityId
+  LEFT JOIN H_AAA_Synced_UserInfo h4 ON h4.Id = j.UserId
+WHERE j.RecordDeleted IS NOT TRUE AND r.RecordDeleted IS NOT TRUE;
 
 -- ===== definitions.distributors (distributors) =====
-DROP VIEW IF EXISTS Vi_SPC_DistributorServiceRequests;
-CREATE OR REPLACE VIEW Vi_SPC_DistributorServiceRequests AS
+DROP VIEW IF EXISTS Vi_SPC_DistributorActorServices;
+CREATE OR REPLACE VIEW Vi_SPC_DistributorActorServices AS
 SELECT
+  r.Id AS ActorId,
   j.Id,
   j.ScenarioId,
-  j.HUBId,
-  j.DistributorId,
-  j.CVOId,
+  j.EntityId,
+  j.UserId,
+  j.ActENUM,
   j.VehicleId,
-  j.DriverId,
-  j.CustomerId,
-  j.GuestRef,
-  j.Firstname_fsx,
-  j.Lastname_fsx,
-  j.Email_fsx,
-  j.CellPhone_fsx,
-  j.DriverLicence_fsx,
-  j.ClaimedPlate,
-  j.DetectedApproachingPlate,
-  j.RequestedLatitude,
-  j.RequestedLongitude,
-  j.GeoFenceId,
-  j.FareAtSubmission,
-  j.Currency,
-  j.BaseFareCalculationId,
-  j.Status,
-  j.IsEditable,
+  j.ServiceBaseId,
+  j.ServiceCategory,
+  j.ServiceClass,
+  j.IsPrePaymentRequired,
+  j.IsTransportIndependent,
+  j.ServiceProviderAccountId,
+  j.DeliveryFailureActionENUM,
+  j.Signature,
   j.CreatedAt_UTC,
   j.CreatedBy,
   j.ModifiedAt_UTC,
   j.ModifiedBy,
   j.RecordDeleted,
-  h1e.Title AS CVOTitle,
-  h2e.Title AS CustomerTitle,
-  h3e.Title AS DistributorTitle,
-  h5.Title AS GeoFenceTitle,
-  h6e.Title AS HUBTitle,
-  h7e.Title AS ScenarioTitle
-FROM H_ServiceRequests j
-  LEFT JOIN H_Synced_CVOs h1 ON h1.Id = j.CVOId
-  LEFT JOIN H_AAA_Synced_EntityProfile h1e ON h1e.Id = h1.EntityId
-  LEFT JOIN H_TransportCustomers h2 ON h2.Id = j.CustomerId
-  LEFT JOIN H_AAA_Synced_EntityProfile h2e ON h2e.Id = h2.EntityId
-  LEFT JOIN H_Synced_Distributors h3 ON h3.Id = j.DistributorId
-  LEFT JOIN H_AAA_Synced_EntityProfile h3e ON h3e.Id = h3.EntityId
-  LEFT JOIN H_TransportGeoFenceBases h5 ON h5.Id = j.GeoFenceId
-  LEFT JOIN H_Synced_HUBs h6 ON h6.Id = j.HUBId
-  LEFT JOIN H_AAA_Synced_EntityProfile h6e ON h6e.Id = h6.EntityId
-  LEFT JOIN H_AAA_Scenarios h7 ON h7.Id = j.ScenarioId
-  LEFT JOIN H_AAA_Synced_EntityProfile h7e ON h7e.Id = h7.ClientEntityId
-WHERE j.RecordDeleted IS NOT TRUE;
-
-DROP VIEW IF EXISTS Vi_SPC_DistributorServiceTransacts;
-CREATE OR REPLACE VIEW Vi_SPC_DistributorServiceTransacts AS
-SELECT
-  j.Id,
-  j.ServiceRequestId,
-  j.TransportTransactId,
-  j.HUBId,
-  j.DistributorId,
-  j.CVOId,
-  j.VehicleId,
-  j.DriverId,
-  j.DetectedAtGatePlate,
-  j.GuestTransactionId,
-  j.CreatedAt_UTC,
-  j.CreatedBy,
-  j.ModifiedAt_UTC,
-  j.ModifiedBy,
-  j.RecordDeleted,
-  h0e.Title AS CVOTitle,
-  h1e.Title AS DistributorTitle,
-  h4e.Title AS HUBTitle
-FROM H_ServiceTransacts j
-  LEFT JOIN H_Synced_CVOs h0 ON h0.Id = j.CVOId
-  LEFT JOIN H_AAA_Synced_EntityProfile h0e ON h0e.Id = h0.EntityId
-  LEFT JOIN H_Synced_Distributors h1 ON h1.Id = j.DistributorId
-  LEFT JOIN H_AAA_Synced_EntityProfile h1e ON h1e.Id = h1.EntityId
-  LEFT JOIN H_Synced_HUBs h4 ON h4.Id = j.HUBId
-  LEFT JOIN H_AAA_Synced_EntityProfile h4e ON h4e.Id = h4.EntityId
-WHERE j.RecordDeleted IS NOT TRUE;
+  h0.Title AS EntityTitle,
+  h1e.Title AS ScenarioTitle,
+  h2.Title AS ServiceBaseTitle,
+  h3e.Title AS ServiceProviderAccountTitle,
+  h4.Firstname_fsx,
+  h4.Lastname_fsx,
+  h4.Username,
+  h4.Email_fsx,
+  h4.CellPhone_fsx
+FROM H_ActorServices j
+  JOIN H_Synced_Distributors r ON r.EntityId = j.EntityId AND j.ActENUM = 3
+  LEFT JOIN H_AAA_Synced_EntityProfile h0 ON h0.Id = j.EntityId
+  LEFT JOIN H_AAA_Scenarios h1 ON h1.Id = j.ScenarioId
+  LEFT JOIN H_AAA_Synced_EntityProfile h1e ON h1e.Id = h1.ClientEntityId
+  LEFT JOIN H_ServiceBases h2 ON h2.Id = j.ServiceBaseId
+  LEFT JOIN H_ServiceProviderAccounts h3 ON h3.Id = j.ServiceProviderAccountId
+  LEFT JOIN H_AAA_Synced_EntityProfile h3e ON h3e.Id = h3.OwnerEntityId
+  LEFT JOIN H_AAA_Synced_UserInfo h4 ON h4.Id = j.UserId
+WHERE j.RecordDeleted IS NOT TRUE AND r.RecordDeleted IS NOT TRUE;
 
 DROP VIEW IF EXISTS Vi_SPC_DistributorCustomers;
 CREATE OR REPLACE VIEW Vi_SPC_DistributorCustomers AS
@@ -730,170 +586,92 @@ FROM H_TransportDistributorCustomers j
 WHERE j.RecordDeleted IS NOT TRUE AND rel.RecordDeleted IS NOT TRUE;
 
 -- ===== definitions.drivers (drivers) =====
-DROP VIEW IF EXISTS Vi_SPC_DriverServiceRequests;
-CREATE OR REPLACE VIEW Vi_SPC_DriverServiceRequests AS
+DROP VIEW IF EXISTS Vi_SPC_DriverActorServices;
+CREATE OR REPLACE VIEW Vi_SPC_DriverActorServices AS
 SELECT
+  r.Id AS ActorId,
   j.Id,
   j.ScenarioId,
-  j.HUBId,
-  j.DistributorId,
-  j.CVOId,
+  j.EntityId,
+  j.UserId,
+  j.ActENUM,
   j.VehicleId,
-  j.DriverId,
-  j.CustomerId,
-  j.GuestRef,
-  j.Firstname_fsx,
-  j.Lastname_fsx,
-  j.Email_fsx,
-  j.CellPhone_fsx,
-  j.DriverLicence_fsx,
-  j.ClaimedPlate,
-  j.DetectedApproachingPlate,
-  j.RequestedLatitude,
-  j.RequestedLongitude,
-  j.GeoFenceId,
-  j.FareAtSubmission,
-  j.Currency,
-  j.BaseFareCalculationId,
-  j.Status,
-  j.IsEditable,
+  j.ServiceBaseId,
+  j.ServiceCategory,
+  j.ServiceClass,
+  j.IsPrePaymentRequired,
+  j.IsTransportIndependent,
+  j.ServiceProviderAccountId,
+  j.DeliveryFailureActionENUM,
+  j.Signature,
   j.CreatedAt_UTC,
   j.CreatedBy,
   j.ModifiedAt_UTC,
   j.ModifiedBy,
   j.RecordDeleted,
-  h1e.Title AS CVOTitle,
-  h2e.Title AS CustomerTitle,
-  h3e.Title AS DistributorTitle,
-  h5.Title AS GeoFenceTitle,
-  h6e.Title AS HUBTitle,
-  h7e.Title AS ScenarioTitle
-FROM H_ServiceRequests j
-  LEFT JOIN H_Synced_CVOs h1 ON h1.Id = j.CVOId
-  LEFT JOIN H_AAA_Synced_EntityProfile h1e ON h1e.Id = h1.EntityId
-  LEFT JOIN H_TransportCustomers h2 ON h2.Id = j.CustomerId
-  LEFT JOIN H_AAA_Synced_EntityProfile h2e ON h2e.Id = h2.EntityId
-  LEFT JOIN H_Synced_Distributors h3 ON h3.Id = j.DistributorId
-  LEFT JOIN H_AAA_Synced_EntityProfile h3e ON h3e.Id = h3.EntityId
-  LEFT JOIN H_TransportGeoFenceBases h5 ON h5.Id = j.GeoFenceId
-  LEFT JOIN H_Synced_HUBs h6 ON h6.Id = j.HUBId
-  LEFT JOIN H_AAA_Synced_EntityProfile h6e ON h6e.Id = h6.EntityId
-  LEFT JOIN H_AAA_Scenarios h7 ON h7.Id = j.ScenarioId
-  LEFT JOIN H_AAA_Synced_EntityProfile h7e ON h7e.Id = h7.ClientEntityId
-WHERE j.RecordDeleted IS NOT TRUE;
-
-DROP VIEW IF EXISTS Vi_SPC_DriverServiceTransacts;
-CREATE OR REPLACE VIEW Vi_SPC_DriverServiceTransacts AS
-SELECT
-  j.Id,
-  j.ServiceRequestId,
-  j.TransportTransactId,
-  j.HUBId,
-  j.DistributorId,
-  j.CVOId,
-  j.VehicleId,
-  j.DriverId,
-  j.DetectedAtGatePlate,
-  j.GuestTransactionId,
-  j.CreatedAt_UTC,
-  j.CreatedBy,
-  j.ModifiedAt_UTC,
-  j.ModifiedBy,
-  j.RecordDeleted,
-  h0e.Title AS CVOTitle,
-  h1e.Title AS DistributorTitle,
-  h4e.Title AS HUBTitle
-FROM H_ServiceTransacts j
-  LEFT JOIN H_Synced_CVOs h0 ON h0.Id = j.CVOId
-  LEFT JOIN H_AAA_Synced_EntityProfile h0e ON h0e.Id = h0.EntityId
-  LEFT JOIN H_Synced_Distributors h1 ON h1.Id = j.DistributorId
-  LEFT JOIN H_AAA_Synced_EntityProfile h1e ON h1e.Id = h1.EntityId
-  LEFT JOIN H_Synced_HUBs h4 ON h4.Id = j.HUBId
-  LEFT JOIN H_AAA_Synced_EntityProfile h4e ON h4e.Id = h4.EntityId
-WHERE j.RecordDeleted IS NOT TRUE;
+  h0.Title AS EntityTitle,
+  h1e.Title AS ScenarioTitle,
+  h2.Title AS ServiceBaseTitle,
+  h3e.Title AS ServiceProviderAccountTitle,
+  h4.Firstname_fsx,
+  h4.Lastname_fsx,
+  h4.Username,
+  h4.Email_fsx,
+  h4.CellPhone_fsx
+FROM H_ActorServices j
+  JOIN H_Synced_Drivers r ON r.UserId = j.UserId AND j.ActENUM = 7
+  LEFT JOIN H_AAA_Synced_EntityProfile h0 ON h0.Id = j.EntityId
+  LEFT JOIN H_AAA_Scenarios h1 ON h1.Id = j.ScenarioId
+  LEFT JOIN H_AAA_Synced_EntityProfile h1e ON h1e.Id = h1.ClientEntityId
+  LEFT JOIN H_ServiceBases h2 ON h2.Id = j.ServiceBaseId
+  LEFT JOIN H_ServiceProviderAccounts h3 ON h3.Id = j.ServiceProviderAccountId
+  LEFT JOIN H_AAA_Synced_EntityProfile h3e ON h3e.Id = h3.OwnerEntityId
+  LEFT JOIN H_AAA_Synced_UserInfo h4 ON h4.Id = j.UserId
+WHERE j.RecordDeleted IS NOT TRUE AND r.RecordDeleted IS NOT TRUE;
 
 -- ===== definitions.hubs (hubs) =====
-DROP VIEW IF EXISTS Vi_SPC_HUBServiceRequests;
-CREATE OR REPLACE VIEW Vi_SPC_HUBServiceRequests AS
+DROP VIEW IF EXISTS Vi_SPC_HUBActorServices;
+CREATE OR REPLACE VIEW Vi_SPC_HUBActorServices AS
 SELECT
+  r.Id AS ActorId,
   j.Id,
   j.ScenarioId,
-  j.HUBId,
-  j.DistributorId,
-  j.CVOId,
+  j.EntityId,
+  j.UserId,
+  j.ActENUM,
   j.VehicleId,
-  j.DriverId,
-  j.CustomerId,
-  j.GuestRef,
-  j.Firstname_fsx,
-  j.Lastname_fsx,
-  j.Email_fsx,
-  j.CellPhone_fsx,
-  j.DriverLicence_fsx,
-  j.ClaimedPlate,
-  j.DetectedApproachingPlate,
-  j.RequestedLatitude,
-  j.RequestedLongitude,
-  j.GeoFenceId,
-  j.FareAtSubmission,
-  j.Currency,
-  j.BaseFareCalculationId,
-  j.Status,
-  j.IsEditable,
+  j.ServiceBaseId,
+  j.ServiceCategory,
+  j.ServiceClass,
+  j.IsPrePaymentRequired,
+  j.IsTransportIndependent,
+  j.ServiceProviderAccountId,
+  j.DeliveryFailureActionENUM,
+  j.Signature,
   j.CreatedAt_UTC,
   j.CreatedBy,
   j.ModifiedAt_UTC,
   j.ModifiedBy,
   j.RecordDeleted,
-  h1e.Title AS CVOTitle,
-  h2e.Title AS CustomerTitle,
-  h3e.Title AS DistributorTitle,
-  h5.Title AS GeoFenceTitle,
-  h6e.Title AS HUBTitle,
-  h7e.Title AS ScenarioTitle
-FROM H_ServiceRequests j
-  LEFT JOIN H_Synced_CVOs h1 ON h1.Id = j.CVOId
-  LEFT JOIN H_AAA_Synced_EntityProfile h1e ON h1e.Id = h1.EntityId
-  LEFT JOIN H_TransportCustomers h2 ON h2.Id = j.CustomerId
-  LEFT JOIN H_AAA_Synced_EntityProfile h2e ON h2e.Id = h2.EntityId
-  LEFT JOIN H_Synced_Distributors h3 ON h3.Id = j.DistributorId
-  LEFT JOIN H_AAA_Synced_EntityProfile h3e ON h3e.Id = h3.EntityId
-  LEFT JOIN H_TransportGeoFenceBases h5 ON h5.Id = j.GeoFenceId
-  LEFT JOIN H_Synced_HUBs h6 ON h6.Id = j.HUBId
-  LEFT JOIN H_AAA_Synced_EntityProfile h6e ON h6e.Id = h6.EntityId
-  LEFT JOIN H_AAA_Scenarios h7 ON h7.Id = j.ScenarioId
-  LEFT JOIN H_AAA_Synced_EntityProfile h7e ON h7e.Id = h7.ClientEntityId
-WHERE j.RecordDeleted IS NOT TRUE;
-
-DROP VIEW IF EXISTS Vi_SPC_HUBServiceTransacts;
-CREATE OR REPLACE VIEW Vi_SPC_HUBServiceTransacts AS
-SELECT
-  j.Id,
-  j.ServiceRequestId,
-  j.TransportTransactId,
-  j.HUBId,
-  j.DistributorId,
-  j.CVOId,
-  j.VehicleId,
-  j.DriverId,
-  j.DetectedAtGatePlate,
-  j.GuestTransactionId,
-  j.CreatedAt_UTC,
-  j.CreatedBy,
-  j.ModifiedAt_UTC,
-  j.ModifiedBy,
-  j.RecordDeleted,
-  h0e.Title AS CVOTitle,
-  h1e.Title AS DistributorTitle,
-  h4e.Title AS HUBTitle
-FROM H_ServiceTransacts j
-  LEFT JOIN H_Synced_CVOs h0 ON h0.Id = j.CVOId
-  LEFT JOIN H_AAA_Synced_EntityProfile h0e ON h0e.Id = h0.EntityId
-  LEFT JOIN H_Synced_Distributors h1 ON h1.Id = j.DistributorId
-  LEFT JOIN H_AAA_Synced_EntityProfile h1e ON h1e.Id = h1.EntityId
-  LEFT JOIN H_Synced_HUBs h4 ON h4.Id = j.HUBId
-  LEFT JOIN H_AAA_Synced_EntityProfile h4e ON h4e.Id = h4.EntityId
-WHERE j.RecordDeleted IS NOT TRUE;
+  h0.Title AS EntityTitle,
+  h1e.Title AS ScenarioTitle,
+  h2.Title AS ServiceBaseTitle,
+  h3e.Title AS ServiceProviderAccountTitle,
+  h4.Firstname_fsx,
+  h4.Lastname_fsx,
+  h4.Username,
+  h4.Email_fsx,
+  h4.CellPhone_fsx
+FROM H_ActorServices j
+  JOIN H_Synced_HUBs r ON r.EntityId = j.EntityId AND j.ActENUM = 2
+  LEFT JOIN H_AAA_Synced_EntityProfile h0 ON h0.Id = j.EntityId
+  LEFT JOIN H_AAA_Scenarios h1 ON h1.Id = j.ScenarioId
+  LEFT JOIN H_AAA_Synced_EntityProfile h1e ON h1e.Id = h1.ClientEntityId
+  LEFT JOIN H_ServiceBases h2 ON h2.Id = j.ServiceBaseId
+  LEFT JOIN H_ServiceProviderAccounts h3 ON h3.Id = j.ServiceProviderAccountId
+  LEFT JOIN H_AAA_Synced_EntityProfile h3e ON h3e.Id = h3.OwnerEntityId
+  LEFT JOIN H_AAA_Synced_UserInfo h4 ON h4.Id = j.UserId
+WHERE j.RecordDeleted IS NOT TRUE AND r.RecordDeleted IS NOT TRUE;
 
 -- ===== definitions.vehicles (vehicle-profile) =====
 DROP VIEW IF EXISTS Vi_SPC_VehicleActorServices;
@@ -935,88 +713,6 @@ FROM H_ActorServices j
   LEFT JOIN H_ServiceProviderAccounts h3 ON h3.Id = j.ServiceProviderAccountId
   LEFT JOIN H_AAA_Synced_EntityProfile h3e ON h3e.Id = h3.OwnerEntityId
   LEFT JOIN H_AAA_Synced_UserInfo h4 ON h4.Id = j.UserId
-WHERE j.RecordDeleted IS NOT TRUE;
-
-DROP VIEW IF EXISTS Vi_SPC_VehicleServiceRequests;
-CREATE OR REPLACE VIEW Vi_SPC_VehicleServiceRequests AS
-SELECT
-  j.Id,
-  j.ScenarioId,
-  j.HUBId,
-  j.DistributorId,
-  j.CVOId,
-  j.VehicleId,
-  j.DriverId,
-  j.CustomerId,
-  j.GuestRef,
-  j.Firstname_fsx,
-  j.Lastname_fsx,
-  j.Email_fsx,
-  j.CellPhone_fsx,
-  j.DriverLicence_fsx,
-  j.ClaimedPlate,
-  j.DetectedApproachingPlate,
-  j.RequestedLatitude,
-  j.RequestedLongitude,
-  j.GeoFenceId,
-  j.FareAtSubmission,
-  j.Currency,
-  j.BaseFareCalculationId,
-  j.Status,
-  j.IsEditable,
-  j.CreatedAt_UTC,
-  j.CreatedBy,
-  j.ModifiedAt_UTC,
-  j.ModifiedBy,
-  j.RecordDeleted,
-  h1e.Title AS CVOTitle,
-  h2e.Title AS CustomerTitle,
-  h3e.Title AS DistributorTitle,
-  h5.Title AS GeoFenceTitle,
-  h6e.Title AS HUBTitle,
-  h7e.Title AS ScenarioTitle
-FROM H_ServiceRequests j
-  LEFT JOIN H_Synced_CVOs h1 ON h1.Id = j.CVOId
-  LEFT JOIN H_AAA_Synced_EntityProfile h1e ON h1e.Id = h1.EntityId
-  LEFT JOIN H_TransportCustomers h2 ON h2.Id = j.CustomerId
-  LEFT JOIN H_AAA_Synced_EntityProfile h2e ON h2e.Id = h2.EntityId
-  LEFT JOIN H_Synced_Distributors h3 ON h3.Id = j.DistributorId
-  LEFT JOIN H_AAA_Synced_EntityProfile h3e ON h3e.Id = h3.EntityId
-  LEFT JOIN H_TransportGeoFenceBases h5 ON h5.Id = j.GeoFenceId
-  LEFT JOIN H_Synced_HUBs h6 ON h6.Id = j.HUBId
-  LEFT JOIN H_AAA_Synced_EntityProfile h6e ON h6e.Id = h6.EntityId
-  LEFT JOIN H_AAA_Scenarios h7 ON h7.Id = j.ScenarioId
-  LEFT JOIN H_AAA_Synced_EntityProfile h7e ON h7e.Id = h7.ClientEntityId
-WHERE j.RecordDeleted IS NOT TRUE;
-
-DROP VIEW IF EXISTS Vi_SPC_VehicleServiceTransacts;
-CREATE OR REPLACE VIEW Vi_SPC_VehicleServiceTransacts AS
-SELECT
-  j.Id,
-  j.ServiceRequestId,
-  j.TransportTransactId,
-  j.HUBId,
-  j.DistributorId,
-  j.CVOId,
-  j.VehicleId,
-  j.DriverId,
-  j.DetectedAtGatePlate,
-  j.GuestTransactionId,
-  j.CreatedAt_UTC,
-  j.CreatedBy,
-  j.ModifiedAt_UTC,
-  j.ModifiedBy,
-  j.RecordDeleted,
-  h0e.Title AS CVOTitle,
-  h1e.Title AS DistributorTitle,
-  h4e.Title AS HUBTitle
-FROM H_ServiceTransacts j
-  LEFT JOIN H_Synced_CVOs h0 ON h0.Id = j.CVOId
-  LEFT JOIN H_AAA_Synced_EntityProfile h0e ON h0e.Id = h0.EntityId
-  LEFT JOIN H_Synced_Distributors h1 ON h1.Id = j.DistributorId
-  LEFT JOIN H_AAA_Synced_EntityProfile h1e ON h1e.Id = h1.EntityId
-  LEFT JOIN H_Synced_HUBs h4 ON h4.Id = j.HUBId
-  LEFT JOIN H_AAA_Synced_EntityProfile h4e ON h4e.Id = h4.EntityId
 WHERE j.RecordDeleted IS NOT TRUE;
 
 -- ===== system.aaa.entity-roles (aaa.entity-roles) [system-admin] =====
@@ -1194,60 +890,6 @@ SELECT
 FROM H_FIN_ScenarioPaymentAccounts j
   JOIN H_FIN_PaymentAccounts rel ON rel.Id = j.PaymentAccountId
   LEFT JOIN H_AAA_Synced_EntityProfile rh0 ON rh0.Id = rel.OwnerEntityId;
-
--- ===== system.cfg.action-config-bases (cfg.action-config-bases) [system-admin] =====
-DROP VIEW IF EXISTS Vi_SPC_ActionConfigBaseActorConfigs;
-CREATE OR REPLACE VIEW Vi_SPC_ActionConfigBaseActorConfigs AS
-SELECT
-  j.Id,
-  j.EntityId,
-  j.VehicleId,
-  j.UserId,
-  j.ActENUM,
-  j.ScenarioId,
-  j.ConfigBaseId,
-  j.Value,
-  j.IsOverridable,
-  j.SkipsRowScoping,
-  j.Signature,
-  j.CreatedAt_UTC,
-  j.CreatedBy,
-  j.ModifiedAt_UTC,
-  j.ModifiedBy,
-  j.RecordDeleted,
-  h0.Code AS ConfigBaseCode,
-  h1.Title AS EntityTitle,
-  h2e.Title AS ScenarioTitle,
-  h3.Firstname_fsx,
-  h3.Lastname_fsx,
-  h3.Username,
-  h3.Email_fsx,
-  h3.CellPhone_fsx
-FROM H_CFG_ActorConfigs j
-  LEFT JOIN H_CFG_ActionConfigBases h0 ON h0.Id = j.ConfigBaseId
-  LEFT JOIN H_AAA_Synced_EntityProfile h1 ON h1.Id = j.EntityId
-  LEFT JOIN H_AAA_Scenarios h2 ON h2.Id = j.ScenarioId
-  LEFT JOIN H_AAA_Synced_EntityProfile h2e ON h2e.Id = h2.ClientEntityId
-  LEFT JOIN H_AAA_Synced_UserInfo h3 ON h3.Id = j.UserId
-WHERE j.RecordDeleted IS NOT TRUE;
-
-DROP VIEW IF EXISTS Vi_SPC_ActionConfigBaseGlobalConfigs;
-CREATE OR REPLACE VIEW Vi_SPC_ActionConfigBaseGlobalConfigs AS
-SELECT
-  j.Id,
-  j.ConfigBaseId,
-  j.Value,
-  j.IsOverridable,
-  j.Signature,
-  j.CreatedAt_UTC,
-  j.CreatedBy,
-  j.ModifiedAt_UTC,
-  j.ModifiedBy,
-  j.RecordDeleted,
-  h0.Code AS ConfigBaseCode
-FROM H_CFG_GlobalConfigs j
-  LEFT JOIN H_CFG_ActionConfigBases h0 ON h0.Id = j.ConfigBaseId
-WHERE j.RecordDeleted IS NOT TRUE;
 
 -- ===== system.fin.payment-accounts (fin.payment-accounts) [system-admin] =====
 DROP VIEW IF EXISTS Vi_SPC_PaymentAccountListSummary;
@@ -1459,6 +1101,72 @@ FROM H_FIN_StoredValueAccounts j
   LEFT JOIN H_AAA_Synced_EntityProfile h1e ON h1e.Id = h1.OwnerEntityId
   LEFT JOIN H_AAA_Synced_UserInfo h2 ON h2.Id = j.UserId;
 
+DROP VIEW IF EXISTS Vi_SPC_PaymentAccountStoredValueAccountsAudit;
+CREATE OR REPLACE VIEW Vi_SPC_PaymentAccountStoredValueAccountsAudit AS
+SELECT
+  x.PaymentAccountId AS PaymentAccountId,
+  j.Id,
+  j.StoredValueAccountId,
+  j.PaymentAccountId AS jPaymentAccountId,
+  j.EntityId,
+  j.UserId,
+  j.Description,
+  j.Comment,
+  j.Balance,
+  j.CreditLimit,
+  j.Currency,
+  j.CreatedAt_UTC,
+  j.CreatedBy,
+  j.ModifiedAt_UTC,
+  j.ModifiedBy,
+  j.IsFrozen
+FROM H_FIN_StoredValueAccountsLog j
+  JOIN H_FIN_StoredValueAccounts x ON x.Id = j.StoredValueAccountId;
+
+-- ===== system.permit-management.permit-issuers (permit-issuers) =====
+DROP VIEW IF EXISTS Vi_SPC_PermitIssuerActorServices;
+CREATE OR REPLACE VIEW Vi_SPC_PermitIssuerActorServices AS
+SELECT
+  r.Id AS ActorId,
+  j.Id,
+  j.ScenarioId,
+  j.EntityId,
+  j.UserId,
+  j.ActENUM,
+  j.VehicleId,
+  j.ServiceBaseId,
+  j.ServiceCategory,
+  j.ServiceClass,
+  j.IsPrePaymentRequired,
+  j.IsTransportIndependent,
+  j.ServiceProviderAccountId,
+  j.DeliveryFailureActionENUM,
+  j.Signature,
+  j.CreatedAt_UTC,
+  j.CreatedBy,
+  j.ModifiedAt_UTC,
+  j.ModifiedBy,
+  j.RecordDeleted,
+  h0.Title AS EntityTitle,
+  h1e.Title AS ScenarioTitle,
+  h2.Title AS ServiceBaseTitle,
+  h3e.Title AS ServiceProviderAccountTitle,
+  h4.Firstname_fsx,
+  h4.Lastname_fsx,
+  h4.Username,
+  h4.Email_fsx,
+  h4.CellPhone_fsx
+FROM H_ActorServices j
+  JOIN H_Synced_PermitIssuers r ON r.EntityId = j.EntityId AND j.ActENUM = 1
+  LEFT JOIN H_AAA_Synced_EntityProfile h0 ON h0.Id = j.EntityId
+  LEFT JOIN H_AAA_Scenarios h1 ON h1.Id = j.ScenarioId
+  LEFT JOIN H_AAA_Synced_EntityProfile h1e ON h1e.Id = h1.ClientEntityId
+  LEFT JOIN H_ServiceBases h2 ON h2.Id = j.ServiceBaseId
+  LEFT JOIN H_ServiceProviderAccounts h3 ON h3.Id = j.ServiceProviderAccountId
+  LEFT JOIN H_AAA_Synced_EntityProfile h3e ON h3e.Id = h3.OwnerEntityId
+  LEFT JOIN H_AAA_Synced_UserInfo h4 ON h4.Id = j.UserId
+WHERE j.RecordDeleted IS NOT TRUE AND r.RecordDeleted IS NOT TRUE;
+
 -- ===== transport.batches (transport-batches) =====
 DROP VIEW IF EXISTS Vi_SPC_BatchListSummary;
 CREATE OR REPLACE VIEW Vi_SPC_BatchListSummary AS
@@ -1507,6 +1215,158 @@ FROM H_TransportBatches m
   LEFT JOIN H_Synced_Distributors h0 ON h0.Id = m.DistributorId
   LEFT JOIN H_AAA_Synced_EntityProfile h0e ON h0e.Id = h0.EntityId
 WHERE m.RecordDeleted IS NOT TRUE;
+
+DROP VIEW IF EXISTS Vi_SPC_BatchTransacts;
+CREATE OR REPLACE VIEW Vi_SPC_BatchTransacts AS
+SELECT
+  j.Id,
+  j.FMS_OvId,
+  j.BatchId,
+  j.PickupZoneId,
+  j.CVOId,
+  j.VehicleId,
+  j.DriverId,
+  j.CurrentStatus,
+  j.OfferType,
+  j.PaidTripFare,
+  j.PaidAddonFee,
+  j.AppliedDiscount,
+  j.PaidTip,
+  j.PaidToll,
+  j.ActualTotalFareAtTripEnd,
+  j.Currency,
+  j.DriverAgreedFareAmount,
+  j.EnforceItemsCreationSequence,
+  j.PaymentTransactionNumber,
+  j.ExtraData,
+  j.CreatedAt_UTC,
+  j.CreatedBy,
+  j.ModifiedAt_UTC,
+  j.ModifiedBy,
+  j.RecordDeleted,
+  h1e.Title AS CVOTitle,
+  h3.Title AS PickupZoneTitle
+FROM H_TransportTransacts j
+  LEFT JOIN H_Synced_CVOs h1 ON h1.Id = j.CVOId
+  LEFT JOIN H_AAA_Synced_EntityProfile h1e ON h1e.Id = h1.EntityId
+  LEFT JOIN H_TransportZoneBases h3 ON h3.Id = j.PickupZoneId
+WHERE j.RecordDeleted IS NOT TRUE;
+
+DROP VIEW IF EXISTS Vi_SPC_BatchReqDeliveries;
+CREATE OR REPLACE VIEW Vi_SPC_BatchReqDeliveries AS
+SELECT
+  x.BatchId AS BatchId,
+  j.Id,
+  j.IsEditable,
+  j.CustomerId,
+  j.HUBId,
+  j.DistributorId,
+  j.CVOId,
+  j.VehicleId,
+  j.DriverId,
+  j.FromContactLocationId,
+  j.ToContactLocationId,
+  j.PickupAfterDateTime,
+  j.PickupAfterDateTime_UTC,
+  j.PickupBeforeDateTime,
+  j.PickupBeforeDateTime_UTC,
+  j.DropOffAfterDateTime,
+  j.DropOffAfterDateTime_UTC,
+  j.DropOffBeforeDateTime,
+  j.DropOffBeforeDateTime_UTC,
+  j.VehicleType,
+  j.VehicleProfileSubType,
+  j.ServiceClass,
+  j.ActionOnAbsentReceiver,
+  j.Comments,
+  j.FareAtSubmission,
+  j.Currency,
+  j.BaseFareCalculationId,
+  j.PromoCode,
+  j.PaymentCategory,
+  j.PaymentMethod,
+  j.PaidAt_UTC,
+  j.Status,
+  j.CreatedAt_UTC,
+  j.CreatedBy,
+  j.ModifiedAt_UTC,
+  j.ModifiedBy,
+  j.RecordDeleted,
+  h1e.Title AS CVOTitle,
+  h2e.Title AS CustomerTitle,
+  h3e.Title AS DistributorTitle,
+  h6e.Title AS HUBTitle
+FROM H_TransportReqDeliveries j
+  JOIN H_TransportBatchItems x ON x.TransportReqDeliveryId = j.Id
+  LEFT JOIN H_Synced_CVOs h1 ON h1.Id = j.CVOId
+  LEFT JOIN H_AAA_Synced_EntityProfile h1e ON h1e.Id = h1.EntityId
+  LEFT JOIN H_TransportCustomers h2 ON h2.Id = j.CustomerId
+  LEFT JOIN H_AAA_Synced_EntityProfile h2e ON h2e.Id = h2.EntityId
+  LEFT JOIN H_Synced_Distributors h3 ON h3.Id = j.DistributorId
+  LEFT JOIN H_AAA_Synced_EntityProfile h3e ON h3e.Id = h3.EntityId
+  LEFT JOIN H_Synced_HUBs h6 ON h6.Id = j.HUBId
+  LEFT JOIN H_AAA_Synced_EntityProfile h6e ON h6e.Id = h6.EntityId
+WHERE j.RecordDeleted IS NOT TRUE AND x.RecordDeleted IS NOT TRUE;
+
+DROP VIEW IF EXISTS Vi_SPC_BatchReqRides;
+CREATE OR REPLACE VIEW Vi_SPC_BatchReqRides AS
+SELECT
+  x.BatchId AS BatchId,
+  j.Id,
+  j.IsEditable,
+  j.CustomerId,
+  j.HUBId,
+  j.DistributorId,
+  j.CVOId,
+  j.VehicleId,
+  j.DriverId,
+  j.FromContactLocationId,
+  j.ToContactLocationId,
+  j.PickupAfterDateTime,
+  j.PickupAfterDateTime_UTC,
+  j.PickupBeforeDateTime,
+  j.PickupBeforeDateTime_UTC,
+  j.DropOffAfterDateTime,
+  j.DropOffAfterDateTime_UTC,
+  j.DropOffBeforeDateTime,
+  j.DropOffBeforeDateTime_UTC,
+  j.VehicleType,
+  j.VehicleProfileSubType,
+  j.ServiceClass,
+  j.ServiceCategory,
+  j.TotalRequiredSeats,
+  j.NumberOfLuggages,
+  j.FeaturesJSON,
+  j.Comments,
+  j.FareAtSubmission,
+  j.Currency,
+  j.BaseFareCalculationId,
+  j.PromoCode,
+  j.PaymentCategory,
+  j.PaymentMethod,
+  j.PaidAt_UTC,
+  j.HubCarrierInfo,
+  j.Status,
+  j.CreatedAt_UTC,
+  j.CreatedBy,
+  j.ModifiedAt_UTC,
+  j.ModifiedBy,
+  j.RecordDeleted,
+  h1e.Title AS CVOTitle,
+  h2e.Title AS CustomerTitle,
+  h3e.Title AS DistributorTitle,
+  h6e.Title AS HUBTitle
+FROM H_TransportReqRides j
+  JOIN H_TransportBatchItems x ON x.TransportReqRideId = j.Id
+  LEFT JOIN H_Synced_CVOs h1 ON h1.Id = j.CVOId
+  LEFT JOIN H_AAA_Synced_EntityProfile h1e ON h1e.Id = h1.EntityId
+  LEFT JOIN H_TransportCustomers h2 ON h2.Id = j.CustomerId
+  LEFT JOIN H_AAA_Synced_EntityProfile h2e ON h2e.Id = h2.EntityId
+  LEFT JOIN H_Synced_Distributors h3 ON h3.Id = j.DistributorId
+  LEFT JOIN H_AAA_Synced_EntityProfile h3e ON h3e.Id = h3.EntityId
+  LEFT JOIN H_Synced_HUBs h6 ON h6.Id = j.HUBId
+  LEFT JOIN H_AAA_Synced_EntityProfile h6e ON h6e.Id = h6.EntityId
+WHERE j.RecordDeleted IS NOT TRUE AND x.RecordDeleted IS NOT TRUE;
 
 -- ===== transport.fare-authorities (transport-fare-authorities) =====
 DROP VIEW IF EXISTS Vi_SPC_FareAuthorityListSummary;
@@ -1742,6 +1602,32 @@ FROM H_TransportReqDeliveryGoods j
   LEFT JOIN H_AAA_Synced_EntityProfile rh0e ON rh0e.Id = rh0.EntityId
 WHERE j.RecordDeleted IS NOT TRUE AND rel.RecordDeleted IS NOT TRUE;
 
+DROP VIEW IF EXISTS Vi_SPC_ReqDeliveryInBatches;
+CREATE OR REPLACE VIEW Vi_SPC_ReqDeliveryInBatches AS
+SELECT
+  x.TransportReqDeliveryId AS TransportReqDeliveryId,
+  j.Id,
+  j.FMS_OId,
+  j.DistributorId,
+  j.TotalFareAtDispatch,
+  j.FarePortionAmount_CVO,
+  j.FarePortionAmount_Distributor,
+  j.FarePortionAmount_Driver,
+  j.AllowedDiscountPercent,
+  j.IsEditable,
+  j.IsChargePerItem,
+  j.CreatedAt_UTC,
+  j.CreatedBy,
+  j.ModifiedAt_UTC,
+  j.ModifiedBy,
+  j.RecordDeleted,
+  h0e.Title AS DistributorTitle
+FROM H_TransportBatches j
+  JOIN H_TransportBatchItems x ON x.BatchId = j.Id
+  LEFT JOIN H_Synced_Distributors h0 ON h0.Id = j.DistributorId
+  LEFT JOIN H_AAA_Synced_EntityProfile h0e ON h0e.Id = h0.EntityId
+WHERE j.RecordDeleted IS NOT TRUE AND x.RecordDeleted IS NOT TRUE;
+
 -- ===== transport.req-rides (transport-req-rides) =====
 DROP VIEW IF EXISTS Vi_SPC_ReqRideListSummary;
 CREATE OR REPLACE VIEW Vi_SPC_ReqRideListSummary AS
@@ -1908,6 +1794,222 @@ FROM H_TransportReqRidePassengers j
   LEFT JOIN H_AAA_Synced_EntityProfile rh1e ON rh1e.Id = rh1.EntityId
 WHERE j.RecordDeleted IS NOT TRUE AND rel.RecordDeleted IS NOT TRUE;
 
+DROP VIEW IF EXISTS Vi_SPC_ReqRideInBatches;
+CREATE OR REPLACE VIEW Vi_SPC_ReqRideInBatches AS
+SELECT
+  x.TransportReqRideId AS TransportReqRideId,
+  j.Id,
+  j.FMS_OId,
+  j.DistributorId,
+  j.TotalFareAtDispatch,
+  j.FarePortionAmount_CVO,
+  j.FarePortionAmount_Distributor,
+  j.FarePortionAmount_Driver,
+  j.AllowedDiscountPercent,
+  j.IsEditable,
+  j.IsChargePerItem,
+  j.CreatedAt_UTC,
+  j.CreatedBy,
+  j.ModifiedAt_UTC,
+  j.ModifiedBy,
+  j.RecordDeleted,
+  h0e.Title AS DistributorTitle
+FROM H_TransportBatches j
+  JOIN H_TransportBatchItems x ON x.BatchId = j.Id
+  LEFT JOIN H_Synced_Distributors h0 ON h0.Id = j.DistributorId
+  LEFT JOIN H_AAA_Synced_EntityProfile h0e ON h0e.Id = h0.EntityId
+WHERE j.RecordDeleted IS NOT TRUE AND x.RecordDeleted IS NOT TRUE;
+
+-- ===== transport.service-requests (service-requests) =====
+DROP VIEW IF EXISTS Vi_SPC_ServiceRequestListSummary;
+CREATE OR REPLACE VIEW Vi_SPC_ServiceRequestListSummary AS
+SELECT
+  m.Id,
+  m.ScenarioId,
+  m.HUBId,
+  m.DistributorId,
+  m.CVOId,
+  m.VehicleId,
+  m.DriverId,
+  m.CustomerId,
+  m.GuestRef,
+  m.Firstname_fsx,
+  m.Lastname_fsx,
+  m.Email_fsx,
+  m.CellPhone_fsx,
+  m.DriverLicence_fsx,
+  m.ClaimedPlate,
+  m.DetectedApproachingPlate,
+  m.RequestedLatitude,
+  m.RequestedLongitude,
+  m.GeoFenceId,
+  m.FareAtSubmission,
+  m.Currency,
+  m.BaseFareCalculationId,
+  m.Status,
+  m.IsEditable,
+  m.CreatedAt_UTC,
+  m.CreatedBy,
+  m.ModifiedAt_UTC,
+  m.ModifiedBy,
+  m.RecordDeleted,
+  h1e.Title AS CVOTitle,
+  h2e.Title AS CustomerTitle,
+  h3e.Title AS DistributorTitle,
+  h5.Title AS GeoFenceTitle,
+  h6e.Title AS HUBTitle,
+  h7e.Title AS ScenarioTitle
+FROM H_ServiceRequests m
+  LEFT JOIN H_Synced_CVOs h1 ON h1.Id = m.CVOId
+  LEFT JOIN H_AAA_Synced_EntityProfile h1e ON h1e.Id = h1.EntityId
+  LEFT JOIN H_TransportCustomers h2 ON h2.Id = m.CustomerId
+  LEFT JOIN H_AAA_Synced_EntityProfile h2e ON h2e.Id = h2.EntityId
+  LEFT JOIN H_Synced_Distributors h3 ON h3.Id = m.DistributorId
+  LEFT JOIN H_AAA_Synced_EntityProfile h3e ON h3e.Id = h3.EntityId
+  LEFT JOIN H_TransportGeoFenceBases h5 ON h5.Id = m.GeoFenceId
+  LEFT JOIN H_Synced_HUBs h6 ON h6.Id = m.HUBId
+  LEFT JOIN H_AAA_Synced_EntityProfile h6e ON h6e.Id = h6.EntityId
+  LEFT JOIN H_AAA_Scenarios h7 ON h7.Id = m.ScenarioId
+  LEFT JOIN H_AAA_Synced_EntityProfile h7e ON h7e.Id = h7.ClientEntityId
+WHERE m.RecordDeleted IS NOT TRUE;
+
+DROP VIEW IF EXISTS Vi_SPC_ServiceRequestProfile;
+CREATE OR REPLACE VIEW Vi_SPC_ServiceRequestProfile AS
+SELECT
+  m.Id,
+  m.ScenarioId,
+  m.HUBId,
+  m.DistributorId,
+  m.CVOId,
+  m.VehicleId,
+  m.DriverId,
+  m.CustomerId,
+  m.GuestRef,
+  m.Firstname_fsx,
+  m.Lastname_fsx,
+  m.Email_fsx,
+  m.CellPhone_fsx,
+  m.DriverLicence_fsx,
+  m.ClaimedPlate,
+  m.DetectedApproachingPlate,
+  m.RequestedLatitude,
+  m.RequestedLongitude,
+  m.GeoFenceId,
+  m.FareAtSubmission,
+  m.Currency,
+  m.BaseFareCalculationId,
+  m.Status,
+  m.IsEditable,
+  m.CreatedAt_UTC,
+  m.CreatedBy,
+  m.ModifiedAt_UTC,
+  m.ModifiedBy,
+  m.RecordDeleted,
+  h1e.Title AS CVOTitle,
+  h2e.Title AS CustomerTitle,
+  h3e.Title AS DistributorTitle,
+  h5.Title AS GeoFenceTitle,
+  h6e.Title AS HUBTitle,
+  h7e.Title AS ScenarioTitle
+FROM H_ServiceRequests m
+  LEFT JOIN H_Synced_CVOs h1 ON h1.Id = m.CVOId
+  LEFT JOIN H_AAA_Synced_EntityProfile h1e ON h1e.Id = h1.EntityId
+  LEFT JOIN H_TransportCustomers h2 ON h2.Id = m.CustomerId
+  LEFT JOIN H_AAA_Synced_EntityProfile h2e ON h2e.Id = h2.EntityId
+  LEFT JOIN H_Synced_Distributors h3 ON h3.Id = m.DistributorId
+  LEFT JOIN H_AAA_Synced_EntityProfile h3e ON h3e.Id = h3.EntityId
+  LEFT JOIN H_TransportGeoFenceBases h5 ON h5.Id = m.GeoFenceId
+  LEFT JOIN H_Synced_HUBs h6 ON h6.Id = m.HUBId
+  LEFT JOIN H_AAA_Synced_EntityProfile h6e ON h6e.Id = h6.EntityId
+  LEFT JOIN H_AAA_Scenarios h7 ON h7.Id = m.ScenarioId
+  LEFT JOIN H_AAA_Synced_EntityProfile h7e ON h7e.Id = h7.ClientEntityId
+WHERE m.RecordDeleted IS NOT TRUE;
+
+DROP VIEW IF EXISTS Vi_SPC_ServiceRequestAddons;
+CREATE OR REPLACE VIEW Vi_SPC_ServiceRequestAddons AS
+SELECT
+  j.Id,
+  j.ServiceRequestId,
+  j.ServiceId,
+  j.ServicePointId,
+  j.ServiceClass,
+  j.CalculationUnit,
+  j.Amount,
+  j.AddonFareCalculationId,
+  j.ServiceDetail,
+  j.CreatedAt_UTC,
+  j.CreatedBy,
+  j.ModifiedAt_UTC,
+  j.ModifiedBy,
+  j.RecordDeleted,
+  h1.Title AS ServiceTitle,
+  h2.Title AS ServicePointTitle
+FROM H_ServiceRequestAddons j
+  LEFT JOIN H_ServiceBases h1 ON h1.Id = j.ServiceId
+  LEFT JOIN H_ServicePoints h2 ON h2.Id = j.ServicePointId
+WHERE j.RecordDeleted IS NOT TRUE;
+
+-- ===== transport.service-transacts (service-transacts) =====
+DROP VIEW IF EXISTS Vi_SPC_ServiceTransactListSummary;
+CREATE OR REPLACE VIEW Vi_SPC_ServiceTransactListSummary AS
+SELECT
+  m.Id,
+  m.ServiceRequestId,
+  m.TransportTransactId,
+  m.HUBId,
+  m.DistributorId,
+  m.CVOId,
+  m.VehicleId,
+  m.DriverId,
+  m.DetectedAtGatePlate,
+  m.GuestTransactionId,
+  m.CreatedAt_UTC,
+  m.CreatedBy,
+  m.ModifiedAt_UTC,
+  m.ModifiedBy,
+  m.RecordDeleted,
+  h0e.Title AS CVOTitle,
+  h1e.Title AS DistributorTitle,
+  h4e.Title AS HUBTitle
+FROM H_ServiceTransacts m
+  LEFT JOIN H_Synced_CVOs h0 ON h0.Id = m.CVOId
+  LEFT JOIN H_AAA_Synced_EntityProfile h0e ON h0e.Id = h0.EntityId
+  LEFT JOIN H_Synced_Distributors h1 ON h1.Id = m.DistributorId
+  LEFT JOIN H_AAA_Synced_EntityProfile h1e ON h1e.Id = h1.EntityId
+  LEFT JOIN H_Synced_HUBs h4 ON h4.Id = m.HUBId
+  LEFT JOIN H_AAA_Synced_EntityProfile h4e ON h4e.Id = h4.EntityId
+WHERE m.RecordDeleted IS NOT TRUE;
+
+DROP VIEW IF EXISTS Vi_SPC_ServiceTransactProfile;
+CREATE OR REPLACE VIEW Vi_SPC_ServiceTransactProfile AS
+SELECT
+  m.Id,
+  m.ServiceRequestId,
+  m.TransportTransactId,
+  m.HUBId,
+  m.DistributorId,
+  m.CVOId,
+  m.VehicleId,
+  m.DriverId,
+  m.DetectedAtGatePlate,
+  m.GuestTransactionId,
+  m.CreatedAt_UTC,
+  m.CreatedBy,
+  m.ModifiedAt_UTC,
+  m.ModifiedBy,
+  m.RecordDeleted,
+  h0e.Title AS CVOTitle,
+  h1e.Title AS DistributorTitle,
+  h4e.Title AS HUBTitle
+FROM H_ServiceTransacts m
+  LEFT JOIN H_Synced_CVOs h0 ON h0.Id = m.CVOId
+  LEFT JOIN H_AAA_Synced_EntityProfile h0e ON h0e.Id = h0.EntityId
+  LEFT JOIN H_Synced_Distributors h1 ON h1.Id = m.DistributorId
+  LEFT JOIN H_AAA_Synced_EntityProfile h1e ON h1e.Id = h1.EntityId
+  LEFT JOIN H_Synced_HUBs h4 ON h4.Id = m.HUBId
+  LEFT JOIN H_AAA_Synced_EntityProfile h4e ON h4e.Id = h4.EntityId
+WHERE m.RecordDeleted IS NOT TRUE;
+
 -- ===== transport.transacts (transport-transacts) =====
 DROP VIEW IF EXISTS Vi_SPC_TransactListSummary;
 CREATE OR REPLACE VIEW Vi_SPC_TransactListSummary AS
@@ -2012,34 +2114,4 @@ FROM H_FIN_AccountTransactions j
   LEFT JOIN H_AAA_Synced_EntityProfile h1e ON h1e.Id = h1.OwnerEntityId
   LEFT JOIN H_AAA_Scenarios h3 ON h3.Id = j.ScenarioId
   LEFT JOIN H_AAA_Synced_EntityProfile h3e ON h3e.Id = h3.ClientEntityId;
-
-DROP VIEW IF EXISTS Vi_SPC_TransactServiceTransacts;
-CREATE OR REPLACE VIEW Vi_SPC_TransactServiceTransacts AS
-SELECT
-  j.Id,
-  j.ServiceRequestId,
-  j.TransportTransactId,
-  j.HUBId,
-  j.DistributorId,
-  j.CVOId,
-  j.VehicleId,
-  j.DriverId,
-  j.DetectedAtGatePlate,
-  j.GuestTransactionId,
-  j.CreatedAt_UTC,
-  j.CreatedBy,
-  j.ModifiedAt_UTC,
-  j.ModifiedBy,
-  j.RecordDeleted,
-  h0e.Title AS CVOTitle,
-  h1e.Title AS DistributorTitle,
-  h4e.Title AS HUBTitle
-FROM H_ServiceTransacts j
-  LEFT JOIN H_Synced_CVOs h0 ON h0.Id = j.CVOId
-  LEFT JOIN H_AAA_Synced_EntityProfile h0e ON h0e.Id = h0.EntityId
-  LEFT JOIN H_Synced_Distributors h1 ON h1.Id = j.DistributorId
-  LEFT JOIN H_AAA_Synced_EntityProfile h1e ON h1e.Id = h1.EntityId
-  LEFT JOIN H_Synced_HUBs h4 ON h4.Id = j.HUBId
-  LEFT JOIN H_AAA_Synced_EntityProfile h4e ON h4e.Id = h4.EntityId
-WHERE j.RecordDeleted IS NOT TRUE;
 

@@ -133,7 +133,7 @@
   "definitions.access.users": {
     "surfaceKey": "definitions.access.users",
     "archetype": "read-only-list",
-    "backend": "core",
+    "backend": "gd",
     "description": "PLACEHOLDER — description for \"definitions.access.users\". Set it in src/portal/derivation/surface-descriptions.json and re-run the builder.",
     "readModel": {
       "dataSourceType": "table",
@@ -225,9 +225,177 @@
     ],
     "headerActions": [],
     "capability": {
-      "create": "User.AaaUserInfo.Create",
       "view": "User.AaaUserInfo.Get",
       "invite": "User.AaaUserInfo.Invite"
+    }
+  },
+  "definitions.catalog.action-config-bases": {
+    "surfaceKey": "definitions.catalog.action-config-bases",
+    "archetype": "compact-catalog",
+    "backend": "core",
+    "description": "PLACEHOLDER — description for \"definitions.catalog.action-config-bases\". Set it in src/portal/derivation/surface-descriptions.json and re-run the builder.",
+    "readModel": {
+      "dataSourceType": "table",
+      "dataSourceValue": "H_CFG_ActionConfigBases",
+      "select": [
+        "Id",
+        "Code",
+        "Description",
+        "DefaultSkipsRowScoping",
+        "IsInheritable",
+        "IsSystemManaged",
+        "CreatedAt_UTC",
+        "CreatedBy",
+        "ModifiedAt_UTC",
+        "ModifiedBy",
+        "RecordDeleted"
+      ],
+      "defaultSortKey": "Id",
+      "defaultPageSize": 10,
+      "pageSizeOptions": [
+        5,
+        10,
+        25,
+        50
+      ],
+      "pendingViewOrder": null,
+      "processing": "backend"
+    },
+    "columns": [
+      {
+        "field": "Code",
+        "title": "Code",
+        "type": "text",
+        "sortable": true
+      },
+      {
+        "field": "Description",
+        "title": "Description",
+        "type": "text",
+        "sortable": true
+      },
+      {
+        "field": "DefaultSkipsRowScoping",
+        "title": "Default Skips Row Scoping",
+        "type": "text",
+        "sortable": true
+      },
+      {
+        "field": "IsInheritable",
+        "title": "Is Inheritable",
+        "type": "text",
+        "sortable": true
+      },
+      {
+        "field": "IsSystemManaged",
+        "title": "Is System Managed",
+        "type": "text",
+        "sortable": true
+      }
+    ],
+    "rowActions": [
+      {
+        "id": "manage",
+        "title": "Manage"
+      },
+      {
+        "id": "delete",
+        "title": "Delete",
+        "treatment": "delete"
+      }
+    ],
+    "headerActions": [
+      {
+        "id": "new",
+        "title": "New"
+      }
+    ],
+    "capability": {
+      "create": "User.CfgActionConfigBases.Create",
+      "delete": "User.CfgActionConfigBases.Delete",
+      "view": "User.CfgActionConfigBases.Get",
+      "manage": "User.CfgActionConfigBases.Update"
+    }
+  },
+  "definitions.catalog.transport-geo-fence-bases": {
+    "surfaceKey": "definitions.catalog.transport-geo-fence-bases",
+    "archetype": "compact-catalog",
+    "backend": "core",
+    "description": "PLACEHOLDER — description for \"definitions.catalog.transport-geo-fence-bases\". Set it in src/portal/derivation/surface-descriptions.json and re-run the builder.",
+    "readModel": {
+      "dataSourceType": "table",
+      "dataSourceValue": "H_TransportGeoFenceBases",
+      "select": [
+        "Id",
+        "Code",
+        "Title",
+        "Coordinates",
+        "SortOrder",
+        "CreatedAt_UTC",
+        "CreatedBy",
+        "ModifiedAt_UTC",
+        "ModifiedBy",
+        "RecordDeleted"
+      ],
+      "defaultSortKey": "Id",
+      "defaultPageSize": 10,
+      "pageSizeOptions": [
+        5,
+        10,
+        25,
+        50
+      ],
+      "pendingViewOrder": null,
+      "processing": "backend"
+    },
+    "columns": [
+      {
+        "field": "Code",
+        "title": "Code",
+        "type": "text",
+        "sortable": true
+      },
+      {
+        "field": "Title",
+        "title": "Title",
+        "type": "text",
+        "sortable": true
+      },
+      {
+        "field": "Coordinates",
+        "title": "Coordinates",
+        "type": "text",
+        "sortable": true
+      },
+      {
+        "field": "SortOrder",
+        "title": "Sort Order",
+        "type": "text",
+        "sortable": true
+      }
+    ],
+    "rowActions": [
+      {
+        "id": "manage",
+        "title": "Manage"
+      },
+      {
+        "id": "delete",
+        "title": "Delete",
+        "treatment": "delete"
+      }
+    ],
+    "headerActions": [
+      {
+        "id": "new",
+        "title": "New"
+      }
+    ],
+    "capability": {
+      "create": "User.TransportGeoFenceBases.Create",
+      "delete": "User.TransportGeoFenceBases.Delete",
+      "view": "User.TransportGeoFenceBases.Get",
+      "manage": "User.TransportGeoFenceBases.Update"
     }
   },
   "definitions.catalog.transport-zone-bases": {
@@ -1248,94 +1416,6 @@
       "manage": "User.AaaScenarios.Update"
     }
   },
-  "system.cfg.action-config-bases": {
-    "surfaceKey": "system.cfg.action-config-bases",
-    "archetype": "managed-list",
-    "backend": "core",
-    "description": "PLACEHOLDER — description for \"system.cfg.action-config-bases\". Set it in src/portal/derivation/surface-descriptions.json and re-run the builder.",
-    "readModel": {
-      "dataSourceType": "table",
-      "dataSourceValue": "H_CFG_ActionConfigBases",
-      "select": [
-        "Id",
-        "Code",
-        "Description",
-        "DefaultSkipsRowScoping",
-        "IsInheritable",
-        "IsSystemManaged",
-        "CreatedAt_UTC",
-        "CreatedBy",
-        "ModifiedAt_UTC",
-        "ModifiedBy",
-        "RecordDeleted"
-      ],
-      "defaultSortKey": "Id",
-      "defaultPageSize": 10,
-      "pageSizeOptions": [
-        5,
-        10,
-        25,
-        50
-      ],
-      "pendingViewOrder": null,
-      "processing": "backend"
-    },
-    "columns": [
-      {
-        "field": "Code",
-        "title": "Code",
-        "type": "text",
-        "sortable": true
-      },
-      {
-        "field": "Description",
-        "title": "Description",
-        "type": "text",
-        "sortable": true
-      },
-      {
-        "field": "DefaultSkipsRowScoping",
-        "title": "Default Skips Row Scoping",
-        "type": "text",
-        "sortable": true
-      },
-      {
-        "field": "IsInheritable",
-        "title": "Is Inheritable",
-        "type": "text",
-        "sortable": true
-      },
-      {
-        "field": "IsSystemManaged",
-        "title": "Is System Managed",
-        "type": "text",
-        "sortable": true
-      }
-    ],
-    "rowActions": [
-      {
-        "id": "manage",
-        "title": "Manage"
-      },
-      {
-        "id": "delete",
-        "title": "Delete",
-        "treatment": "delete"
-      }
-    ],
-    "headerActions": [
-      {
-        "id": "new",
-        "title": "New"
-      }
-    ],
-    "capability": {
-      "create": "User.CfgActionConfigBases.Create",
-      "delete": "User.CfgActionConfigBases.Delete",
-      "view": "User.CfgActionConfigBases.Get",
-      "manage": "User.CfgActionConfigBases.Update"
-    }
-  },
   "system.fin.payment-accounts": {
     "surfaceKey": "system.fin.payment-accounts",
     "archetype": "read-only-list",
@@ -2348,6 +2428,268 @@
       "view": "User.TransportReqRides.Get",
       "manage": "User.TransportReqRides.Update"
     }
+  },
+  "transport.service-requests": {
+    "surfaceKey": "transport.service-requests",
+    "archetype": "production-workbench",
+    "backend": "core",
+    "description": "PLACEHOLDER — description for \"transport.service-requests\". Set it in src/portal/derivation/surface-descriptions.json and re-run the builder.",
+    "readModel": {
+      "dataSourceType": "view",
+      "dataSourceValue": "Vi_SPC_ServiceRequestListSummary",
+      "select": [
+        "Id",
+        "ScenarioId",
+        "HUBId",
+        "DistributorId",
+        "CVOId",
+        "VehicleId",
+        "DriverId",
+        "CustomerId",
+        "GuestRef",
+        "Firstname_fsx",
+        "Lastname_fsx",
+        "Email_fsx",
+        "CellPhone_fsx",
+        "DriverLicence_fsx",
+        "ClaimedPlate",
+        "DetectedApproachingPlate",
+        "RequestedLatitude",
+        "RequestedLongitude",
+        "GeoFenceId",
+        "FareAtSubmission",
+        "Currency",
+        "BaseFareCalculationId",
+        "Status",
+        "IsEditable",
+        "CreatedAt_UTC",
+        "CreatedBy",
+        "ModifiedAt_UTC",
+        "ModifiedBy",
+        "RecordDeleted",
+        "CVOTitle",
+        "CustomerTitle",
+        "DistributorTitle",
+        "GeoFenceTitle",
+        "HUBTitle",
+        "ScenarioTitle"
+      ],
+      "defaultSortKey": "Id",
+      "defaultPageSize": 10,
+      "pageSizeOptions": [
+        5,
+        10,
+        25,
+        50
+      ],
+      "pendingViewOrder": null,
+      "processing": "backend"
+    },
+    "columns": [
+      {
+        "field": "GuestRef",
+        "title": "Guest Ref",
+        "type": "text",
+        "sortable": true
+      },
+      {
+        "field": "Firstname_fsx",
+        "title": "Firstname",
+        "type": "text",
+        "sortable": true
+      },
+      {
+        "field": "Lastname_fsx",
+        "title": "Lastname",
+        "type": "text",
+        "sortable": true
+      },
+      {
+        "field": "Email_fsx",
+        "title": "Email",
+        "type": "text",
+        "sortable": true
+      },
+      {
+        "field": "CellPhone_fsx",
+        "title": "Cell Phone",
+        "type": "text",
+        "sortable": true
+      },
+      {
+        "field": "DriverLicence_fsx",
+        "title": "Driver Licence",
+        "type": "text",
+        "sortable": true
+      },
+      {
+        "field": "ClaimedPlate",
+        "title": "Claimed Plate",
+        "type": "text",
+        "sortable": true
+      },
+      {
+        "field": "DetectedApproachingPlate",
+        "title": "Detected Approaching Plate",
+        "type": "text",
+        "sortable": true
+      },
+      {
+        "field": "RequestedLatitude",
+        "title": "Requested Latitude",
+        "type": "text",
+        "sortable": true
+      },
+      {
+        "field": "RequestedLongitude",
+        "title": "Requested Longitude",
+        "type": "text",
+        "sortable": true
+      },
+      {
+        "field": "FareAtSubmission",
+        "title": "Fare At Submission",
+        "type": "amount",
+        "sortable": true
+      },
+      {
+        "field": "Currency",
+        "title": "Currency",
+        "type": "text",
+        "sortable": true
+      },
+      {
+        "field": "Status",
+        "title": "Status",
+        "type": "status",
+        "sortable": true,
+        "enumTable": "H_ENUM_ServiceRequestStatuses"
+      },
+      {
+        "field": "IsEditable",
+        "title": "Is Editable",
+        "type": "text",
+        "sortable": true
+      },
+      {
+        "field": "CVOTitle",
+        "title": "CVOTitle",
+        "type": "text",
+        "sortable": true
+      },
+      {
+        "field": "CustomerTitle",
+        "title": "Customer Title",
+        "type": "text",
+        "sortable": true
+      },
+      {
+        "field": "DistributorTitle",
+        "title": "Distributor Title",
+        "type": "text",
+        "sortable": true
+      },
+      {
+        "field": "GeoFenceTitle",
+        "title": "Geo Fence Title",
+        "type": "text",
+        "sortable": true
+      },
+      {
+        "field": "HUBTitle",
+        "title": "HUBTitle",
+        "type": "text",
+        "sortable": true
+      },
+      {
+        "field": "ScenarioTitle",
+        "title": "Scenario Title",
+        "type": "text",
+        "sortable": true
+      }
+    ],
+    "rowActions": [
+      {
+        "id": "view",
+        "title": "View"
+      }
+    ],
+    "headerActions": [],
+    "capability": {}
+  },
+  "transport.service-transacts": {
+    "surfaceKey": "transport.service-transacts",
+    "archetype": "production-workbench",
+    "backend": "core",
+    "description": "PLACEHOLDER — description for \"transport.service-transacts\". Set it in src/portal/derivation/surface-descriptions.json and re-run the builder.",
+    "readModel": {
+      "dataSourceType": "view",
+      "dataSourceValue": "Vi_SPC_ServiceTransactListSummary",
+      "select": [
+        "Id",
+        "ServiceRequestId",
+        "TransportTransactId",
+        "HUBId",
+        "DistributorId",
+        "CVOId",
+        "VehicleId",
+        "DriverId",
+        "DetectedAtGatePlate",
+        "GuestTransactionId",
+        "CreatedAt_UTC",
+        "CreatedBy",
+        "ModifiedAt_UTC",
+        "ModifiedBy",
+        "RecordDeleted",
+        "CVOTitle",
+        "DistributorTitle",
+        "HUBTitle"
+      ],
+      "defaultSortKey": "Id",
+      "defaultPageSize": 10,
+      "pageSizeOptions": [
+        5,
+        10,
+        25,
+        50
+      ],
+      "pendingViewOrder": null,
+      "processing": "backend"
+    },
+    "columns": [
+      {
+        "field": "DetectedAtGatePlate",
+        "title": "Detected At Gate Plate",
+        "type": "text",
+        "sortable": true
+      },
+      {
+        "field": "CVOTitle",
+        "title": "CVOTitle",
+        "type": "text",
+        "sortable": true
+      },
+      {
+        "field": "DistributorTitle",
+        "title": "Distributor Title",
+        "type": "text",
+        "sortable": true
+      },
+      {
+        "field": "HUBTitle",
+        "title": "HUBTitle",
+        "type": "text",
+        "sortable": true
+      }
+    ],
+    "rowActions": [
+      {
+        "id": "view",
+        "title": "View"
+      }
+    ],
+    "headerActions": [],
+    "capability": {}
   },
   "transport.transacts": {
     "surfaceKey": "transport.transacts",

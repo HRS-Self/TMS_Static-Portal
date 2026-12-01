@@ -39,6 +39,11 @@
     "resolution": "h-enum-table",
     "source": "H_ENUM_RequestStatuses"
   },
+  "H_ServiceRequests.Status": {
+    "signal": "status",
+    "resolution": "h-enum-table",
+    "source": "H_ENUM_ServiceRequestStatuses"
+  },
   "H_TransportFareAuthorities.ServiceCategory": {
     "signal": "tinyint",
     "resolution": "h-enum-table",

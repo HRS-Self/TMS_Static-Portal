@@ -72,6 +72,74 @@
       }
     ]
   },
+  "definitions.catalog.action-config-bases": {
+    "surfaceKey": "definitions.catalog.action-config-bases",
+    "primarySubject": "H_CFG_ActionConfigBases",
+    "backend": "core",
+    "fields": [
+      {
+        "name": "Code",
+        "label": "Code",
+        "required": true,
+        "type": "text"
+      },
+      {
+        "name": "Description",
+        "label": "Description",
+        "required": true,
+        "type": "text"
+      },
+      {
+        "name": "DefaultSkipsRowScoping",
+        "label": "Default Skips Row Scoping",
+        "required": false,
+        "type": "boolean"
+      },
+      {
+        "name": "IsInheritable",
+        "label": "Is Inheritable",
+        "required": false,
+        "type": "boolean"
+      },
+      {
+        "name": "IsSystemManaged",
+        "label": "Is System Managed",
+        "required": false,
+        "type": "boolean"
+      }
+    ]
+  },
+  "definitions.catalog.transport-geo-fence-bases": {
+    "surfaceKey": "definitions.catalog.transport-geo-fence-bases",
+    "primarySubject": "H_TransportGeoFenceBases",
+    "backend": "core",
+    "fields": [
+      {
+        "name": "Code",
+        "label": "Code",
+        "required": true,
+        "type": "text"
+      },
+      {
+        "name": "Title",
+        "label": "Title",
+        "required": false,
+        "type": "text"
+      },
+      {
+        "name": "Coordinates",
+        "label": "Coordinates",
+        "required": false,
+        "type": "text"
+      },
+      {
+        "name": "SortOrder",
+        "label": "Sort Order",
+        "required": false,
+        "type": "number"
+      }
+    ]
+  },
   "definitions.catalog.transport-zone-bases": {
     "surfaceKey": "definitions.catalog.transport-zone-bases",
     "primarySubject": "H_TransportZoneBases",
@@ -456,43 +524,6 @@
           "labelKey": "Title",
           "mode": "lookup"
         }
-      }
-    ]
-  },
-  "system.cfg.action-config-bases": {
-    "surfaceKey": "system.cfg.action-config-bases",
-    "primarySubject": "H_CFG_ActionConfigBases",
-    "backend": "core",
-    "fields": [
-      {
-        "name": "Code",
-        "label": "Code",
-        "required": true,
-        "type": "text"
-      },
-      {
-        "name": "Description",
-        "label": "Description",
-        "required": true,
-        "type": "text"
-      },
-      {
-        "name": "DefaultSkipsRowScoping",
-        "label": "Default Skips Row Scoping",
-        "required": false,
-        "type": "boolean"
-      },
-      {
-        "name": "IsInheritable",
-        "label": "Is Inheritable",
-        "required": false,
-        "type": "boolean"
-      },
-      {
-        "name": "IsSystemManaged",
-        "label": "Is System Managed",
-        "required": false,
-        "type": "boolean"
       }
     ]
   },

@@ -28,8 +28,28 @@ export const generatedPortalSurfaces: readonly PortalSurface[] = [
     "section": "definitions",
     "surfaceKind": "read-only-list",
     "implementationStatus": "contract-only",
-    "backendOwner": "core",
+    "backendOwner": "gd",
     "readModel": "H_AAA_Synced_UserInfo"
+  },
+  {
+    "id": "definitions.catalog.action-config-bases",
+    "route": "/definitions/catalog/action-config-bases",
+    "title": "Action Config Bases",
+    "section": "definitions",
+    "surfaceKind": "compact-catalog",
+    "implementationStatus": "contract-only",
+    "backendOwner": "core",
+    "readModel": "H_CFG_ActionConfigBases"
+  },
+  {
+    "id": "definitions.catalog.transport-geo-fence-bases",
+    "route": "/definitions/catalog/transport-geo-fence-bases",
+    "title": "Transport Geo Fence Bases",
+    "section": "definitions",
+    "surfaceKind": "compact-catalog",
+    "implementationStatus": "contract-only",
+    "backendOwner": "core",
+    "readModel": "H_TransportGeoFenceBases"
   },
   {
     "id": "definitions.catalog.transport-zone-bases",
@@ -121,24 +141,6 @@ export const generatedPortalSurfaces: readonly PortalSurface[] = [
     "backendOwner": "none"
   },
   {
-    "id": "system.aaa.app-permissions",
-    "route": "/system/aaa/app-permissions",
-    "title": "App Permissions",
-    "section": "system",
-    "surfaceKind": "read-only-list",
-    "implementationStatus": "contract-only",
-    "backendOwner": "core"
-  },
-  {
-    "id": "system.aaa.app-types",
-    "route": "/system/aaa/app-types",
-    "title": "App Types",
-    "section": "system",
-    "surfaceKind": "read-only-list",
-    "implementationStatus": "contract-only",
-    "backendOwner": "core"
-  },
-  {
     "id": "system.aaa.entity-roles",
     "route": "/system/aaa/entity-roles",
     "title": "Entity Roles",
@@ -167,16 +169,6 @@ export const generatedPortalSurfaces: readonly PortalSurface[] = [
     "implementationStatus": "contract-only",
     "backendOwner": "core",
     "readModel": "Vi_SPC_ScenarioListSummary"
-  },
-  {
-    "id": "system.cfg.action-config-bases",
-    "route": "/system/cfg/action-config-bases",
-    "title": "Action Config Bases",
-    "section": "system",
-    "surfaceKind": "managed-list",
-    "implementationStatus": "contract-only",
-    "backendOwner": "core",
-    "readModel": "H_CFG_ActionConfigBases"
   },
   {
     "id": "system.fin.payment-accounts",
@@ -265,6 +257,26 @@ export const generatedPortalSurfaces: readonly PortalSurface[] = [
     "surfaceKind": "production-workbench",
     "implementationStatus": "placeholder",
     "backendOwner": "none"
+  },
+  {
+    "id": "transport.service-requests",
+    "route": "/transport/service-requests",
+    "title": "Service Requests",
+    "section": "operational",
+    "surfaceKind": "production-workbench",
+    "implementationStatus": "contract-only",
+    "backendOwner": "core",
+    "readModel": "Vi_SPC_ServiceRequestListSummary"
+  },
+  {
+    "id": "transport.service-transacts",
+    "route": "/transport/service-transacts",
+    "title": "Service Transacts",
+    "section": "operational",
+    "surfaceKind": "production-workbench",
+    "implementationStatus": "contract-only",
+    "backendOwner": "core",
+    "readModel": "Vi_SPC_ServiceTransactListSummary"
   },
   {
     "id": "transport.tracking",

@@ -51,6 +51,18 @@ export const generatedSidebarTopMenu: readonly PortalSidebarTopItem[] = [
     "icon": "lucide:car-front"
   },
   {
+    "id": "service-requests",
+    "title": "Service Requests",
+    "href": "/transport/service-requests",
+    "icon": "lucide:square"
+  },
+  {
+    "id": "service-transacts",
+    "title": "Service Transacts",
+    "href": "/transport/service-transacts",
+    "icon": "lucide:square"
+  },
+  {
     "id": "transacts",
     "title": "Transacts",
     "href": "/transport/transacts",

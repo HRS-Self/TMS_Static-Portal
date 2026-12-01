@@ -5,8 +5,8 @@
     "D": 0,
     "C": 0,
     "V": 0,
-    "O": 17,
-    "G": 6,
+    "O": 10,
+    "G": 0,
     "I": 0
   },
   "checks": {
@@ -14,48 +14,6 @@
     "C": [],
     "V": [],
     "O": [
-      {
-        "check": "read-dead",
-        "surfaceKey": "system.aaa.app-permissions",
-        "area": "AppTypePermissions",
-        "basis": "reads the authentication gate: DEAD under AALVA (no rows for any caller)"
-      },
-      {
-        "check": "read-dead",
-        "surfaceKey": "system.aaa.app-permissions",
-        "area": "list",
-        "basis": "reads the authentication gate: DEAD under AALVA (no rows for any caller)"
-      },
-      {
-        "check": "read-dead",
-        "surfaceKey": "system.aaa.app-permissions",
-        "area": "profile",
-        "basis": "reads the authentication gate: DEAD under AALVA (no rows for any caller)"
-      },
-      {
-        "check": "read-dead",
-        "surfaceKey": "system.aaa.app-types",
-        "area": "AppClients",
-        "basis": "reads the authentication gate: DEAD under AALVA (no rows for any caller)"
-      },
-      {
-        "check": "read-dead",
-        "surfaceKey": "system.aaa.app-types",
-        "area": "Permissions",
-        "basis": "reads the authentication gate: DEAD under AALVA (no rows for any caller)"
-      },
-      {
-        "check": "read-dead",
-        "surfaceKey": "system.aaa.app-types",
-        "area": "list",
-        "basis": "reads the authentication gate: DEAD under AALVA (no rows for any caller)"
-      },
-      {
-        "check": "read-dead",
-        "surfaceKey": "system.aaa.app-types",
-        "area": "profile",
-        "basis": "reads the authentication gate: DEAD under AALVA (no rows for any caller)"
-      },
       {
         "check": "shared-code-in-surface-zone",
         "file": "src/server/auth/signed-session-cookie.ts",
@@ -83,18 +41,6 @@
       },
       {
         "check": "write-unmapped",
-        "surfaceKey": "system.aaa.app-permissions",
-        "archetype": "read-only-list",
-        "note": "PLACEHOLDER: no write action in the API evidence"
-      },
-      {
-        "check": "write-unmapped",
-        "surfaceKey": "system.aaa.app-types",
-        "archetype": "read-only-list",
-        "note": "PLACEHOLDER: no write action in the API evidence"
-      },
-      {
-        "check": "write-unmapped",
         "surfaceKey": "system.aaa.permissions",
         "archetype": "read-only-list",
         "note": "PLACEHOLDER: no write action in the API evidence"
@@ -106,50 +52,25 @@
         "note": "PLACEHOLDER: no write action in the API evidence"
       },
       {
+        "check": "write-unmapped",
+        "surfaceKey": "transport.service-requests",
+        "archetype": "production-workbench",
+        "note": "PLACEHOLDER: no write action in the API evidence"
+      },
+      {
+        "check": "write-unmapped",
+        "surfaceKey": "transport.service-transacts",
+        "archetype": "production-workbench",
+        "note": "PLACEHOLDER: no write action in the API evidence"
+      },
+      {
         "kind": "overlay-id-literal",
         "name": "Vi_SPC_DriverListSummary",
         "backend": "gd",
         "expr": "H_Permits.PermitTypeId = 5001"
       }
     ],
-    "G": [
-      {
-        "relation": "definitions.cvos::Drivers",
-        "junction": "cvodrivers",
-        "assign": "/api/v5-m1/cvodrivers/Set",
-        "note": "links a personal identity through a plain Set (governance-linkage rules: request-governed)"
-      },
-      {
-        "relation": "definitions.distributors::CVOs",
-        "junction": "distributor-cvos",
-        "assign": "/api/v5-m1/distributor-cvos/Set",
-        "note": "links a personal identity through a plain Set (governance-linkage rules: request-governed)"
-      },
-      {
-        "relation": "definitions.distributors::Customers",
-        "junction": "transport-distributor-customers",
-        "assign": "/api/v5-m1/transport-distributor-customers/Set",
-        "note": "links a personal identity through a plain Set (governance-linkage rules: request-governed)"
-      },
-      {
-        "relation": "definitions.distributors::Drivers",
-        "junction": "distributor-drivers",
-        "assign": "/api/v5-m1/distributor-drivers/Set",
-        "note": "links a personal identity through a plain Set (governance-linkage rules: request-governed)"
-      },
-      {
-        "relation": "definitions.drivers::CVOs",
-        "junction": "cvodrivers",
-        "assign": "/api/v5-m1/cvodrivers/Set",
-        "note": "links a personal identity through a plain Set (governance-linkage rules: request-governed)"
-      },
-      {
-        "relation": "definitions.vehicles::Drivers",
-        "junction": "vehicle-drivers",
-        "assign": "/api/v5-m1/vehicle-drivers/Set",
-        "note": "links a personal identity through a plain Set (governance-linkage rules: request-governed)"
-      }
-    ],
+    "G": [],
     "I": []
   }
 }

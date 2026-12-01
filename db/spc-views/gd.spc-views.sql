@@ -31,88 +31,6 @@ FROM H_AAA_EntityScenarios j
   LEFT JOIN H_AAA_EntityProfile h1e ON h1e.Id = h1.ClientEntityId
 WHERE j.RecordDeleted IS NOT TRUE;
 
-DROP VIEW IF EXISTS Vi_SPC_EntityActorConfigs;
-CREATE OR REPLACE VIEW Vi_SPC_EntityActorConfigs AS
-SELECT
-  j.Id,
-  j.EntityId,
-  j.VehicleId,
-  j.UserId,
-  j.ActENUM,
-  j.ScenarioId,
-  j.ConfigBaseId,
-  j.Value,
-  j.IsOverridable,
-  j.SkipsRowScoping,
-  j.Signature,
-  j.CreatedAt_UTC,
-  j.CreatedBy,
-  j.ModifiedAt_UTC,
-  j.ModifiedBy,
-  j.RecordDeleted,
-  h0.Code AS ConfigBaseCode,
-  h1.Title AS EntityTitle,
-  h2e.Title AS ScenarioTitle,
-  h3.Firstname_fsx,
-  h3.Lastname_fsx,
-  h3.Username,
-  h3.Email_fsx,
-  h3.CellPhone_fsx
-FROM H_CFG_ActorConfigs j
-  LEFT JOIN H_CFG_ActionConfigBases h0 ON h0.Id = j.ConfigBaseId
-  LEFT JOIN H_AAA_EntityProfile h1 ON h1.Id = j.EntityId
-  LEFT JOIN H_AAA_Scenarios h2 ON h2.Id = j.ScenarioId
-  LEFT JOIN H_AAA_EntityProfile h2e ON h2e.Id = h2.ClientEntityId
-  LEFT JOIN H_AAA_Synced_UserInfo h3 ON h3.Id = j.UserId
-WHERE j.RecordDeleted IS NOT TRUE;
-
-DROP VIEW IF EXISTS Vi_SPC_EntityPermits;
-CREATE OR REPLACE VIEW Vi_SPC_EntityPermits AS
-SELECT
-  j.Id,
-  j.HUBId,
-  j.DistributorId,
-  j.CVOId,
-  j.VehicleId,
-  j.DriverId,
-  j.EntityId,
-  j.UserId,
-  j.ActENUM,
-  j.PermitIssuerId,
-  j.PermitTypeId,
-  j.Code,
-  j.IssuedDate,
-  j.RecordKey,
-  j.CreatedAt_UTC,
-  j.CreatedBy,
-  j.ModifiedAt_UTC,
-  j.ModifiedBy,
-  j.RecordDeleted,
-  h0e.Title AS CVOTitle,
-  h1e.Title AS DistributorTitle,
-  h3.Title AS EntityTitle,
-  h4e.Title AS HUBTitle,
-  h5e.Title AS PermitIssuerTitle,
-  h6.Title AS PermitTypeTitle,
-  h7.Firstname_fsx,
-  h7.Lastname_fsx,
-  h7.Username,
-  h7.Email_fsx,
-  h7.CellPhone_fsx
-FROM H_Permits j
-  LEFT JOIN H_CVOs h0 ON h0.Id = j.CVOId
-  LEFT JOIN H_AAA_EntityProfile h0e ON h0e.Id = h0.EntityId
-  LEFT JOIN H_Distributors h1 ON h1.Id = j.DistributorId
-  LEFT JOIN H_AAA_EntityProfile h1e ON h1e.Id = h1.EntityId
-  LEFT JOIN H_AAA_EntityProfile h3 ON h3.Id = j.EntityId
-  LEFT JOIN H_HUBs h4 ON h4.Id = j.HUBId
-  LEFT JOIN H_AAA_EntityProfile h4e ON h4e.Id = h4.EntityId
-  LEFT JOIN H_PermitIssuers h5 ON h5.Id = j.PermitIssuerId
-  LEFT JOIN H_AAA_EntityProfile h5e ON h5e.Id = h5.EntityId
-  LEFT JOIN H_PermitTypes h6 ON h6.Id = j.PermitTypeId
-  LEFT JOIN H_AAA_Synced_UserInfo h7 ON h7.Id = j.UserId
-WHERE j.RecordDeleted IS NOT TRUE;
-
 DROP VIEW IF EXISTS Vi_SPC_EntityRequestBases;
 CREATE OR REPLACE VIEW Vi_SPC_EntityRequestBases AS
 SELECT
@@ -145,52 +63,101 @@ FROM H_RequestBases j
 WHERE j.RecordDeleted IS NOT TRUE;
 
 -- ===== definitions.access.users (aaa.user-info) =====
-DROP VIEW IF EXISTS Vi_SPC_UserPermits;
-CREATE OR REPLACE VIEW Vi_SPC_UserPermits AS
+DROP VIEW IF EXISTS Vi_SPC_UserAppSettings;
+CREATE OR REPLACE VIEW Vi_SPC_UserAppSettings AS
 SELECT
   j.Id,
-  j.HUBId,
-  j.DistributorId,
-  j.CVOId,
-  j.VehicleId,
-  j.DriverId,
-  j.EntityId,
   j.UserId,
-  j.ActENUM,
-  j.PermitIssuerId,
-  j.PermitTypeId,
-  j.Code,
-  j.IssuedDate,
+  j.AppClientId,
+  j.Setting_fsx,
+  j.CreatedAt_UTC,
+  j.CreatedBy,
+  j.ModifiedAt_UTC,
+  j.ModifiedBy,
+  j.RecordDeleted,
+  h1.Firstname_fsx,
+  h1.Lastname_fsx,
+  h1.Username,
+  h1.Email_fsx,
+  h1.CellPhone_fsx
+FROM H_AAA_UserAppSettings j
+  LEFT JOIN H_AAA_Synced_UserInfo h1 ON h1.Id = j.UserId
+WHERE j.RecordDeleted IS NOT TRUE;
+
+DROP VIEW IF EXISTS Vi_SPC_UserApplicationProfile;
+CREATE OR REPLACE VIEW Vi_SPC_UserApplicationProfile AS
+SELECT
+  j.Id,
+  j.UserId,
+  j.Address_fsx,
+  j.City,
+  j.Province,
+  j.Country,
+  j.Language,
+  j.TimeZone,
+  j.Currency,
+  j.SignatureUri,
+  j.PhotoUri,
+  j.PostalCode_fsx,
+  j.BirthDate_fsx,
+  j.Notification_SMS_fsx,
+  j.Notification_SMSConfirmed,
+  j.Notification_Phone_fsx,
+  j.Notification_PhoneConfirmed,
+  j.Notification_Email_fsx,
+  j.Notification_EmailConfirmed,
+  j.Notification_WhatsApp_fsx,
+  j.Notification_WhatsAppConfirmed,
   j.RecordKey,
   j.CreatedAt_UTC,
   j.CreatedBy,
   j.ModifiedAt_UTC,
   j.ModifiedBy,
   j.RecordDeleted,
-  h0e.Title AS CVOTitle,
-  h1e.Title AS DistributorTitle,
-  h3.Title AS EntityTitle,
-  h4e.Title AS HUBTitle,
-  h5e.Title AS PermitIssuerTitle,
-  h6.Title AS PermitTypeTitle,
-  h7.Firstname_fsx,
-  h7.Lastname_fsx,
-  h7.Username,
-  h7.Email_fsx,
-  h7.CellPhone_fsx
-FROM H_Permits j
-  LEFT JOIN H_CVOs h0 ON h0.Id = j.CVOId
-  LEFT JOIN H_AAA_EntityProfile h0e ON h0e.Id = h0.EntityId
-  LEFT JOIN H_Distributors h1 ON h1.Id = j.DistributorId
-  LEFT JOIN H_AAA_EntityProfile h1e ON h1e.Id = h1.EntityId
-  LEFT JOIN H_AAA_EntityProfile h3 ON h3.Id = j.EntityId
-  LEFT JOIN H_HUBs h4 ON h4.Id = j.HUBId
-  LEFT JOIN H_AAA_EntityProfile h4e ON h4e.Id = h4.EntityId
-  LEFT JOIN H_PermitIssuers h5 ON h5.Id = j.PermitIssuerId
-  LEFT JOIN H_AAA_EntityProfile h5e ON h5e.Id = h5.EntityId
-  LEFT JOIN H_PermitTypes h6 ON h6.Id = j.PermitTypeId
-  LEFT JOIN H_AAA_Synced_UserInfo h7 ON h7.Id = j.UserId
+  h0.Firstname_fsx,
+  h0.Lastname_fsx,
+  h0.Username,
+  h0.Email_fsx,
+  h0.CellPhone_fsx
+FROM H_AAA_UserProfile j
+  LEFT JOIN H_AAA_Synced_UserInfo h0 ON h0.Id = j.UserId
 WHERE j.RecordDeleted IS NOT TRUE;
+
+DROP VIEW IF EXISTS Vi_SPC_UserApplicationProfileAudit;
+CREATE OR REPLACE VIEW Vi_SPC_UserApplicationProfileAudit AS
+SELECT
+  x.UserId AS UserId,
+  j.Id,
+  j.UserProfileId,
+  j.UserId AS jUserId,
+  j.Address_fsx,
+  j.City,
+  j.Province,
+  j.Country,
+  j.Language,
+  j.TimeZone,
+  j.Currency,
+  j.SignatureUri,
+  j.PhotoUri,
+  j.PostalCode_fsx,
+  j.BirthDate_fsx,
+  j.Notification_SMS_fsx,
+  j.Notification_SMSConfirmed,
+  j.Notification_Phone_fsx,
+  j.Notification_PhoneConfirmed,
+  j.Notification_Email_fsx,
+  j.Notification_EmailConfirmed,
+  j.Notification_WhatsApp_fsx,
+  j.Notification_WhatsAppConfirmed,
+  j.RecordKey,
+  j.CreatedAt_UTC,
+  j.CreatedBy,
+  j.ModifiedAt_UTC,
+  j.ModifiedBy,
+  j.RecordDeleted
+FROM H_AAA_UserProfileLog j
+  JOIN H_AAA_UserProfile x ON x.Id = j.UserProfileId
+WHERE x.RecordDeleted IS NOT TRUE;
 
 DROP VIEW IF EXISTS Vi_SPC_UserRequestBases;
 CREATE OR REPLACE VIEW Vi_SPC_UserRequestBases AS
@@ -270,6 +237,43 @@ FROM H_CVOs m
   LEFT JOIN H_AAA_Synced_UserInfo h1 ON h1.Id = m.UserId
 WHERE m.RecordDeleted IS NOT TRUE;
 
+DROP VIEW IF EXISTS Vi_SPC_CVOActorConfigs;
+CREATE OR REPLACE VIEW Vi_SPC_CVOActorConfigs AS
+SELECT
+  r.Id AS ActorId,
+  j.Id,
+  j.EntityId,
+  j.VehicleId,
+  j.UserId,
+  j.ActENUM,
+  j.ScenarioId,
+  j.ConfigBaseId,
+  j.Value,
+  j.IsOverridable,
+  j.SkipsRowScoping,
+  j.Signature,
+  j.CreatedAt_UTC,
+  j.CreatedBy,
+  j.ModifiedAt_UTC,
+  j.ModifiedBy,
+  j.RecordDeleted,
+  h0.Code AS ConfigBaseCode,
+  h1.Title AS EntityTitle,
+  h2e.Title AS ScenarioTitle,
+  h3.Firstname_fsx,
+  h3.Lastname_fsx,
+  h3.Username,
+  h3.Email_fsx,
+  h3.CellPhone_fsx
+FROM H_CFG_ActorConfigs j
+  JOIN H_CVOs r ON r.EntityId = j.EntityId AND j.ActENUM = 4
+  LEFT JOIN H_CFG_ActionConfigBases h0 ON h0.Id = j.ConfigBaseId
+  LEFT JOIN H_AAA_EntityProfile h1 ON h1.Id = j.EntityId
+  LEFT JOIN H_AAA_Scenarios h2 ON h2.Id = j.ScenarioId
+  LEFT JOIN H_AAA_EntityProfile h2e ON h2e.Id = h2.ClientEntityId
+  LEFT JOIN H_AAA_Synced_UserInfo h3 ON h3.Id = j.UserId
+WHERE j.RecordDeleted IS NOT TRUE AND r.RecordDeleted IS NOT TRUE;
+
 DROP VIEW IF EXISTS Vi_SPC_CVODrivers;
 CREATE OR REPLACE VIEW Vi_SPC_CVODrivers AS
 SELECT
@@ -297,6 +301,27 @@ FROM H_CVODrivers j
   JOIN H_Drivers rel ON rel.Id = j.DriverId
   LEFT JOIN H_AAA_Synced_UserInfo rh0 ON rh0.Id = rel.UserId
 WHERE j.RecordDeleted IS NOT TRUE AND rel.RecordDeleted IS NOT TRUE;
+
+DROP VIEW IF EXISTS Vi_SPC_CVODriversAudit;
+CREATE OR REPLACE VIEW Vi_SPC_CVODriversAudit AS
+SELECT
+  x.CVOId AS CVOId,
+  j.Id,
+  j.CVODriverId,
+  j.CVOId AS jCVOId,
+  j.DriverId,
+  j.ScheduleId,
+  j.IssuedDate,
+  j.ExpiryDate,
+  j.RecordKey,
+  j.CreatedAt_UTC,
+  j.CreatedBy,
+  j.ModifiedAt_UTC,
+  j.ModifiedBy,
+  j.RecordDeleted
+FROM H_CVODriversLog j
+  JOIN H_CVODrivers x ON x.Id = j.CVODriverId
+WHERE x.RecordDeleted IS NOT TRUE;
 
 DROP VIEW IF EXISTS Vi_SPC_CVOVehicles;
 CREATE OR REPLACE VIEW Vi_SPC_CVOVehicles AS
@@ -334,6 +359,27 @@ FROM H_CVOVehicles j
   JOIN H_VehicleProfile rel ON rel.Id = j.VehicleId
 WHERE j.RecordDeleted IS NOT TRUE AND rel.RecordDeleted IS NOT TRUE;
 
+DROP VIEW IF EXISTS Vi_SPC_CVOVehiclesAudit;
+CREATE OR REPLACE VIEW Vi_SPC_CVOVehiclesAudit AS
+SELECT
+  x.CVOId AS CVOId,
+  j.Id,
+  j.CVOVehicleId,
+  j.CVOId AS jCVOId,
+  j.VehicleId,
+  j.ScheduleId,
+  j.IssuedDate,
+  j.ExpiryDate,
+  j.RecordKey,
+  j.CreatedAt_UTC,
+  j.CreatedBy,
+  j.ModifiedAt_UTC,
+  j.ModifiedBy,
+  j.RecordDeleted
+FROM H_CVOVehiclesLog j
+  JOIN H_CVOVehicles x ON x.Id = j.CVOVehicleId
+WHERE x.RecordDeleted IS NOT TRUE;
+
 DROP VIEW IF EXISTS Vi_SPC_CVODistributors;
 CREATE OR REPLACE VIEW Vi_SPC_CVODistributors AS
 SELECT
@@ -357,6 +403,27 @@ FROM H_DistributorCVOs j
   JOIN H_Distributors rel ON rel.Id = j.DistributorId
   LEFT JOIN H_AAA_EntityProfile rh0 ON rh0.Id = rel.EntityId
 WHERE j.RecordDeleted IS NOT TRUE AND rel.RecordDeleted IS NOT TRUE;
+
+DROP VIEW IF EXISTS Vi_SPC_CVODistributorsAudit;
+CREATE OR REPLACE VIEW Vi_SPC_CVODistributorsAudit AS
+SELECT
+  x.CVOId AS CVOId,
+  j.Id,
+  j.DistributorCVOId,
+  j.DistributorId,
+  j.CVOId AS jCVOId,
+  j.ScheduleId,
+  j.IssuedDate,
+  j.ExpiryDate,
+  j.RecordKey,
+  j.CreatedAt_UTC,
+  j.CreatedBy,
+  j.ModifiedAt_UTC,
+  j.ModifiedBy,
+  j.RecordDeleted
+FROM H_DistributorCVOsLog j
+  JOIN H_DistributorCVOs x ON x.Id = j.DistributorCVOId
+WHERE x.RecordDeleted IS NOT TRUE;
 
 DROP VIEW IF EXISTS Vi_SPC_CVOPermits;
 CREATE OR REPLACE VIEW Vi_SPC_CVOPermits AS
@@ -405,6 +472,44 @@ FROM H_Permits j
   LEFT JOIN H_AAA_Synced_UserInfo h7 ON h7.Id = j.UserId
 WHERE j.RecordDeleted IS NOT TRUE;
 
+DROP VIEW IF EXISTS Vi_SPC_CVOOpenSystem;
+CREATE OR REPLACE VIEW Vi_SPC_CVOOpenSystem AS
+SELECT
+  r.Id AS ActorId,
+  j.Id,
+  j.EntityId,
+  j.VehicleId,
+  j.UserId,
+  j.ActENUM,
+  j.ScenarioId,
+  j.ConfigBaseId,
+  j.Value,
+  j.IsOverridable,
+  j.SkipsRowScoping,
+  j.Signature,
+  j.CreatedAt_UTC,
+  j.CreatedBy,
+  j.ModifiedAt_UTC,
+  j.ModifiedBy,
+  j.RecordDeleted,
+  h0.Code AS ConfigBaseCode,
+  h1.Title AS EntityTitle,
+  h2e.Title AS ScenarioTitle,
+  h3.Firstname_fsx,
+  h3.Lastname_fsx,
+  h3.Username,
+  h3.Email_fsx,
+  h3.CellPhone_fsx
+FROM H_CFG_ActorConfigs j
+  JOIN H_CVOs r ON r.EntityId = j.EntityId AND j.ActENUM = 4
+  JOIN H_CFG_ActionConfigBases b ON b.Id = j.ConfigBaseId
+  LEFT JOIN H_CFG_ActionConfigBases h0 ON h0.Id = j.ConfigBaseId
+  LEFT JOIN H_AAA_EntityProfile h1 ON h1.Id = j.EntityId
+  LEFT JOIN H_AAA_Scenarios h2 ON h2.Id = j.ScenarioId
+  LEFT JOIN H_AAA_EntityProfile h2e ON h2e.Id = h2.ClientEntityId
+  LEFT JOIN H_AAA_Synced_UserInfo h3 ON h3.Id = j.UserId
+WHERE j.RecordDeleted IS NOT TRUE AND r.RecordDeleted IS NOT TRUE AND b.Code IN ('IgnoreSubActorBridge', 'UnpairedSubActorOperation');
+
 -- ===== definitions.distributors (distributors) =====
 DROP VIEW IF EXISTS Vi_SPC_DistributorListSummary;
 CREATE OR REPLACE VIEW Vi_SPC_DistributorListSummary AS
@@ -438,6 +543,43 @@ FROM H_Distributors m
   LEFT JOIN H_AAA_EntityProfile h0 ON h0.Id = m.EntityId
 WHERE m.RecordDeleted IS NOT TRUE;
 
+DROP VIEW IF EXISTS Vi_SPC_DistributorActorConfigs;
+CREATE OR REPLACE VIEW Vi_SPC_DistributorActorConfigs AS
+SELECT
+  r.Id AS ActorId,
+  j.Id,
+  j.EntityId,
+  j.VehicleId,
+  j.UserId,
+  j.ActENUM,
+  j.ScenarioId,
+  j.ConfigBaseId,
+  j.Value,
+  j.IsOverridable,
+  j.SkipsRowScoping,
+  j.Signature,
+  j.CreatedAt_UTC,
+  j.CreatedBy,
+  j.ModifiedAt_UTC,
+  j.ModifiedBy,
+  j.RecordDeleted,
+  h0.Code AS ConfigBaseCode,
+  h1.Title AS EntityTitle,
+  h2e.Title AS ScenarioTitle,
+  h3.Firstname_fsx,
+  h3.Lastname_fsx,
+  h3.Username,
+  h3.Email_fsx,
+  h3.CellPhone_fsx
+FROM H_CFG_ActorConfigs j
+  JOIN H_Distributors r ON r.EntityId = j.EntityId AND j.ActENUM = 3
+  LEFT JOIN H_CFG_ActionConfigBases h0 ON h0.Id = j.ConfigBaseId
+  LEFT JOIN H_AAA_EntityProfile h1 ON h1.Id = j.EntityId
+  LEFT JOIN H_AAA_Scenarios h2 ON h2.Id = j.ScenarioId
+  LEFT JOIN H_AAA_EntityProfile h2e ON h2e.Id = h2.ClientEntityId
+  LEFT JOIN H_AAA_Synced_UserInfo h3 ON h3.Id = j.UserId
+WHERE j.RecordDeleted IS NOT TRUE AND r.RecordDeleted IS NOT TRUE;
+
 DROP VIEW IF EXISTS Vi_SPC_DistributorCVOs;
 CREATE OR REPLACE VIEW Vi_SPC_DistributorCVOs AS
 SELECT
@@ -469,6 +611,27 @@ FROM H_DistributorCVOs j
   LEFT JOIN H_AAA_Synced_UserInfo rh1 ON rh1.Id = rel.UserId
 WHERE j.RecordDeleted IS NOT TRUE AND rel.RecordDeleted IS NOT TRUE;
 
+DROP VIEW IF EXISTS Vi_SPC_DistributorCVOsAudit;
+CREATE OR REPLACE VIEW Vi_SPC_DistributorCVOsAudit AS
+SELECT
+  x.DistributorId AS DistributorId,
+  j.Id,
+  j.DistributorCVOId,
+  j.DistributorId AS jDistributorId,
+  j.CVOId,
+  j.ScheduleId,
+  j.IssuedDate,
+  j.ExpiryDate,
+  j.RecordKey,
+  j.CreatedAt_UTC,
+  j.CreatedBy,
+  j.ModifiedAt_UTC,
+  j.ModifiedBy,
+  j.RecordDeleted
+FROM H_DistributorCVOsLog j
+  JOIN H_DistributorCVOs x ON x.Id = j.DistributorCVOId
+WHERE x.RecordDeleted IS NOT TRUE;
+
 DROP VIEW IF EXISTS Vi_SPC_DistributorDrivers;
 CREATE OR REPLACE VIEW Vi_SPC_DistributorDrivers AS
 SELECT
@@ -497,6 +660,27 @@ FROM H_DistributorDrivers j
   LEFT JOIN H_AAA_Synced_UserInfo rh0 ON rh0.Id = rel.UserId
 WHERE j.RecordDeleted IS NOT TRUE AND rel.RecordDeleted IS NOT TRUE;
 
+DROP VIEW IF EXISTS Vi_SPC_DistributorDriversAudit;
+CREATE OR REPLACE VIEW Vi_SPC_DistributorDriversAudit AS
+SELECT
+  x.DistributorId AS DistributorId,
+  j.Id,
+  j.DistributorDriverId,
+  j.DistributorId AS jDistributorId,
+  j.DriverId,
+  j.ScheduleId,
+  j.IssuedDate,
+  j.ExpiryDate,
+  j.RecordKey,
+  j.CreatedAt_UTC,
+  j.CreatedBy,
+  j.ModifiedAt_UTC,
+  j.ModifiedBy,
+  j.RecordDeleted
+FROM H_DistributorDriversLog j
+  JOIN H_DistributorDrivers x ON x.Id = j.DistributorDriverId
+WHERE x.RecordDeleted IS NOT TRUE;
+
 DROP VIEW IF EXISTS Vi_SPC_DistributorHUBs;
 CREATE OR REPLACE VIEW Vi_SPC_DistributorHUBs AS
 SELECT
@@ -521,6 +705,28 @@ FROM H_HUBDistributors j
   JOIN H_HUBs rel ON rel.Id = j.HUBId
   LEFT JOIN H_AAA_EntityProfile rh0 ON rh0.Id = rel.EntityId
 WHERE j.RecordDeleted IS NOT TRUE AND rel.RecordDeleted IS NOT TRUE;
+
+DROP VIEW IF EXISTS Vi_SPC_DistributorHUBsAudit;
+CREATE OR REPLACE VIEW Vi_SPC_DistributorHUBsAudit AS
+SELECT
+  x.DistributorId AS DistributorId,
+  j.Id,
+  j.HUBDistributorId,
+  j.DistributorId AS jDistributorId,
+  j.HUBId,
+  j.ParticipationCategory,
+  j.ScheduleId,
+  j.IssuedDate,
+  j.ExpiryDate,
+  j.RecordKey,
+  j.CreatedAt_UTC,
+  j.CreatedBy,
+  j.ModifiedAt_UTC,
+  j.ModifiedBy,
+  j.RecordDeleted
+FROM H_HUBDistributorsLog j
+  JOIN H_HUBDistributors x ON x.Id = j.HUBDistributorId
+WHERE x.RecordDeleted IS NOT TRUE;
 
 DROP VIEW IF EXISTS Vi_SPC_DistributorPermits;
 CREATE OR REPLACE VIEW Vi_SPC_DistributorPermits AS
@@ -569,6 +775,44 @@ FROM H_Permits j
   LEFT JOIN H_AAA_Synced_UserInfo h7 ON h7.Id = j.UserId
 WHERE j.RecordDeleted IS NOT TRUE;
 
+DROP VIEW IF EXISTS Vi_SPC_DistributorOpenSystem;
+CREATE OR REPLACE VIEW Vi_SPC_DistributorOpenSystem AS
+SELECT
+  r.Id AS ActorId,
+  j.Id,
+  j.EntityId,
+  j.VehicleId,
+  j.UserId,
+  j.ActENUM,
+  j.ScenarioId,
+  j.ConfigBaseId,
+  j.Value,
+  j.IsOverridable,
+  j.SkipsRowScoping,
+  j.Signature,
+  j.CreatedAt_UTC,
+  j.CreatedBy,
+  j.ModifiedAt_UTC,
+  j.ModifiedBy,
+  j.RecordDeleted,
+  h0.Code AS ConfigBaseCode,
+  h1.Title AS EntityTitle,
+  h2e.Title AS ScenarioTitle,
+  h3.Firstname_fsx,
+  h3.Lastname_fsx,
+  h3.Username,
+  h3.Email_fsx,
+  h3.CellPhone_fsx
+FROM H_CFG_ActorConfigs j
+  JOIN H_Distributors r ON r.EntityId = j.EntityId AND j.ActENUM = 3
+  JOIN H_CFG_ActionConfigBases b ON b.Id = j.ConfigBaseId
+  LEFT JOIN H_CFG_ActionConfigBases h0 ON h0.Id = j.ConfigBaseId
+  LEFT JOIN H_AAA_EntityProfile h1 ON h1.Id = j.EntityId
+  LEFT JOIN H_AAA_Scenarios h2 ON h2.Id = j.ScenarioId
+  LEFT JOIN H_AAA_EntityProfile h2e ON h2e.Id = h2.ClientEntityId
+  LEFT JOIN H_AAA_Synced_UserInfo h3 ON h3.Id = j.UserId
+WHERE j.RecordDeleted IS NOT TRUE AND r.RecordDeleted IS NOT TRUE AND b.Code IN ('IgnoreSubActorBridge', 'UnpairedSubActorOperation');
+
 -- ===== definitions.drivers (drivers) =====
 DROP VIEW IF EXISTS Vi_SPC_DriverListSummary;
 CREATE OR REPLACE VIEW Vi_SPC_DriverListSummary AS
@@ -616,6 +860,43 @@ FROM H_Drivers m
   LEFT JOIN H_AAA_Synced_UserInfo h0 ON h0.Id = m.UserId
 WHERE m.RecordDeleted IS NOT TRUE;
 
+DROP VIEW IF EXISTS Vi_SPC_DriverActorConfigs;
+CREATE OR REPLACE VIEW Vi_SPC_DriverActorConfigs AS
+SELECT
+  r.Id AS ActorId,
+  j.Id,
+  j.EntityId,
+  j.VehicleId,
+  j.UserId,
+  j.ActENUM,
+  j.ScenarioId,
+  j.ConfigBaseId,
+  j.Value,
+  j.IsOverridable,
+  j.SkipsRowScoping,
+  j.Signature,
+  j.CreatedAt_UTC,
+  j.CreatedBy,
+  j.ModifiedAt_UTC,
+  j.ModifiedBy,
+  j.RecordDeleted,
+  h0.Code AS ConfigBaseCode,
+  h1.Title AS EntityTitle,
+  h2e.Title AS ScenarioTitle,
+  h3.Firstname_fsx,
+  h3.Lastname_fsx,
+  h3.Username,
+  h3.Email_fsx,
+  h3.CellPhone_fsx
+FROM H_CFG_ActorConfigs j
+  JOIN H_Drivers r ON r.UserId = j.UserId AND j.ActENUM = 7
+  LEFT JOIN H_CFG_ActionConfigBases h0 ON h0.Id = j.ConfigBaseId
+  LEFT JOIN H_AAA_EntityProfile h1 ON h1.Id = j.EntityId
+  LEFT JOIN H_AAA_Scenarios h2 ON h2.Id = j.ScenarioId
+  LEFT JOIN H_AAA_EntityProfile h2e ON h2e.Id = h2.ClientEntityId
+  LEFT JOIN H_AAA_Synced_UserInfo h3 ON h3.Id = j.UserId
+WHERE j.RecordDeleted IS NOT TRUE AND r.RecordDeleted IS NOT TRUE;
+
 DROP VIEW IF EXISTS Vi_SPC_DriverCVOs;
 CREATE OR REPLACE VIEW Vi_SPC_DriverCVOs AS
 SELECT
@@ -647,6 +928,27 @@ FROM H_CVODrivers j
   LEFT JOIN H_AAA_Synced_UserInfo rh1 ON rh1.Id = rel.UserId
 WHERE j.RecordDeleted IS NOT TRUE AND rel.RecordDeleted IS NOT TRUE;
 
+DROP VIEW IF EXISTS Vi_SPC_DriverCVOsAudit;
+CREATE OR REPLACE VIEW Vi_SPC_DriverCVOsAudit AS
+SELECT
+  x.DriverId AS DriverId,
+  j.Id,
+  j.CVODriverId,
+  j.CVOId,
+  j.DriverId AS jDriverId,
+  j.ScheduleId,
+  j.IssuedDate,
+  j.ExpiryDate,
+  j.RecordKey,
+  j.CreatedAt_UTC,
+  j.CreatedBy,
+  j.ModifiedAt_UTC,
+  j.ModifiedBy,
+  j.RecordDeleted
+FROM H_CVODriversLog j
+  JOIN H_CVODrivers x ON x.Id = j.CVODriverId
+WHERE x.RecordDeleted IS NOT TRUE;
+
 DROP VIEW IF EXISTS Vi_SPC_DriverDistributors;
 CREATE OR REPLACE VIEW Vi_SPC_DriverDistributors AS
 SELECT
@@ -670,6 +972,27 @@ FROM H_DistributorDrivers j
   JOIN H_Distributors rel ON rel.Id = j.DistributorId
   LEFT JOIN H_AAA_EntityProfile rh0 ON rh0.Id = rel.EntityId
 WHERE j.RecordDeleted IS NOT TRUE AND rel.RecordDeleted IS NOT TRUE;
+
+DROP VIEW IF EXISTS Vi_SPC_DriverDistributorsAudit;
+CREATE OR REPLACE VIEW Vi_SPC_DriverDistributorsAudit AS
+SELECT
+  x.DriverId AS DriverId,
+  j.Id,
+  j.DistributorDriverId,
+  j.DistributorId,
+  j.DriverId AS jDriverId,
+  j.ScheduleId,
+  j.IssuedDate,
+  j.ExpiryDate,
+  j.RecordKey,
+  j.CreatedAt_UTC,
+  j.CreatedBy,
+  j.ModifiedAt_UTC,
+  j.ModifiedBy,
+  j.RecordDeleted
+FROM H_DistributorDriversLog j
+  JOIN H_DistributorDrivers x ON x.Id = j.DistributorDriverId
+WHERE x.RecordDeleted IS NOT TRUE;
 
 DROP VIEW IF EXISTS Vi_SPC_DriverPermits;
 CREATE OR REPLACE VIEW Vi_SPC_DriverPermits AS
@@ -754,6 +1077,27 @@ FROM H_VehicleDrivers j
   JOIN H_VehicleProfile rel ON rel.Id = j.VehicleId
 WHERE j.RecordDeleted IS NOT TRUE AND rel.RecordDeleted IS NOT TRUE;
 
+DROP VIEW IF EXISTS Vi_SPC_DriverVehiclesAudit;
+CREATE OR REPLACE VIEW Vi_SPC_DriverVehiclesAudit AS
+SELECT
+  x.DriverId AS DriverId,
+  j.Id,
+  j.VehicleDriverId,
+  j.VehicleId,
+  j.DriverId AS jDriverId,
+  j.ScheduleId,
+  j.IssuedDate,
+  j.ExpiryDate,
+  j.RecordKey,
+  j.CreatedAt_UTC,
+  j.CreatedBy,
+  j.ModifiedAt_UTC,
+  j.ModifiedBy,
+  j.RecordDeleted
+FROM H_VehicleDriversLog j
+  JOIN H_VehicleDrivers x ON x.Id = j.VehicleDriverId
+WHERE x.RecordDeleted IS NOT TRUE;
+
 -- ===== definitions.hubs (hubs) =====
 DROP VIEW IF EXISTS Vi_SPC_HUBListSummary;
 CREATE OR REPLACE VIEW Vi_SPC_HUBListSummary AS
@@ -787,6 +1131,43 @@ FROM H_HUBs m
   LEFT JOIN H_AAA_EntityProfile h0 ON h0.Id = m.EntityId
 WHERE m.RecordDeleted IS NOT TRUE;
 
+DROP VIEW IF EXISTS Vi_SPC_HUBActorConfigs;
+CREATE OR REPLACE VIEW Vi_SPC_HUBActorConfigs AS
+SELECT
+  r.Id AS ActorId,
+  j.Id,
+  j.EntityId,
+  j.VehicleId,
+  j.UserId,
+  j.ActENUM,
+  j.ScenarioId,
+  j.ConfigBaseId,
+  j.Value,
+  j.IsOverridable,
+  j.SkipsRowScoping,
+  j.Signature,
+  j.CreatedAt_UTC,
+  j.CreatedBy,
+  j.ModifiedAt_UTC,
+  j.ModifiedBy,
+  j.RecordDeleted,
+  h0.Code AS ConfigBaseCode,
+  h1.Title AS EntityTitle,
+  h2e.Title AS ScenarioTitle,
+  h3.Firstname_fsx,
+  h3.Lastname_fsx,
+  h3.Username,
+  h3.Email_fsx,
+  h3.CellPhone_fsx
+FROM H_CFG_ActorConfigs j
+  JOIN H_HUBs r ON r.EntityId = j.EntityId AND j.ActENUM = 2
+  LEFT JOIN H_CFG_ActionConfigBases h0 ON h0.Id = j.ConfigBaseId
+  LEFT JOIN H_AAA_EntityProfile h1 ON h1.Id = j.EntityId
+  LEFT JOIN H_AAA_Scenarios h2 ON h2.Id = j.ScenarioId
+  LEFT JOIN H_AAA_EntityProfile h2e ON h2e.Id = h2.ClientEntityId
+  LEFT JOIN H_AAA_Synced_UserInfo h3 ON h3.Id = j.UserId
+WHERE j.RecordDeleted IS NOT TRUE AND r.RecordDeleted IS NOT TRUE;
+
 DROP VIEW IF EXISTS Vi_SPC_HUBDistributors;
 CREATE OR REPLACE VIEW Vi_SPC_HUBDistributors AS
 SELECT
@@ -811,6 +1192,28 @@ FROM H_HUBDistributors j
   JOIN H_Distributors rel ON rel.Id = j.DistributorId
   LEFT JOIN H_AAA_EntityProfile rh0 ON rh0.Id = rel.EntityId
 WHERE j.RecordDeleted IS NOT TRUE AND rel.RecordDeleted IS NOT TRUE;
+
+DROP VIEW IF EXISTS Vi_SPC_HUBDistributorsAudit;
+CREATE OR REPLACE VIEW Vi_SPC_HUBDistributorsAudit AS
+SELECT
+  x.HUBId AS HUBId,
+  j.Id,
+  j.HUBDistributorId,
+  j.DistributorId,
+  j.HUBId AS jHUBId,
+  j.ParticipationCategory,
+  j.ScheduleId,
+  j.IssuedDate,
+  j.ExpiryDate,
+  j.RecordKey,
+  j.CreatedAt_UTC,
+  j.CreatedBy,
+  j.ModifiedAt_UTC,
+  j.ModifiedBy,
+  j.RecordDeleted
+FROM H_HUBDistributorsLog j
+  JOIN H_HUBDistributors x ON x.Id = j.HUBDistributorId
+WHERE x.RecordDeleted IS NOT TRUE;
 
 DROP VIEW IF EXISTS Vi_SPC_HUBPermits;
 CREATE OR REPLACE VIEW Vi_SPC_HUBPermits AS
@@ -1009,6 +1412,27 @@ FROM H_CVOVehicles j
   LEFT JOIN H_AAA_Synced_UserInfo rh1 ON rh1.Id = rel.UserId
 WHERE j.RecordDeleted IS NOT TRUE AND rel.RecordDeleted IS NOT TRUE;
 
+DROP VIEW IF EXISTS Vi_SPC_VehicleCVOsAudit;
+CREATE OR REPLACE VIEW Vi_SPC_VehicleCVOsAudit AS
+SELECT
+  x.VehicleId AS VehicleId,
+  j.Id,
+  j.CVOVehicleId,
+  j.CVOId,
+  j.VehicleId AS jVehicleId,
+  j.ScheduleId,
+  j.IssuedDate,
+  j.ExpiryDate,
+  j.RecordKey,
+  j.CreatedAt_UTC,
+  j.CreatedBy,
+  j.ModifiedAt_UTC,
+  j.ModifiedBy,
+  j.RecordDeleted
+FROM H_CVOVehiclesLog j
+  JOIN H_CVOVehicles x ON x.Id = j.CVOVehicleId
+WHERE x.RecordDeleted IS NOT TRUE;
+
 DROP VIEW IF EXISTS Vi_SPC_VehiclePermits;
 CREATE OR REPLACE VIEW Vi_SPC_VehiclePermits AS
 SELECT
@@ -1084,6 +1508,27 @@ FROM H_VehicleDrivers j
   LEFT JOIN H_AAA_Synced_UserInfo rh0 ON rh0.Id = rel.UserId
 WHERE j.RecordDeleted IS NOT TRUE AND rel.RecordDeleted IS NOT TRUE;
 
+DROP VIEW IF EXISTS Vi_SPC_VehicleDriversAudit;
+CREATE OR REPLACE VIEW Vi_SPC_VehicleDriversAudit AS
+SELECT
+  x.VehicleId AS VehicleId,
+  j.Id,
+  j.VehicleDriverId,
+  j.VehicleId AS jVehicleId,
+  j.DriverId,
+  j.ScheduleId,
+  j.IssuedDate,
+  j.ExpiryDate,
+  j.RecordKey,
+  j.CreatedAt_UTC,
+  j.CreatedBy,
+  j.ModifiedAt_UTC,
+  j.ModifiedBy,
+  j.RecordDeleted
+FROM H_VehicleDriversLog j
+  JOIN H_VehicleDrivers x ON x.Id = j.VehicleDriverId
+WHERE x.RecordDeleted IS NOT TRUE;
+
 DROP VIEW IF EXISTS Vi_SPC_VehicleFeatures;
 CREATE OR REPLACE VIEW Vi_SPC_VehicleFeatures AS
 SELECT
@@ -1103,6 +1548,27 @@ SELECT
 FROM H_VehicleFeatures j
   LEFT JOIN H_Features h0 ON h0.Id = j.FeatureId
 WHERE j.RecordDeleted IS NOT TRUE;
+
+DROP VIEW IF EXISTS Vi_SPC_VehicleFeaturesAudit;
+CREATE OR REPLACE VIEW Vi_SPC_VehicleFeaturesAudit AS
+SELECT
+  x.VehicleId AS VehicleId,
+  j.Id,
+  j.VehicleFeatureId,
+  j.FeatureId,
+  j.VehicleId AS jVehicleId,
+  j.ScheduleId,
+  j.IssuedDate,
+  j.ExpiryDate,
+  j.RecordKey,
+  j.CreatedAt_UTC,
+  j.CreatedBy,
+  j.ModifiedAt_UTC,
+  j.ModifiedBy,
+  j.RecordDeleted
+FROM H_VehicleFeaturesLog j
+  JOIN H_VehicleFeatures x ON x.Id = j.VehicleFeatureId
+WHERE x.RecordDeleted IS NOT TRUE;
 
 -- ===== system.permit-management.permit-issuers (permit-issuers) =====
 DROP VIEW IF EXISTS Vi_SPC_PermitIssuerListSummary;
@@ -1136,6 +1602,43 @@ SELECT
 FROM H_PermitIssuers m
   LEFT JOIN H_AAA_EntityProfile h0 ON h0.Id = m.EntityId
 WHERE m.RecordDeleted IS NOT TRUE;
+
+DROP VIEW IF EXISTS Vi_SPC_PermitIssuerActorConfigs;
+CREATE OR REPLACE VIEW Vi_SPC_PermitIssuerActorConfigs AS
+SELECT
+  r.Id AS ActorId,
+  j.Id,
+  j.EntityId,
+  j.VehicleId,
+  j.UserId,
+  j.ActENUM,
+  j.ScenarioId,
+  j.ConfigBaseId,
+  j.Value,
+  j.IsOverridable,
+  j.SkipsRowScoping,
+  j.Signature,
+  j.CreatedAt_UTC,
+  j.CreatedBy,
+  j.ModifiedAt_UTC,
+  j.ModifiedBy,
+  j.RecordDeleted,
+  h0.Code AS ConfigBaseCode,
+  h1.Title AS EntityTitle,
+  h2e.Title AS ScenarioTitle,
+  h3.Firstname_fsx,
+  h3.Lastname_fsx,
+  h3.Username,
+  h3.Email_fsx,
+  h3.CellPhone_fsx
+FROM H_CFG_ActorConfigs j
+  JOIN H_PermitIssuers r ON r.EntityId = j.EntityId AND j.ActENUM = 1
+  LEFT JOIN H_CFG_ActionConfigBases h0 ON h0.Id = j.ConfigBaseId
+  LEFT JOIN H_AAA_EntityProfile h1 ON h1.Id = j.EntityId
+  LEFT JOIN H_AAA_Scenarios h2 ON h2.Id = j.ScenarioId
+  LEFT JOIN H_AAA_EntityProfile h2e ON h2e.Id = h2.ClientEntityId
+  LEFT JOIN H_AAA_Synced_UserInfo h3 ON h3.Id = j.UserId
+WHERE j.RecordDeleted IS NOT TRUE AND r.RecordDeleted IS NOT TRUE;
 
 DROP VIEW IF EXISTS Vi_SPC_PermitIssuerPermitTypeIssuers;
 CREATE OR REPLACE VIEW Vi_SPC_PermitIssuerPermitTypeIssuers AS
