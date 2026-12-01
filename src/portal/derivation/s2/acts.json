@@ -1,0 +1,863 @@
+{
+ "core": {
+  "acts": {
+   "0": {
+    "act": 0,
+    "label": null,
+    "system": true,
+    "rank": null,
+    "assignableToUser": false,
+    "assignableToEntity": false,
+    "rosters": []
+   },
+   "1": {
+    "act": 1,
+    "label": null,
+    "system": false,
+    "issuer": true,
+    "rank": null,
+    "assignableToUser": false,
+    "assignableToEntity": true,
+    "rosters": [
+     {
+      "scenario": 1,
+      "subject": "permit-issuers",
+      "via": "table",
+      "permitLess": true,
+      "publicWithinScenario": true
+     },
+     {
+      "scenario": 3,
+      "subject": "permit-issuers",
+      "via": "table",
+      "permitLess": true,
+      "publicWithinScenario": true
+     },
+     {
+      "scenario": 5,
+      "subject": "permit-issuers",
+      "via": "table",
+      "permitLess": true,
+      "publicWithinScenario": true
+     }
+    ],
+    "down": [],
+    "up": [],
+    "identityRelations": []
+   },
+   "2": {
+    "act": 2,
+    "label": null,
+    "system": false,
+    "rank": 0,
+    "assignableToUser": false,
+    "assignableToEntity": true,
+    "rosters": [
+     {
+      "scenario": 1,
+      "subject": "hubs",
+      "via": "table",
+      "permitLess": false,
+      "permitSubject": "permits"
+     },
+     {
+      "scenario": 3,
+      "subject": "hubs",
+      "via": "table",
+      "permitLess": false,
+      "permitSubject": "permits"
+     },
+     {
+      "scenario": 5,
+      "subject": "hubs",
+      "via": "table",
+      "permitLess": false,
+      "permitSubject": "permits"
+     }
+    ],
+    "down": [
+     {
+      "act": 3,
+      "depth": 1,
+      "via": [
+       "hubdistributors"
+      ]
+     },
+     {
+      "act": 5,
+      "depth": 2,
+      "via": [
+       "transport-distributor-customers"
+      ]
+     },
+     {
+      "act": 4,
+      "depth": 2,
+      "via": [
+       "distributor-cvos"
+      ]
+     },
+     {
+      "act": 6,
+      "depth": 3,
+      "via": [
+       "cvovehicles"
+      ]
+     },
+     {
+      "act": 7,
+      "depth": 2,
+      "via": [
+       "cvodrivers",
+       "distributor-drivers",
+       "vehicle-drivers"
+      ]
+     }
+    ],
+    "up": [],
+    "identityRelations": [
+     {
+      "bridge": "transport-customer-contacts",
+      "direction": "down",
+      "depth": 3,
+      "fromAct": 5
+     }
+    ]
+   },
+   "3": {
+    "act": 3,
+    "label": null,
+    "system": false,
+    "rank": 1,
+    "assignableToUser": false,
+    "assignableToEntity": true,
+    "rosters": [
+     {
+      "scenario": 1,
+      "subject": "distributors",
+      "via": "table",
+      "permitLess": false,
+      "permitSubject": "permits"
+     },
+     {
+      "scenario": 3,
+      "subject": "distributors",
+      "via": "table",
+      "permitLess": false,
+      "permitSubject": "permits"
+     },
+     {
+      "scenario": 5,
+      "subject": "distributors",
+      "via": "table",
+      "permitLess": false,
+      "permitSubject": "permits"
+     }
+    ],
+    "down": [
+     {
+      "act": 5,
+      "depth": 1,
+      "via": [
+       "transport-distributor-customers"
+      ]
+     },
+     {
+      "act": 4,
+      "depth": 1,
+      "via": [
+       "distributor-cvos"
+      ]
+     },
+     {
+      "act": 6,
+      "depth": 2,
+      "via": [
+       "cvovehicles"
+      ]
+     },
+     {
+      "act": 7,
+      "depth": 1,
+      "via": [
+       "cvodrivers",
+       "distributor-drivers",
+       "vehicle-drivers"
+      ]
+     }
+    ],
+    "up": [
+     {
+      "act": 2,
+      "via": [
+       "hubdistributors"
+      ]
+     }
+    ],
+    "identityRelations": [
+     {
+      "bridge": "transport-customer-contacts",
+      "direction": "down",
+      "depth": 2,
+      "fromAct": 5
+     }
+    ]
+   },
+   "4": {
+    "act": 4,
+    "label": null,
+    "system": false,
+    "rank": 3,
+    "assignableToUser": true,
+    "assignableToEntity": true,
+    "rosters": [
+     {
+      "scenario": 1,
+      "subject": "cvos",
+      "via": "table",
+      "permitLess": false,
+      "permitSubject": "permits"
+     },
+     {
+      "scenario": 3,
+      "subject": "cvos",
+      "via": "table",
+      "permitLess": false,
+      "permitSubject": "permits"
+     },
+     {
+      "scenario": 5,
+      "subject": "cvos",
+      "via": "table",
+      "permitLess": false,
+      "permitSubject": "permits"
+     }
+    ],
+    "down": [
+     {
+      "act": 6,
+      "depth": 1,
+      "via": [
+       "cvovehicles"
+      ]
+     },
+     {
+      "act": 7,
+      "depth": 1,
+      "via": [
+       "cvodrivers",
+       "vehicle-drivers"
+      ]
+     }
+    ],
+    "up": [
+     {
+      "act": 3,
+      "via": [
+       "distributor-cvos"
+      ]
+     },
+     {
+      "act": 2,
+      "via": [
+       "hubdistributors"
+      ]
+     }
+    ],
+    "identityRelations": []
+   },
+   "5": {
+    "act": 5,
+    "label": null,
+    "system": false,
+    "rank": 2,
+    "assignableToUser": true,
+    "assignableToEntity": true,
+    "rosters": [
+     {
+      "scenario": 1,
+      "subject": "transport-customers",
+      "via": "table",
+      "permitLess": true
+     },
+     {
+      "scenario": 3,
+      "subject": "transport-customers",
+      "via": "table",
+      "permitLess": true
+     },
+     {
+      "scenario": 5,
+      "subject": "transport-customers",
+      "via": "table",
+      "permitLess": true
+     }
+    ],
+    "down": [],
+    "up": [
+     {
+      "act": 3,
+      "via": [
+       "transport-distributor-customers"
+      ]
+     },
+     {
+      "act": 2,
+      "via": [
+       "hubdistributors"
+      ]
+     }
+    ],
+    "identityRelations": [
+     {
+      "bridge": "transport-customer-contacts",
+      "direction": "down",
+      "depth": 1,
+      "fromAct": 5
+     }
+    ]
+   },
+   "6": {
+    "act": 6,
+    "label": null,
+    "system": false,
+    "rank": 4,
+    "assignableToUser": false,
+    "assignableToEntity": false,
+    "rosters": [
+     {
+      "scenario": 1,
+      "subject": "vehicle-profile",
+      "via": "query",
+      "joinerAct": 4,
+      "through": "cvovehicles",
+      "permitLess": false,
+      "permitSubject": "permits"
+     },
+     {
+      "scenario": 3,
+      "subject": "vehicle-profile",
+      "via": "query",
+      "joinerAct": 4,
+      "through": "cvovehicles",
+      "permitLess": false,
+      "permitSubject": "permits"
+     },
+     {
+      "scenario": 5,
+      "subject": "vehicle-profile",
+      "via": "query",
+      "joinerAct": 4,
+      "through": "cvovehicles",
+      "permitLess": false,
+      "permitSubject": "permits"
+     }
+    ],
+    "down": [
+     {
+      "act": 7,
+      "depth": 1,
+      "via": [
+       "vehicle-drivers"
+      ]
+     }
+    ],
+    "up": [
+     {
+      "act": 4,
+      "via": [
+       "cvovehicles"
+      ]
+     },
+     {
+      "act": 3,
+      "via": [
+       "distributor-cvos"
+      ]
+     },
+     {
+      "act": 2,
+      "via": [
+       "hubdistributors"
+      ]
+     }
+    ],
+    "identityRelations": []
+   },
+   "7": {
+    "act": 7,
+    "label": null,
+    "system": false,
+    "rank": 5,
+    "assignableToUser": true,
+    "assignableToEntity": false,
+    "rosters": [
+     {
+      "scenario": 1,
+      "subject": "drivers",
+      "via": "table",
+      "permitLess": false,
+      "permitSubject": "permits"
+     },
+     {
+      "scenario": 3,
+      "subject": "drivers",
+      "via": "table",
+      "permitLess": false,
+      "permitSubject": "permits"
+     },
+     {
+      "scenario": 5,
+      "subject": "drivers",
+      "via": "table",
+      "permitLess": false,
+      "permitSubject": "permits"
+     }
+    ],
+    "down": [],
+    "up": [
+     {
+      "act": 6,
+      "via": [
+       "vehicle-drivers"
+      ]
+     },
+     {
+      "act": 4,
+      "via": [
+       "cvodrivers",
+       "cvovehicles"
+      ]
+     },
+     {
+      "act": 3,
+      "via": [
+       "distributor-cvos",
+       "distributor-drivers"
+      ]
+     },
+     {
+      "act": 2,
+      "via": [
+       "hubdistributors"
+      ]
+     }
+    ],
+    "identityRelations": []
+   }
+  },
+  "scenarios": [
+   1,
+   3,
+   5
+  ],
+  "openSystemRoutes": {
+   "cvodrivers": [
+    3
+   ],
+   "vehicle-drivers": [
+    4
+   ]
+  },
+  "labelsFrom": null
+ },
+ "gd": {
+  "acts": {
+   "0": {
+    "act": 0,
+    "label": null,
+    "system": true,
+    "rank": null,
+    "assignableToUser": false,
+    "assignableToEntity": false,
+    "rosters": []
+   },
+   "1": {
+    "act": 1,
+    "label": null,
+    "system": false,
+    "issuer": true,
+    "rank": null,
+    "assignableToUser": false,
+    "assignableToEntity": true,
+    "rosters": [
+     {
+      "scenario": 1,
+      "subject": "permit-issuers",
+      "via": "table",
+      "permitLess": true,
+      "publicWithinScenario": true
+     },
+     {
+      "scenario": 3,
+      "subject": "permit-issuers",
+      "via": "table",
+      "permitLess": true,
+      "publicWithinScenario": true
+     },
+     {
+      "scenario": 5,
+      "subject": "permit-issuers",
+      "via": "table",
+      "permitLess": true,
+      "publicWithinScenario": true
+     }
+    ],
+    "down": [],
+    "up": [],
+    "identityRelations": []
+   },
+   "2": {
+    "act": 2,
+    "label": null,
+    "system": false,
+    "rank": 0,
+    "assignableToUser": false,
+    "assignableToEntity": true,
+    "rosters": [
+     {
+      "scenario": 1,
+      "subject": "hubs",
+      "via": "table",
+      "permitLess": false,
+      "permitSubject": "permits"
+     },
+     {
+      "scenario": 3,
+      "subject": "hubs",
+      "via": "table",
+      "permitLess": false,
+      "permitSubject": "permits"
+     },
+     {
+      "scenario": 5,
+      "subject": "hubs",
+      "via": "table",
+      "permitLess": false,
+      "permitSubject": "permits"
+     }
+    ],
+    "down": [
+     {
+      "act": 3,
+      "depth": 1,
+      "via": [
+       "hubdistributors"
+      ]
+     },
+     {
+      "act": 4,
+      "depth": 2,
+      "via": [
+       "distributor-cvos"
+      ]
+     },
+     {
+      "act": 6,
+      "depth": 3,
+      "via": [
+       "cvovehicles"
+      ]
+     },
+     {
+      "act": 7,
+      "depth": 2,
+      "via": [
+       "cvodrivers",
+       "distributor-drivers",
+       "vehicle-drivers"
+      ]
+     }
+    ],
+    "up": [],
+    "identityRelations": []
+   },
+   "3": {
+    "act": 3,
+    "label": null,
+    "system": false,
+    "rank": 1,
+    "assignableToUser": false,
+    "assignableToEntity": true,
+    "rosters": [
+     {
+      "scenario": 1,
+      "subject": "distributors",
+      "via": "table",
+      "permitLess": false,
+      "permitSubject": "permits"
+     },
+     {
+      "scenario": 3,
+      "subject": "distributors",
+      "via": "table",
+      "permitLess": false,
+      "permitSubject": "permits"
+     },
+     {
+      "scenario": 5,
+      "subject": "distributors",
+      "via": "table",
+      "permitLess": false,
+      "permitSubject": "permits"
+     }
+    ],
+    "down": [
+     {
+      "act": 4,
+      "depth": 1,
+      "via": [
+       "distributor-cvos"
+      ]
+     },
+     {
+      "act": 6,
+      "depth": 2,
+      "via": [
+       "cvovehicles"
+      ]
+     },
+     {
+      "act": 7,
+      "depth": 1,
+      "via": [
+       "cvodrivers",
+       "distributor-drivers",
+       "vehicle-drivers"
+      ]
+     }
+    ],
+    "up": [
+     {
+      "act": 2,
+      "via": [
+       "hubdistributors"
+      ]
+     }
+    ],
+    "identityRelations": []
+   },
+   "4": {
+    "act": 4,
+    "label": null,
+    "system": false,
+    "rank": 2,
+    "assignableToUser": true,
+    "assignableToEntity": true,
+    "rosters": [
+     {
+      "scenario": 1,
+      "subject": "cvos",
+      "via": "table",
+      "permitLess": false,
+      "permitSubject": "permits"
+     },
+     {
+      "scenario": 3,
+      "subject": "cvos",
+      "via": "table",
+      "permitLess": false,
+      "permitSubject": "permits"
+     },
+     {
+      "scenario": 5,
+      "subject": "cvos",
+      "via": "table",
+      "permitLess": false,
+      "permitSubject": "permits"
+     }
+    ],
+    "down": [
+     {
+      "act": 6,
+      "depth": 1,
+      "via": [
+       "cvovehicles"
+      ]
+     },
+     {
+      "act": 7,
+      "depth": 1,
+      "via": [
+       "cvodrivers",
+       "vehicle-drivers"
+      ]
+     }
+    ],
+    "up": [
+     {
+      "act": 3,
+      "via": [
+       "distributor-cvos"
+      ]
+     },
+     {
+      "act": 2,
+      "via": [
+       "hubdistributors"
+      ]
+     }
+    ],
+    "identityRelations": []
+   },
+   "6": {
+    "act": 6,
+    "label": null,
+    "system": false,
+    "rank": 3,
+    "assignableToUser": false,
+    "assignableToEntity": false,
+    "rosters": [
+     {
+      "scenario": 1,
+      "subject": "vehicle-profile",
+      "via": "query",
+      "joinerAct": 4,
+      "through": "cvovehicles",
+      "permitLess": false,
+      "permitSubject": "permits"
+     },
+     {
+      "scenario": 3,
+      "subject": "vehicle-profile",
+      "via": "query",
+      "joinerAct": 4,
+      "through": "cvovehicles",
+      "permitLess": false,
+      "permitSubject": "permits"
+     },
+     {
+      "scenario": 5,
+      "subject": "vehicle-profile",
+      "via": "query",
+      "joinerAct": 4,
+      "through": "cvovehicles",
+      "permitLess": false,
+      "permitSubject": "permits"
+     }
+    ],
+    "down": [
+     {
+      "act": 7,
+      "depth": 1,
+      "via": [
+       "vehicle-drivers"
+      ]
+     }
+    ],
+    "up": [
+     {
+      "act": 4,
+      "via": [
+       "cvovehicles"
+      ]
+     },
+     {
+      "act": 3,
+      "via": [
+       "distributor-cvos"
+      ]
+     },
+     {
+      "act": 2,
+      "via": [
+       "hubdistributors"
+      ]
+     }
+    ],
+    "identityRelations": []
+   },
+   "7": {
+    "act": 7,
+    "label": null,
+    "system": false,
+    "rank": 4,
+    "assignableToUser": true,
+    "assignableToEntity": false,
+    "rosters": [
+     {
+      "scenario": 1,
+      "subject": "drivers",
+      "via": "table",
+      "permitLess": false,
+      "permitSubject": "permits"
+     },
+     {
+      "scenario": 3,
+      "subject": "drivers",
+      "via": "table",
+      "permitLess": false,
+      "permitSubject": "permits"
+     },
+     {
+      "scenario": 5,
+      "subject": "drivers",
+      "via": "table",
+      "permitLess": false,
+      "permitSubject": "permits"
+     }
+    ],
+    "down": [],
+    "up": [
+     {
+      "act": 6,
+      "via": [
+       "vehicle-drivers"
+      ]
+     },
+     {
+      "act": 4,
+      "via": [
+       "cvodrivers",
+       "cvovehicles"
+      ]
+     },
+     {
+      "act": 3,
+      "via": [
+       "distributor-cvos",
+       "distributor-drivers"
+      ]
+     },
+     {
+      "act": 2,
+      "via": [
+       "hubdistributors"
+      ]
+     }
+    ],
+    "identityRelations": []
+   }
+  },
+  "scenarios": [
+   1,
+   3,
+   5
+  ],
+  "openSystemRoutes": {
+   "cvodrivers": [
+    3
+   ],
+   "vehicle-drivers": [
+    4
+   ]
+  },
+  "labelsFrom": null
+ },
+ "ntf": {
+  "acts": {
+   "0": {
+    "act": 0,
+    "label": null,
+    "system": true,
+    "rank": null,
+    "assignableToUser": false,
+    "assignableToEntity": false,
+    "rosters": []
+   }
+  },
+  "scenarios": [],
+  "openSystemRoutes": {},
+  "labelsFrom": null
+ }
+}

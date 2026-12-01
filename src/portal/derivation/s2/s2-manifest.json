@@ -1,0 +1,133 @@
+{
+ "stage": "s2-subjects",
+ "doctrine": "docs/stages/s2-interpretation/ruleset/2026-12-01-s2-classification-on-aalva-evidence.md",
+ "status": "draft (awaiting Architect approval)",
+ "evidence": {
+  "aalva": [
+   {
+    "source": "core",
+    "database": "HBloxTMSCore_DEV05",
+    "capturedAt": "2026-12-01",
+    "engine": "bf300d86ee4b4b39135049f97f1ca46eb6b9db46",
+    "sha256": {
+     "build": "dd2198ee8535f48c8e38115a8e49c542515b92b09b72257f2692f5794cb815f8",
+     "generation": "955af049a4b316652cb20c766919a5ce063f6cdc007262e4c5b563c2e46ef74e",
+     "describe": "1b0fd51154381f8072ea5497408b37d203611df410e2856e5d3bef55387d7f01"
+    }
+   },
+   {
+    "source": "gd",
+    "database": "HBloxTMSGD_DEV01",
+    "capturedAt": "2026-12-01",
+    "engine": "bf300d86ee4b4b39135049f97f1ca46eb6b9db46",
+    "sha256": {
+     "build": "b5997b5a87014c2b4f26f59c5461a3cb6516f94917fa8944ea8bd4a4567feef7",
+     "generation": "82f71bb88410d2fdbef85f8cc2b0169413e936ee2006551478bf5662f7d9d8fc",
+     "describe": "a2fa105212d7d90932762c0082b8ed51c3363deee102856d2c701ac80048b5a0"
+    }
+   },
+   {
+    "source": "ntf",
+    "database": "HBloxNTF_DEV01",
+    "capturedAt": "2026-12-01",
+    "engine": "bf300d86ee4b4b39135049f97f1ca46eb6b9db46",
+    "sha256": {
+     "build": "8ed8c76a984b93a71d1ba184af775080237529963702fe57697aa460e6a7a5ff",
+     "generation": "4a583b93bdbf351cd0911caa588efc5ee49c5ea910aaa17a20f201b546489e16",
+     "describe": "5691500d931702c5cd7f7ead6223d3e195341c524787fb6c8eecb4107d50408a"
+    }
+   }
+  ],
+  "apis": [
+   {
+    "source": "gd",
+    "capturedAt": "2026-06-23",
+    "status": "kept-previous (fetch failed: HTTP 401)",
+    "sha256": "9d6524b8d03a560c32ada1c41d2eccef70f49962a6c033ce985460ecd8a53ea8"
+   },
+   {
+    "source": "core",
+    "capturedAt": "2026-06-23",
+    "status": "kept-previous (fetch failed: HTTP 401)",
+    "sha256": "68463857b98fb0d2b5f9d7681d00e77d33ffe495c4abf1aef9e83ece5f2fc9c7"
+   },
+   {
+    "source": "ntf",
+    "capturedAt": "2026-06-23",
+    "status": "kept-previous (fetch failed: HTTP 401)",
+    "sha256": "7ce3820cd253652174f0d9cdf601e2047bf03cb83abc33ace9eeb7a90be41de2"
+   }
+  ]
+ },
+ "counts": {
+  "subjects": 197,
+  "byOwnership": {
+   "act-owned": 7,
+   "act-roster": 6,
+   "catalog": 98,
+   "child": 32,
+   "identity": 3,
+   "identity-owned": 16,
+   "junction": 7,
+   "multi-act": 9,
+   "relation": 8,
+   "system": 11
+  },
+  "byNamespace": {
+   "(unmodelled)": 60,
+   "aaa": 19,
+   "cfg": 3,
+   "enum": 37,
+   "fin": 10,
+   "host": 68
+  },
+  "byHomes": {
+   "external": 2,
+   "master-replica": 23,
+   "provincial": 43,
+   "single": 129
+  },
+  "byGovernance": {
+   "permit": 1,
+   "permit-detail": 1,
+   "permit-status": 1,
+   "permit-type": 1,
+   "request": 1,
+   "request-status": 1,
+   "verification": 1
+  },
+  "writable": 63
+ },
+ "findings": [
+  {
+   "subject": "permit-status-verifications",
+   "kind": "class-differs-across-backends",
+   "classes": {
+    "core": "ICT/AttributeICT",
+    "gd": "bridge"
+   }
+  },
+  {
+   "subject": "permit-status-verifications",
+   "kind": "governance-differs-across-backends",
+   "lead": "gd",
+   "governance": {
+    "core": null,
+    "gd": "verification"
+   }
+  },
+  {
+   "subject": "permit-statuses",
+   "kind": "governance-differs-across-backends",
+   "lead": "gd",
+   "governance": {
+    "core": "permit-detail",
+    "gd": "permit-status"
+   }
+  }
+ ],
+ "sha256": {
+  "subjects": "fd8a0581752ebccb773da5b556f2d9cb3ae26922d5556c041de002f6b70e24cb",
+  "acts": "f06a04a7fac24c1d9c10252a3023956891788338f5a6e22b34519c0daa076e9b"
+ }
+}

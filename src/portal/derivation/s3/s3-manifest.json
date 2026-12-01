@@ -1,0 +1,68 @@
+{
+ "stage": "s3-surfaces",
+ "ruleset": "docs/stages/s3-surface-catalog/ruleset/2026-12-01-s3-surfaces-from-s2-subjects.md",
+ "surfaces": 27,
+ "byBasis": {
+  "S3-8": 2,
+  "S3-1": 2,
+  "S3-2": 7,
+  "S3-3": 1,
+  "S3-6": 7,
+  "S3-4": 1,
+  "manual": 3,
+  "S3-5": 4
+ },
+ "byArchetype": {
+  "dashboard": 1,
+  "managed-list": 11,
+  "read-only-list": 5,
+  "requests-control-plane": 1,
+  "reports": 1,
+  "compact-catalog": 1,
+  "production-workbench": 7
+ },
+ "findings": [
+  {
+   "kind": "external-subject-owner",
+   "surfaceKey": "definitions.access.users",
+   "subject": "aaa.user-info",
+   "lead": "core",
+   "note": "every backend holds a replica (IdP-sourced); no evidence names the backend that registers it, so the lead is the first home alphabetically"
+  },
+  {
+   "kind": "act-label-missing",
+   "act": 1,
+   "hint": "pin enum.actors (s1-aalva enums) — the subject name is used meanwhile"
+  },
+  {
+   "kind": "act-label-missing",
+   "act": 2,
+   "hint": "pin enum.actors (s1-aalva enums) — the subject name is used meanwhile"
+  },
+  {
+   "kind": "act-label-missing",
+   "act": 3,
+   "hint": "pin enum.actors (s1-aalva enums) — the subject name is used meanwhile"
+  },
+  {
+   "kind": "act-label-missing",
+   "act": 4,
+   "hint": "pin enum.actors (s1-aalva enums) — the subject name is used meanwhile"
+  },
+  {
+   "kind": "act-label-missing",
+   "act": 5,
+   "hint": "pin enum.actors (s1-aalva enums) — the subject name is used meanwhile"
+  },
+  {
+   "kind": "act-label-missing",
+   "act": 6,
+   "hint": "pin enum.actors (s1-aalva enums) — the subject name is used meanwhile"
+  },
+  {
+   "kind": "act-label-missing",
+   "act": 7,
+   "hint": "pin enum.actors (s1-aalva enums) — the subject name is used meanwhile"
+  }
+ ]
+}

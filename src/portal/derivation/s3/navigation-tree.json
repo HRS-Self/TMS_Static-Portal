@@ -1,0 +1,183 @@
+{
+ "header": [],
+ "upperSidebar": [
+  {
+   "name": "Dashboard",
+   "route": "/dashboard",
+   "node": "direct",
+   "key": "dashboard"
+  },
+  {
+   "name": "Tracking",
+   "route": "/transport/tracking",
+   "node": "end",
+   "key": "transport.tracking"
+  },
+  {
+   "name": "MapView",
+   "route": "/transport/mapview",
+   "node": "end",
+   "key": "transport.mapview"
+  },
+  {
+   "name": "Reservation",
+   "route": "/transport/reservation",
+   "node": "end",
+   "key": "transport.reservation"
+  },
+  {
+   "name": "Transport Batches",
+   "route": "/transport/transport-batches",
+   "node": "direct",
+   "key": "transport.transport-batches"
+  },
+  {
+   "name": "Transport Req Deliveries",
+   "route": "/transport/transport-req-deliveries",
+   "node": "direct",
+   "key": "transport.transport-req-deliveries"
+  },
+  {
+   "name": "Transport Req Rides",
+   "route": "/transport/transport-req-rides",
+   "node": "direct",
+   "key": "transport.transport-req-rides"
+  },
+  {
+   "name": "Transport Transacts",
+   "route": "/transport/transport-transacts",
+   "node": "direct",
+   "key": "transport.transport-transacts"
+  },
+  {
+   "name": "Reports",
+   "route": "/reports",
+   "node": "direct",
+   "key": "reports"
+  }
+ ],
+ "lowerSidebar": {
+  "Definitions": {
+   "_": [
+    {
+     "name": "Cvos",
+     "route": "/definitions/cvos",
+     "key": "definitions.cvos"
+    },
+    {
+     "name": "Distributors",
+     "route": "/definitions/distributors",
+     "key": "definitions.distributors"
+    },
+    {
+     "name": "Drivers",
+     "route": "/definitions/drivers",
+     "key": "definitions.drivers"
+    },
+    {
+     "name": "Hubs",
+     "route": "/definitions/hubs",
+     "key": "definitions.hubs"
+    },
+    {
+     "name": "Transport Customers",
+     "route": "/definitions/transport-customers",
+     "key": "definitions.transport-customers"
+    },
+    {
+     "name": "Vehicle Profile",
+     "route": "/definitions/vehicle-profile",
+     "key": "definitions.vehicle-profile"
+    }
+   ],
+   "Identity & Access": [
+    {
+     "name": "Entities",
+     "route": "/definitions/access/entities",
+     "key": "definitions.access.entities"
+    },
+    {
+     "name": "Users",
+     "route": "/definitions/access/users",
+     "key": "definitions.access.users"
+    }
+   ],
+   "Requests & Approvals": [
+    {
+     "name": "Requests & Approvals",
+     "route": "/definitions/requests",
+     "key": "definitions.requests"
+    }
+   ]
+  },
+  "System": {
+   "CFG": [
+    {
+     "name": "Action Config Bases",
+     "route": "/system/cfg/action-config-bases",
+     "key": "system.cfg.action-config-bases"
+    }
+   ],
+   "AAA": [
+    {
+     "name": "App Permissions",
+     "route": "/system/aaa/app-permissions",
+     "key": "system.aaa.app-permissions"
+    },
+    {
+     "name": "App Types",
+     "route": "/system/aaa/app-types",
+     "key": "system.aaa.app-types"
+    },
+    {
+     "name": "Entity Roles",
+     "route": "/system/aaa/entity-roles",
+     "key": "system.aaa.entity-roles"
+    },
+    {
+     "name": "Permissions",
+     "route": "/system/aaa/permissions",
+     "key": "system.aaa.permissions"
+    },
+    {
+     "name": "Scenarios",
+     "route": "/system/aaa/scenarios",
+     "key": "system.aaa.scenarios"
+    }
+   ],
+   "FIN": [
+    {
+     "name": "Payment Accounts",
+     "route": "/system/fin/payment-accounts",
+     "key": "system.fin.payment-accounts"
+    }
+   ],
+   "Permit Management": [
+    {
+     "name": "Permit Issuers",
+     "route": "/system/permit-management/permit-issuers",
+     "key": "system.permit-management.permit-issuers"
+    },
+    {
+     "name": "Permit Types",
+     "route": "/system/permit-management/permit-types",
+     "key": "system.permit-management.permit-types"
+    }
+   ]
+  }
+ },
+ "info": [
+  {
+   "name": "Help",
+   "route": "/info/help"
+  },
+  {
+   "name": "Support",
+   "route": "/info/support"
+  },
+  {
+   "name": "Knowledge",
+   "route": "/info/knowledge"
+  }
+ ]
+}

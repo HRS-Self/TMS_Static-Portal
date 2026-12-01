@@ -1,0 +1,9274 @@
+{
+ "H_APIs": {
+  "subject": "H_APIs",
+  "namespace": null,
+  "modelled": false,
+  "trust": null,
+  "homes": "provincial",
+  "master": null,
+  "lead": "core",
+  "ownership": "catalog",
+  "references": [],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "H_APIs",
+    "references": [],
+    "modelled": false,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    }
+   },
+   "gd": {
+    "home": "provincial",
+    "table": "H_APIs",
+    "references": [],
+    "modelled": false,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    }
+   },
+   "ntf": {
+    "home": "provincial",
+    "table": "H_APIs",
+    "references": [],
+    "modelled": false,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    }
+   }
+  }
+ },
+ "H_DP_ActorComponents": {
+  "subject": "H_DP_ActorComponents",
+  "namespace": null,
+  "modelled": false,
+  "trust": null,
+  "homes": "provincial",
+  "master": null,
+  "lead": "core",
+  "ownership": "catalog",
+  "references": [],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "H_DP_ActorComponents",
+    "references": [],
+    "modelled": false,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    }
+   },
+   "gd": {
+    "home": "provincial",
+    "table": "H_DP_ActorComponents",
+    "references": [],
+    "modelled": false,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    }
+   },
+   "ntf": {
+    "home": "provincial",
+    "table": "H_DP_ActorComponents",
+    "references": [],
+    "modelled": false,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    }
+   }
+  }
+ },
+ "H_DP_ComponentBases": {
+  "subject": "H_DP_ComponentBases",
+  "namespace": null,
+  "modelled": false,
+  "trust": null,
+  "homes": "provincial",
+  "master": null,
+  "lead": "core",
+  "ownership": "catalog",
+  "references": [],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "H_DP_ComponentBases",
+    "references": [],
+    "modelled": false,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    }
+   },
+   "gd": {
+    "home": "provincial",
+    "table": "H_DP_ComponentBases",
+    "references": [],
+    "modelled": false,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    }
+   },
+   "ntf": {
+    "home": "provincial",
+    "table": "H_DP_ComponentBases",
+    "references": [],
+    "modelled": false,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    }
+   }
+  }
+ },
+ "H_DP_ComponentChildren": {
+  "subject": "H_DP_ComponentChildren",
+  "namespace": null,
+  "modelled": false,
+  "trust": null,
+  "homes": "provincial",
+  "master": null,
+  "lead": "core",
+  "ownership": "catalog",
+  "references": [
+   "H_DP_Components"
+  ],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "H_DP_ComponentChildren",
+    "references": [
+     "H_DP_Components"
+    ],
+    "modelled": false,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    }
+   },
+   "gd": {
+    "home": "provincial",
+    "table": "H_DP_ComponentChildren",
+    "references": [
+     "H_DP_Components"
+    ],
+    "modelled": false,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    }
+   },
+   "ntf": {
+    "home": "provincial",
+    "table": "H_DP_ComponentChildren",
+    "references": [
+     "H_DP_Components"
+    ],
+    "modelled": false,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    }
+   }
+  }
+ },
+ "H_DP_Components": {
+  "subject": "H_DP_Components",
+  "namespace": null,
+  "modelled": false,
+  "trust": null,
+  "homes": "provincial",
+  "master": null,
+  "lead": "core",
+  "ownership": "catalog",
+  "references": [],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "H_DP_Components",
+    "references": [],
+    "modelled": false,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    },
+    "history": [
+     "H_DP_ComponentsLog"
+    ]
+   },
+   "gd": {
+    "home": "provincial",
+    "table": "H_DP_Components",
+    "references": [],
+    "modelled": false,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    },
+    "history": [
+     "H_DP_ComponentsLog"
+    ]
+   },
+   "ntf": {
+    "home": "provincial",
+    "table": "H_DP_Components",
+    "references": [],
+    "modelled": false,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    },
+    "history": [
+     "H_DP_ComponentsLog"
+    ]
+   }
+  }
+ },
+ "H_ENUM_CalculationItems": {
+  "subject": "H_ENUM_CalculationItems",
+  "namespace": null,
+  "modelled": false,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "core",
+  "ownership": "catalog",
+  "references": [],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "H_ENUM_CalculationItems",
+    "references": [],
+    "modelled": false,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {}
+   }
+  }
+ },
+ "H_ENUM_DataSourceTypes": {
+  "subject": "H_ENUM_DataSourceTypes",
+  "namespace": null,
+  "modelled": false,
+  "trust": null,
+  "homes": "provincial",
+  "master": null,
+  "lead": "core",
+  "ownership": "catalog",
+  "references": [],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "H_ENUM_DataSourceTypes",
+    "references": [],
+    "modelled": false,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {}
+   },
+   "gd": {
+    "home": "provincial",
+    "table": "H_ENUM_DataSourceTypes",
+    "references": [],
+    "modelled": false,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {}
+   },
+   "ntf": {
+    "home": "provincial",
+    "table": "H_ENUM_DataSourceTypes",
+    "references": [],
+    "modelled": false,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {}
+   }
+  }
+ },
+ "H_ENUM_EventTypes": {
+  "subject": "H_ENUM_EventTypes",
+  "namespace": null,
+  "modelled": false,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "gd",
+  "ownership": "catalog",
+  "references": [],
+  "sources": {
+   "gd": {
+    "home": "provincial",
+    "table": "H_ENUM_EventTypes",
+    "references": [],
+    "modelled": false,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {}
+   }
+  }
+ },
+ "H_ENUM_ScenarioDataMapCheckingTypes": {
+  "subject": "H_ENUM_ScenarioDataMapCheckingTypes",
+  "namespace": null,
+  "modelled": false,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "ntf",
+  "ownership": "catalog",
+  "references": [],
+  "sources": {
+   "ntf": {
+    "home": "provincial",
+    "table": "H_ENUM_ScenarioDataMapCheckingTypes",
+    "references": [],
+    "modelled": false,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {}
+   }
+  }
+ },
+ "H_ENUM_TransportTransactTypes": {
+  "subject": "H_ENUM_TransportTransactTypes",
+  "namespace": null,
+  "modelled": false,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "core",
+  "ownership": "catalog",
+  "references": [],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "H_ENUM_TransportTransactTypes",
+    "references": [],
+    "modelled": false,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {}
+   }
+  }
+ },
+ "H_EntityNotificationSettingsLog": {
+  "subject": "H_EntityNotificationSettingsLog",
+  "namespace": null,
+  "modelled": false,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "ntf",
+  "ownership": "identity-owned",
+  "references": [
+   "aaa.entity-profile",
+   "entity-notification-settings"
+  ],
+  "sources": {
+   "ntf": {
+    "home": "provincial",
+    "table": "H_EntityNotificationSettingsLog",
+    "references": [
+     "aaa.entity-profile",
+     "entity-notification-settings"
+    ],
+    "modelled": false,
+    "class": "ICT",
+    "flavor": "AttributeICT",
+    "ownership": "identity-owned",
+    "owners": [
+     {
+      "col": "EntityId",
+      "kind": "eic",
+      "level": "legal",
+      "guaranteed": true
+     }
+    ],
+    "parents": [
+     "entity-notification-settings"
+    ],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    }
+   }
+  }
+ },
+ "H_ErrorCodes": {
+  "subject": "H_ErrorCodes",
+  "namespace": null,
+  "modelled": false,
+  "trust": null,
+  "homes": "provincial",
+  "master": null,
+  "lead": "core",
+  "ownership": "catalog",
+  "references": [],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "H_ErrorCodes",
+    "references": [],
+    "modelled": false,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    }
+   },
+   "gd": {
+    "home": "provincial",
+    "table": "H_ErrorCodes",
+    "references": [],
+    "modelled": false,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    }
+   },
+   "ntf": {
+    "home": "provincial",
+    "table": "H_ErrorCodes",
+    "references": [],
+    "modelled": false,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    }
+   }
+  }
+ },
+ "H_SYNC_DataSyncSessionDetail": {
+  "subject": "H_SYNC_DataSyncSessionDetail",
+  "namespace": null,
+  "modelled": false,
+  "trust": null,
+  "homes": "provincial",
+  "master": null,
+  "lead": "core",
+  "ownership": "catalog",
+  "references": [
+   "H_SYNC_DataSyncSessions"
+  ],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "H_SYNC_DataSyncSessionDetail",
+    "references": [
+     "H_SYNC_DataSyncSessions"
+    ],
+    "modelled": false,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    }
+   },
+   "gd": {
+    "home": "provincial",
+    "table": "H_SYNC_DataSyncSessionDetail",
+    "references": [
+     "H_SYNC_DataSyncSessions"
+    ],
+    "modelled": false,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    }
+   },
+   "ntf": {
+    "home": "provincial",
+    "table": "H_SYNC_DataSyncSessionDetail",
+    "references": [
+     "H_SYNC_DataSyncSessions"
+    ],
+    "modelled": false,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    }
+   }
+  }
+ },
+ "H_SYNC_DataSyncSessions": {
+  "subject": "H_SYNC_DataSyncSessions",
+  "namespace": null,
+  "modelled": false,
+  "trust": null,
+  "homes": "provincial",
+  "master": null,
+  "lead": "core",
+  "ownership": "catalog",
+  "references": [],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "H_SYNC_DataSyncSessions",
+    "references": [],
+    "modelled": false,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    }
+   },
+   "gd": {
+    "home": "provincial",
+    "table": "H_SYNC_DataSyncSessions",
+    "references": [],
+    "modelled": false,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    }
+   },
+   "ntf": {
+    "home": "provincial",
+    "table": "H_SYNC_DataSyncSessions",
+    "references": [],
+    "modelled": false,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    }
+   }
+  }
+ },
+ "H_UserNotificationSettingsLog": {
+  "subject": "H_UserNotificationSettingsLog",
+  "namespace": null,
+  "modelled": false,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "ntf",
+  "ownership": "identity-owned",
+  "references": [
+   "aaa.user-info",
+   "user-notification-settings"
+  ],
+  "sources": {
+   "ntf": {
+    "home": "provincial",
+    "table": "H_UserNotificationSettingsLog",
+    "references": [
+     "aaa.user-info",
+     "user-notification-settings"
+    ],
+    "modelled": false,
+    "class": "ICT",
+    "flavor": "AttributeICT",
+    "ownership": "identity-owned",
+    "owners": [
+     {
+      "col": "UserId",
+      "kind": "eic",
+      "level": "personal",
+      "guaranteed": true
+     }
+    ],
+    "parents": [
+     "user-notification-settings"
+    ],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    }
+   }
+  }
+ },
+ "SequelizeMeta": {
+  "subject": "SequelizeMeta",
+  "namespace": null,
+  "modelled": false,
+  "trust": null,
+  "homes": "provincial",
+  "master": null,
+  "lead": "core",
+  "ownership": "catalog",
+  "references": [],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "SequelizeMeta",
+    "references": [],
+    "modelled": false,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {}
+   },
+   "gd": {
+    "home": "provincial",
+    "table": "SequelizeMeta",
+    "references": [],
+    "modelled": false,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {}
+   },
+   "ntf": {
+    "home": "provincial",
+    "table": "SequelizeMeta",
+    "references": [],
+    "modelled": false,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {}
+   }
+  }
+ },
+ "SequelizeMeta_DP": {
+  "subject": "SequelizeMeta_DP",
+  "namespace": null,
+  "modelled": false,
+  "trust": null,
+  "homes": "provincial",
+  "master": null,
+  "lead": "core",
+  "ownership": "catalog",
+  "references": [],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "SequelizeMeta_DP",
+    "references": [],
+    "modelled": false,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {}
+   },
+   "gd": {
+    "home": "provincial",
+    "table": "SequelizeMeta_DP",
+    "references": [],
+    "modelled": false,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {}
+   },
+   "ntf": {
+    "home": "provincial",
+    "table": "SequelizeMeta_DP",
+    "references": [],
+    "modelled": false,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {}
+   }
+  }
+ },
+ "SequelizeMeta_SYNC": {
+  "subject": "SequelizeMeta_SYNC",
+  "namespace": null,
+  "modelled": false,
+  "trust": null,
+  "homes": "provincial",
+  "master": null,
+  "lead": "core",
+  "ownership": "catalog",
+  "references": [],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "SequelizeMeta_SYNC",
+    "references": [],
+    "modelled": false,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {}
+   },
+   "gd": {
+    "home": "provincial",
+    "table": "SequelizeMeta_SYNC",
+    "references": [],
+    "modelled": false,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {}
+   },
+   "ntf": {
+    "home": "provincial",
+    "table": "SequelizeMeta_SYNC",
+    "references": [],
+    "modelled": false,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {}
+   }
+  }
+ },
+ "_ActivitySessions": {
+  "subject": "_ActivitySessions",
+  "namespace": null,
+  "modelled": false,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "core",
+  "ownership": "multi-act",
+  "references": [
+   "_ClientDeviceInfo",
+   "cvos",
+   "distributors",
+   "drivers",
+   "hubs",
+   "vehicle-profile"
+  ],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "_ActivitySessions",
+    "references": [
+     "_ClientDeviceInfo",
+     "cvos",
+     "distributors",
+     "drivers",
+     "hubs",
+     "vehicle-profile"
+    ],
+    "modelled": false,
+    "class": "PT",
+    "flavor": "APT",
+    "ownership": "multi-act",
+    "owners": [
+     {
+      "col": "CVOId",
+      "kind": "aic",
+      "act": 4,
+      "subject": "cvos",
+      "guaranteed": true
+     },
+     {
+      "col": "DistributorId",
+      "kind": "aic",
+      "act": 3,
+      "subject": "distributors",
+      "guaranteed": true
+     },
+     {
+      "col": "DriverId",
+      "kind": "aic",
+      "act": 7,
+      "subject": "drivers",
+      "guaranteed": true
+     },
+     {
+      "col": "HUBId",
+      "kind": "aic",
+      "act": 2,
+      "subject": "hubs",
+      "guaranteed": false
+     },
+     {
+      "col": "VehicleId",
+      "kind": "aic",
+      "act": 6,
+      "subject": "vehicle-profile",
+      "guaranteed": true
+     }
+    ],
+    "keywords": {}
+   }
+  }
+ },
+ "_ActivitySessionsViolations": {
+  "subject": "_ActivitySessionsViolations",
+  "namespace": null,
+  "modelled": false,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "core",
+  "ownership": "child",
+  "references": [
+   "_ActivitySessions"
+  ],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "_ActivitySessionsViolations",
+    "references": [
+     "_ActivitySessions"
+    ],
+    "modelled": false,
+    "class": "NAT",
+    "ownership": "child",
+    "owners": [],
+    "parents": [
+     "_ActivitySessions"
+    ],
+    "keywords": {}
+   }
+  }
+ },
+ "_ActivitySessions_TEMP": {
+  "subject": "_ActivitySessions_TEMP",
+  "namespace": null,
+  "modelled": false,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "core",
+  "ownership": "multi-act",
+  "references": [
+   "_ClientDeviceInfo",
+   "cvos",
+   "distributors",
+   "drivers",
+   "hubs",
+   "vehicle-profile"
+  ],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "_ActivitySessions_TEMP",
+    "references": [
+     "_ClientDeviceInfo",
+     "cvos",
+     "distributors",
+     "drivers",
+     "hubs",
+     "vehicle-profile"
+    ],
+    "modelled": false,
+    "class": "PT",
+    "flavor": "APT",
+    "ownership": "multi-act",
+    "owners": [
+     {
+      "col": "CVOId",
+      "kind": "aic",
+      "act": 4,
+      "subject": "cvos",
+      "guaranteed": true
+     },
+     {
+      "col": "DistributorId",
+      "kind": "aic",
+      "act": 3,
+      "subject": "distributors",
+      "guaranteed": true
+     },
+     {
+      "col": "DriverId",
+      "kind": "aic",
+      "act": 7,
+      "subject": "drivers",
+      "guaranteed": true
+     },
+     {
+      "col": "HUBId",
+      "kind": "aic",
+      "act": 2,
+      "subject": "hubs",
+      "guaranteed": false
+     },
+     {
+      "col": "VehicleId",
+      "kind": "aic",
+      "act": 6,
+      "subject": "vehicle-profile",
+      "guaranteed": true
+     }
+    ],
+    "keywords": {}
+   }
+  }
+ },
+ "_ActivityStatusLog": {
+  "subject": "_ActivityStatusLog",
+  "namespace": null,
+  "modelled": false,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "core",
+  "ownership": "child",
+  "references": [
+   "_ActivitySessions"
+  ],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "_ActivityStatusLog",
+    "references": [
+     "_ActivitySessions"
+    ],
+    "modelled": false,
+    "class": "NAT",
+    "ownership": "child",
+    "owners": [],
+    "parents": [
+     "_ActivitySessions"
+    ],
+    "keywords": {}
+   }
+  }
+ },
+ "_AgentJobLocks": {
+  "subject": "_AgentJobLocks",
+  "namespace": null,
+  "modelled": false,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "core",
+  "ownership": "catalog",
+  "references": [],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "_AgentJobLocks",
+    "references": [],
+    "modelled": false,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {}
+   }
+  }
+ },
+ "_AgentJobRunsLog": {
+  "subject": "_AgentJobRunsLog",
+  "namespace": null,
+  "modelled": false,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "core",
+  "ownership": "catalog",
+  "references": [],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "_AgentJobRunsLog",
+    "references": [],
+    "modelled": false,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {}
+   }
+  }
+ },
+ "_AgentRegistry": {
+  "subject": "_AgentRegistry",
+  "namespace": null,
+  "modelled": false,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "core",
+  "ownership": "catalog",
+  "references": [],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "_AgentRegistry",
+    "references": [],
+    "modelled": false,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {}
+   }
+  }
+ },
+ "_AlivenessSessionAvailabilityStatus": {
+  "subject": "_AlivenessSessionAvailabilityStatus",
+  "namespace": null,
+  "modelled": false,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "core",
+  "ownership": "child",
+  "references": [
+   "_AlivenessSessions"
+  ],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "_AlivenessSessionAvailabilityStatus",
+    "references": [
+     "_AlivenessSessions"
+    ],
+    "modelled": false,
+    "class": "NAT",
+    "ownership": "child",
+    "owners": [],
+    "parents": [
+     "_AlivenessSessions"
+    ],
+    "keywords": {}
+   }
+  }
+ },
+ "_AlivenessSessionLocationZoneDwell": {
+  "subject": "_AlivenessSessionLocationZoneDwell",
+  "namespace": null,
+  "modelled": false,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "core",
+  "ownership": "junction",
+  "references": [
+   "_AlivenessSessions",
+   "transport-zone-bases"
+  ],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "_AlivenessSessionLocationZoneDwell",
+    "references": [
+     "_AlivenessSessions",
+     "transport-zone-bases"
+    ],
+    "modelled": false,
+    "class": "bridge",
+    "ownership": "junction",
+    "owners": [],
+    "parents": [
+     "_AlivenessSessions"
+    ],
+    "keywords": {},
+    "relation": {
+     "kind": "scoped-unowned",
+     "ends": [
+      {
+       "col": "ZoneId",
+       "subject": "transport-zone-bases",
+       "kind": "unowned"
+      },
+      {
+       "col": "AlivenessSessionId",
+       "subject": "_AlivenessSessions",
+       "kind": "scoped"
+      }
+     ],
+     "windowed": false,
+     "scheduled": false
+    }
+   }
+  }
+ },
+ "_AlivenessSessionQueueStatus": {
+  "subject": "_AlivenessSessionQueueStatus",
+  "namespace": null,
+  "modelled": false,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "core",
+  "ownership": "child",
+  "references": [
+   "_AlivenessSessions",
+   "transport-zone-bases"
+  ],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "_AlivenessSessionQueueStatus",
+    "references": [
+     "_AlivenessSessions",
+     "transport-zone-bases"
+    ],
+    "modelled": false,
+    "class": "NAT",
+    "ownership": "child",
+    "owners": [],
+    "parents": [
+     "_AlivenessSessions"
+    ],
+    "keywords": {}
+   }
+  }
+ },
+ "_AlivenessSessionQueueZoneDwell": {
+  "subject": "_AlivenessSessionQueueZoneDwell",
+  "namespace": null,
+  "modelled": false,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "core",
+  "ownership": "junction",
+  "references": [
+   "_AlivenessSessions",
+   "transport-zone-bases"
+  ],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "_AlivenessSessionQueueZoneDwell",
+    "references": [
+     "_AlivenessSessions",
+     "transport-zone-bases"
+    ],
+    "modelled": false,
+    "class": "bridge",
+    "ownership": "junction",
+    "owners": [],
+    "parents": [
+     "_AlivenessSessions"
+    ],
+    "keywords": {},
+    "relation": {
+     "kind": "scoped-unowned",
+     "ends": [
+      {
+       "col": "ZoneId",
+       "subject": "transport-zone-bases",
+       "kind": "unowned"
+      },
+      {
+       "col": "AlivenessSessionId",
+       "subject": "_AlivenessSessions",
+       "kind": "scoped"
+      }
+     ],
+     "windowed": false,
+     "scheduled": false
+    }
+   }
+  }
+ },
+ "_AlivenessSessions": {
+  "subject": "_AlivenessSessions",
+  "namespace": null,
+  "modelled": false,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "core",
+  "ownership": "child",
+  "references": [
+   "_ActivitySessions"
+  ],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "_AlivenessSessions",
+    "references": [
+     "_ActivitySessions"
+    ],
+    "modelled": false,
+    "class": "NAT",
+    "ownership": "child",
+    "owners": [],
+    "parents": [
+     "_ActivitySessions"
+    ],
+    "keywords": {}
+   }
+  }
+ },
+ "_AlivenessSessions_TEMP": {
+  "subject": "_AlivenessSessions_TEMP",
+  "namespace": null,
+  "modelled": false,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "core",
+  "ownership": "child",
+  "references": [
+   "_ActivitySessions_TEMP"
+  ],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "_AlivenessSessions_TEMP",
+    "references": [
+     "_ActivitySessions_TEMP"
+    ],
+    "modelled": false,
+    "class": "NAT",
+    "ownership": "child",
+    "owners": [],
+    "parents": [
+     "_ActivitySessions_TEMP"
+    ],
+    "keywords": {}
+   }
+  }
+ },
+ "_AlivenessStatusLog": {
+  "subject": "_AlivenessStatusLog",
+  "namespace": null,
+  "modelled": false,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "core",
+  "ownership": "child",
+  "references": [
+   "_AlivenessSessions"
+  ],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "_AlivenessStatusLog",
+    "references": [
+     "_AlivenessSessions"
+    ],
+    "modelled": false,
+    "class": "NAT",
+    "ownership": "child",
+    "owners": [],
+    "parents": [
+     "_AlivenessSessions"
+    ],
+    "keywords": {}
+   }
+  }
+ },
+ "_ClientDeviceInfo": {
+  "subject": "_ClientDeviceInfo",
+  "namespace": null,
+  "modelled": false,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "core",
+  "ownership": "catalog",
+  "references": [],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "_ClientDeviceInfo",
+    "references": [],
+    "modelled": false,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    }
+   }
+  }
+ },
+ "_DelegatedDispatchContracts": {
+  "subject": "_DelegatedDispatchContracts",
+  "namespace": null,
+  "modelled": false,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "core",
+  "ownership": "catalog",
+  "references": [],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "_DelegatedDispatchContracts",
+    "references": [],
+    "modelled": false,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    }
+   }
+  }
+ },
+ "_DelegatedDispatchProgressSignals": {
+  "subject": "_DelegatedDispatchProgressSignals",
+  "namespace": null,
+  "modelled": false,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "core",
+  "ownership": "catalog",
+  "references": [
+   "_DelegatedDispatchContracts"
+  ],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "_DelegatedDispatchProgressSignals",
+    "references": [
+     "_DelegatedDispatchContracts"
+    ],
+    "modelled": false,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {}
+   }
+  }
+ },
+ "_DispatchOffers": {
+  "subject": "_DispatchOffers",
+  "namespace": null,
+  "modelled": false,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "core",
+  "ownership": "junction",
+  "references": [
+   "_ActivitySessions",
+   "transport-transacts"
+  ],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "_DispatchOffers",
+    "references": [
+     "_ActivitySessions",
+     "transport-transacts"
+    ],
+    "modelled": false,
+    "class": "bridge",
+    "ownership": "junction",
+    "owners": [],
+    "parents": [
+     "_ActivitySessions",
+     "transport-transacts"
+    ],
+    "keywords": {},
+    "relation": {
+     "kind": "scoped-scoped",
+     "ends": [
+      {
+       "col": "TransportTransactId",
+       "subject": "transport-transacts",
+       "kind": "scoped"
+      },
+      {
+       "col": "ActivitySessionId",
+       "subject": "_ActivitySessions",
+       "kind": "scoped"
+      }
+     ],
+     "windowed": false,
+     "scheduled": false
+    }
+   }
+  }
+ },
+ "_DispatchRuleArtifacts": {
+  "subject": "_DispatchRuleArtifacts",
+  "namespace": null,
+  "modelled": false,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "core",
+  "ownership": "catalog",
+  "references": [
+   "_DispatchRuleVersions"
+  ],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "_DispatchRuleArtifacts",
+    "references": [
+     "_DispatchRuleVersions"
+    ],
+    "modelled": false,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    }
+   }
+  }
+ },
+ "_DispatchRuleSets": {
+  "subject": "_DispatchRuleSets",
+  "namespace": null,
+  "modelled": false,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "core",
+  "ownership": "catalog",
+  "references": [],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "_DispatchRuleSets",
+    "references": [],
+    "modelled": false,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    }
+   }
+  }
+ },
+ "_DispatchRuleVersions": {
+  "subject": "_DispatchRuleVersions",
+  "namespace": null,
+  "modelled": false,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "core",
+  "ownership": "catalog",
+  "references": [
+   "_DispatchRuleSets"
+  ],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "_DispatchRuleVersions",
+    "references": [
+     "_DispatchRuleSets"
+    ],
+    "modelled": false,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    }
+   }
+  }
+ },
+ "_DispatchRules": {
+  "subject": "_DispatchRules",
+  "namespace": null,
+  "modelled": false,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "core",
+  "ownership": "catalog",
+  "references": [
+   "_DispatchRuleVersions"
+  ],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "_DispatchRules",
+    "references": [
+     "_DispatchRuleVersions"
+    ],
+    "modelled": false,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    }
+   }
+  }
+ },
+ "_ENUM_ActivityStatus": {
+  "subject": "_ENUM_ActivityStatus",
+  "namespace": null,
+  "modelled": false,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "core",
+  "ownership": "catalog",
+  "references": [],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "_ENUM_ActivityStatus",
+    "references": [],
+    "modelled": false,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {}
+   }
+  }
+ },
+ "_ENUM_AlivenessStatus": {
+  "subject": "_ENUM_AlivenessStatus",
+  "namespace": null,
+  "modelled": false,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "core",
+  "ownership": "catalog",
+  "references": [],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "_ENUM_AlivenessStatus",
+    "references": [],
+    "modelled": false,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {}
+   }
+  }
+ },
+ "_ENUM_AvailabilityStatus": {
+  "subject": "_ENUM_AvailabilityStatus",
+  "namespace": null,
+  "modelled": false,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "core",
+  "ownership": "catalog",
+  "references": [],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "_ENUM_AvailabilityStatus",
+    "references": [],
+    "modelled": false,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {}
+   }
+  }
+ },
+ "_ENUM_ViolationStatus": {
+  "subject": "_ENUM_ViolationStatus",
+  "namespace": null,
+  "modelled": false,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "core",
+  "ownership": "catalog",
+  "references": [],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "_ENUM_ViolationStatus",
+    "references": [],
+    "modelled": false,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {}
+   }
+  }
+ },
+ "_ENUM_ViolationType": {
+  "subject": "_ENUM_ViolationType",
+  "namespace": null,
+  "modelled": false,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "core",
+  "ownership": "catalog",
+  "references": [],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "_ENUM_ViolationType",
+    "references": [],
+    "modelled": false,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {}
+   }
+  }
+ },
+ "_FactMaterializationProvenance": {
+  "subject": "_FactMaterializationProvenance",
+  "namespace": null,
+  "modelled": false,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "core",
+  "ownership": "catalog",
+  "references": [],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "_FactMaterializationProvenance",
+    "references": [],
+    "modelled": false,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {}
+   }
+  }
+ },
+ "_RideBatchingRetryState": {
+  "subject": "_RideBatchingRetryState",
+  "namespace": null,
+  "modelled": false,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "core",
+  "ownership": "catalog",
+  "references": [],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "_RideBatchingRetryState",
+    "references": [],
+    "modelled": false,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {}
+   }
+  }
+ },
+ "_RideDispatchApprovalItems": {
+  "subject": "_RideDispatchApprovalItems",
+  "namespace": null,
+  "modelled": false,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "core",
+  "ownership": "catalog",
+  "references": [],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "_RideDispatchApprovalItems",
+    "references": [],
+    "modelled": false,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    }
+   }
+  }
+ },
+ "_RideDispatchCycleDecisions": {
+  "subject": "_RideDispatchCycleDecisions",
+  "namespace": null,
+  "modelled": false,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "core",
+  "ownership": "catalog",
+  "references": [],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "_RideDispatchCycleDecisions",
+    "references": [],
+    "modelled": false,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {}
+   }
+  }
+ },
+ "_RideDispatchNotifications": {
+  "subject": "_RideDispatchNotifications",
+  "namespace": null,
+  "modelled": false,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "core",
+  "ownership": "catalog",
+  "references": [],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "_RideDispatchNotifications",
+    "references": [],
+    "modelled": false,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {}
+   }
+  }
+ },
+ "_RollCallSessionParticipants": {
+  "subject": "_RollCallSessionParticipants",
+  "namespace": null,
+  "modelled": false,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "core",
+  "ownership": "catalog",
+  "references": [
+   "_RollCallSessions"
+  ],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "_RollCallSessionParticipants",
+    "references": [
+     "_RollCallSessions"
+    ],
+    "modelled": false,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    }
+   }
+  }
+ },
+ "_RollCallSessions": {
+  "subject": "_RollCallSessions",
+  "namespace": null,
+  "modelled": false,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "core",
+  "ownership": "catalog",
+  "references": [
+   "_DelegatedDispatchContracts"
+  ],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "_RollCallSessions",
+    "references": [
+     "_DelegatedDispatchContracts"
+    ],
+    "modelled": false,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    }
+   }
+  }
+ },
+ "_RollCallWaves": {
+  "subject": "_RollCallWaves",
+  "namespace": null,
+  "modelled": false,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "core",
+  "ownership": "catalog",
+  "references": [
+   "_RollCallSessions"
+  ],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "_RollCallWaves",
+    "references": [
+     "_RollCallSessions"
+    ],
+    "modelled": false,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    }
+   }
+  }
+ },
+ "_TransportBatchPlanMaterializations": {
+  "subject": "_TransportBatchPlanMaterializations",
+  "namespace": null,
+  "modelled": false,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "core",
+  "ownership": "catalog",
+  "references": [],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "_TransportBatchPlanMaterializations",
+    "references": [],
+    "modelled": false,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    }
+   }
+  }
+ },
+ "_TransportBatchPlanVersionRequests": {
+  "subject": "_TransportBatchPlanVersionRequests",
+  "namespace": null,
+  "modelled": false,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "core",
+  "ownership": "catalog",
+  "references": [],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "_TransportBatchPlanVersionRequests",
+    "references": [],
+    "modelled": false,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    }
+   }
+  }
+ },
+ "_TransportBatchPlanVersionStops": {
+  "subject": "_TransportBatchPlanVersionStops",
+  "namespace": null,
+  "modelled": false,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "core",
+  "ownership": "catalog",
+  "references": [],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "_TransportBatchPlanVersionStops",
+    "references": [],
+    "modelled": false,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    }
+   }
+  }
+ },
+ "_TransportBatchPlanVersions": {
+  "subject": "_TransportBatchPlanVersions",
+  "namespace": null,
+  "modelled": false,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "core",
+  "ownership": "catalog",
+  "references": [],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "_TransportBatchPlanVersions",
+    "references": [],
+    "modelled": false,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    }
+   }
+  }
+ },
+ "_TransportBatchPlanningScopes": {
+  "subject": "_TransportBatchPlanningScopes",
+  "namespace": null,
+  "modelled": false,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "core",
+  "ownership": "catalog",
+  "references": [],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "_TransportBatchPlanningScopes",
+    "references": [],
+    "modelled": false,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    }
+   }
+  }
+ },
+ "_VehicleStatusLog": {
+  "subject": "_VehicleStatusLog",
+  "namespace": null,
+  "modelled": false,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "core",
+  "ownership": "act-owned",
+  "references": [
+   "_ActivitySessions",
+   "_AlivenessSessions",
+   "transport-zone-bases",
+   "vehicle-profile"
+  ],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "_VehicleStatusLog",
+    "references": [
+     "_ActivitySessions",
+     "_AlivenessSessions",
+     "transport-zone-bases",
+     "vehicle-profile"
+    ],
+    "modelled": false,
+    "class": "ICT",
+    "flavor": "ActICT",
+    "ownership": "act-owned",
+    "owners": [
+     {
+      "col": "VehicleId",
+      "kind": "aic",
+      "act": 6,
+      "subject": "vehicle-profile",
+      "guaranteed": true
+     }
+    ],
+    "parents": [
+     "_ActivitySessions",
+     "_AlivenessSessions"
+    ],
+    "keywords": {}
+   }
+  }
+ },
+ "_WatchdogInterventions": {
+  "subject": "_WatchdogInterventions",
+  "namespace": null,
+  "modelled": false,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "core",
+  "ownership": "catalog",
+  "references": [],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "_WatchdogInterventions",
+    "references": [],
+    "modelled": false,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {}
+   }
+  }
+ },
+ "aaa.acts": {
+  "subject": "aaa.acts",
+  "namespace": "aaa",
+  "modelled": true,
+  "trust": null,
+  "homes": "provincial",
+  "master": null,
+  "lead": "core",
+  "ownership": "system",
+  "references": [],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "H_AAA_Acts",
+    "references": [],
+    "modelled": true,
+    "class": "always",
+    "ownership": "system",
+    "owners": [],
+    "keywords": {
+     "act": "ActENUM",
+     "deleted": "RecordDeleted"
+    }
+   },
+   "gd": {
+    "home": "provincial",
+    "table": "H_AAA_Acts",
+    "references": [],
+    "modelled": true,
+    "class": "always",
+    "ownership": "system",
+    "owners": [],
+    "keywords": {
+     "act": "ActENUM",
+     "deleted": "RecordDeleted"
+    }
+   },
+   "ntf": {
+    "home": "provincial",
+    "table": "H_AAA_Acts",
+    "references": [],
+    "modelled": true,
+    "class": "always",
+    "ownership": "system",
+    "owners": [],
+    "keywords": {
+     "act": "ActENUM",
+     "deleted": "RecordDeleted"
+    }
+   }
+  }
+ },
+ "aaa.app-clients": {
+  "subject": "aaa.app-clients",
+  "namespace": "aaa",
+  "modelled": true,
+  "trust": null,
+  "homes": "provincial",
+  "master": null,
+  "lead": "core",
+  "ownership": "system",
+  "references": [
+   "aaa.app-types"
+  ],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "H_AAA_AppClients",
+    "references": [
+     "aaa.app-types"
+    ],
+    "modelled": true,
+    "class": "permission",
+    "ownership": "system",
+    "owners": [],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    }
+   },
+   "gd": {
+    "home": "provincial",
+    "table": "H_AAA_AppClients",
+    "references": [
+     "aaa.app-types"
+    ],
+    "modelled": true,
+    "class": "permission",
+    "ownership": "system",
+    "owners": [],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    }
+   },
+   "ntf": {
+    "home": "provincial",
+    "table": "H_AAA_AppClients",
+    "references": [
+     "aaa.app-types"
+    ],
+    "modelled": true,
+    "class": "permission",
+    "ownership": "system",
+    "owners": [],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    }
+   }
+  }
+ },
+ "aaa.app-permissions": {
+  "subject": "aaa.app-permissions",
+  "namespace": "aaa",
+  "modelled": true,
+  "trust": null,
+  "homes": "provincial",
+  "master": null,
+  "lead": "core",
+  "ownership": "system",
+  "references": [],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "H_AAA_AppPermissions",
+    "references": [],
+    "modelled": true,
+    "class": "permission",
+    "ownership": "system",
+    "owners": [],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    }
+   },
+   "gd": {
+    "home": "provincial",
+    "table": "H_AAA_AppPermissions",
+    "references": [],
+    "modelled": true,
+    "class": "permission",
+    "ownership": "system",
+    "owners": [],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    }
+   },
+   "ntf": {
+    "home": "provincial",
+    "table": "H_AAA_AppPermissions",
+    "references": [],
+    "modelled": true,
+    "class": "permission",
+    "ownership": "system",
+    "owners": [],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    }
+   }
+  }
+ },
+ "aaa.app-type-permissions": {
+  "subject": "aaa.app-type-permissions",
+  "namespace": "aaa",
+  "modelled": true,
+  "trust": null,
+  "homes": "provincial",
+  "master": null,
+  "lead": "core",
+  "ownership": "system",
+  "writable": {
+   "core": [
+    "Set"
+   ],
+   "gd": [
+    "Set"
+   ],
+   "ntf": [
+    "Set"
+   ]
+  },
+  "references": [
+   "aaa.app-permissions",
+   "aaa.app-types"
+  ],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "H_AAA_AppTypePermissions",
+    "references": [
+     "aaa.app-permissions",
+     "aaa.app-types"
+    ],
+    "modelled": true,
+    "class": "permission",
+    "ownership": "system",
+    "owners": [],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    },
+    "apiWrites": [
+     "Set"
+    ]
+   },
+   "gd": {
+    "home": "provincial",
+    "table": "H_AAA_AppTypePermissions",
+    "references": [
+     "aaa.app-permissions",
+     "aaa.app-types"
+    ],
+    "modelled": true,
+    "class": "permission",
+    "ownership": "system",
+    "owners": [],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    },
+    "apiWrites": [
+     "Set"
+    ]
+   },
+   "ntf": {
+    "home": "provincial",
+    "table": "H_AAA_AppTypePermissions",
+    "references": [
+     "aaa.app-permissions",
+     "aaa.app-types"
+    ],
+    "modelled": true,
+    "class": "permission",
+    "ownership": "system",
+    "owners": [],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    },
+    "apiWrites": [
+     "Set"
+    ]
+   }
+  }
+ },
+ "aaa.app-types": {
+  "subject": "aaa.app-types",
+  "namespace": "aaa",
+  "modelled": true,
+  "trust": null,
+  "homes": "provincial",
+  "master": null,
+  "lead": "core",
+  "ownership": "system",
+  "references": [],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "H_AAA_AppTypes",
+    "references": [],
+    "modelled": true,
+    "class": "permission",
+    "ownership": "system",
+    "owners": [],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    }
+   },
+   "gd": {
+    "home": "provincial",
+    "table": "H_AAA_AppTypes",
+    "references": [],
+    "modelled": true,
+    "class": "permission",
+    "ownership": "system",
+    "owners": [],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    }
+   },
+   "ntf": {
+    "home": "provincial",
+    "table": "H_AAA_AppTypes",
+    "references": [],
+    "modelled": true,
+    "class": "permission",
+    "ownership": "system",
+    "owners": [],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    }
+   }
+  }
+ },
+ "aaa.entity-profile": {
+  "subject": "aaa.entity-profile",
+  "namespace": "aaa",
+  "modelled": true,
+  "trust": "profile",
+  "homes": "master-replica",
+  "master": "gd",
+  "lead": "gd",
+  "ownership": "identity",
+  "identityLevel": "legal",
+  "writable": {
+   "gd": [
+    "Create",
+    "Set"
+   ]
+  },
+  "references": [],
+  "sources": {
+   "core": {
+    "home": "replica",
+    "table": "H_AAA_Synced_EntityProfile",
+    "references": [],
+    "modelled": true,
+    "class": "identity",
+    "ownership": "identity",
+    "identityLevel": "legal",
+    "owners": [],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    },
+    "apiWrites": [
+     "Create"
+    ]
+   },
+   "gd": {
+    "home": "master",
+    "table": "H_AAA_EntityProfile",
+    "references": [],
+    "modelled": true,
+    "class": "identity",
+    "ownership": "identity",
+    "identityLevel": "legal",
+    "owners": [],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    },
+    "history": [
+     "H_AAA_EntityProfileLog"
+    ],
+    "apiWrites": [
+     "Create",
+     "Set"
+    ]
+   },
+   "ntf": {
+    "home": "replica",
+    "table": "H_AAA_Synced_EntityProfile",
+    "references": [],
+    "modelled": true,
+    "class": "identity",
+    "ownership": "identity",
+    "identityLevel": "legal",
+    "owners": [],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    },
+    "apiWrites": [
+     "Create"
+    ]
+   }
+  }
+ },
+ "aaa.entity-role-permissions": {
+  "subject": "aaa.entity-role-permissions",
+  "namespace": "aaa",
+  "modelled": true,
+  "trust": null,
+  "homes": "provincial",
+  "master": null,
+  "lead": "core",
+  "ownership": "system",
+  "writable": {
+   "core": [
+    "Assign",
+    "Assign-unassign",
+    "Set",
+    "Unassign"
+   ],
+   "gd": [
+    "Assign",
+    "Assign-unassign",
+    "Set",
+    "Unassign"
+   ],
+   "ntf": [
+    "Assign",
+    "Assign-unassign",
+    "Set",
+    "Unassign"
+   ]
+  },
+  "references": [
+   "aaa.entity-roles",
+   "aaa.permissions"
+  ],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "H_AAA_EntityRolePermissions",
+    "references": [
+     "aaa.entity-roles",
+     "aaa.permissions"
+    ],
+    "modelled": true,
+    "class": "permission",
+    "ownership": "system",
+    "owners": [],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    },
+    "apiWrites": [
+     "Assign",
+     "Assign-unassign",
+     "Set",
+     "Unassign"
+    ]
+   },
+   "gd": {
+    "home": "provincial",
+    "table": "H_AAA_EntityRolePermissions",
+    "references": [
+     "aaa.entity-roles",
+     "aaa.permissions"
+    ],
+    "modelled": true,
+    "class": "permission",
+    "ownership": "system",
+    "owners": [],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    },
+    "apiWrites": [
+     "Assign",
+     "Assign-unassign",
+     "Set",
+     "Unassign"
+    ]
+   },
+   "ntf": {
+    "home": "provincial",
+    "table": "H_AAA_EntityRolePermissions",
+    "references": [
+     "aaa.entity-roles",
+     "aaa.permissions"
+    ],
+    "modelled": true,
+    "class": "permission",
+    "ownership": "system",
+    "owners": [],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    },
+    "apiWrites": [
+     "Assign",
+     "Assign-unassign",
+     "Set",
+     "Unassign"
+    ]
+   }
+  }
+ },
+ "aaa.entity-roles": {
+  "subject": "aaa.entity-roles",
+  "namespace": "aaa",
+  "modelled": true,
+  "trust": null,
+  "homes": "provincial",
+  "master": null,
+  "lead": "core",
+  "ownership": "system",
+  "writable": {
+   "core": [
+    "Set"
+   ],
+   "gd": [
+    "Set"
+   ],
+   "ntf": [
+    "Set"
+   ]
+  },
+  "references": [],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "H_AAA_EntityRoles",
+    "references": [],
+    "modelled": true,
+    "class": "permission",
+    "ownership": "system",
+    "owners": [],
+    "keywords": {
+     "act": "ActENUM",
+     "deleted": "RecordDeleted"
+    },
+    "apiWrites": [
+     "Set"
+    ]
+   },
+   "gd": {
+    "home": "provincial",
+    "table": "H_AAA_EntityRoles",
+    "references": [],
+    "modelled": true,
+    "class": "permission",
+    "ownership": "system",
+    "owners": [],
+    "keywords": {
+     "act": "ActENUM",
+     "deleted": "RecordDeleted"
+    },
+    "apiWrites": [
+     "Set"
+    ]
+   },
+   "ntf": {
+    "home": "provincial",
+    "table": "H_AAA_EntityRoles",
+    "references": [],
+    "modelled": true,
+    "class": "permission",
+    "ownership": "system",
+    "owners": [],
+    "keywords": {
+     "act": "ActENUM",
+     "deleted": "RecordDeleted"
+    },
+    "apiWrites": [
+     "Set"
+    ]
+   }
+  }
+ },
+ "aaa.entity-scenarios": {
+  "subject": "aaa.entity-scenarios",
+  "namespace": "aaa",
+  "modelled": true,
+  "trust": null,
+  "homes": "provincial",
+  "master": null,
+  "lead": "core",
+  "ownership": "identity-owned",
+  "writable": {
+   "core": [
+    "Assign"
+   ],
+   "gd": [
+    "Assign"
+   ],
+   "ntf": [
+    "Assign"
+   ]
+  },
+  "references": [
+   "aaa.entity-profile",
+   "aaa.scenarios"
+  ],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "H_AAA_EntityScenarios",
+    "references": [
+     "aaa.entity-profile",
+     "aaa.scenarios"
+    ],
+    "modelled": true,
+    "class": "ICT",
+    "flavor": "AttributeICT",
+    "ownership": "identity-owned",
+    "owners": [
+     {
+      "col": "EntityId",
+      "kind": "eic",
+      "level": "legal",
+      "guaranteed": true
+     }
+    ],
+    "keywords": {
+     "deleted": "RecordDeleted",
+     "scenario": "ScenarioId"
+    },
+    "apiWrites": [
+     "Assign"
+    ]
+   },
+   "gd": {
+    "home": "provincial",
+    "table": "H_AAA_EntityScenarios",
+    "references": [
+     "aaa.entity-profile",
+     "aaa.scenarios"
+    ],
+    "modelled": true,
+    "class": "ICT",
+    "flavor": "AttributeICT",
+    "ownership": "identity-owned",
+    "owners": [
+     {
+      "col": "EntityId",
+      "kind": "eic",
+      "level": "legal",
+      "guaranteed": true
+     }
+    ],
+    "keywords": {
+     "deleted": "RecordDeleted",
+     "scenario": "ScenarioId"
+    },
+    "apiWrites": [
+     "Assign"
+    ]
+   },
+   "ntf": {
+    "home": "provincial",
+    "table": "H_AAA_EntityScenarios",
+    "references": [
+     "aaa.entity-profile",
+     "aaa.scenarios"
+    ],
+    "modelled": true,
+    "class": "ICT",
+    "flavor": "AttributeICT",
+    "ownership": "identity-owned",
+    "owners": [
+     {
+      "col": "EntityId",
+      "kind": "eic",
+      "level": "legal",
+      "guaranteed": true
+     }
+    ],
+    "keywords": {
+     "deleted": "RecordDeleted",
+     "scenario": "ScenarioId"
+    },
+    "apiWrites": [
+     "Assign"
+    ]
+   }
+  }
+ },
+ "aaa.permissions": {
+  "subject": "aaa.permissions",
+  "namespace": "aaa",
+  "modelled": true,
+  "trust": null,
+  "homes": "provincial",
+  "master": null,
+  "lead": "core",
+  "ownership": "system",
+  "references": [],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "H_AAA_Permissions",
+    "references": [],
+    "modelled": true,
+    "class": "permission",
+    "ownership": "system",
+    "owners": [],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    }
+   },
+   "gd": {
+    "home": "provincial",
+    "table": "H_AAA_Permissions",
+    "references": [],
+    "modelled": true,
+    "class": "permission",
+    "ownership": "system",
+    "owners": [],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    }
+   },
+   "ntf": {
+    "home": "provincial",
+    "table": "H_AAA_Permissions",
+    "references": [],
+    "modelled": true,
+    "class": "permission",
+    "ownership": "system",
+    "owners": [],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    }
+   }
+  }
+ },
+ "aaa.restricted-user-info": {
+  "subject": "aaa.restricted-user-info",
+  "namespace": "aaa",
+  "modelled": true,
+  "trust": "info",
+  "homes": "external",
+  "master": null,
+  "lead": "gd",
+  "ownership": "identity-owned",
+  "references": [
+   "aaa.user-info"
+  ],
+  "sources": {
+   "gd": {
+    "home": "replica",
+    "table": "H_AAA_Synced_RestrictedUserInfo",
+    "references": [
+     "aaa.user-info"
+    ],
+    "modelled": true,
+    "class": "ICT",
+    "flavor": "AttributeICT",
+    "ownership": "identity-owned",
+    "owners": [
+     {
+      "col": "UserId",
+      "kind": "eic",
+      "level": "personal",
+      "guaranteed": true
+     }
+    ],
+    "keywords": {}
+   }
+  }
+ },
+ "aaa.scenario-data-map": {
+  "subject": "aaa.scenario-data-map",
+  "namespace": "aaa",
+  "modelled": true,
+  "trust": null,
+  "homes": "provincial",
+  "master": null,
+  "lead": "core",
+  "ownership": "system",
+  "references": [
+   "aaa.entity-profile",
+   "aaa.scenarios"
+  ],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "H_AAA_ScenarioDataMap",
+    "references": [
+     "aaa.entity-profile",
+     "aaa.scenarios"
+    ],
+    "modelled": true,
+    "class": "always",
+    "ownership": "system",
+    "owners": [],
+    "keywords": {
+     "deleted": "RecordDeleted",
+     "scenario": "ScenarioId"
+    }
+   },
+   "gd": {
+    "home": "provincial",
+    "table": "H_AAA_ScenarioDataMap",
+    "references": [
+     "aaa.entity-profile",
+     "aaa.scenarios"
+    ],
+    "modelled": true,
+    "class": "always",
+    "ownership": "system",
+    "owners": [],
+    "keywords": {
+     "deleted": "RecordDeleted",
+     "scenario": "ScenarioId"
+    }
+   },
+   "ntf": {
+    "home": "provincial",
+    "table": "H_AAA_ScenarioDataMap",
+    "references": [
+     "aaa.entity-profile",
+     "aaa.scenarios"
+    ],
+    "modelled": true,
+    "class": "always",
+    "ownership": "system",
+    "owners": [],
+    "keywords": {
+     "deleted": "RecordDeleted",
+     "scenario": "ScenarioId"
+    }
+   }
+  }
+ },
+ "aaa.scenarios": {
+  "subject": "aaa.scenarios",
+  "namespace": "aaa",
+  "modelled": true,
+  "trust": null,
+  "homes": "provincial",
+  "master": null,
+  "lead": "core",
+  "ownership": "system",
+  "writable": {
+   "core": [
+    "Set"
+   ],
+   "gd": [
+    "Set"
+   ],
+   "ntf": [
+    "Set"
+   ]
+  },
+  "references": [
+   "aaa.entity-profile"
+  ],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "H_AAA_Scenarios",
+    "references": [
+     "aaa.entity-profile"
+    ],
+    "modelled": true,
+    "class": "always",
+    "ownership": "system",
+    "owners": [],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    },
+    "apiWrites": [
+     "Set"
+    ]
+   },
+   "gd": {
+    "home": "provincial",
+    "table": "H_AAA_Scenarios",
+    "references": [
+     "aaa.entity-profile"
+    ],
+    "modelled": true,
+    "class": "always",
+    "ownership": "system",
+    "owners": [],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    },
+    "apiWrites": [
+     "Set"
+    ]
+   },
+   "ntf": {
+    "home": "provincial",
+    "table": "H_AAA_Scenarios",
+    "references": [
+     "aaa.entity-profile"
+    ],
+    "modelled": true,
+    "class": "always",
+    "ownership": "system",
+    "owners": [],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    },
+    "apiWrites": [
+     "Set"
+    ]
+   }
+  }
+ },
+ "aaa.table-audit-configs": {
+  "subject": "aaa.table-audit-configs",
+  "namespace": "aaa",
+  "modelled": true,
+  "trust": null,
+  "homes": "provincial",
+  "master": null,
+  "lead": "core",
+  "ownership": "catalog",
+  "references": [],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "H_AAA_TableAuditConfigs",
+    "references": [],
+    "modelled": true,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    }
+   },
+   "gd": {
+    "home": "provincial",
+    "table": "H_AAA_TableAuditConfigs",
+    "references": [],
+    "modelled": true,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    }
+   },
+   "ntf": {
+    "home": "provincial",
+    "table": "H_AAA_TableAuditConfigs",
+    "references": [],
+    "modelled": true,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    }
+   }
+  }
+ },
+ "aaa.table-audits": {
+  "subject": "aaa.table-audits",
+  "namespace": "aaa",
+  "modelled": true,
+  "trust": null,
+  "homes": "provincial",
+  "master": null,
+  "lead": "core",
+  "ownership": "catalog",
+  "references": [],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "H_AAA_TableAudits",
+    "references": [],
+    "modelled": true,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {}
+   },
+   "gd": {
+    "home": "provincial",
+    "table": "H_AAA_TableAudits",
+    "references": [],
+    "modelled": true,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {}
+   },
+   "ntf": {
+    "home": "provincial",
+    "table": "H_AAA_TableAudits",
+    "references": [],
+    "modelled": true,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {}
+   }
+  }
+ },
+ "aaa.user-app-settings": {
+  "subject": "aaa.user-app-settings",
+  "namespace": "aaa",
+  "modelled": true,
+  "trust": null,
+  "homes": "provincial",
+  "master": null,
+  "lead": "core",
+  "ownership": "identity-owned",
+  "writable": {
+   "core": [
+    "Set"
+   ],
+   "gd": [
+    "Set"
+   ],
+   "ntf": [
+    "Set"
+   ]
+  },
+  "references": [
+   "aaa.app-clients",
+   "aaa.user-info"
+  ],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "H_AAA_UserAppSettings",
+    "references": [
+     "aaa.app-clients",
+     "aaa.user-info"
+    ],
+    "modelled": true,
+    "class": "ICT",
+    "flavor": "AttributeICT",
+    "ownership": "identity-owned",
+    "owners": [
+     {
+      "col": "UserId",
+      "kind": "eic",
+      "level": "personal",
+      "guaranteed": true
+     }
+    ],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    },
+    "apiWrites": [
+     "Set"
+    ]
+   },
+   "gd": {
+    "home": "provincial",
+    "table": "H_AAA_UserAppSettings",
+    "references": [
+     "aaa.app-clients",
+     "aaa.user-info"
+    ],
+    "modelled": true,
+    "class": "ICT",
+    "flavor": "AttributeICT",
+    "ownership": "identity-owned",
+    "owners": [
+     {
+      "col": "UserId",
+      "kind": "eic",
+      "level": "personal",
+      "guaranteed": true
+     }
+    ],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    },
+    "apiWrites": [
+     "Set"
+    ]
+   },
+   "ntf": {
+    "home": "provincial",
+    "table": "H_AAA_UserAppSettings",
+    "references": [
+     "aaa.app-clients",
+     "aaa.user-info"
+    ],
+    "modelled": true,
+    "class": "ICT",
+    "flavor": "AttributeICT",
+    "ownership": "identity-owned",
+    "owners": [
+     {
+      "col": "UserId",
+      "kind": "eic",
+      "level": "personal",
+      "guaranteed": true
+     }
+    ],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    },
+    "apiWrites": [
+     "Set"
+    ]
+   }
+  }
+ },
+ "aaa.user-entity-roles": {
+  "subject": "aaa.user-entity-roles",
+  "namespace": "aaa",
+  "modelled": true,
+  "trust": null,
+  "homes": "provincial",
+  "master": null,
+  "lead": "core",
+  "ownership": "system",
+  "writable": {
+   "core": [
+    "Create",
+    "Delete",
+    "Set"
+   ],
+   "gd": [
+    "Create",
+    "Delete",
+    "Set"
+   ],
+   "ntf": [
+    "Create",
+    "Delete",
+    "Set"
+   ]
+  },
+  "references": [
+   "aaa.entity-roles",
+   "aaa.user-info"
+  ],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "H_AAA_UserEntityRoles",
+    "references": [
+     "aaa.entity-roles",
+     "aaa.user-info"
+    ],
+    "modelled": true,
+    "class": "permission",
+    "ownership": "system",
+    "owners": [],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    },
+    "apiWrites": [
+     "Create",
+     "Delete",
+     "Set"
+    ]
+   },
+   "gd": {
+    "home": "provincial",
+    "table": "H_AAA_UserEntityRoles",
+    "references": [
+     "aaa.entity-roles",
+     "aaa.user-info"
+    ],
+    "modelled": true,
+    "class": "permission",
+    "ownership": "system",
+    "owners": [],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    },
+    "apiWrites": [
+     "Create",
+     "Delete",
+     "Set"
+    ]
+   },
+   "ntf": {
+    "home": "provincial",
+    "table": "H_AAA_UserEntityRoles",
+    "references": [
+     "aaa.entity-roles",
+     "aaa.user-info"
+    ],
+    "modelled": true,
+    "class": "permission",
+    "ownership": "system",
+    "owners": [],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    },
+    "apiWrites": [
+     "Create",
+     "Delete",
+     "Set"
+    ]
+   }
+  }
+ },
+ "aaa.user-info": {
+  "subject": "aaa.user-info",
+  "namespace": "aaa",
+  "modelled": true,
+  "trust": "info",
+  "homes": "external",
+  "master": null,
+  "lead": "core",
+  "ownership": "identity",
+  "identityLevel": "personal",
+  "references": [],
+  "sources": {
+   "core": {
+    "home": "replica",
+    "table": "H_AAA_Synced_UserInfo",
+    "references": [],
+    "modelled": true,
+    "class": "identity",
+    "ownership": "identity",
+    "identityLevel": "personal",
+    "owners": [],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    }
+   },
+   "gd": {
+    "home": "replica",
+    "table": "H_AAA_Synced_UserInfo",
+    "references": [],
+    "modelled": true,
+    "class": "identity",
+    "ownership": "identity",
+    "identityLevel": "personal",
+    "owners": [],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    }
+   },
+   "ntf": {
+    "home": "replica",
+    "table": "H_AAA_Synced_UserInfo",
+    "references": [],
+    "modelled": true,
+    "class": "identity",
+    "ownership": "identity",
+    "identityLevel": "personal",
+    "owners": [],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    }
+   }
+  }
+ },
+ "aaa.user-profile": {
+  "subject": "aaa.user-profile",
+  "namespace": "aaa",
+  "modelled": true,
+  "trust": "profile",
+  "homes": "master-replica",
+  "master": "gd",
+  "lead": "gd",
+  "ownership": "identity-owned",
+  "writable": {
+   "gd": [
+    "Set"
+   ]
+  },
+  "references": [
+   "aaa.user-info"
+  ],
+  "sources": {
+   "core": {
+    "home": "replica",
+    "table": "H_AAA_Synced_UserProfile",
+    "references": [
+     "aaa.user-info"
+    ],
+    "modelled": true,
+    "class": "ICT",
+    "flavor": "AttributeICT",
+    "ownership": "identity-owned",
+    "owners": [
+     {
+      "col": "UserId",
+      "kind": "eic",
+      "level": "personal",
+      "guaranteed": true
+     }
+    ],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    }
+   },
+   "gd": {
+    "home": "master",
+    "table": "H_AAA_UserProfile",
+    "references": [
+     "aaa.user-info"
+    ],
+    "modelled": true,
+    "class": "ICT",
+    "flavor": "AttributeICT",
+    "ownership": "identity-owned",
+    "owners": [
+     {
+      "col": "UserId",
+      "kind": "eic",
+      "level": "personal",
+      "guaranteed": true
+     }
+    ],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    },
+    "history": [
+     "H_AAA_UserProfileLog"
+    ],
+    "apiWrites": [
+     "Set"
+    ]
+   },
+   "ntf": {
+    "home": "replica",
+    "table": "H_AAA_Synced_UserProfile",
+    "references": [
+     "aaa.user-info"
+    ],
+    "modelled": true,
+    "class": "ICT",
+    "flavor": "AttributeICT",
+    "ownership": "identity-owned",
+    "owners": [
+     {
+      "col": "UserId",
+      "kind": "eic",
+      "level": "personal",
+      "guaranteed": true
+     }
+    ],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    }
+   }
+  }
+ },
+ "actor-services": {
+  "subject": "actor-services",
+  "namespace": "host",
+  "modelled": true,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "core",
+  "ownership": "act-owned",
+  "references": [
+   "aaa.entity-profile",
+   "aaa.scenarios",
+   "aaa.user-info",
+   "service-bases",
+   "service-provider-accounts",
+   "vehicle-profile"
+  ],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "H_ActorServices",
+    "references": [
+     "aaa.entity-profile",
+     "aaa.scenarios",
+     "aaa.user-info",
+     "service-bases",
+     "service-provider-accounts",
+     "vehicle-profile"
+    ],
+    "modelled": true,
+    "class": "ICT",
+    "flavor": "ActICT",
+    "ownership": "act-owned",
+    "owners": [
+     {
+      "col": "EntityId",
+      "kind": "arc",
+      "level": "legal",
+      "guaranteed": true
+     },
+     {
+      "col": "UserId",
+      "kind": "arc",
+      "level": "personal",
+      "guaranteed": true
+     },
+     {
+      "col": "VehicleId",
+      "kind": "aic",
+      "act": 6,
+      "subject": "vehicle-profile",
+      "guaranteed": true
+     }
+    ],
+    "parents": [
+     "service-provider-accounts"
+    ],
+    "keywords": {
+     "act": "ActENUM",
+     "deleted": "RecordDeleted",
+     "scenario": "ScenarioId"
+    }
+   }
+  }
+ },
+ "app-configs": {
+  "subject": "app-configs",
+  "namespace": "host",
+  "modelled": true,
+  "trust": null,
+  "homes": "provincial",
+  "master": null,
+  "lead": "core",
+  "ownership": "catalog",
+  "writable": {
+   "core": [
+    "Set"
+   ],
+   "gd": [
+    "Set"
+   ]
+  },
+  "references": [],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "H_AppConfigs",
+    "references": [],
+    "modelled": true,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    },
+    "apiWrites": [
+     "Set"
+    ]
+   },
+   "gd": {
+    "home": "provincial",
+    "table": "H_AppConfigs",
+    "references": [],
+    "modelled": true,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    },
+    "apiWrites": [
+     "Set"
+    ]
+   },
+   "ntf": {
+    "home": "provincial",
+    "table": "H_AppConfigs",
+    "references": [],
+    "modelled": true,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    }
+   }
+  }
+ },
+ "cfg.action-config-bases": {
+  "subject": "cfg.action-config-bases",
+  "namespace": "cfg",
+  "modelled": true,
+  "trust": null,
+  "homes": "provincial",
+  "master": null,
+  "lead": "core",
+  "ownership": "catalog",
+  "writable": {
+   "core": [
+    "Set"
+   ],
+   "gd": [
+    "Set"
+   ]
+  },
+  "references": [],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "H_CFG_ActionConfigBases",
+    "references": [],
+    "modelled": true,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    },
+    "apiWrites": [
+     "Set"
+    ]
+   },
+   "gd": {
+    "home": "provincial",
+    "table": "H_CFG_ActionConfigBases",
+    "references": [],
+    "modelled": true,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    },
+    "apiWrites": [
+     "Set"
+    ]
+   }
+  }
+ },
+ "cfg.actor-configs": {
+  "subject": "cfg.actor-configs",
+  "namespace": "cfg",
+  "modelled": true,
+  "trust": null,
+  "homes": "provincial",
+  "master": null,
+  "lead": "core",
+  "ownership": "act-owned",
+  "writable": {
+   "core": [
+    "Set"
+   ]
+  },
+  "references": [
+   "aaa.entity-profile",
+   "aaa.scenarios",
+   "aaa.user-info",
+   "cfg.action-config-bases",
+   "vehicle-profile"
+  ],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "H_CFG_ActorConfigs",
+    "references": [
+     "aaa.entity-profile",
+     "aaa.scenarios",
+     "aaa.user-info",
+     "cfg.action-config-bases",
+     "vehicle-profile"
+    ],
+    "modelled": true,
+    "class": "ICT",
+    "flavor": "ActICT",
+    "ownership": "act-owned",
+    "owners": [
+     {
+      "col": "EntityId",
+      "kind": "arc",
+      "level": "legal",
+      "guaranteed": true
+     },
+     {
+      "col": "UserId",
+      "kind": "arc",
+      "level": "personal",
+      "guaranteed": true
+     },
+     {
+      "col": "VehicleId",
+      "kind": "aic",
+      "act": 6,
+      "subject": "vehicle-profile",
+      "guaranteed": true
+     }
+    ],
+    "keywords": {
+     "act": "ActENUM",
+     "deleted": "RecordDeleted",
+     "scenario": "ScenarioId",
+     "skip": "SkipsRowScoping"
+    },
+    "apiWrites": [
+     "Set"
+    ]
+   },
+   "gd": {
+    "home": "provincial",
+    "table": "H_CFG_ActorConfigs",
+    "references": [
+     "aaa.entity-profile",
+     "aaa.scenarios",
+     "aaa.user-info",
+     "cfg.action-config-bases",
+     "vehicle-profile"
+    ],
+    "modelled": true,
+    "class": "ICT",
+    "flavor": "ActICT",
+    "ownership": "act-owned",
+    "owners": [
+     {
+      "col": "EntityId",
+      "kind": "arc",
+      "level": "legal",
+      "guaranteed": true
+     },
+     {
+      "col": "UserId",
+      "kind": "arc",
+      "level": "personal",
+      "guaranteed": true
+     },
+     {
+      "col": "VehicleId",
+      "kind": "aic",
+      "act": 6,
+      "subject": "vehicle-profile",
+      "guaranteed": true
+     }
+    ],
+    "keywords": {
+     "act": "ActENUM",
+     "deleted": "RecordDeleted",
+     "scenario": "ScenarioId",
+     "skip": "SkipsRowScoping"
+    }
+   }
+  }
+ },
+ "cfg.global-configs": {
+  "subject": "cfg.global-configs",
+  "namespace": "cfg",
+  "modelled": true,
+  "trust": null,
+  "homes": "provincial",
+  "master": null,
+  "lead": "core",
+  "ownership": "catalog",
+  "writable": {
+   "core": [
+    "Set"
+   ],
+   "gd": [
+    "Set"
+   ]
+  },
+  "references": [
+   "cfg.action-config-bases"
+  ],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "H_CFG_GlobalConfigs",
+    "references": [
+     "cfg.action-config-bases"
+    ],
+    "modelled": true,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    },
+    "apiWrites": [
+     "Set"
+    ]
+   },
+   "gd": {
+    "home": "provincial",
+    "table": "H_CFG_GlobalConfigs",
+    "references": [
+     "cfg.action-config-bases"
+    ],
+    "modelled": true,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    },
+    "apiWrites": [
+     "Set"
+    ]
+   }
+  }
+ },
+ "cvodrivers": {
+  "subject": "cvodrivers",
+  "namespace": "host",
+  "modelled": true,
+  "trust": null,
+  "homes": "master-replica",
+  "master": "gd",
+  "lead": "gd",
+  "ownership": "relation",
+  "writable": {
+   "gd": [
+    "Set"
+   ]
+  },
+  "references": [
+   "cvos",
+   "drivers"
+  ],
+  "sources": {
+   "core": {
+    "home": "replica",
+    "table": "H_Synced_CVODrivers",
+    "references": [
+     "cvos",
+     "drivers"
+    ],
+    "modelled": true,
+    "class": "bridge",
+    "ownership": "relation",
+    "owners": [
+     {
+      "col": "CVOId",
+      "kind": "aic",
+      "act": 4,
+      "subject": "cvos",
+      "guaranteed": true
+     },
+     {
+      "col": "DriverId",
+      "kind": "aic",
+      "act": 7,
+      "subject": "drivers",
+      "guaranteed": true
+     }
+    ],
+    "keywords": {
+     "deleted": "RecordDeleted",
+     "from": "IssuedDate",
+     "schedule": "ScheduleId",
+     "to": "ExpiryDate"
+    },
+    "relation": {
+     "kind": "actor-actor",
+     "ends": [
+      {
+       "col": "CVOId",
+       "subject": "cvos",
+       "kind": "actor",
+       "act": 4
+      },
+      {
+       "col": "DriverId",
+       "subject": "drivers",
+       "kind": "actor",
+       "act": 7
+      }
+     ],
+     "high": 4,
+     "low": 7,
+     "windowed": true,
+     "scheduled": true
+    }
+   },
+   "gd": {
+    "home": "master",
+    "table": "H_CVODrivers",
+    "references": [
+     "cvos",
+     "drivers"
+    ],
+    "modelled": true,
+    "class": "bridge",
+    "ownership": "relation",
+    "owners": [
+     {
+      "col": "CVOId",
+      "kind": "aic",
+      "act": 4,
+      "subject": "cvos",
+      "guaranteed": true
+     },
+     {
+      "col": "DriverId",
+      "kind": "aic",
+      "act": 7,
+      "subject": "drivers",
+      "guaranteed": true
+     }
+    ],
+    "keywords": {
+     "deleted": "RecordDeleted",
+     "from": "IssuedDate",
+     "schedule": "ScheduleId",
+     "to": "ExpiryDate"
+    },
+    "history": [
+     "H_CVODriversLog"
+    ],
+    "relation": {
+     "kind": "actor-actor",
+     "ends": [
+      {
+       "col": "CVOId",
+       "subject": "cvos",
+       "kind": "actor",
+       "act": 4
+      },
+      {
+       "col": "DriverId",
+       "subject": "drivers",
+       "kind": "actor",
+       "act": 7
+      }
+     ],
+     "high": 4,
+     "low": 7,
+     "exclusiveSide": "DriverId",
+     "windowed": true,
+     "scheduled": true
+    },
+    "apiWrites": [
+     "Set"
+    ]
+   }
+  }
+ },
+ "cvos": {
+  "subject": "cvos",
+  "namespace": "host",
+  "modelled": true,
+  "trust": null,
+  "homes": "master-replica",
+  "master": "gd",
+  "lead": "gd",
+  "ownership": "act-roster",
+  "writable": {
+   "gd": [
+    "Set"
+   ]
+  },
+  "references": [
+   "aaa.entity-profile",
+   "aaa.user-info"
+  ],
+  "sources": {
+   "core": {
+    "home": "replica",
+    "table": "H_Synced_CVOs",
+    "references": [
+     "aaa.entity-profile",
+     "aaa.user-info"
+    ],
+    "modelled": true,
+    "class": "ICT",
+    "flavor": "AttributeICT",
+    "ownership": "act-roster",
+    "owners": [
+     {
+      "col": "EntityId",
+      "kind": "eic",
+      "level": "legal",
+      "guaranteed": true
+     },
+     {
+      "col": "UserId",
+      "kind": "eic",
+      "level": "personal",
+      "guaranteed": true
+     }
+    ],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    }
+   },
+   "gd": {
+    "home": "master",
+    "table": "H_CVOs",
+    "references": [
+     "aaa.entity-profile",
+     "aaa.user-info"
+    ],
+    "modelled": true,
+    "class": "ICT",
+    "flavor": "AttributeICT",
+    "ownership": "act-roster",
+    "owners": [
+     {
+      "col": "EntityId",
+      "kind": "eic",
+      "level": "legal",
+      "guaranteed": true
+     },
+     {
+      "col": "UserId",
+      "kind": "eic",
+      "level": "personal",
+      "guaranteed": true
+     }
+    ],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    },
+    "apiWrites": [
+     "Set"
+    ]
+   }
+  },
+  "rosterOf": {
+   "core": [
+    4
+   ],
+   "gd": [
+    4
+   ]
+  }
+ },
+ "cvovehicles": {
+  "subject": "cvovehicles",
+  "namespace": "host",
+  "modelled": true,
+  "trust": null,
+  "homes": "master-replica",
+  "master": "gd",
+  "lead": "gd",
+  "ownership": "relation",
+  "writable": {
+   "gd": [
+    "Set",
+    "Unassign"
+   ]
+  },
+  "references": [
+   "cvos",
+   "vehicle-profile"
+  ],
+  "sources": {
+   "core": {
+    "home": "replica",
+    "table": "H_Synced_CVOVehicles",
+    "references": [
+     "cvos",
+     "vehicle-profile"
+    ],
+    "modelled": true,
+    "class": "bridge",
+    "ownership": "relation",
+    "owners": [
+     {
+      "col": "CVOId",
+      "kind": "aic",
+      "act": 4,
+      "subject": "cvos",
+      "guaranteed": true
+     },
+     {
+      "col": "VehicleId",
+      "kind": "aic",
+      "act": 6,
+      "subject": "vehicle-profile",
+      "guaranteed": true
+     }
+    ],
+    "keywords": {
+     "deleted": "RecordDeleted",
+     "from": "IssuedDate",
+     "schedule": "ScheduleId",
+     "to": "ExpiryDate"
+    },
+    "relation": {
+     "kind": "actor-actor",
+     "ends": [
+      {
+       "col": "CVOId",
+       "subject": "cvos",
+       "kind": "actor",
+       "act": 4
+      },
+      {
+       "col": "VehicleId",
+       "subject": "vehicle-profile",
+       "kind": "actor",
+       "act": 6
+      }
+     ],
+     "high": 4,
+     "low": 6,
+     "windowed": true,
+     "scheduled": true
+    }
+   },
+   "gd": {
+    "home": "master",
+    "table": "H_CVOVehicles",
+    "references": [
+     "cvos",
+     "vehicle-profile"
+    ],
+    "modelled": true,
+    "class": "bridge",
+    "ownership": "relation",
+    "owners": [
+     {
+      "col": "CVOId",
+      "kind": "aic",
+      "act": 4,
+      "subject": "cvos",
+      "guaranteed": true
+     },
+     {
+      "col": "VehicleId",
+      "kind": "aic",
+      "act": 6,
+      "subject": "vehicle-profile",
+      "guaranteed": true
+     }
+    ],
+    "keywords": {
+     "deleted": "RecordDeleted",
+     "from": "IssuedDate",
+     "schedule": "ScheduleId",
+     "to": "ExpiryDate"
+    },
+    "history": [
+     "H_CVOVehiclesLog"
+    ],
+    "relation": {
+     "kind": "actor-actor",
+     "ends": [
+      {
+       "col": "CVOId",
+       "subject": "cvos",
+       "kind": "actor",
+       "act": 4
+      },
+      {
+       "col": "VehicleId",
+       "subject": "vehicle-profile",
+       "kind": "actor",
+       "act": 6
+      }
+     ],
+     "high": 4,
+     "low": 6,
+     "exclusiveSide": "VehicleId",
+     "windowed": true,
+     "scheduled": true
+    },
+    "apiWrites": [
+     "Set",
+     "Unassign"
+    ]
+   }
+  }
+ },
+ "distributor-cvos": {
+  "subject": "distributor-cvos",
+  "namespace": "host",
+  "modelled": true,
+  "trust": null,
+  "homes": "master-replica",
+  "master": "gd",
+  "lead": "gd",
+  "ownership": "relation",
+  "writable": {
+   "gd": [
+    "Set"
+   ]
+  },
+  "references": [
+   "cvos",
+   "distributors"
+  ],
+  "sources": {
+   "core": {
+    "home": "replica",
+    "table": "H_Synced_DistributorCVOs",
+    "references": [
+     "cvos",
+     "distributors"
+    ],
+    "modelled": true,
+    "class": "bridge",
+    "ownership": "relation",
+    "owners": [
+     {
+      "col": "CVOId",
+      "kind": "aic",
+      "act": 4,
+      "subject": "cvos",
+      "guaranteed": true
+     },
+     {
+      "col": "DistributorId",
+      "kind": "aic",
+      "act": 3,
+      "subject": "distributors",
+      "guaranteed": true
+     }
+    ],
+    "keywords": {
+     "deleted": "RecordDeleted",
+     "from": "IssuedDate",
+     "schedule": "ScheduleId",
+     "to": "ExpiryDate"
+    },
+    "relation": {
+     "kind": "actor-actor",
+     "ends": [
+      {
+       "col": "CVOId",
+       "subject": "cvos",
+       "kind": "actor",
+       "act": 4
+      },
+      {
+       "col": "DistributorId",
+       "subject": "distributors",
+       "kind": "actor",
+       "act": 3
+      }
+     ],
+     "high": 3,
+     "low": 4,
+     "windowed": true,
+     "scheduled": true
+    }
+   },
+   "gd": {
+    "home": "master",
+    "table": "H_DistributorCVOs",
+    "references": [
+     "cvos",
+     "distributors"
+    ],
+    "modelled": true,
+    "class": "bridge",
+    "ownership": "relation",
+    "owners": [
+     {
+      "col": "CVOId",
+      "kind": "aic",
+      "act": 4,
+      "subject": "cvos",
+      "guaranteed": true
+     },
+     {
+      "col": "DistributorId",
+      "kind": "aic",
+      "act": 3,
+      "subject": "distributors",
+      "guaranteed": true
+     }
+    ],
+    "keywords": {
+     "deleted": "RecordDeleted",
+     "from": "IssuedDate",
+     "schedule": "ScheduleId",
+     "to": "ExpiryDate"
+    },
+    "history": [
+     "H_DistributorCVOsLog"
+    ],
+    "relation": {
+     "kind": "actor-actor",
+     "ends": [
+      {
+       "col": "CVOId",
+       "subject": "cvos",
+       "kind": "actor",
+       "act": 4
+      },
+      {
+       "col": "DistributorId",
+       "subject": "distributors",
+       "kind": "actor",
+       "act": 3
+      }
+     ],
+     "high": 3,
+     "low": 4,
+     "windowed": true,
+     "scheduled": true
+    },
+    "apiWrites": [
+     "Set"
+    ]
+   }
+  }
+ },
+ "distributor-drivers": {
+  "subject": "distributor-drivers",
+  "namespace": "host",
+  "modelled": true,
+  "trust": null,
+  "homes": "master-replica",
+  "master": "gd",
+  "lead": "gd",
+  "ownership": "relation",
+  "writable": {
+   "gd": [
+    "Set"
+   ]
+  },
+  "references": [
+   "distributors",
+   "drivers"
+  ],
+  "sources": {
+   "core": {
+    "home": "replica",
+    "table": "H_Synced_DistributorDrivers",
+    "references": [
+     "distributors",
+     "drivers"
+    ],
+    "modelled": true,
+    "class": "bridge",
+    "ownership": "relation",
+    "owners": [
+     {
+      "col": "DistributorId",
+      "kind": "aic",
+      "act": 3,
+      "subject": "distributors",
+      "guaranteed": true
+     },
+     {
+      "col": "DriverId",
+      "kind": "aic",
+      "act": 7,
+      "subject": "drivers",
+      "guaranteed": true
+     }
+    ],
+    "keywords": {
+     "deleted": "RecordDeleted",
+     "from": "IssuedDate",
+     "schedule": "ScheduleId",
+     "to": "ExpiryDate"
+    },
+    "relation": {
+     "kind": "actor-actor",
+     "ends": [
+      {
+       "col": "DistributorId",
+       "subject": "distributors",
+       "kind": "actor",
+       "act": 3
+      },
+      {
+       "col": "DriverId",
+       "subject": "drivers",
+       "kind": "actor",
+       "act": 7
+      }
+     ],
+     "high": 3,
+     "low": 7,
+     "windowed": true,
+     "scheduled": true
+    }
+   },
+   "gd": {
+    "home": "master",
+    "table": "H_DistributorDrivers",
+    "references": [
+     "distributors",
+     "drivers"
+    ],
+    "modelled": true,
+    "class": "bridge",
+    "ownership": "relation",
+    "owners": [
+     {
+      "col": "DistributorId",
+      "kind": "aic",
+      "act": 3,
+      "subject": "distributors",
+      "guaranteed": true
+     },
+     {
+      "col": "DriverId",
+      "kind": "aic",
+      "act": 7,
+      "subject": "drivers",
+      "guaranteed": true
+     }
+    ],
+    "keywords": {
+     "deleted": "RecordDeleted",
+     "from": "IssuedDate",
+     "schedule": "ScheduleId",
+     "to": "ExpiryDate"
+    },
+    "history": [
+     "H_DistributorDriversLog"
+    ],
+    "relation": {
+     "kind": "actor-actor",
+     "ends": [
+      {
+       "col": "DistributorId",
+       "subject": "distributors",
+       "kind": "actor",
+       "act": 3
+      },
+      {
+       "col": "DriverId",
+       "subject": "drivers",
+       "kind": "actor",
+       "act": 7
+      }
+     ],
+     "high": 3,
+     "low": 7,
+     "exclusiveSide": "DriverId",
+     "windowed": true,
+     "scheduled": true
+    },
+    "apiWrites": [
+     "Set"
+    ]
+   }
+  }
+ },
+ "distributors": {
+  "subject": "distributors",
+  "namespace": "host",
+  "modelled": true,
+  "trust": null,
+  "homes": "master-replica",
+  "master": "gd",
+  "lead": "gd",
+  "ownership": "act-roster",
+  "writable": {
+   "gd": [
+    "Set"
+   ]
+  },
+  "references": [
+   "aaa.entity-profile"
+  ],
+  "sources": {
+   "core": {
+    "home": "replica",
+    "table": "H_Synced_Distributors",
+    "references": [
+     "aaa.entity-profile"
+    ],
+    "modelled": true,
+    "class": "ICT",
+    "flavor": "AttributeICT",
+    "ownership": "act-roster",
+    "owners": [
+     {
+      "col": "EntityId",
+      "kind": "eic",
+      "level": "legal",
+      "guaranteed": true
+     }
+    ],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    }
+   },
+   "gd": {
+    "home": "master",
+    "table": "H_Distributors",
+    "references": [
+     "aaa.entity-profile"
+    ],
+    "modelled": true,
+    "class": "ICT",
+    "flavor": "AttributeICT",
+    "ownership": "act-roster",
+    "owners": [
+     {
+      "col": "EntityId",
+      "kind": "eic",
+      "level": "legal",
+      "guaranteed": true
+     }
+    ],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    },
+    "apiWrites": [
+     "Set"
+    ]
+   }
+  },
+  "rosterOf": {
+   "core": [
+    3
+   ],
+   "gd": [
+    3
+   ]
+  }
+ },
+ "driver-permit-vehicle-types": {
+  "subject": "driver-permit-vehicle-types",
+  "namespace": "host",
+  "modelled": true,
+  "trust": null,
+  "homes": "master-replica",
+  "master": "gd",
+  "lead": "gd",
+  "ownership": "child",
+  "governance": "permit-detail",
+  "writable": {
+   "gd": [
+    "Set"
+   ]
+  },
+  "references": [
+   "permits"
+  ],
+  "sources": {
+   "core": {
+    "home": "replica",
+    "table": "H_Synced_DriverPermitVehicleTypes",
+    "references": [
+     "permits"
+    ],
+    "modelled": true,
+    "class": "NAT",
+    "ownership": "child",
+    "owners": [],
+    "parents": [
+     "permits"
+    ],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    },
+    "governance": "permit-detail"
+   },
+   "gd": {
+    "home": "master",
+    "table": "H_DriverPermitVehicleTypes",
+    "references": [
+     "permits"
+    ],
+    "modelled": true,
+    "class": "NAT",
+    "ownership": "child",
+    "owners": [],
+    "parents": [
+     "permits"
+    ],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    },
+    "governance": "permit-detail",
+    "apiWrites": [
+     "Set"
+    ]
+   }
+  }
+ },
+ "drivers": {
+  "subject": "drivers",
+  "namespace": "host",
+  "modelled": true,
+  "trust": null,
+  "homes": "master-replica",
+  "master": "gd",
+  "lead": "gd",
+  "ownership": "act-roster",
+  "writable": {
+   "gd": [
+    "Set"
+   ]
+  },
+  "references": [
+   "aaa.user-info"
+  ],
+  "sources": {
+   "core": {
+    "home": "replica",
+    "table": "H_Synced_Drivers",
+    "references": [
+     "aaa.user-info"
+    ],
+    "modelled": true,
+    "class": "ICT",
+    "flavor": "AttributeICT",
+    "ownership": "act-roster",
+    "owners": [
+     {
+      "col": "UserId",
+      "kind": "eic",
+      "level": "personal",
+      "guaranteed": true
+     }
+    ],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    }
+   },
+   "gd": {
+    "home": "master",
+    "table": "H_Drivers",
+    "references": [
+     "aaa.user-info"
+    ],
+    "modelled": true,
+    "class": "ICT",
+    "flavor": "AttributeICT",
+    "ownership": "act-roster",
+    "owners": [
+     {
+      "col": "UserId",
+      "kind": "eic",
+      "level": "personal",
+      "guaranteed": true
+     }
+    ],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    },
+    "apiWrites": [
+     "Set"
+    ]
+   }
+  },
+  "rosterOf": {
+   "core": [
+    7
+   ],
+   "gd": [
+    7
+   ]
+  }
+ },
+ "entity-notification-settings": {
+  "subject": "entity-notification-settings",
+  "namespace": "host",
+  "modelled": true,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "ntf",
+  "ownership": "identity-owned",
+  "writable": {
+   "ntf": [
+    "Set"
+   ]
+  },
+  "references": [
+   "aaa.entity-profile"
+  ],
+  "sources": {
+   "ntf": {
+    "home": "provincial",
+    "table": "H_EntityNotificationSettings",
+    "references": [
+     "aaa.entity-profile"
+    ],
+    "modelled": true,
+    "class": "ICT",
+    "flavor": "AttributeICT",
+    "ownership": "identity-owned",
+    "owners": [
+     {
+      "col": "EntityId",
+      "kind": "eic",
+      "level": "legal",
+      "guaranteed": true
+     }
+    ],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    },
+    "apiWrites": [
+     "Set"
+    ]
+   }
+  }
+ },
+ "enum.activity-classes": {
+  "subject": "enum.activity-classes",
+  "namespace": "enum",
+  "modelled": true,
+  "trust": null,
+  "homes": "provincial",
+  "master": null,
+  "lead": "core",
+  "ownership": "catalog",
+  "references": [],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "H_ENUM_ActivityClasses",
+    "references": [],
+    "modelled": true,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {}
+   },
+   "gd": {
+    "home": "provincial",
+    "table": "H_ENUM_ActivityClasses",
+    "references": [],
+    "modelled": true,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {}
+   },
+   "ntf": {
+    "home": "provincial",
+    "table": "H_ENUM_ActivityClasses",
+    "references": [],
+    "modelled": true,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {}
+   }
+  }
+ },
+ "enum.actors": {
+  "subject": "enum.actors",
+  "namespace": "enum",
+  "modelled": true,
+  "trust": null,
+  "homes": "provincial",
+  "master": null,
+  "lead": "core",
+  "ownership": "catalog",
+  "references": [],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "H_ENUM_Actors",
+    "references": [],
+    "modelled": true,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {}
+   },
+   "gd": {
+    "home": "provincial",
+    "table": "H_ENUM_Actors",
+    "references": [],
+    "modelled": true,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {}
+   },
+   "ntf": {
+    "home": "provincial",
+    "table": "H_ENUM_Actors",
+    "references": [],
+    "modelled": true,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {}
+   }
+  }
+ },
+ "enum.actors-sorts": {
+  "subject": "enum.actors-sorts",
+  "namespace": "enum",
+  "modelled": true,
+  "trust": null,
+  "homes": "provincial",
+  "master": null,
+  "lead": "core",
+  "ownership": "catalog",
+  "references": [],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "H_ENUM_ActorsSorts",
+    "references": [],
+    "modelled": true,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {}
+   },
+   "gd": {
+    "home": "provincial",
+    "table": "H_ENUM_ActorsSorts",
+    "references": [],
+    "modelled": true,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {}
+   },
+   "ntf": {
+    "home": "provincial",
+    "table": "H_ENUM_ActorsSorts",
+    "references": [],
+    "modelled": true,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {}
+   }
+  }
+ },
+ "enum.bridge-down-modes": {
+  "subject": "enum.bridge-down-modes",
+  "namespace": "enum",
+  "modelled": true,
+  "trust": null,
+  "homes": "provincial",
+  "master": null,
+  "lead": "core",
+  "ownership": "catalog",
+  "references": [],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "H_ENUM_BridgeDownModes",
+    "references": [],
+    "modelled": true,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {}
+   },
+   "gd": {
+    "home": "provincial",
+    "table": "H_ENUM_BridgeDownModes",
+    "references": [],
+    "modelled": true,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {}
+   },
+   "ntf": {
+    "home": "provincial",
+    "table": "H_ENUM_BridgeDownModes",
+    "references": [],
+    "modelled": true,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {}
+   }
+  }
+ },
+ "enum.calculate-methods": {
+  "subject": "enum.calculate-methods",
+  "namespace": "enum",
+  "modelled": true,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "core",
+  "ownership": "catalog",
+  "references": [],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "H_ENUM_CalculateMethods",
+    "references": [],
+    "modelled": true,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {}
+   }
+  }
+ },
+ "enum.calculation-types": {
+  "subject": "enum.calculation-types",
+  "namespace": "enum",
+  "modelled": true,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "core",
+  "ownership": "catalog",
+  "references": [],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "H_ENUM_CalculationTypes",
+    "references": [],
+    "modelled": true,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {}
+   }
+  }
+ },
+ "enum.calculation-units": {
+  "subject": "enum.calculation-units",
+  "namespace": "enum",
+  "modelled": true,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "core",
+  "ownership": "catalog",
+  "references": [],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "H_ENUM_CalculationUnits",
+    "references": [],
+    "modelled": true,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {}
+   }
+  }
+ },
+ "enum.event-types": {
+  "subject": "enum.event-types",
+  "namespace": "enum",
+  "modelled": true,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "core",
+  "ownership": "catalog",
+  "references": [],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "H_ENUM_EventTypes",
+    "references": [],
+    "modelled": true,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {}
+   }
+  }
+ },
+ "enum.fin-hold-statuses": {
+  "subject": "enum.fin-hold-statuses",
+  "namespace": "enum",
+  "modelled": true,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "core",
+  "ownership": "catalog",
+  "references": [],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "H_ENUM_FinHoldStatuses",
+    "references": [],
+    "modelled": true,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {}
+   }
+  }
+ },
+ "enum.fin-payment-providers": {
+  "subject": "enum.fin-payment-providers",
+  "namespace": "enum",
+  "modelled": true,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "core",
+  "ownership": "catalog",
+  "references": [],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "H_ENUM_FinPaymentProviders",
+    "references": [],
+    "modelled": true,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {}
+   }
+  }
+ },
+ "enum.fin-transaction-methods": {
+  "subject": "enum.fin-transaction-methods",
+  "namespace": "enum",
+  "modelled": true,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "core",
+  "ownership": "catalog",
+  "references": [],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "H_ENUM_FinTransactionMethods",
+    "references": [],
+    "modelled": true,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {}
+   }
+  }
+ },
+ "enum.notification-channel-types": {
+  "subject": "enum.notification-channel-types",
+  "namespace": "enum",
+  "modelled": true,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "ntf",
+  "ownership": "catalog",
+  "references": [],
+  "sources": {
+   "ntf": {
+    "home": "provincial",
+    "table": "H_ENUM_NotificationChannelTypes",
+    "references": [],
+    "modelled": true,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {}
+   }
+  }
+ },
+ "enum.notification-digest-statuses": {
+  "subject": "enum.notification-digest-statuses",
+  "namespace": "enum",
+  "modelled": true,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "ntf",
+  "ownership": "catalog",
+  "references": [],
+  "sources": {
+   "ntf": {
+    "home": "provincial",
+    "table": "H_ENUM_NotificationDigestStatuses",
+    "references": [],
+    "modelled": true,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {}
+   }
+  }
+ },
+ "enum.notification-platforms": {
+  "subject": "enum.notification-platforms",
+  "namespace": "enum",
+  "modelled": true,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "ntf",
+  "ownership": "catalog",
+  "references": [],
+  "sources": {
+   "ntf": {
+    "home": "provincial",
+    "table": "H_ENUM_NotificationPlatforms",
+    "references": [],
+    "modelled": true,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {}
+   }
+  }
+ },
+ "enum.notification-statuses": {
+  "subject": "enum.notification-statuses",
+  "namespace": "enum",
+  "modelled": true,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "ntf",
+  "ownership": "catalog",
+  "references": [],
+  "sources": {
+   "ntf": {
+    "home": "provincial",
+    "table": "H_ENUM_NotificationStatuses",
+    "references": [],
+    "modelled": true,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {}
+   }
+  }
+ },
+ "enum.notification-templates": {
+  "subject": "enum.notification-templates",
+  "namespace": "enum",
+  "modelled": true,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "ntf",
+  "ownership": "catalog",
+  "references": [],
+  "sources": {
+   "ntf": {
+    "home": "provincial",
+    "table": "H_ENUM_NotificationTemplates",
+    "references": [],
+    "modelled": true,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {}
+   }
+  }
+ },
+ "enum.participation-categories": {
+  "subject": "enum.participation-categories",
+  "namespace": "enum",
+  "modelled": true,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "gd",
+  "ownership": "catalog",
+  "references": [],
+  "sources": {
+   "gd": {
+    "home": "provincial",
+    "table": "H_ENUM_ParticipationCategories",
+    "references": [],
+    "modelled": true,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {}
+   }
+  }
+ },
+ "enum.permit-conditions": {
+  "subject": "enum.permit-conditions",
+  "namespace": "enum",
+  "modelled": true,
+  "trust": null,
+  "homes": "provincial",
+  "master": null,
+  "lead": "core",
+  "ownership": "catalog",
+  "references": [],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "H_ENUM_PermitConditions",
+    "references": [],
+    "modelled": true,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {}
+   },
+   "gd": {
+    "home": "provincial",
+    "table": "H_ENUM_PermitConditions",
+    "references": [],
+    "modelled": true,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {}
+   }
+  }
+ },
+ "enum.request-statuses": {
+  "subject": "enum.request-statuses",
+  "namespace": "enum",
+  "modelled": true,
+  "trust": null,
+  "homes": "provincial",
+  "master": null,
+  "lead": "core",
+  "ownership": "catalog",
+  "references": [],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "H_ENUM_RequestStatuses",
+    "references": [],
+    "modelled": true,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {}
+   },
+   "gd": {
+    "home": "provincial",
+    "table": "H_ENUM_RequestStatuses",
+    "references": [],
+    "modelled": true,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {}
+   }
+  }
+ },
+ "enum.request-types": {
+  "subject": "enum.request-types",
+  "namespace": "enum",
+  "modelled": true,
+  "trust": null,
+  "homes": "provincial",
+  "master": null,
+  "lead": "core",
+  "ownership": "catalog",
+  "references": [],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "H_ENUM_RequestTypes",
+    "references": [],
+    "modelled": true,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {}
+   },
+   "gd": {
+    "home": "provincial",
+    "table": "H_ENUM_RequestTypes",
+    "references": [],
+    "modelled": true,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {}
+   }
+  }
+ },
+ "enum.requester-level": {
+  "subject": "enum.requester-level",
+  "namespace": "enum",
+  "modelled": true,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "core",
+  "ownership": "catalog",
+  "references": [],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "H_ENUM_RequesterLevel",
+    "references": [],
+    "modelled": true,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {}
+   }
+  }
+ },
+ "enum.scenario-data-map-checking-types": {
+  "subject": "enum.scenario-data-map-checking-types",
+  "namespace": "enum",
+  "modelled": true,
+  "trust": null,
+  "homes": "provincial",
+  "master": null,
+  "lead": "core",
+  "ownership": "catalog",
+  "references": [],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "H_ENUM_ScenarioDataMapCheckingTypes",
+    "references": [],
+    "modelled": true,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {}
+   },
+   "gd": {
+    "home": "provincial",
+    "table": "H_ENUM_ScenarioDataMapCheckingTypes",
+    "references": [],
+    "modelled": true,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {}
+   }
+  }
+ },
+ "enum.service-categories": {
+  "subject": "enum.service-categories",
+  "namespace": "enum",
+  "modelled": true,
+  "trust": null,
+  "homes": "provincial",
+  "master": null,
+  "lead": "core",
+  "ownership": "catalog",
+  "references": [],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "H_ENUM_ServiceCategories",
+    "references": [],
+    "modelled": true,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {}
+   },
+   "gd": {
+    "home": "provincial",
+    "table": "H_ENUM_ServiceCategories",
+    "references": [],
+    "modelled": true,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {}
+   }
+  }
+ },
+ "enum.service-classes": {
+  "subject": "enum.service-classes",
+  "namespace": "enum",
+  "modelled": true,
+  "trust": null,
+  "homes": "provincial",
+  "master": null,
+  "lead": "core",
+  "ownership": "catalog",
+  "references": [],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "H_ENUM_ServiceClasses",
+    "references": [],
+    "modelled": true,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {}
+   },
+   "gd": {
+    "home": "provincial",
+    "table": "H_ENUM_ServiceClasses",
+    "references": [],
+    "modelled": true,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {}
+   }
+  }
+ },
+ "enum.service-delivery-failure-actions": {
+  "subject": "enum.service-delivery-failure-actions",
+  "namespace": "enum",
+  "modelled": true,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "core",
+  "ownership": "catalog",
+  "references": [],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "H_ENUM_ServiceDeliveryFailureActions",
+    "references": [],
+    "modelled": true,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {}
+   }
+  }
+ },
+ "enum.service-providers": {
+  "subject": "enum.service-providers",
+  "namespace": "enum",
+  "modelled": true,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "core",
+  "ownership": "catalog",
+  "references": [],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "H_ENUM_ServiceProviders",
+    "references": [],
+    "modelled": true,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {}
+   }
+  }
+ },
+ "enum.service-request-statuses": {
+  "subject": "enum.service-request-statuses",
+  "namespace": "enum",
+  "modelled": true,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "core",
+  "ownership": "catalog",
+  "references": [],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "H_ENUM_ServiceRequestStatuses",
+    "references": [],
+    "modelled": true,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {}
+   }
+  }
+ },
+ "enum.service-transact-item-statuses": {
+  "subject": "enum.service-transact-item-statuses",
+  "namespace": "enum",
+  "modelled": true,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "core",
+  "ownership": "catalog",
+  "references": [],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "H_ENUM_ServiceTransactItemStatuses",
+    "references": [],
+    "modelled": true,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {}
+   }
+  }
+ },
+ "enum.service-types": {
+  "subject": "enum.service-types",
+  "namespace": "enum",
+  "modelled": true,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "core",
+  "ownership": "catalog",
+  "references": [],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "H_ENUM_ServiceTypes",
+    "references": [],
+    "modelled": true,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {}
+   }
+  }
+ },
+ "enum.transport-categories": {
+  "subject": "enum.transport-categories",
+  "namespace": "enum",
+  "modelled": true,
+  "trust": null,
+  "homes": "provincial",
+  "master": null,
+  "lead": "core",
+  "ownership": "catalog",
+  "references": [],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "H_ENUM_TransportCategories",
+    "references": [],
+    "modelled": true,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {}
+   },
+   "gd": {
+    "home": "provincial",
+    "table": "H_ENUM_TransportCategories",
+    "references": [],
+    "modelled": true,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {}
+   }
+  }
+ },
+ "enum.transport-request-statuses": {
+  "subject": "enum.transport-request-statuses",
+  "namespace": "enum",
+  "modelled": true,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "core",
+  "ownership": "catalog",
+  "references": [],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "H_ENUM_TransportRequestStatuses",
+    "references": [],
+    "modelled": true,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {}
+   }
+  }
+ },
+ "enum.transport-transact-item-statuses": {
+  "subject": "enum.transport-transact-item-statuses",
+  "namespace": "enum",
+  "modelled": true,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "core",
+  "ownership": "catalog",
+  "references": [],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "H_ENUM_TransportTransactItemStatuses",
+    "references": [],
+    "modelled": true,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {}
+   }
+  }
+ },
+ "enum.transport-transact-offer-statuses": {
+  "subject": "enum.transport-transact-offer-statuses",
+  "namespace": "enum",
+  "modelled": true,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "core",
+  "ownership": "catalog",
+  "references": [],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "H_ENUM_TransportTransactOfferStatuses",
+    "references": [],
+    "modelled": true,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {}
+   }
+  }
+ },
+ "enum.transport-transact-offer-types": {
+  "subject": "enum.transport-transact-offer-types",
+  "namespace": "enum",
+  "modelled": true,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "core",
+  "ownership": "catalog",
+  "references": [],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "H_ENUM_TransportTransactOfferTypes",
+    "references": [],
+    "modelled": true,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {}
+   }
+  }
+ },
+ "enum.transport-transact-statuses": {
+  "subject": "enum.transport-transact-statuses",
+  "namespace": "enum",
+  "modelled": true,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "core",
+  "ownership": "catalog",
+  "references": [],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "H_ENUM_TransportTransactStatuses",
+    "references": [],
+    "modelled": true,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {}
+   }
+  }
+ },
+ "enum.vehicle-types": {
+  "subject": "enum.vehicle-types",
+  "namespace": "enum",
+  "modelled": true,
+  "trust": null,
+  "homes": "provincial",
+  "master": null,
+  "lead": "core",
+  "ownership": "catalog",
+  "references": [],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "H_ENUM_VehicleTypes",
+    "references": [],
+    "modelled": true,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {}
+   },
+   "gd": {
+    "home": "provincial",
+    "table": "H_ENUM_VehicleTypes",
+    "references": [],
+    "modelled": true,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {}
+   }
+  }
+ },
+ "enum.wallet-provision-state": {
+  "subject": "enum.wallet-provision-state",
+  "namespace": "enum",
+  "modelled": true,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "gd",
+  "ownership": "catalog",
+  "references": [],
+  "sources": {
+   "gd": {
+    "home": "provincial",
+    "table": "H_ENUM_WalletProvisionState",
+    "references": [],
+    "modelled": true,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {}
+   }
+  }
+ },
+ "features": {
+  "subject": "features",
+  "namespace": "host",
+  "modelled": true,
+  "trust": null,
+  "homes": "master-replica",
+  "master": "gd",
+  "lead": "gd",
+  "ownership": "catalog",
+  "writable": {
+   "gd": [
+    "Set"
+   ]
+  },
+  "references": [],
+  "sources": {
+   "core": {
+    "home": "replica",
+    "table": "H_Synced_Features",
+    "references": [],
+    "modelled": true,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    }
+   },
+   "gd": {
+    "home": "master",
+    "table": "H_Features",
+    "references": [],
+    "modelled": true,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    },
+    "apiWrites": [
+     "Set"
+    ]
+   }
+  }
+ },
+ "fin.account-hold-transactions": {
+  "subject": "fin.account-hold-transactions",
+  "namespace": "fin",
+  "modelled": true,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "core",
+  "ownership": "child",
+  "references": [
+   "aaa.scenarios",
+   "fin.account-transactions",
+   "fin.stored-value-accounts"
+  ],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "H_FIN_AccountHoldTransactions",
+    "references": [
+     "aaa.scenarios",
+     "fin.account-transactions",
+     "fin.stored-value-accounts"
+    ],
+    "modelled": true,
+    "class": "NAT",
+    "ownership": "child",
+    "owners": [],
+    "parents": [
+     "fin.account-transactions",
+     "fin.stored-value-accounts"
+    ],
+    "keywords": {
+     "scenario": "ScenarioId"
+    }
+   }
+  }
+ },
+ "fin.account-transaction-details": {
+  "subject": "fin.account-transaction-details",
+  "namespace": "fin",
+  "modelled": true,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "core",
+  "ownership": "child",
+  "references": [
+   "aaa.scenarios",
+   "fin.stored-value-accounts"
+  ],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "H_FIN_AccountTransactionDetails",
+    "references": [
+     "aaa.scenarios",
+     "fin.stored-value-accounts"
+    ],
+    "modelled": true,
+    "class": "NAT",
+    "ownership": "child",
+    "owners": [],
+    "parents": [
+     "fin.stored-value-accounts"
+    ],
+    "keywords": {
+     "scenario": "ScenarioId"
+    }
+   }
+  }
+ },
+ "fin.account-transactions": {
+  "subject": "fin.account-transactions",
+  "namespace": "fin",
+  "modelled": true,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "core",
+  "ownership": "child",
+  "references": [
+   "aaa.scenarios",
+   "fin.payment-accounts",
+   "fin.stored-value-accounts",
+   "service-transact-items",
+   "transport-batch-items",
+   "transport-transacts"
+  ],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "H_FIN_AccountTransactions",
+    "references": [
+     "aaa.scenarios",
+     "fin.payment-accounts",
+     "fin.stored-value-accounts",
+     "service-transact-items",
+     "transport-batch-items",
+     "transport-transacts"
+    ],
+    "modelled": true,
+    "class": "NAT",
+    "ownership": "child",
+    "owners": [],
+    "parents": [
+     "fin.account-transactions",
+     "fin.payment-accounts",
+     "fin.stored-value-accounts",
+     "service-transact-items",
+     "transport-batch-items",
+     "transport-transacts"
+    ],
+    "keywords": {
+     "scenario": "ScenarioId"
+    }
+   }
+  }
+ },
+ "fin.guest-transaction-details": {
+  "subject": "fin.guest-transaction-details",
+  "namespace": "fin",
+  "modelled": true,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "core",
+  "ownership": "child",
+  "references": [
+   "aaa.scenarios",
+   "fin.guest-transactions",
+   "fin.payment-accounts"
+  ],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "H_FIN_GuestTransactionDetails",
+    "references": [
+     "aaa.scenarios",
+     "fin.guest-transactions",
+     "fin.payment-accounts"
+    ],
+    "modelled": true,
+    "class": "NAT",
+    "ownership": "child",
+    "owners": [],
+    "parents": [
+     "fin.guest-transactions",
+     "fin.payment-accounts"
+    ],
+    "keywords": {
+     "scenario": "ScenarioId"
+    }
+   }
+  }
+ },
+ "fin.guest-transactions": {
+  "subject": "fin.guest-transactions",
+  "namespace": "fin",
+  "modelled": true,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "core",
+  "ownership": "child",
+  "references": [
+   "aaa.scenarios",
+   "fin.payment-accounts"
+  ],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "H_FIN_GuestTransactions",
+    "references": [
+     "aaa.scenarios",
+     "fin.payment-accounts"
+    ],
+    "modelled": true,
+    "class": "NAT",
+    "ownership": "child",
+    "owners": [],
+    "parents": [
+     "fin.guest-transactions",
+     "fin.payment-accounts"
+    ],
+    "keywords": {
+     "scenario": "ScenarioId"
+    }
+   }
+  }
+ },
+ "fin.payment-accounts": {
+  "subject": "fin.payment-accounts",
+  "namespace": "fin",
+  "modelled": true,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "core",
+  "ownership": "identity-owned",
+  "references": [
+   "aaa.entity-profile"
+  ],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "H_FIN_PaymentAccounts",
+    "references": [
+     "aaa.entity-profile"
+    ],
+    "modelled": true,
+    "class": "ICT",
+    "flavor": "AttributeICT",
+    "ownership": "identity-owned",
+    "owners": [
+     {
+      "col": "OwnerEntityId",
+      "kind": "eic",
+      "level": "legal",
+      "guaranteed": true
+     }
+    ],
+    "keywords": {},
+    "history": [
+     "H_FIN_PaymentAccountsLog"
+    ]
+   }
+  }
+ },
+ "fin.provider-customers": {
+  "subject": "fin.provider-customers",
+  "namespace": "fin",
+  "modelled": true,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "core",
+  "ownership": "identity-owned",
+  "references": [
+   "aaa.entity-profile",
+   "aaa.user-info",
+   "fin.payment-accounts"
+  ],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "H_FIN_ProviderCustomers",
+    "references": [
+     "aaa.entity-profile",
+     "aaa.user-info",
+     "fin.payment-accounts"
+    ],
+    "modelled": true,
+    "class": "ICT",
+    "flavor": "AttributeICT",
+    "ownership": "identity-owned",
+    "owners": [
+     {
+      "col": "EntityId",
+      "kind": "eic",
+      "level": "legal",
+      "guaranteed": true
+     },
+     {
+      "col": "UserId",
+      "kind": "eic",
+      "level": "personal",
+      "guaranteed": true
+     }
+    ],
+    "parents": [
+     "fin.payment-accounts"
+    ],
+    "keywords": {}
+   }
+  }
+ },
+ "fin.restricted-payment-account-info": {
+  "subject": "fin.restricted-payment-account-info",
+  "namespace": "fin",
+  "modelled": true,
+  "trust": "info",
+  "homes": "single",
+  "master": null,
+  "lead": "core",
+  "ownership": "child",
+  "references": [
+   "fin.payment-accounts"
+  ],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "H_FIN_RestrictedPaymentAccountInfo",
+    "references": [
+     "fin.payment-accounts"
+    ],
+    "modelled": true,
+    "class": "NAT",
+    "ownership": "child",
+    "owners": [],
+    "parents": [
+     "fin.payment-accounts"
+    ],
+    "keywords": {}
+   }
+  }
+ },
+ "fin.scenario-payment-accounts": {
+  "subject": "fin.scenario-payment-accounts",
+  "namespace": "fin",
+  "modelled": true,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "core",
+  "ownership": "junction",
+  "references": [
+   "aaa.scenarios",
+   "fin.payment-accounts"
+  ],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "H_FIN_ScenarioPaymentAccounts",
+    "references": [
+     "aaa.scenarios",
+     "fin.payment-accounts"
+    ],
+    "modelled": true,
+    "class": "bridge",
+    "ownership": "junction",
+    "owners": [],
+    "parents": [
+     "fin.payment-accounts"
+    ],
+    "keywords": {
+     "scenario": "ScenarioId"
+    },
+    "relation": {
+     "kind": "scoped-unowned",
+     "ends": [
+      {
+       "col": "ScenarioId",
+       "subject": "aaa.scenarios",
+       "kind": "unowned"
+      },
+      {
+       "col": "PaymentAccountId",
+       "subject": "fin.payment-accounts",
+       "kind": "scoped"
+      }
+     ],
+     "windowed": false,
+     "scheduled": false
+    }
+   }
+  }
+ },
+ "fin.stored-value-accounts": {
+  "subject": "fin.stored-value-accounts",
+  "namespace": "fin",
+  "modelled": true,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "core",
+  "ownership": "identity-owned",
+  "references": [
+   "aaa.entity-profile",
+   "aaa.user-info",
+   "fin.payment-accounts"
+  ],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "H_FIN_StoredValueAccounts",
+    "references": [
+     "aaa.entity-profile",
+     "aaa.user-info",
+     "fin.payment-accounts"
+    ],
+    "modelled": true,
+    "class": "ICT",
+    "flavor": "AttributeICT",
+    "ownership": "identity-owned",
+    "owners": [
+     {
+      "col": "EntityId",
+      "kind": "eic",
+      "level": "legal",
+      "guaranteed": true
+     },
+     {
+      "col": "UserId",
+      "kind": "eic",
+      "level": "personal",
+      "guaranteed": true
+     }
+    ],
+    "parents": [
+     "fin.payment-accounts"
+    ],
+    "keywords": {},
+    "history": [
+     "H_FIN_StoredValueAccountsLog"
+    ]
+   }
+  }
+ },
+ "hubdistributors": {
+  "subject": "hubdistributors",
+  "namespace": "host",
+  "modelled": true,
+  "trust": null,
+  "homes": "master-replica",
+  "master": "gd",
+  "lead": "gd",
+  "ownership": "relation",
+  "writable": {
+   "gd": [
+    "Set"
+   ]
+  },
+  "references": [
+   "distributors",
+   "hubs"
+  ],
+  "sources": {
+   "core": {
+    "home": "replica",
+    "table": "H_Synced_HUBDistributors",
+    "references": [
+     "distributors",
+     "hubs"
+    ],
+    "modelled": true,
+    "class": "bridge",
+    "ownership": "relation",
+    "owners": [
+     {
+      "col": "DistributorId",
+      "kind": "aic",
+      "act": 3,
+      "subject": "distributors",
+      "guaranteed": true
+     },
+     {
+      "col": "HUBId",
+      "kind": "aic",
+      "act": 2,
+      "subject": "hubs",
+      "guaranteed": true
+     }
+    ],
+    "keywords": {
+     "deleted": "RecordDeleted",
+     "from": "IssuedDate",
+     "schedule": "ScheduleId",
+     "to": "ExpiryDate"
+    },
+    "relation": {
+     "kind": "actor-actor",
+     "ends": [
+      {
+       "col": "DistributorId",
+       "subject": "distributors",
+       "kind": "actor",
+       "act": 3
+      },
+      {
+       "col": "HUBId",
+       "subject": "hubs",
+       "kind": "actor",
+       "act": 2
+      }
+     ],
+     "high": 2,
+     "low": 3,
+     "windowed": true,
+     "scheduled": true
+    }
+   },
+   "gd": {
+    "home": "master",
+    "table": "H_HUBDistributors",
+    "references": [
+     "distributors",
+     "hubs"
+    ],
+    "modelled": true,
+    "class": "bridge",
+    "ownership": "relation",
+    "owners": [
+     {
+      "col": "DistributorId",
+      "kind": "aic",
+      "act": 3,
+      "subject": "distributors",
+      "guaranteed": true
+     },
+     {
+      "col": "HUBId",
+      "kind": "aic",
+      "act": 2,
+      "subject": "hubs",
+      "guaranteed": true
+     }
+    ],
+    "keywords": {
+     "deleted": "RecordDeleted",
+     "from": "IssuedDate",
+     "schedule": "ScheduleId",
+     "to": "ExpiryDate"
+    },
+    "history": [
+     "H_HUBDistributorsLog"
+    ],
+    "relation": {
+     "kind": "actor-actor",
+     "ends": [
+      {
+       "col": "DistributorId",
+       "subject": "distributors",
+       "kind": "actor",
+       "act": 3
+      },
+      {
+       "col": "HUBId",
+       "subject": "hubs",
+       "kind": "actor",
+       "act": 2
+      }
+     ],
+     "high": 2,
+     "low": 3,
+     "windowed": true,
+     "scheduled": true
+    },
+    "apiWrites": [
+     "Set"
+    ]
+   }
+  }
+ },
+ "hubs": {
+  "subject": "hubs",
+  "namespace": "host",
+  "modelled": true,
+  "trust": null,
+  "homes": "master-replica",
+  "master": "gd",
+  "lead": "gd",
+  "ownership": "act-roster",
+  "writable": {
+   "gd": [
+    "Set"
+   ]
+  },
+  "references": [
+   "aaa.entity-profile"
+  ],
+  "sources": {
+   "core": {
+    "home": "replica",
+    "table": "H_Synced_HUBs",
+    "references": [
+     "aaa.entity-profile"
+    ],
+    "modelled": true,
+    "class": "ICT",
+    "flavor": "AttributeICT",
+    "ownership": "act-roster",
+    "owners": [
+     {
+      "col": "EntityId",
+      "kind": "eic",
+      "level": "legal",
+      "guaranteed": true
+     }
+    ],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    }
+   },
+   "gd": {
+    "home": "master",
+    "table": "H_HUBs",
+    "references": [
+     "aaa.entity-profile"
+    ],
+    "modelled": true,
+    "class": "ICT",
+    "flavor": "AttributeICT",
+    "ownership": "act-roster",
+    "owners": [
+     {
+      "col": "EntityId",
+      "kind": "eic",
+      "level": "legal",
+      "guaranteed": true
+     }
+    ],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    },
+    "apiWrites": [
+     "Set"
+    ]
+   }
+  },
+  "rosterOf": {
+   "core": [
+    2
+   ],
+   "gd": [
+    2
+   ]
+  }
+ },
+ "notification-queue": {
+  "subject": "notification-queue",
+  "namespace": "host",
+  "modelled": true,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "ntf",
+  "ownership": "identity-owned",
+  "writable": {
+   "ntf": [
+    "Set"
+   ]
+  },
+  "references": [
+   "aaa.entity-profile",
+   "aaa.user-info",
+   "notification-requests"
+  ],
+  "sources": {
+   "ntf": {
+    "home": "provincial",
+    "table": "H_NotificationQueue",
+    "references": [
+     "aaa.entity-profile",
+     "aaa.user-info",
+     "notification-requests"
+    ],
+    "modelled": true,
+    "class": "ICT",
+    "flavor": "AttributeICT",
+    "ownership": "identity-owned",
+    "owners": [
+     {
+      "col": "EntityId",
+      "kind": "eic",
+      "level": "legal",
+      "guaranteed": false
+     },
+     {
+      "col": "UserId",
+      "kind": "eic",
+      "level": "personal",
+      "guaranteed": false
+     }
+    ],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    },
+    "apiWrites": [
+     "Set"
+    ]
+   }
+  }
+ },
+ "notification-requests": {
+  "subject": "notification-requests",
+  "namespace": "host",
+  "modelled": true,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "ntf",
+  "ownership": "catalog",
+  "writable": {
+   "ntf": [
+    "Set"
+   ]
+  },
+  "references": [],
+  "sources": {
+   "ntf": {
+    "home": "provincial",
+    "table": "H_NotificationRequests",
+    "references": [],
+    "modelled": true,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    },
+    "apiWrites": [
+     "Set"
+    ]
+   }
+  }
+ },
+ "notification-retry-log": {
+  "subject": "notification-retry-log",
+  "namespace": "host",
+  "modelled": true,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "ntf",
+  "ownership": "child",
+  "writable": {
+   "ntf": [
+    "Set"
+   ]
+  },
+  "references": [
+   "notification-queue"
+  ],
+  "sources": {
+   "ntf": {
+    "home": "provincial",
+    "table": "H_NotificationRetryLog",
+    "references": [
+     "notification-queue"
+    ],
+    "modelled": true,
+    "class": "NAT",
+    "ownership": "child",
+    "owners": [],
+    "parents": [
+     "notification-queue"
+    ],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    },
+    "apiWrites": [
+     "Set"
+    ]
+   }
+  }
+ },
+ "notification-template-settings": {
+  "subject": "notification-template-settings",
+  "namespace": "host",
+  "modelled": true,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "ntf",
+  "ownership": "catalog",
+  "writable": {
+   "ntf": [
+    "Set"
+   ]
+  },
+  "references": [],
+  "sources": {
+   "ntf": {
+    "home": "provincial",
+    "table": "H_NotificationTemplateSettings",
+    "references": [],
+    "modelled": true,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    },
+    "apiWrites": [
+     "Set"
+    ]
+   }
+  }
+ },
+ "permit-issuers": {
+  "subject": "permit-issuers",
+  "namespace": "host",
+  "modelled": true,
+  "trust": null,
+  "homes": "master-replica",
+  "master": "gd",
+  "lead": "gd",
+  "ownership": "act-roster",
+  "writable": {
+   "gd": [
+    "Set"
+   ]
+  },
+  "references": [
+   "aaa.entity-profile"
+  ],
+  "sources": {
+   "core": {
+    "home": "replica",
+    "table": "H_Synced_PermitIssuers",
+    "references": [
+     "aaa.entity-profile"
+    ],
+    "modelled": true,
+    "class": "ICT",
+    "flavor": "AttributeICT",
+    "ownership": "act-roster",
+    "owners": [
+     {
+      "col": "EntityId",
+      "kind": "eic",
+      "level": "legal",
+      "guaranteed": true
+     }
+    ],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    }
+   },
+   "gd": {
+    "home": "master",
+    "table": "H_PermitIssuers",
+    "references": [
+     "aaa.entity-profile"
+    ],
+    "modelled": true,
+    "class": "ICT",
+    "flavor": "AttributeICT",
+    "ownership": "act-roster",
+    "owners": [
+     {
+      "col": "EntityId",
+      "kind": "eic",
+      "level": "legal",
+      "guaranteed": true
+     }
+    ],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    },
+    "apiWrites": [
+     "Set"
+    ]
+   }
+  },
+  "rosterOf": {
+   "core": [
+    1
+   ],
+   "gd": [
+    1
+   ]
+  }
+ },
+ "permit-status-verifications": {
+  "subject": "permit-status-verifications",
+  "namespace": "host",
+  "modelled": true,
+  "trust": null,
+  "homes": "master-replica",
+  "master": "gd",
+  "lead": "gd",
+  "ownership": "junction",
+  "governance": "verification",
+  "writable": {
+   "gd": [
+    "Set"
+   ]
+  },
+  "references": [
+   "aaa.entity-profile",
+   "aaa.user-info",
+   "permit-statuses",
+   "request-statuses"
+  ],
+  "sources": {
+   "core": {
+    "home": "replica",
+    "table": "H_Synced_PermitStatusVerifications",
+    "references": [
+     "aaa.entity-profile",
+     "aaa.user-info",
+     "permit-statuses"
+    ],
+    "modelled": true,
+    "class": "ICT",
+    "flavor": "AttributeICT",
+    "ownership": "identity-owned",
+    "owners": [
+     {
+      "col": "ApproverEntityId",
+      "kind": "eic",
+      "level": "legal",
+      "guaranteed": false
+     },
+     {
+      "col": "ApproverUserId",
+      "kind": "eic",
+      "level": "personal",
+      "guaranteed": false
+     }
+    ],
+    "parents": [
+     "permit-statuses"
+    ],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    }
+   },
+   "gd": {
+    "home": "master",
+    "table": "H_PermitStatusVerifications",
+    "references": [
+     "permit-statuses",
+     "request-statuses"
+    ],
+    "modelled": true,
+    "class": "bridge",
+    "ownership": "junction",
+    "owners": [],
+    "parents": [
+     "permit-statuses",
+     "request-statuses"
+    ],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    },
+    "governance": "verification",
+    "relation": {
+     "kind": "scoped-scoped",
+     "ends": [
+      {
+       "col": "PermitStatusId",
+       "subject": "permit-statuses",
+       "kind": "scoped"
+      },
+      {
+       "col": "RequestStatusId",
+       "subject": "request-statuses",
+       "kind": "scoped"
+      }
+     ],
+     "windowed": false,
+     "scheduled": false
+    },
+    "apiWrites": [
+     "Set"
+    ]
+   }
+  }
+ },
+ "permit-statuses": {
+  "subject": "permit-statuses",
+  "namespace": "host",
+  "modelled": true,
+  "trust": null,
+  "homes": "master-replica",
+  "master": "gd",
+  "lead": "gd",
+  "ownership": "child",
+  "governance": "permit-status",
+  "writable": {
+   "gd": [
+    "Set"
+   ]
+  },
+  "references": [
+   "permits"
+  ],
+  "sources": {
+   "core": {
+    "home": "replica",
+    "table": "H_Synced_PermitStatuses",
+    "references": [
+     "permits"
+    ],
+    "modelled": true,
+    "class": "NAT",
+    "ownership": "child",
+    "owners": [],
+    "parents": [
+     "permits"
+    ],
+    "keywords": {
+     "deleted": "RecordDeleted",
+     "to": "ExpiryDate"
+    },
+    "governance": "permit-detail"
+   },
+   "gd": {
+    "home": "master",
+    "table": "H_PermitStatuses",
+    "references": [
+     "permits"
+    ],
+    "modelled": true,
+    "class": "NAT",
+    "ownership": "child",
+    "owners": [],
+    "parents": [
+     "permits"
+    ],
+    "keywords": {
+     "deleted": "RecordDeleted",
+     "to": "ExpiryDate"
+    },
+    "governance": "permit-status",
+    "apiWrites": [
+     "Set"
+    ]
+   }
+  }
+ },
+ "permit-type-issuers": {
+  "subject": "permit-type-issuers",
+  "namespace": "host",
+  "modelled": true,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "gd",
+  "ownership": "act-owned",
+  "writable": {
+   "gd": [
+    "Set"
+   ]
+  },
+  "references": [
+   "permit-issuers",
+   "permit-types"
+  ],
+  "sources": {
+   "gd": {
+    "home": "provincial",
+    "table": "H_PermitTypeIssuers",
+    "references": [
+     "permit-issuers",
+     "permit-types"
+    ],
+    "modelled": true,
+    "class": "ICT",
+    "flavor": "ActICT",
+    "ownership": "act-owned",
+    "owners": [
+     {
+      "col": "PermitIssuerId",
+      "kind": "aic",
+      "act": 1,
+      "subject": "permit-issuers",
+      "guaranteed": true
+     }
+    ],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    },
+    "apiWrites": [
+     "Set"
+    ]
+   }
+  }
+ },
+ "permit-types": {
+  "subject": "permit-types",
+  "namespace": "host",
+  "modelled": true,
+  "trust": null,
+  "homes": "master-replica",
+  "master": "gd",
+  "lead": "gd",
+  "ownership": "catalog",
+  "governance": "permit-type",
+  "writable": {
+   "gd": [
+    "Set"
+   ]
+  },
+  "references": [],
+  "sources": {
+   "core": {
+    "home": "replica",
+    "table": "H_Synced_PermitTypes",
+    "references": [],
+    "modelled": true,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    },
+    "governance": "permit-type"
+   },
+   "gd": {
+    "home": "master",
+    "table": "H_PermitTypes",
+    "references": [],
+    "modelled": true,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    },
+    "governance": "permit-type",
+    "apiWrites": [
+     "Set"
+    ]
+   }
+  }
+ },
+ "permits": {
+  "subject": "permits",
+  "namespace": "host",
+  "modelled": true,
+  "trust": null,
+  "homes": "master-replica",
+  "master": "gd",
+  "lead": "gd",
+  "ownership": "multi-act",
+  "governance": "permit",
+  "writable": {
+   "gd": [
+    "Set"
+   ]
+  },
+  "references": [
+   "aaa.entity-profile",
+   "aaa.user-info",
+   "cvos",
+   "distributors",
+   "drivers",
+   "hubs",
+   "permit-issuers",
+   "permit-types",
+   "vehicle-profile"
+  ],
+  "sources": {
+   "core": {
+    "home": "replica",
+    "table": "H_Synced_Permits",
+    "references": [
+     "cvos",
+     "distributors",
+     "drivers",
+     "hubs",
+     "permit-issuers",
+     "permit-types",
+     "vehicle-profile"
+    ],
+    "modelled": true,
+    "class": "PT",
+    "flavor": "APT",
+    "ownership": "multi-act",
+    "owners": [
+     {
+      "col": "CVOId",
+      "kind": "aic",
+      "act": 4,
+      "subject": "cvos",
+      "guaranteed": true
+     },
+     {
+      "col": "DistributorId",
+      "kind": "aic",
+      "act": 3,
+      "subject": "distributors",
+      "guaranteed": true
+     },
+     {
+      "col": "DriverId",
+      "kind": "aic",
+      "act": 7,
+      "subject": "drivers",
+      "guaranteed": true
+     },
+     {
+      "col": "HUBId",
+      "kind": "aic",
+      "act": 2,
+      "subject": "hubs",
+      "guaranteed": true
+     },
+     {
+      "col": "PermitIssuerId",
+      "kind": "aic",
+      "act": 1,
+      "subject": "permit-issuers",
+      "guaranteed": true
+     },
+     {
+      "col": "VehicleId",
+      "kind": "aic",
+      "act": 6,
+      "subject": "vehicle-profile",
+      "guaranteed": true
+     }
+    ],
+    "keywords": {
+     "deleted": "RecordDeleted",
+     "from": "IssuedDate"
+    },
+    "governance": "permit",
+    "permit": {
+     "holders": [
+      2,
+      3,
+      4,
+      6,
+      7
+     ],
+     "issuers": [
+      1
+     ]
+    }
+   },
+   "gd": {
+    "home": "master",
+    "table": "H_Permits",
+    "references": [
+     "aaa.entity-profile",
+     "aaa.user-info",
+     "cvos",
+     "distributors",
+     "drivers",
+     "hubs",
+     "permit-issuers",
+     "permit-types",
+     "vehicle-profile"
+    ],
+    "modelled": true,
+    "class": "PT",
+    "flavor": "APT",
+    "ownership": "multi-act",
+    "owners": [
+     {
+      "col": "CVOId",
+      "kind": "aic",
+      "act": 4,
+      "subject": "cvos",
+      "guaranteed": false
+     },
+     {
+      "col": "DistributorId",
+      "kind": "aic",
+      "act": 3,
+      "subject": "distributors",
+      "guaranteed": false
+     },
+     {
+      "col": "DriverId",
+      "kind": "aic",
+      "act": 7,
+      "subject": "drivers",
+      "guaranteed": false
+     },
+     {
+      "col": "EntityId",
+      "kind": "arc",
+      "level": "legal",
+      "guaranteed": false
+     },
+     {
+      "col": "HUBId",
+      "kind": "aic",
+      "act": 2,
+      "subject": "hubs",
+      "guaranteed": false
+     },
+     {
+      "col": "PermitIssuerId",
+      "kind": "aic",
+      "act": 1,
+      "subject": "permit-issuers",
+      "guaranteed": true
+     },
+     {
+      "col": "UserId",
+      "kind": "arc",
+      "level": "personal",
+      "guaranteed": false
+     },
+     {
+      "col": "VehicleId",
+      "kind": "aic",
+      "act": 6,
+      "subject": "vehicle-profile",
+      "guaranteed": false
+     }
+    ],
+    "keywords": {
+     "act": "ActENUM",
+     "deleted": "RecordDeleted",
+     "from": "IssuedDate"
+    },
+    "governance": "permit",
+    "permit": {
+     "holders": [
+      2,
+      3,
+      4,
+      6,
+      7
+     ],
+     "issuers": [
+      1
+     ]
+    },
+    "apiWrites": [
+     "Set"
+    ]
+   }
+  }
+ },
+ "request-bases": {
+  "subject": "request-bases",
+  "namespace": "host",
+  "modelled": true,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "gd",
+  "ownership": "identity-owned",
+  "governance": "request",
+  "writable": {
+   "gd": [
+    "Set"
+   ]
+  },
+  "references": [
+   "aaa.entity-profile",
+   "aaa.scenarios",
+   "aaa.user-info"
+  ],
+  "sources": {
+   "gd": {
+    "home": "provincial",
+    "table": "H_RequestBases",
+    "references": [
+     "aaa.entity-profile",
+     "aaa.scenarios",
+     "aaa.user-info"
+    ],
+    "modelled": true,
+    "class": "ICT",
+    "flavor": "AttributeICT",
+    "ownership": "identity-owned",
+    "owners": [
+     {
+      "col": "RequesterEntityId",
+      "kind": "eic",
+      "level": "legal",
+      "guaranteed": true
+     },
+     {
+      "col": "RequesterUserId",
+      "kind": "eic",
+      "level": "personal",
+      "guaranteed": true
+     }
+    ],
+    "keywords": {
+     "deleted": "RecordDeleted",
+     "scenario": "ScenarioId"
+    },
+    "governance": "request",
+    "apiWrites": [
+     "Set"
+    ]
+   }
+  }
+ },
+ "request-statuses": {
+  "subject": "request-statuses",
+  "namespace": "host",
+  "modelled": true,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "gd",
+  "ownership": "identity-owned",
+  "governance": "request-status",
+  "writable": {
+   "gd": [
+    "Set"
+   ]
+  },
+  "references": [
+   "aaa.entity-profile",
+   "aaa.user-info",
+   "request-bases"
+  ],
+  "sources": {
+   "gd": {
+    "home": "provincial",
+    "table": "H_RequestStatuses",
+    "references": [
+     "aaa.entity-profile",
+     "aaa.user-info",
+     "request-bases"
+    ],
+    "modelled": true,
+    "class": "ICT",
+    "flavor": "AttributeICT",
+    "ownership": "identity-owned",
+    "owners": [
+     {
+      "col": "RequesteeEntityId",
+      "kind": "eic",
+      "level": "legal",
+      "guaranteed": true
+     },
+     {
+      "col": "RequesteeUserId",
+      "kind": "eic",
+      "level": "personal",
+      "guaranteed": true
+     }
+    ],
+    "parents": [
+     "request-bases"
+    ],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    },
+    "history": [
+     "H_RequestStatusesLog"
+    ],
+    "governance": "request-status",
+    "apiWrites": [
+     "Set"
+    ]
+   }
+  }
+ },
+ "restricted-service-provider-account-info": {
+  "subject": "restricted-service-provider-account-info",
+  "namespace": "host",
+  "modelled": true,
+  "trust": "info",
+  "homes": "single",
+  "master": null,
+  "lead": "core",
+  "ownership": "child",
+  "references": [
+   "service-provider-accounts"
+  ],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "H_RestrictedServiceProviderAccountInfo",
+    "references": [
+     "service-provider-accounts"
+    ],
+    "modelled": true,
+    "class": "NAT",
+    "ownership": "child",
+    "owners": [],
+    "parents": [
+     "service-provider-accounts"
+    ],
+    "keywords": {}
+   }
+  }
+ },
+ "schedule": {
+  "subject": "schedule",
+  "namespace": "host",
+  "modelled": true,
+  "trust": null,
+  "homes": "master-replica",
+  "master": "gd",
+  "lead": "gd",
+  "ownership": "catalog",
+  "references": [],
+  "sources": {
+   "core": {
+    "home": "replica",
+    "table": "H_Synced_Schedule",
+    "references": [],
+    "modelled": true,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    }
+   },
+   "gd": {
+    "home": "master",
+    "table": "H_Schedule",
+    "references": [],
+    "modelled": true,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    }
+   }
+  }
+ },
+ "schedule-detail": {
+  "subject": "schedule-detail",
+  "namespace": "host",
+  "modelled": true,
+  "trust": null,
+  "homes": "master-replica",
+  "master": "gd",
+  "lead": "gd",
+  "ownership": "catalog",
+  "references": [
+   "schedule"
+  ],
+  "sources": {
+   "core": {
+    "home": "replica",
+    "table": "H_Synced_ScheduleDetail",
+    "references": [
+     "schedule"
+    ],
+    "modelled": true,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {
+     "deleted": "RecordDeleted",
+     "schedule": "ScheduleId"
+    }
+   },
+   "gd": {
+    "home": "master",
+    "table": "H_ScheduleDetail",
+    "references": [
+     "schedule"
+    ],
+    "modelled": true,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {
+     "deleted": "RecordDeleted",
+     "schedule": "ScheduleId"
+    }
+   }
+  }
+ },
+ "service-bases": {
+  "subject": "service-bases",
+  "namespace": "host",
+  "modelled": true,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "core",
+  "ownership": "catalog",
+  "references": [],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "H_ServiceBases",
+    "references": [],
+    "modelled": true,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    }
+   }
+  }
+ },
+ "service-points": {
+  "subject": "service-points",
+  "namespace": "host",
+  "modelled": true,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "core",
+  "ownership": "child",
+  "references": [
+   "actor-services",
+   "transport-geo-fence-bases"
+  ],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "H_ServicePoints",
+    "references": [
+     "actor-services",
+     "transport-geo-fence-bases"
+    ],
+    "modelled": true,
+    "class": "NAT",
+    "ownership": "child",
+    "owners": [],
+    "parents": [
+     "actor-services"
+    ],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    }
+   }
+  }
+ },
+ "service-provider-accounts": {
+  "subject": "service-provider-accounts",
+  "namespace": "host",
+  "modelled": true,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "core",
+  "ownership": "identity-owned",
+  "references": [
+   "aaa.entity-profile"
+  ],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "H_ServiceProviderAccounts",
+    "references": [
+     "aaa.entity-profile"
+    ],
+    "modelled": true,
+    "class": "ICT",
+    "flavor": "AttributeICT",
+    "ownership": "identity-owned",
+    "owners": [
+     {
+      "col": "OwnerEntityId",
+      "kind": "eic",
+      "level": "legal",
+      "guaranteed": true
+     }
+    ],
+    "keywords": {}
+   }
+  }
+ },
+ "service-request-addons": {
+  "subject": "service-request-addons",
+  "namespace": "host",
+  "modelled": true,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "core",
+  "ownership": "child",
+  "references": [
+   "service-bases",
+   "service-points",
+   "service-requests",
+   "transport-fare-calculations"
+  ],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "H_ServiceRequestAddons",
+    "references": [
+     "service-bases",
+     "service-points",
+     "service-requests",
+     "transport-fare-calculations"
+    ],
+    "modelled": true,
+    "class": "NAT",
+    "ownership": "child",
+    "owners": [],
+    "parents": [
+     "service-points",
+     "service-requests",
+     "transport-fare-calculations"
+    ],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    }
+   }
+  }
+ },
+ "service-requests": {
+  "subject": "service-requests",
+  "namespace": "host",
+  "modelled": true,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "core",
+  "ownership": "multi-act",
+  "references": [
+   "aaa.scenarios",
+   "cvos",
+   "distributors",
+   "drivers",
+   "hubs",
+   "transport-customers",
+   "transport-fare-calculations",
+   "transport-geo-fence-bases",
+   "vehicle-profile"
+  ],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "H_ServiceRequests",
+    "references": [
+     "aaa.scenarios",
+     "cvos",
+     "distributors",
+     "drivers",
+     "hubs",
+     "transport-customers",
+     "transport-fare-calculations",
+     "transport-geo-fence-bases",
+     "vehicle-profile"
+    ],
+    "modelled": true,
+    "class": "PT",
+    "flavor": "APT",
+    "ownership": "multi-act",
+    "owners": [
+     {
+      "col": "CVOId",
+      "kind": "aic",
+      "act": 4,
+      "subject": "cvos",
+      "guaranteed": true
+     },
+     {
+      "col": "CustomerId",
+      "kind": "aic",
+      "act": 5,
+      "subject": "transport-customers",
+      "guaranteed": true
+     },
+     {
+      "col": "DistributorId",
+      "kind": "aic",
+      "act": 3,
+      "subject": "distributors",
+      "guaranteed": true
+     },
+     {
+      "col": "DriverId",
+      "kind": "aic",
+      "act": 7,
+      "subject": "drivers",
+      "guaranteed": true
+     },
+     {
+      "col": "HUBId",
+      "kind": "aic",
+      "act": 2,
+      "subject": "hubs",
+      "guaranteed": true
+     },
+     {
+      "col": "VehicleId",
+      "kind": "aic",
+      "act": 6,
+      "subject": "vehicle-profile",
+      "guaranteed": true
+     }
+    ],
+    "parents": [
+     "transport-fare-calculations"
+    ],
+    "keywords": {
+     "deleted": "RecordDeleted",
+     "scenario": "ScenarioId"
+    }
+   }
+  }
+ },
+ "service-transact-item-stages": {
+  "subject": "service-transact-item-stages",
+  "namespace": "host",
+  "modelled": true,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "core",
+  "ownership": "child",
+  "references": [
+   "service-transact-items"
+  ],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "H_ServiceTransactItemStages",
+    "references": [
+     "service-transact-items"
+    ],
+    "modelled": true,
+    "class": "NAT",
+    "ownership": "child",
+    "owners": [],
+    "parents": [
+     "service-transact-items"
+    ],
+    "keywords": {}
+   }
+  }
+ },
+ "service-transact-items": {
+  "subject": "service-transact-items",
+  "namespace": "host",
+  "modelled": true,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "core",
+  "ownership": "child",
+  "references": [
+   "service-request-addons",
+   "service-transacts",
+   "transport-req-delivery-addons",
+   "transport-req-ride-addons"
+  ],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "H_ServiceTransactItems",
+    "references": [
+     "service-request-addons",
+     "service-transacts",
+     "transport-req-delivery-addons",
+     "transport-req-ride-addons"
+    ],
+    "modelled": true,
+    "class": "NAT",
+    "ownership": "child",
+    "owners": [],
+    "parents": [
+     "service-request-addons",
+     "service-transacts",
+     "transport-req-delivery-addons",
+     "transport-req-ride-addons"
+    ],
+    "keywords": {}
+   }
+  }
+ },
+ "service-transacts": {
+  "subject": "service-transacts",
+  "namespace": "host",
+  "modelled": true,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "core",
+  "ownership": "multi-act",
+  "references": [
+   "cvos",
+   "distributors",
+   "drivers",
+   "fin.guest-transactions",
+   "hubs",
+   "service-requests",
+   "transport-transacts",
+   "vehicle-profile"
+  ],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "H_ServiceTransacts",
+    "references": [
+     "cvos",
+     "distributors",
+     "drivers",
+     "fin.guest-transactions",
+     "hubs",
+     "service-requests",
+     "transport-transacts",
+     "vehicle-profile"
+    ],
+    "modelled": true,
+    "class": "PT",
+    "flavor": "APT",
+    "ownership": "multi-act",
+    "owners": [
+     {
+      "col": "CVOId",
+      "kind": "aic",
+      "act": 4,
+      "subject": "cvos",
+      "guaranteed": false
+     },
+     {
+      "col": "DistributorId",
+      "kind": "aic",
+      "act": 3,
+      "subject": "distributors",
+      "guaranteed": false
+     },
+     {
+      "col": "DriverId",
+      "kind": "aic",
+      "act": 7,
+      "subject": "drivers",
+      "guaranteed": false
+     },
+     {
+      "col": "HUBId",
+      "kind": "aic",
+      "act": 2,
+      "subject": "hubs",
+      "guaranteed": false
+     },
+     {
+      "col": "VehicleId",
+      "kind": "aic",
+      "act": 6,
+      "subject": "vehicle-profile",
+      "guaranteed": false
+     }
+    ],
+    "parents": [
+     "fin.guest-transactions",
+     "service-requests",
+     "transport-transacts"
+    ],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    }
+   }
+  }
+ },
+ "transport-batch-items": {
+  "subject": "transport-batch-items",
+  "namespace": "host",
+  "modelled": true,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "core",
+  "ownership": "child",
+  "writable": {
+   "core": [
+    "Set"
+   ]
+  },
+  "references": [
+   "transport-batches",
+   "transport-req-deliveries",
+   "transport-req-rides"
+  ],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "H_TransportBatchItems",
+    "references": [
+     "transport-batches",
+     "transport-req-deliveries",
+     "transport-req-rides"
+    ],
+    "modelled": true,
+    "class": "NAT",
+    "ownership": "child",
+    "owners": [],
+    "parents": [
+     "transport-batches",
+     "transport-req-deliveries",
+     "transport-req-rides"
+    ],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    },
+    "apiWrites": [
+     "Set"
+    ]
+   }
+  }
+ },
+ "transport-batches": {
+  "subject": "transport-batches",
+  "namespace": "host",
+  "modelled": true,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "core",
+  "ownership": "act-owned",
+  "writable": {
+   "core": [
+    "Finalize",
+    "Set",
+    "Upsert"
+   ]
+  },
+  "references": [
+   "distributors"
+  ],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "H_TransportBatches",
+    "references": [
+     "distributors"
+    ],
+    "modelled": true,
+    "class": "ICT",
+    "flavor": "ActICT",
+    "ownership": "act-owned",
+    "owners": [
+     {
+      "col": "DistributorId",
+      "kind": "aic",
+      "act": 3,
+      "subject": "distributors",
+      "guaranteed": true
+     }
+    ],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    },
+    "container": true,
+    "apiWrites": [
+     "Finalize",
+     "Set",
+     "Upsert"
+    ]
+   }
+  }
+ },
+ "transport-contact-locations": {
+  "subject": "transport-contact-locations",
+  "namespace": "host",
+  "modelled": true,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "core",
+  "ownership": "child",
+  "writable": {
+   "core": [
+    "Assign",
+    "Set"
+   ]
+  },
+  "references": [
+   "transport-contact-registry",
+   "transport-locations"
+  ],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "H_TransportContactLocations",
+    "references": [
+     "transport-contact-registry",
+     "transport-locations"
+    ],
+    "modelled": true,
+    "class": "NAT",
+    "ownership": "child",
+    "owners": [],
+    "parents": [
+     "transport-contact-registry"
+    ],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    },
+    "apiWrites": [
+     "Assign",
+     "Set"
+    ]
+   }
+  }
+ },
+ "transport-contact-registry": {
+  "subject": "transport-contact-registry",
+  "namespace": "host",
+  "modelled": true,
+  "trust": "registry",
+  "homes": "single",
+  "master": null,
+  "lead": "core",
+  "ownership": "identity-owned",
+  "writable": {
+   "core": [
+    "Register",
+    "Set"
+   ]
+  },
+  "references": [
+   "aaa.entity-profile",
+   "aaa.user-info",
+   "transport-locations"
+  ],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "H_TransportContactRegistry",
+    "references": [
+     "aaa.entity-profile",
+     "aaa.user-info",
+     "transport-locations"
+    ],
+    "modelled": true,
+    "class": "ICT",
+    "flavor": "AttributeICT",
+    "ownership": "identity-owned",
+    "owners": [
+     {
+      "col": "PossibleEntityId",
+      "kind": "eic",
+      "level": "legal",
+      "guaranteed": false
+     },
+     {
+      "col": "PossibleUserId",
+      "kind": "eic",
+      "level": "personal",
+      "guaranteed": false
+     }
+    ],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    },
+    "apiWrites": [
+     "Register",
+     "Set"
+    ]
+   }
+  }
+ },
+ "transport-customer-contacts": {
+  "subject": "transport-customer-contacts",
+  "namespace": "host",
+  "modelled": true,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "core",
+  "ownership": "relation",
+  "writable": {
+   "core": [
+    "Assign",
+    "Set"
+   ]
+  },
+  "references": [
+   "transport-contact-registry",
+   "transport-customers"
+  ],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "H_TransportCustomerContacts",
+    "references": [
+     "transport-contact-registry",
+     "transport-customers"
+    ],
+    "modelled": true,
+    "class": "bridge",
+    "ownership": "relation",
+    "owners": [
+     {
+      "col": "CustomerId",
+      "kind": "aic",
+      "act": 5,
+      "subject": "transport-customers",
+      "guaranteed": true
+     }
+    ],
+    "parents": [
+     "transport-contact-registry"
+    ],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    },
+    "relation": {
+     "kind": "actor-identity",
+     "ends": [
+      {
+       "col": "ContactId",
+       "subject": "transport-contact-registry",
+       "kind": "identity"
+      },
+      {
+       "col": "CustomerId",
+       "subject": "transport-customers",
+       "kind": "actor",
+       "act": 5
+      }
+     ],
+     "windowed": false,
+     "scheduled": false
+    },
+    "apiWrites": [
+     "Assign",
+     "Set"
+    ]
+   }
+  }
+ },
+ "transport-customer-master-goods": {
+  "subject": "transport-customer-master-goods",
+  "namespace": "host",
+  "modelled": true,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "core",
+  "ownership": "act-owned",
+  "writable": {
+   "core": [
+    "Set"
+   ]
+  },
+  "references": [
+   "transport-customers"
+  ],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "H_TransportCustomerMasterGoods",
+    "references": [
+     "transport-customers"
+    ],
+    "modelled": true,
+    "class": "ICT",
+    "flavor": "ActICT",
+    "ownership": "act-owned",
+    "owners": [
+     {
+      "col": "CustomerId",
+      "kind": "aic",
+      "act": 5,
+      "subject": "transport-customers",
+      "guaranteed": true
+     }
+    ],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    },
+    "apiWrites": [
+     "Set"
+    ]
+   }
+  }
+ },
+ "transport-customers": {
+  "subject": "transport-customers",
+  "namespace": "host",
+  "modelled": true,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "core",
+  "ownership": "act-roster",
+  "writable": {
+   "core": [
+    "Create",
+    "Set"
+   ]
+  },
+  "references": [
+   "aaa.entity-profile",
+   "aaa.user-info"
+  ],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "H_TransportCustomers",
+    "references": [
+     "aaa.entity-profile",
+     "aaa.user-info"
+    ],
+    "modelled": true,
+    "class": "ICT",
+    "flavor": "AttributeICT",
+    "ownership": "act-roster",
+    "owners": [
+     {
+      "col": "EntityId",
+      "kind": "eic",
+      "level": "legal",
+      "guaranteed": true
+     },
+     {
+      "col": "UserId",
+      "kind": "eic",
+      "level": "personal",
+      "guaranteed": true
+     }
+    ],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    },
+    "apiWrites": [
+     "Create",
+     "Set"
+    ]
+   }
+  },
+  "rosterOf": {
+   "core": [
+    5
+   ]
+  }
+ },
+ "transport-distributor-customers": {
+  "subject": "transport-distributor-customers",
+  "namespace": "host",
+  "modelled": true,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "core",
+  "ownership": "relation",
+  "writable": {
+   "core": [
+    "Set"
+   ]
+  },
+  "references": [
+   "distributors",
+   "transport-customers"
+  ],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "H_TransportDistributorCustomers",
+    "references": [
+     "distributors",
+     "transport-customers"
+    ],
+    "modelled": true,
+    "class": "bridge",
+    "ownership": "relation",
+    "owners": [
+     {
+      "col": "CustomerId",
+      "kind": "aic",
+      "act": 5,
+      "subject": "transport-customers",
+      "guaranteed": true
+     },
+     {
+      "col": "DistributorId",
+      "kind": "aic",
+      "act": 3,
+      "subject": "distributors",
+      "guaranteed": true
+     }
+    ],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    },
+    "relation": {
+     "kind": "actor-actor",
+     "ends": [
+      {
+       "col": "DistributorId",
+       "subject": "distributors",
+       "kind": "actor",
+       "act": 3
+      },
+      {
+       "col": "CustomerId",
+       "subject": "transport-customers",
+       "kind": "actor",
+       "act": 5
+      }
+     ],
+     "high": 3,
+     "low": 5,
+     "windowed": false,
+     "scheduled": false
+    },
+    "apiWrites": [
+     "Set"
+    ]
+   }
+  }
+ },
+ "transport-fare-authorities": {
+  "subject": "transport-fare-authorities",
+  "namespace": "host",
+  "modelled": true,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "core",
+  "ownership": "multi-act",
+  "references": [
+   "cvos",
+   "distributors",
+   "hubs"
+  ],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "H_TransportFareAuthorities",
+    "references": [
+     "cvos",
+     "distributors",
+     "hubs"
+    ],
+    "modelled": true,
+    "class": "PT",
+    "flavor": "APT",
+    "ownership": "multi-act",
+    "owners": [
+     {
+      "col": "CVOId",
+      "kind": "aic",
+      "act": 4,
+      "subject": "cvos",
+      "guaranteed": true
+     },
+     {
+      "col": "DistributorId",
+      "kind": "aic",
+      "act": 3,
+      "subject": "distributors",
+      "guaranteed": true
+     },
+     {
+      "col": "HUBId",
+      "kind": "aic",
+      "act": 2,
+      "subject": "hubs",
+      "guaranteed": true
+     }
+    ],
+    "keywords": {}
+   }
+  }
+ },
+ "transport-fare-base-inclusions": {
+  "subject": "transport-fare-base-inclusions",
+  "namespace": "host",
+  "modelled": true,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "core",
+  "ownership": "child",
+  "references": [
+   "transport-fare-authorities"
+  ],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "H_TransportFareBaseInclusions",
+    "references": [
+     "transport-fare-authorities"
+    ],
+    "modelled": true,
+    "class": "NAT",
+    "ownership": "child",
+    "owners": [],
+    "parents": [
+     "transport-fare-authorities"
+    ],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    }
+   }
+  }
+ },
+ "transport-fare-by-geo-fence": {
+  "subject": "transport-fare-by-geo-fence",
+  "namespace": "host",
+  "modelled": true,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "core",
+  "ownership": "child",
+  "writable": {
+   "core": [
+    "Set"
+   ]
+  },
+  "references": [
+   "transport-fare-calculations",
+   "transport-geo-fence-bases"
+  ],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "H_TransportFareByGeoFence",
+    "references": [
+     "transport-fare-calculations",
+     "transport-geo-fence-bases"
+    ],
+    "modelled": true,
+    "class": "NAT",
+    "ownership": "child",
+    "owners": [],
+    "parents": [
+     "transport-fare-calculations"
+    ],
+    "keywords": {},
+    "apiWrites": [
+     "Set"
+    ]
+   }
+  }
+ },
+ "transport-fare-by-zone": {
+  "subject": "transport-fare-by-zone",
+  "namespace": "host",
+  "modelled": true,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "core",
+  "ownership": "child",
+  "references": [
+   "transport-fare-calculations",
+   "transport-zone-bases"
+  ],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "H_TransportFareByZone",
+    "references": [
+     "transport-fare-calculations",
+     "transport-zone-bases"
+    ],
+    "modelled": true,
+    "class": "NAT",
+    "ownership": "child",
+    "owners": [],
+    "parents": [
+     "transport-fare-calculations"
+    ],
+    "keywords": {}
+   }
+  }
+ },
+ "transport-fare-calculations": {
+  "subject": "transport-fare-calculations",
+  "namespace": "host",
+  "modelled": true,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "core",
+  "ownership": "child",
+  "writable": {
+   "core": [
+    "Set"
+   ]
+  },
+  "references": [
+   "service-bases",
+   "transport-fare-authorities"
+  ],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "H_TransportFareCalculations",
+    "references": [
+     "service-bases",
+     "transport-fare-authorities"
+    ],
+    "modelled": true,
+    "class": "NAT",
+    "ownership": "child",
+    "owners": [],
+    "parents": [
+     "transport-fare-authorities"
+    ],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    },
+    "apiWrites": [
+     "Set"
+    ]
+   }
+  }
+ },
+ "transport-geo-fence-bases": {
+  "subject": "transport-geo-fence-bases",
+  "namespace": "host",
+  "modelled": true,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "core",
+  "ownership": "catalog",
+  "writable": {
+   "core": [
+    "Set"
+   ]
+  },
+  "references": [],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "H_TransportGeoFenceBases",
+    "references": [],
+    "modelled": true,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    },
+    "apiWrites": [
+     "Set"
+    ]
+   }
+  }
+ },
+ "transport-locations": {
+  "subject": "transport-locations",
+  "namespace": "host",
+  "modelled": true,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "core",
+  "ownership": "catalog",
+  "writable": {
+   "core": [
+    "FindOrCreate",
+    "Register",
+    "Set"
+   ]
+  },
+  "references": [],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "H_TransportLocations",
+    "references": [],
+    "modelled": true,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    },
+    "apiWrites": [
+     "FindOrCreate",
+     "Register",
+     "Set"
+    ]
+   }
+  }
+ },
+ "transport-req-deliveries": {
+  "subject": "transport-req-deliveries",
+  "namespace": "host",
+  "modelled": true,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "core",
+  "ownership": "multi-act",
+  "writable": {
+   "core": [
+    "Set"
+   ]
+  },
+  "references": [
+   "cvos",
+   "distributors",
+   "drivers",
+   "hubs",
+   "transport-contact-locations",
+   "transport-customers",
+   "transport-fare-calculations",
+   "vehicle-profile"
+  ],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "H_TransportReqDeliveries",
+    "references": [
+     "cvos",
+     "distributors",
+     "drivers",
+     "hubs",
+     "transport-contact-locations",
+     "transport-customers",
+     "transport-fare-calculations",
+     "vehicle-profile"
+    ],
+    "modelled": true,
+    "class": "PT",
+    "flavor": "APT",
+    "ownership": "multi-act",
+    "owners": [
+     {
+      "col": "CVOId",
+      "kind": "aic",
+      "act": 4,
+      "subject": "cvos",
+      "guaranteed": true
+     },
+     {
+      "col": "CustomerId",
+      "kind": "aic",
+      "act": 5,
+      "subject": "transport-customers",
+      "guaranteed": true
+     },
+     {
+      "col": "DistributorId",
+      "kind": "aic",
+      "act": 3,
+      "subject": "distributors",
+      "guaranteed": true
+     },
+     {
+      "col": "DriverId",
+      "kind": "aic",
+      "act": 7,
+      "subject": "drivers",
+      "guaranteed": true
+     },
+     {
+      "col": "HUBId",
+      "kind": "aic",
+      "act": 2,
+      "subject": "hubs",
+      "guaranteed": true
+     },
+     {
+      "col": "VehicleId",
+      "kind": "aic",
+      "act": 6,
+      "subject": "vehicle-profile",
+      "guaranteed": true
+     }
+    ],
+    "parents": [
+     "transport-contact-locations",
+     "transport-fare-calculations"
+    ],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    },
+    "history": [
+     "H_TransportReqDeliveriesLog"
+    ],
+    "apiWrites": [
+     "Set"
+    ]
+   }
+  }
+ },
+ "transport-req-delivery-addons": {
+  "subject": "transport-req-delivery-addons",
+  "namespace": "host",
+  "modelled": true,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "core",
+  "ownership": "child",
+  "writable": {
+   "core": [
+    "Set"
+   ]
+  },
+  "references": [
+   "service-bases",
+   "service-points",
+   "transport-fare-calculations",
+   "transport-req-deliveries"
+  ],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "H_TransportReqDeliveryAddons",
+    "references": [
+     "service-bases",
+     "service-points",
+     "transport-fare-calculations",
+     "transport-req-deliveries"
+    ],
+    "modelled": true,
+    "class": "NAT",
+    "ownership": "child",
+    "owners": [],
+    "parents": [
+     "service-points",
+     "transport-fare-calculations",
+     "transport-req-deliveries"
+    ],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    },
+    "apiWrites": [
+     "Set"
+    ]
+   }
+  }
+ },
+ "transport-req-delivery-goods": {
+  "subject": "transport-req-delivery-goods",
+  "namespace": "host",
+  "modelled": true,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "core",
+  "ownership": "junction",
+  "writable": {
+   "core": [
+    "Set"
+   ]
+  },
+  "references": [
+   "transport-customer-master-goods",
+   "transport-req-deliveries"
+  ],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "H_TransportReqDeliveryGoods",
+    "references": [
+     "transport-customer-master-goods",
+     "transport-req-deliveries"
+    ],
+    "modelled": true,
+    "class": "bridge",
+    "ownership": "junction",
+    "owners": [],
+    "parents": [
+     "transport-customer-master-goods",
+     "transport-req-deliveries"
+    ],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    },
+    "relation": {
+     "kind": "scoped-scoped",
+     "ends": [
+      {
+       "col": "CustomerGoodId",
+       "subject": "transport-customer-master-goods",
+       "kind": "scoped"
+      },
+      {
+       "col": "ReqDeliveryId",
+       "subject": "transport-req-deliveries",
+       "kind": "scoped"
+      }
+     ],
+     "windowed": false,
+     "scheduled": false
+    },
+    "apiWrites": [
+     "Set"
+    ]
+   }
+  }
+ },
+ "transport-req-ride-addons": {
+  "subject": "transport-req-ride-addons",
+  "namespace": "host",
+  "modelled": true,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "core",
+  "ownership": "child",
+  "writable": {
+   "core": [
+    "Assign",
+    "Set"
+   ]
+  },
+  "references": [
+   "service-bases",
+   "service-points",
+   "transport-fare-calculations",
+   "transport-req-rides"
+  ],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "H_TransportReqRideAddons",
+    "references": [
+     "service-bases",
+     "service-points",
+     "transport-fare-calculations",
+     "transport-req-rides"
+    ],
+    "modelled": true,
+    "class": "NAT",
+    "ownership": "child",
+    "owners": [],
+    "parents": [
+     "service-points",
+     "transport-fare-calculations",
+     "transport-req-rides"
+    ],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    },
+    "apiWrites": [
+     "Assign",
+     "Set"
+    ]
+   }
+  }
+ },
+ "transport-req-ride-passengers": {
+  "subject": "transport-req-ride-passengers",
+  "namespace": "host",
+  "modelled": true,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "core",
+  "ownership": "junction",
+  "writable": {
+   "core": [
+    "Assign",
+    "Set",
+    "Unassign"
+   ]
+  },
+  "references": [
+   "transport-customer-contacts",
+   "transport-req-rides"
+  ],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "H_TransportReqRidePassengers",
+    "references": [
+     "transport-customer-contacts",
+     "transport-req-rides"
+    ],
+    "modelled": true,
+    "class": "bridge",
+    "ownership": "junction",
+    "owners": [],
+    "parents": [
+     "transport-customer-contacts",
+     "transport-req-rides"
+    ],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    },
+    "relation": {
+     "kind": "scoped-scoped",
+     "ends": [
+      {
+       "col": "PassengerId",
+       "subject": "transport-customer-contacts",
+       "kind": "scoped"
+      },
+      {
+       "col": "ReqRideId",
+       "subject": "transport-req-rides",
+       "kind": "scoped"
+      }
+     ],
+     "windowed": false,
+     "scheduled": false
+    },
+    "apiWrites": [
+     "Assign",
+     "Set",
+     "Unassign"
+    ]
+   }
+  }
+ },
+ "transport-req-rides": {
+  "subject": "transport-req-rides",
+  "namespace": "host",
+  "modelled": true,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "core",
+  "ownership": "multi-act",
+  "writable": {
+   "core": [
+    "Set"
+   ]
+  },
+  "references": [
+   "cvos",
+   "distributors",
+   "drivers",
+   "hubs",
+   "transport-contact-locations",
+   "transport-customers",
+   "transport-fare-calculations",
+   "vehicle-profile"
+  ],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "H_TransportReqRides",
+    "references": [
+     "cvos",
+     "distributors",
+     "drivers",
+     "hubs",
+     "transport-contact-locations",
+     "transport-customers",
+     "transport-fare-calculations",
+     "vehicle-profile"
+    ],
+    "modelled": true,
+    "class": "PT",
+    "flavor": "APT",
+    "ownership": "multi-act",
+    "owners": [
+     {
+      "col": "CVOId",
+      "kind": "aic",
+      "act": 4,
+      "subject": "cvos",
+      "guaranteed": true
+     },
+     {
+      "col": "CustomerId",
+      "kind": "aic",
+      "act": 5,
+      "subject": "transport-customers",
+      "guaranteed": true
+     },
+     {
+      "col": "DistributorId",
+      "kind": "aic",
+      "act": 3,
+      "subject": "distributors",
+      "guaranteed": true
+     },
+     {
+      "col": "DriverId",
+      "kind": "aic",
+      "act": 7,
+      "subject": "drivers",
+      "guaranteed": true
+     },
+     {
+      "col": "HUBId",
+      "kind": "aic",
+      "act": 2,
+      "subject": "hubs",
+      "guaranteed": true
+     },
+     {
+      "col": "VehicleId",
+      "kind": "aic",
+      "act": 6,
+      "subject": "vehicle-profile",
+      "guaranteed": true
+     }
+    ],
+    "parents": [
+     "transport-contact-locations",
+     "transport-fare-calculations"
+    ],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    },
+    "history": [
+     "H_TransportReqRidesLog"
+    ],
+    "apiWrites": [
+     "Set"
+    ]
+   }
+  }
+ },
+ "transport-transact-item-stages": {
+  "subject": "transport-transact-item-stages",
+  "namespace": "host",
+  "modelled": true,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "core",
+  "ownership": "child",
+  "writable": {
+   "core": [
+    "Set"
+   ]
+  },
+  "references": [
+   "transport-transact-items"
+  ],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "H_TransportTransactItemStages",
+    "references": [
+     "transport-transact-items"
+    ],
+    "modelled": true,
+    "class": "NAT",
+    "ownership": "child",
+    "owners": [],
+    "parents": [
+     "transport-transact-items"
+    ],
+    "keywords": {},
+    "apiWrites": [
+     "Set"
+    ]
+   }
+  }
+ },
+ "transport-transact-items": {
+  "subject": "transport-transact-items",
+  "namespace": "host",
+  "modelled": true,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "core",
+  "ownership": "child",
+  "writable": {
+   "core": [
+    "Set"
+   ]
+  },
+  "references": [
+   "transport-batch-items",
+   "transport-transacts"
+  ],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "H_TransportTransactItems",
+    "references": [
+     "transport-batch-items",
+     "transport-transacts"
+    ],
+    "modelled": true,
+    "class": "NAT",
+    "ownership": "child",
+    "owners": [],
+    "parents": [
+     "transport-batch-items",
+     "transport-transacts"
+    ],
+    "keywords": {},
+    "apiWrites": [
+     "Set"
+    ]
+   }
+  }
+ },
+ "transport-transact-stages": {
+  "subject": "transport-transact-stages",
+  "namespace": "host",
+  "modelled": true,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "core",
+  "ownership": "child",
+  "writable": {
+   "core": [
+    "Set"
+   ]
+  },
+  "references": [
+   "transport-transacts"
+  ],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "H_TransportTransactStages",
+    "references": [
+     "transport-transacts"
+    ],
+    "modelled": true,
+    "class": "NAT",
+    "ownership": "child",
+    "owners": [],
+    "parents": [
+     "transport-transacts"
+    ],
+    "keywords": {},
+    "apiWrites": [
+     "Set"
+    ]
+   }
+  }
+ },
+ "transport-transacts": {
+  "subject": "transport-transacts",
+  "namespace": "host",
+  "modelled": true,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "core",
+  "ownership": "multi-act",
+  "writable": {
+   "core": [
+    "Set"
+   ]
+  },
+  "references": [
+   "cvos",
+   "drivers",
+   "transport-batches",
+   "transport-zone-bases",
+   "vehicle-profile"
+  ],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "H_TransportTransacts",
+    "references": [
+     "cvos",
+     "drivers",
+     "transport-batches",
+     "transport-zone-bases",
+     "vehicle-profile"
+    ],
+    "modelled": true,
+    "class": "PT",
+    "flavor": "APT",
+    "ownership": "multi-act",
+    "owners": [
+     {
+      "col": "CVOId",
+      "kind": "aic",
+      "act": 4,
+      "subject": "cvos",
+      "guaranteed": false
+     },
+     {
+      "col": "DriverId",
+      "kind": "aic",
+      "act": 7,
+      "subject": "drivers",
+      "guaranteed": false
+     },
+     {
+      "col": "VehicleId",
+      "kind": "aic",
+      "act": 6,
+      "subject": "vehicle-profile",
+      "guaranteed": false
+     }
+    ],
+    "parents": [
+     "transport-batches"
+    ],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    },
+    "apiWrites": [
+     "Set"
+    ]
+   }
+  }
+ },
+ "transport-zone-bases": {
+  "subject": "transport-zone-bases",
+  "namespace": "host",
+  "modelled": true,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "core",
+  "ownership": "catalog",
+  "references": [],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "H_TransportZoneBases",
+    "references": [],
+    "modelled": true,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    }
+   }
+  }
+ },
+ "transport-zone-geofences": {
+  "subject": "transport-zone-geofences",
+  "namespace": "host",
+  "modelled": true,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "core",
+  "ownership": "catalog",
+  "references": [
+   "transport-geo-fence-bases",
+   "transport-zone-bases"
+  ],
+  "sources": {
+   "core": {
+    "home": "provincial",
+    "table": "H_TransportZoneGeofences",
+    "references": [
+     "transport-geo-fence-bases",
+     "transport-zone-bases"
+    ],
+    "modelled": true,
+    "class": "unowned",
+    "ownership": "catalog",
+    "owners": [],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    }
+   }
+  }
+ },
+ "user-notification-settings": {
+  "subject": "user-notification-settings",
+  "namespace": "host",
+  "modelled": true,
+  "trust": null,
+  "homes": "single",
+  "master": null,
+  "lead": "ntf",
+  "ownership": "identity-owned",
+  "writable": {
+   "ntf": [
+    "Set"
+   ]
+  },
+  "references": [
+   "aaa.user-info"
+  ],
+  "sources": {
+   "ntf": {
+    "home": "provincial",
+    "table": "H_UserNotificationSettings",
+    "references": [
+     "aaa.user-info"
+    ],
+    "modelled": true,
+    "class": "ICT",
+    "flavor": "AttributeICT",
+    "ownership": "identity-owned",
+    "owners": [
+     {
+      "col": "UserId",
+      "kind": "eic",
+      "level": "personal",
+      "guaranteed": true
+     }
+    ],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    },
+    "apiWrites": [
+     "Set"
+    ]
+   }
+  }
+ },
+ "vehicle-drivers": {
+  "subject": "vehicle-drivers",
+  "namespace": "host",
+  "modelled": true,
+  "trust": null,
+  "homes": "master-replica",
+  "master": "gd",
+  "lead": "gd",
+  "ownership": "relation",
+  "writable": {
+   "gd": [
+    "Set"
+   ]
+  },
+  "references": [
+   "drivers",
+   "vehicle-profile"
+  ],
+  "sources": {
+   "core": {
+    "home": "replica",
+    "table": "H_Synced_VehicleDrivers",
+    "references": [
+     "drivers",
+     "vehicle-profile"
+    ],
+    "modelled": true,
+    "class": "bridge",
+    "ownership": "relation",
+    "owners": [
+     {
+      "col": "DriverId",
+      "kind": "aic",
+      "act": 7,
+      "subject": "drivers",
+      "guaranteed": true
+     },
+     {
+      "col": "VehicleId",
+      "kind": "aic",
+      "act": 6,
+      "subject": "vehicle-profile",
+      "guaranteed": true
+     }
+    ],
+    "keywords": {
+     "deleted": "RecordDeleted",
+     "from": "IssuedDate",
+     "schedule": "ScheduleId",
+     "to": "ExpiryDate"
+    },
+    "relation": {
+     "kind": "actor-actor",
+     "ends": [
+      {
+       "col": "DriverId",
+       "subject": "drivers",
+       "kind": "actor",
+       "act": 7
+      },
+      {
+       "col": "VehicleId",
+       "subject": "vehicle-profile",
+       "kind": "actor",
+       "act": 6
+      }
+     ],
+     "high": 6,
+     "low": 7,
+     "windowed": true,
+     "scheduled": true
+    }
+   },
+   "gd": {
+    "home": "master",
+    "table": "H_VehicleDrivers",
+    "references": [
+     "drivers",
+     "vehicle-profile"
+    ],
+    "modelled": true,
+    "class": "bridge",
+    "ownership": "relation",
+    "owners": [
+     {
+      "col": "DriverId",
+      "kind": "aic",
+      "act": 7,
+      "subject": "drivers",
+      "guaranteed": true
+     },
+     {
+      "col": "VehicleId",
+      "kind": "aic",
+      "act": 6,
+      "subject": "vehicle-profile",
+      "guaranteed": true
+     }
+    ],
+    "keywords": {
+     "deleted": "RecordDeleted",
+     "from": "IssuedDate",
+     "schedule": "ScheduleId",
+     "to": "ExpiryDate"
+    },
+    "history": [
+     "H_VehicleDriversLog"
+    ],
+    "relation": {
+     "kind": "actor-actor",
+     "ends": [
+      {
+       "col": "DriverId",
+       "subject": "drivers",
+       "kind": "actor",
+       "act": 7
+      },
+      {
+       "col": "VehicleId",
+       "subject": "vehicle-profile",
+       "kind": "actor",
+       "act": 6
+      }
+     ],
+     "high": 6,
+     "low": 7,
+     "exclusiveSide": "DriverId",
+     "windowed": true,
+     "scheduled": true
+    },
+    "apiWrites": [
+     "Set"
+    ]
+   }
+  }
+ },
+ "vehicle-features": {
+  "subject": "vehicle-features",
+  "namespace": "host",
+  "modelled": true,
+  "trust": null,
+  "homes": "master-replica",
+  "master": "gd",
+  "lead": "gd",
+  "ownership": "act-owned",
+  "writable": {
+   "gd": [
+    "Set"
+   ]
+  },
+  "references": [
+   "features",
+   "vehicle-profile"
+  ],
+  "sources": {
+   "core": {
+    "home": "replica",
+    "table": "H_Synced_VehicleFeatures",
+    "references": [
+     "features",
+     "vehicle-profile"
+    ],
+    "modelled": true,
+    "class": "ICT",
+    "flavor": "ActICT",
+    "ownership": "act-owned",
+    "owners": [
+     {
+      "col": "VehicleId",
+      "kind": "aic",
+      "act": 6,
+      "subject": "vehicle-profile",
+      "guaranteed": true
+     }
+    ],
+    "keywords": {
+     "deleted": "RecordDeleted",
+     "from": "IssuedDate",
+     "schedule": "ScheduleId",
+     "to": "ExpiryDate"
+    }
+   },
+   "gd": {
+    "home": "master",
+    "table": "H_VehicleFeatures",
+    "references": [
+     "features",
+     "vehicle-profile"
+    ],
+    "modelled": true,
+    "class": "ICT",
+    "flavor": "ActICT",
+    "ownership": "act-owned",
+    "owners": [
+     {
+      "col": "VehicleId",
+      "kind": "aic",
+      "act": 6,
+      "subject": "vehicle-profile",
+      "guaranteed": true
+     }
+    ],
+    "keywords": {
+     "deleted": "RecordDeleted",
+     "from": "IssuedDate",
+     "schedule": "ScheduleId",
+     "to": "ExpiryDate"
+    },
+    "history": [
+     "H_VehicleFeaturesLog"
+    ],
+    "apiWrites": [
+     "Set"
+    ]
+   }
+  }
+ },
+ "vehicle-profile": {
+  "subject": "vehicle-profile",
+  "namespace": "host",
+  "modelled": true,
+  "trust": "profile",
+  "homes": "master-replica",
+  "master": "gd",
+  "lead": "gd",
+  "ownership": "identity",
+  "identityLevel": "asset",
+  "writable": {
+   "gd": [
+    "Set"
+   ]
+  },
+  "references": [],
+  "sources": {
+   "core": {
+    "home": "replica",
+    "table": "H_Synced_VehicleProfile",
+    "references": [],
+    "modelled": true,
+    "class": "identity",
+    "ownership": "identity",
+    "identityLevel": "asset",
+    "owners": [],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    }
+   },
+   "gd": {
+    "home": "master",
+    "table": "H_VehicleProfile",
+    "references": [],
+    "modelled": true,
+    "class": "identity",
+    "ownership": "identity",
+    "identityLevel": "asset",
+    "owners": [],
+    "keywords": {
+     "deleted": "RecordDeleted"
+    },
+    "history": [
+     "H_VehicleProfileLog"
+    ],
+    "apiWrites": [
+     "Set"
+    ]
+   }
+  },
+  "rosterOf": {
+   "core": [
+    6
+   ],
+   "gd": [
+    6
+   ]
+  }
+ }
+}
