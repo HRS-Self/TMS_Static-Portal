@@ -69,7 +69,25 @@
   "menuNodeType": "end",
   "route": "/definitions/access/entities",
   "archetype": "managed-list",
-  "pageWorthinessBasis": "S3-1 identity (legal)"
+  "pageWorthinessBasis": "S3-1 identity (legal)",
+  "embeddedDetails": [
+   {
+    "subject": "fin.account-transaction-details",
+    "through": "fin.stored-value-accounts"
+   },
+   {
+    "subject": "notification-retry-log",
+    "through": "notification-queue"
+   },
+   {
+    "subject": "restricted-service-provider-account-info",
+    "through": "service-provider-accounts"
+   },
+   {
+    "subject": "transport-contact-locations",
+    "through": "transport-contact-registry"
+   }
+  ]
  },
  "definitions.access.users": {
   "exceptionStatus": "default",
@@ -119,7 +137,21 @@
   "menuNodeType": "end",
   "route": "/definitions/access/users",
   "archetype": "read-only-list",
-  "pageWorthinessBasis": "S3-1 identity (personal)"
+  "pageWorthinessBasis": "S3-1 identity (personal)",
+  "embeddedDetails": [
+   {
+    "subject": "fin.account-transaction-details",
+    "through": "fin.stored-value-accounts"
+   },
+   {
+    "subject": "notification-retry-log",
+    "through": "notification-queue"
+   },
+   {
+    "subject": "transport-contact-locations",
+    "through": "transport-contact-registry"
+   }
+  ]
  },
  "definitions.catalog.action-config-bases": {
   "exceptionStatus": "default",
@@ -148,11 +180,149 @@
   "archetype": "compact-catalog",
   "pageWorthinessBasis": "S3-7 writable catalog anchoring its namespace"
  },
- "definitions.catalog.transport-geo-fence-bases": {
+ "definitions.catalog.app-configs": {
   "exceptionStatus": "default",
   "menuSubgroup": "Catalog",
   "embeddedChildren": [],
   "embeddedSubjects": [],
+  "order": 0,
+  "origin": "derived",
+  "visibilityScope": null,
+  "subject": "app-configs",
+  "primarySubject": "H_AppConfigs",
+  "sourceRecord": "H_AppConfigs",
+  "backendOwner": "core",
+  "homes": [
+   "core",
+   "gd",
+   "ntf"
+  ],
+  "surfaceKey": "definitions.catalog.app-configs",
+  "displayName": "App Configs",
+  "domainFamily": "Definition",
+  "layerScope": "catalog",
+  "shellRegion": "lower-sidebar",
+  "menuGroup": "Definitions",
+  "menuNodeType": "end",
+  "route": "/definitions/catalog/app-configs",
+  "archetype": "compact-catalog",
+  "pageWorthinessBasis": "S3-7 writable base table"
+ },
+ "definitions.catalog.features": {
+  "exceptionStatus": "default",
+  "menuSubgroup": "Catalog",
+  "embeddedChildren": [],
+  "embeddedSubjects": [],
+  "order": 0,
+  "origin": "derived",
+  "visibilityScope": null,
+  "subject": "features",
+  "primarySubject": "H_Features",
+  "sourceRecord": "H_Features",
+  "backendOwner": "gd",
+  "homes": [
+   "core",
+   "gd"
+  ],
+  "surfaceKey": "definitions.catalog.features",
+  "displayName": "Features",
+  "domainFamily": "Definition",
+  "layerScope": "catalog",
+  "shellRegion": "lower-sidebar",
+  "menuGroup": "Definitions",
+  "menuNodeType": "end",
+  "route": "/definitions/catalog/features",
+  "archetype": "compact-catalog",
+  "pageWorthinessBasis": "S3-7 writable base table"
+ },
+ "definitions.catalog.global-configs": {
+  "exceptionStatus": "default",
+  "menuSubgroup": "Catalog",
+  "embeddedChildren": [],
+  "embeddedSubjects": [],
+  "order": 0,
+  "origin": "derived",
+  "visibilityScope": null,
+  "subject": "cfg.global-configs",
+  "primarySubject": "H_CFG_GlobalConfigs",
+  "sourceRecord": "H_CFG_GlobalConfigs",
+  "backendOwner": "core",
+  "homes": [
+   "core",
+   "gd"
+  ],
+  "surfaceKey": "definitions.catalog.global-configs",
+  "displayName": "Global Configs",
+  "domainFamily": "Definition",
+  "layerScope": "catalog",
+  "shellRegion": "lower-sidebar",
+  "menuGroup": "Definitions",
+  "menuNodeType": "end",
+  "route": "/definitions/catalog/global-configs",
+  "archetype": "compact-catalog",
+  "pageWorthinessBasis": "S3-7 writable base table"
+ },
+ "definitions.catalog.notification-template-settings": {
+  "exceptionStatus": "default",
+  "menuSubgroup": "Catalog",
+  "embeddedChildren": [],
+  "embeddedSubjects": [],
+  "order": 0,
+  "origin": "derived",
+  "visibilityScope": null,
+  "subject": "notification-template-settings",
+  "primarySubject": "H_NotificationTemplateSettings",
+  "sourceRecord": "H_NotificationTemplateSettings",
+  "backendOwner": "ntf",
+  "homes": [
+   "ntf"
+  ],
+  "surfaceKey": "definitions.catalog.notification-template-settings",
+  "displayName": "Notification Template Settings",
+  "domainFamily": "Definition",
+  "layerScope": "catalog",
+  "shellRegion": "lower-sidebar",
+  "menuGroup": "Definitions",
+  "menuNodeType": "end",
+  "route": "/definitions/catalog/notification-template-settings",
+  "archetype": "compact-catalog",
+  "pageWorthinessBasis": "S3-7 writable base table"
+ },
+ "definitions.catalog.service-bases": {
+  "exceptionStatus": "default",
+  "menuSubgroup": "Catalog",
+  "embeddedChildren": [],
+  "embeddedSubjects": [],
+  "order": 0,
+  "origin": "derived",
+  "visibilityScope": null,
+  "subject": "service-bases",
+  "primarySubject": "H_ServiceBases",
+  "sourceRecord": "H_ServiceBases",
+  "backendOwner": "core",
+  "homes": [
+   "core"
+  ],
+  "surfaceKey": "definitions.catalog.service-bases",
+  "displayName": "Service Bases",
+  "domainFamily": "Definition",
+  "layerScope": "catalog",
+  "shellRegion": "lower-sidebar",
+  "menuGroup": "Definitions",
+  "menuNodeType": "end",
+  "route": "/definitions/catalog/service-bases",
+  "archetype": "compact-catalog",
+  "pageWorthinessBasis": "S3-7 writable base table"
+ },
+ "definitions.catalog.transport-geo-fence-bases": {
+  "exceptionStatus": "default",
+  "menuSubgroup": "Catalog",
+  "embeddedChildren": [
+   "H_TransportZoneGeofences"
+  ],
+  "embeddedSubjects": [
+   "transport-zone-geofences"
+  ],
   "order": 0,
   "origin": "derived",
   "visibilityScope": null,
@@ -171,14 +341,44 @@
   "menuGroup": "Definitions",
   "menuNodeType": "end",
   "route": "/definitions/catalog/transport-geo-fence-bases",
-  "archetype": "compact-catalog",
+  "archetype": "managed-list",
   "pageWorthinessBasis": "S3-7 writable catalog referenced by a surface"
  },
- "definitions.catalog.transport-zone-bases": {
+ "definitions.catalog.transport-locations": {
   "exceptionStatus": "default",
   "menuSubgroup": "Catalog",
   "embeddedChildren": [],
   "embeddedSubjects": [],
+  "order": 0,
+  "origin": "derived",
+  "visibilityScope": null,
+  "subject": "transport-locations",
+  "primarySubject": "H_TransportLocations",
+  "sourceRecord": "H_TransportLocations",
+  "backendOwner": "core",
+  "homes": [
+   "core"
+  ],
+  "surfaceKey": "definitions.catalog.transport-locations",
+  "displayName": "Transport Locations",
+  "domainFamily": "Definition",
+  "layerScope": "catalog",
+  "shellRegion": "lower-sidebar",
+  "menuGroup": "Definitions",
+  "menuNodeType": "end",
+  "route": "/definitions/catalog/transport-locations",
+  "archetype": "compact-catalog",
+  "pageWorthinessBasis": "S3-7 writable base table"
+ },
+ "definitions.catalog.transport-zone-bases": {
+  "exceptionStatus": "default",
+  "menuSubgroup": "Catalog",
+  "embeddedChildren": [
+   "H_TransportZoneGeofences"
+  ],
+  "embeddedSubjects": [
+   "transport-zone-geofences"
+  ],
   "order": 0,
   "origin": "derived",
   "visibilityScope": null,
@@ -197,7 +397,7 @@
   "menuGroup": "Definitions",
   "menuNodeType": "end",
   "route": "/definitions/catalog/transport-zone-bases",
-  "archetype": "compact-catalog",
+  "archetype": "managed-list",
   "pageWorthinessBasis": "S3-7 writable catalog referenced by a surface"
  },
  "definitions.customers": {
@@ -238,7 +438,21 @@
   "domainFamily": "Definition",
   "shellRegion": "lower-sidebar",
   "menuGroup": "Definitions",
-  "route": "/definitions/customers"
+  "route": "/definitions/customers",
+  "embeddedDetails": [
+   {
+    "subject": "driver-permit-vehicle-types",
+    "through": "permits"
+   },
+   {
+    "subject": "permit-statuses",
+    "through": "permits"
+   },
+   {
+    "subject": "service-points",
+    "through": "actor-services"
+   }
+  ]
  },
  "definitions.cvos": {
   "exceptionStatus": "default",
@@ -279,7 +493,21 @@
   "domainFamily": "Definition",
   "shellRegion": "lower-sidebar",
   "menuGroup": "Definitions",
-  "route": "/definitions/cvos"
+  "route": "/definitions/cvos",
+  "embeddedDetails": [
+   {
+    "subject": "driver-permit-vehicle-types",
+    "through": "permits"
+   },
+   {
+    "subject": "permit-statuses",
+    "through": "permits"
+   },
+   {
+    "subject": "service-points",
+    "through": "actor-services"
+   }
+  ]
  },
  "definitions.distributors": {
   "exceptionStatus": "default",
@@ -322,7 +550,21 @@
   "domainFamily": "Definition",
   "shellRegion": "lower-sidebar",
   "menuGroup": "Definitions",
-  "route": "/definitions/distributors"
+  "route": "/definitions/distributors",
+  "embeddedDetails": [
+   {
+    "subject": "driver-permit-vehicle-types",
+    "through": "permits"
+   },
+   {
+    "subject": "permit-statuses",
+    "through": "permits"
+   },
+   {
+    "subject": "service-points",
+    "through": "actor-services"
+   }
+  ]
  },
  "definitions.drivers": {
   "exceptionStatus": "default",
@@ -363,7 +605,21 @@
   "domainFamily": "Definition",
   "shellRegion": "lower-sidebar",
   "menuGroup": "Definitions",
-  "route": "/definitions/drivers"
+  "route": "/definitions/drivers",
+  "embeddedDetails": [
+   {
+    "subject": "driver-permit-vehicle-types",
+    "through": "permits"
+   },
+   {
+    "subject": "permit-statuses",
+    "through": "permits"
+   },
+   {
+    "subject": "service-points",
+    "through": "actor-services"
+   }
+  ]
  },
  "definitions.hubs": {
   "exceptionStatus": "default",
@@ -400,7 +656,21 @@
   "domainFamily": "Definition",
   "shellRegion": "lower-sidebar",
   "menuGroup": "Definitions",
-  "route": "/definitions/hubs"
+  "route": "/definitions/hubs",
+  "embeddedDetails": [
+   {
+    "subject": "driver-permit-vehicle-types",
+    "through": "permits"
+   },
+   {
+    "subject": "permit-statuses",
+    "through": "permits"
+   },
+   {
+    "subject": "service-points",
+    "through": "actor-services"
+   }
+  ]
  },
  "definitions.requests": {
   "exceptionStatus": "default",
@@ -431,6 +701,48 @@
   "route": "/definitions/requests",
   "archetype": "requests-control-plane",
   "pageWorthinessBasis": "S3-3 request-status (approval inbox)"
+ },
+ "definitions.transport-setup.fare-authorities": {
+  "exceptionStatus": "default",
+  "menuSubgroup": "Transport Setup",
+  "embeddedChildren": [
+   "H_TransportFareBaseInclusions",
+   "H_TransportFareCalculations"
+  ],
+  "embeddedSubjects": [
+   "transport-fare-base-inclusions",
+   "transport-fare-calculations"
+  ],
+  "order": 0,
+  "origin": "derived",
+  "visibilityScope": null,
+  "subject": "transport-fare-authorities",
+  "primarySubject": "H_TransportFareAuthorities",
+  "sourceRecord": "H_TransportFareAuthorities",
+  "backendOwner": "core",
+  "homes": [
+   "core"
+  ],
+  "surfaceKey": "definitions.transport-setup.fare-authorities",
+  "displayName": "Fare Authorities",
+  "domainFamily": "Definition",
+  "layerScope": "action-setup",
+  "shellRegion": "lower-sidebar",
+  "menuGroup": "Definitions",
+  "menuNodeType": "end",
+  "route": "/definitions/transport-setup/fare-authorities",
+  "archetype": "managed-list",
+  "pageWorthinessBasis": "S3-5a Action setup (pointed at, points at none)",
+  "embeddedDetails": [
+   {
+    "subject": "transport-fare-by-geo-fence",
+    "through": "transport-fare-calculations"
+   },
+   {
+    "subject": "transport-fare-by-zone",
+    "through": "transport-fare-calculations"
+   }
+  ]
  },
  "definitions.vehicles": {
   "exceptionStatus": "default",
@@ -471,7 +783,21 @@
   "domainFamily": "Definition",
   "shellRegion": "lower-sidebar",
   "menuGroup": "Definitions",
-  "route": "/definitions/vehicles"
+  "route": "/definitions/vehicles",
+  "embeddedDetails": [
+   {
+    "subject": "driver-permit-vehicle-types",
+    "through": "permits"
+   },
+   {
+    "subject": "permit-statuses",
+    "through": "permits"
+   },
+   {
+    "subject": "service-points",
+    "through": "actor-services"
+   }
+  ]
  },
  "reports": {
   "exceptionStatus": "default",
@@ -639,7 +965,17 @@
   "menuNodeType": "end",
   "route": "/system/fin/payment-accounts",
   "archetype": "read-only-list",
-  "pageWorthinessBasis": "S3-6 namespace anchor"
+  "pageWorthinessBasis": "S3-6 namespace anchor",
+  "embeddedDetails": [
+   {
+    "subject": "fin.account-hold-transactions",
+    "through": "fin.account-transactions"
+   },
+   {
+    "subject": "fin.account-transaction-details",
+    "through": "fin.stored-value-accounts"
+   }
+  ]
  },
  "system.permit-management.permit-issuers": {
   "exceptionStatus": "default",
@@ -676,7 +1012,21 @@
   "domainFamily": "System",
   "shellRegion": "lower-sidebar",
   "menuGroup": "System",
-  "route": "/system/permit-management/permit-issuers"
+  "route": "/system/permit-management/permit-issuers",
+  "embeddedDetails": [
+   {
+    "subject": "driver-permit-vehicle-types",
+    "through": "permits"
+   },
+   {
+    "subject": "permit-statuses",
+    "through": "permits"
+   },
+   {
+    "subject": "service-points",
+    "through": "actor-services"
+   }
+  ]
  },
  "system.permit-management.permit-types": {
   "exceptionStatus": "default",
@@ -749,39 +1099,6 @@
    "transport-transacts"
   ]
  },
- "transport.fare-authorities": {
-  "exceptionStatus": "default",
-  "menuSubgroup": null,
-  "embeddedChildren": [
-   "H_TransportFareBaseInclusions",
-   "H_TransportFareCalculations"
-  ],
-  "embeddedSubjects": [
-   "transport-fare-base-inclusions",
-   "transport-fare-calculations"
-  ],
-  "order": 0,
-  "origin": "derived",
-  "visibilityScope": null,
-  "subject": "transport-fare-authorities",
-  "primarySubject": "H_TransportFareAuthorities",
-  "sourceRecord": "H_TransportFareAuthorities",
-  "backendOwner": "core",
-  "homes": [
-   "core"
-  ],
-  "surfaceKey": "transport.fare-authorities",
-  "displayName": "Fare Authorities",
-  "domainFamily": "Production",
-  "layerScope": "action",
-  "shellRegion": "upper-sidebar",
-  "menuGroup": "Transport",
-  "menuNodeType": "direct",
-  "route": "/transport/fare-authorities",
-  "archetype": "production-workbench",
-  "readOnly": false,
-  "pageWorthinessBasis": "S3-5 Action record (APT, not the permit)"
- },
  "transport.mapview": {
   "exceptionStatus": "justified-exception",
   "menuSubgroup": null,
@@ -809,7 +1126,7 @@
  },
  "transport.req-deliveries": {
   "exceptionStatus": "default",
-  "menuSubgroup": null,
+  "menuSubgroup": "Reservation",
   "embeddedChildren": [
    "H_TransportBatchItems",
    "H_TransportReqDeliveryAddons",
@@ -836,7 +1153,7 @@
   "layerScope": "action",
   "shellRegion": "upper-sidebar",
   "menuGroup": "Transport",
-  "menuNodeType": "direct",
+  "menuNodeType": "end",
   "route": "/transport/req-deliveries",
   "archetype": "production-workbench",
   "readOnly": false,
@@ -850,7 +1167,7 @@
  },
  "transport.req-rides": {
   "exceptionStatus": "default",
-  "menuSubgroup": null,
+  "menuSubgroup": "Reservation",
   "embeddedChildren": [
    "H_TransportBatchItems",
    "H_TransportReqRideAddons",
@@ -877,7 +1194,7 @@
   "layerScope": "action",
   "shellRegion": "upper-sidebar",
   "menuGroup": "Transport",
-  "menuNodeType": "direct",
+  "menuNodeType": "end",
   "route": "/transport/req-rides",
   "archetype": "production-workbench",
   "readOnly": false,
@@ -889,34 +1206,9 @@
    }
   ]
  },
- "transport.reservation": {
-  "exceptionStatus": "justified-exception",
-  "menuSubgroup": null,
-  "embeddedChildren": [],
-  "embeddedSubjects": [],
-  "order": -510,
-  "origin": "manual",
-  "visibilityScope": null,
-  "subject": null,
-  "primarySubject": null,
-  "sourceRecord": null,
-  "backendOwner": null,
-  "homes": [],
-  "surfaceKey": "transport.reservation",
-  "displayName": "Reservation",
-  "domainFamily": "Production",
-  "layerScope": "manual",
-  "shellRegion": "upper-sidebar",
-  "menuGroup": "Transport",
-  "menuNodeType": "end",
-  "route": "/transport/reservation",
-  "archetype": "production-workbench",
-  "pageWorthinessBasis": "manual surface (overlay)",
-  "contractIntent": "none"
- },
  "transport.service-requests": {
   "exceptionStatus": "default",
-  "menuSubgroup": null,
+  "menuSubgroup": "Reservation",
   "embeddedChildren": [
    "H_ServiceRequestAddons"
   ],
@@ -939,7 +1231,7 @@
   "layerScope": "action",
   "shellRegion": "upper-sidebar",
   "menuGroup": "Transport",
-  "menuNodeType": "direct",
+  "menuNodeType": "end",
   "route": "/transport/service-requests",
   "archetype": "production-workbench",
   "readOnly": true,
@@ -947,7 +1239,7 @@
  },
  "transport.service-transacts": {
   "exceptionStatus": "default",
-  "menuSubgroup": null,
+  "menuSubgroup": "Transact",
   "embeddedChildren": [
    "H_ServiceTransactItems"
   ],
@@ -970,11 +1262,17 @@
   "layerScope": "action",
   "shellRegion": "upper-sidebar",
   "menuGroup": "Transport",
-  "menuNodeType": "direct",
+  "menuNodeType": "end",
   "route": "/transport/service-transacts",
   "archetype": "production-workbench",
   "readOnly": true,
-  "pageWorthinessBasis": "S3-5 Action record (APT, not the permit)"
+  "pageWorthinessBasis": "S3-5 Action record (APT, not the permit)",
+  "embeddedDetails": [
+   {
+    "subject": "service-transact-item-stages",
+    "through": "service-transact-items"
+   }
+  ]
  },
  "transport.tracking": {
   "exceptionStatus": "justified-exception",
@@ -1003,7 +1301,7 @@
  },
  "transport.transacts": {
   "exceptionStatus": "default",
-  "menuSubgroup": null,
+  "menuSubgroup": "Transact",
   "embeddedChildren": [
    "H_FIN_AccountTransactions",
    "H_TransportTransactItems",
@@ -1030,10 +1328,16 @@
   "layerScope": "action",
   "shellRegion": "upper-sidebar",
   "menuGroup": "Transport",
-  "menuNodeType": "direct",
+  "menuNodeType": "end",
   "route": "/transport/transacts",
   "archetype": "production-workbench",
   "readOnly": false,
-  "pageWorthinessBasis": "S3-5 Action record (APT, not the permit)"
+  "pageWorthinessBasis": "S3-5 Action record (APT, not the permit)",
+  "embeddedDetails": [
+   {
+    "subject": "transport-transact-item-stages",
+    "through": "transport-transact-items"
+   }
+  ]
  }
 }

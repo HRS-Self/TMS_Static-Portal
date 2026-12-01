@@ -14560,6 +14560,35 @@
    "definition": "select `x`.`CVOId` AS `CVOId`,`j`.`Id` AS `Id`,`j`.`DistributorCVOId` AS `DistributorCVOId`,`j`.`DistributorId` AS `DistributorId`,`j`.`CVOId` AS `jCVOId`,`j`.`ScheduleId` AS `ScheduleId`,`j`.`IssuedDate` AS `IssuedDate`,`j`.`ExpiryDate` AS `ExpiryDate`,`j`.`RecordKey` AS `RecordKey`,`j`.`CreatedAt_UTC` AS `CreatedAt_UTC`,`j`.`CreatedBy` AS `CreatedBy`,`j`.`ModifiedAt_UTC` AS `ModifiedAt_UTC`,`j`.`ModifiedBy` AS `ModifiedBy`,`j`.`RecordDeleted` AS `RecordDeleted` from (`HBloxTMSGD_DEV01`.`H_DistributorCVOsLog` `j` join `HBloxTMSGD_DEV01`.`H_DistributorCVOs` `x` on((`x`.`Id` = `j`.`DistributorCVOId`))) where ((0 <> `x`.`RecordDeleted`) is not true)"
   },
   {
+   "view": "Vi_SPC_CVODriverPermitVehicleTypes",
+   "cell": "Vi_SPC_CVODriverPermitVehicleTypes",
+   "modelled": false,
+   "mode": "rule",
+   "tables": [
+    "H_AAA_EntityProfile",
+    "H_DriverPermitVehicleTypes",
+    "H_Permits"
+   ],
+   "columns": [
+    "CVOId",
+    "Id",
+    "PermitId",
+    "VehicleType",
+    "RecordKey",
+    "CreatedAt_UTC",
+    "CreatedBy",
+    "ModifiedAt_UTC",
+    "ModifiedBy",
+    "RecordDeleted",
+    "PermitTitle"
+   ],
+   "unionBranches": 1,
+   "ctes": 0,
+   "groupBy": false,
+   "plainRows": true,
+   "definition": "select `x`.`CVOId` AS `CVOId`,`j`.`Id` AS `Id`,`j`.`PermitId` AS `PermitId`,`j`.`VehicleType` AS `VehicleType`,`j`.`RecordKey` AS `RecordKey`,`j`.`CreatedAt_UTC` AS `CreatedAt_UTC`,`j`.`CreatedBy` AS `CreatedBy`,`j`.`ModifiedAt_UTC` AS `ModifiedAt_UTC`,`j`.`ModifiedBy` AS `ModifiedBy`,`j`.`RecordDeleted` AS `RecordDeleted`,`h0e`.`Title` AS `PermitTitle` from (((`HBloxTMSGD_DEV01`.`H_DriverPermitVehicleTypes` `j` join `HBloxTMSGD_DEV01`.`H_Permits` `x` on((`x`.`Id` = `j`.`PermitId`))) left join `HBloxTMSGD_DEV01`.`H_Permits` `h0` on((`h0`.`Id` = `j`.`PermitId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_EntityProfile` `h0e` on((`h0e`.`Id` = `h0`.`EntityId`))) where (((0 <> `j`.`RecordDeleted`) is not true) and ((0 <> `x`.`RecordDeleted`) is not true))"
+  },
+  {
    "view": "Vi_SPC_CVODrivers",
    "cell": "Vi_SPC_CVODrivers",
    "modelled": false,
@@ -14758,6 +14787,38 @@
    "groupBy": false,
    "plainRows": true,
    "definition": "select `j`.`Id` AS `Id`,`j`.`HUBId` AS `HUBId`,`j`.`DistributorId` AS `DistributorId`,`j`.`CVOId` AS `CVOId`,`j`.`VehicleId` AS `VehicleId`,`j`.`DriverId` AS `DriverId`,`j`.`EntityId` AS `EntityId`,`j`.`UserId` AS `UserId`,`j`.`ActENUM` AS `ActENUM`,`j`.`PermitIssuerId` AS `PermitIssuerId`,`j`.`PermitTypeId` AS `PermitTypeId`,`j`.`Code` AS `Code`,`j`.`IssuedDate` AS `IssuedDate`,`j`.`RecordKey` AS `RecordKey`,`j`.`CreatedAt_UTC` AS `CreatedAt_UTC`,`j`.`CreatedBy` AS `CreatedBy`,`j`.`ModifiedAt_UTC` AS `ModifiedAt_UTC`,`j`.`ModifiedBy` AS `ModifiedBy`,`j`.`RecordDeleted` AS `RecordDeleted`,`h0e`.`Title` AS `CVOTitle`,`h1e`.`Title` AS `DistributorTitle`,`h3`.`Title` AS `EntityTitle`,`h4e`.`Title` AS `HUBTitle`,`h5e`.`Title` AS `PermitIssuerTitle`,`h6`.`Title` AS `PermitTypeTitle`,`h7`.`Firstname_fsx` AS `Firstname_fsx`,`h7`.`Lastname_fsx` AS `Lastname_fsx`,`h7`.`Username` AS `Username`,`h7`.`Email_fsx` AS `Email_fsx`,`h7`.`CellPhone_fsx` AS `CellPhone_fsx` from (((((((((((`HBloxTMSGD_DEV01`.`H_Permits` `j` left join `HBloxTMSGD_DEV01`.`H_CVOs` `h0` on((`h0`.`Id` = `j`.`CVOId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_EntityProfile` `h0e` on((`h0e`.`Id` = `h0`.`EntityId`))) left join `HBloxTMSGD_DEV01`.`H_Distributors` `h1` on((`h1`.`Id` = `j`.`DistributorId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_EntityProfile` `h1e` on((`h1e`.`Id` = `h1`.`EntityId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_EntityProfile` `h3` on((`h3`.`Id` = `j`.`EntityId`))) left join `HBloxTMSGD_DEV01`.`H_HUBs` `h4` on((`h4`.`Id` = `j`.`HUBId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_EntityProfile` `h4e` on((`h4e`.`Id` = `h4`.`EntityId`))) left join `HBloxTMSGD_DEV01`.`H_PermitIssuers` `h5` on((`h5`.`Id` = `j`.`PermitIssuerId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_EntityProfile` `h5e` on((`h5e`.`Id` = `h5`.`EntityId`))) left join `HBloxTMSGD_DEV01`.`H_PermitTypes` `h6` on((`h6`.`Id` = `j`.`PermitTypeId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_Synced_UserInfo` `h7` on((`h7`.`Id` = `j`.`UserId`))) where ((0 <> `j`.`RecordDeleted`) is not true)"
+  },
+  {
+   "view": "Vi_SPC_CVOPermitStatuses",
+   "cell": "Vi_SPC_CVOPermitStatuses",
+   "modelled": false,
+   "mode": "rule",
+   "tables": [
+    "H_AAA_EntityProfile",
+    "H_PermitStatuses",
+    "H_Permits"
+   ],
+   "columns": [
+    "CVOId",
+    "Id",
+    "PermitId",
+    "ExpiryDate",
+    "ConditionENUM",
+    "ConditionEndDate",
+    "MediaRecordKey",
+    "RecordKey",
+    "CreatedAt_UTC",
+    "CreatedBy",
+    "ModifiedAt_UTC",
+    "ModifiedBy",
+    "RecordDeleted",
+    "PermitTitle"
+   ],
+   "unionBranches": 1,
+   "ctes": 0,
+   "groupBy": false,
+   "plainRows": true,
+   "definition": "select `x`.`CVOId` AS `CVOId`,`j`.`Id` AS `Id`,`j`.`PermitId` AS `PermitId`,`j`.`ExpiryDate` AS `ExpiryDate`,`j`.`ConditionENUM` AS `ConditionENUM`,`j`.`ConditionEndDate` AS `ConditionEndDate`,`j`.`MediaRecordKey` AS `MediaRecordKey`,`j`.`RecordKey` AS `RecordKey`,`j`.`CreatedAt_UTC` AS `CreatedAt_UTC`,`j`.`CreatedBy` AS `CreatedBy`,`j`.`ModifiedAt_UTC` AS `ModifiedAt_UTC`,`j`.`ModifiedBy` AS `ModifiedBy`,`j`.`RecordDeleted` AS `RecordDeleted`,`h0e`.`Title` AS `PermitTitle` from (((`HBloxTMSGD_DEV01`.`H_PermitStatuses` `j` join `HBloxTMSGD_DEV01`.`H_Permits` `x` on((`x`.`Id` = `j`.`PermitId`))) left join `HBloxTMSGD_DEV01`.`H_Permits` `h0` on((`h0`.`Id` = `j`.`PermitId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_EntityProfile` `h0e` on((`h0e`.`Id` = `h0`.`EntityId`))) where (((0 <> `j`.`RecordDeleted`) is not true) and ((0 <> `x`.`RecordDeleted`) is not true))"
   },
   {
    "view": "Vi_SPC_CVOProfile",
@@ -14984,6 +15045,35 @@
    "groupBy": false,
    "plainRows": true,
    "definition": "select `x`.`DistributorId` AS `DistributorId`,`j`.`Id` AS `Id`,`j`.`DistributorCVOId` AS `DistributorCVOId`,`j`.`DistributorId` AS `jDistributorId`,`j`.`CVOId` AS `CVOId`,`j`.`ScheduleId` AS `ScheduleId`,`j`.`IssuedDate` AS `IssuedDate`,`j`.`ExpiryDate` AS `ExpiryDate`,`j`.`RecordKey` AS `RecordKey`,`j`.`CreatedAt_UTC` AS `CreatedAt_UTC`,`j`.`CreatedBy` AS `CreatedBy`,`j`.`ModifiedAt_UTC` AS `ModifiedAt_UTC`,`j`.`ModifiedBy` AS `ModifiedBy`,`j`.`RecordDeleted` AS `RecordDeleted` from (`HBloxTMSGD_DEV01`.`H_DistributorCVOsLog` `j` join `HBloxTMSGD_DEV01`.`H_DistributorCVOs` `x` on((`x`.`Id` = `j`.`DistributorCVOId`))) where ((0 <> `x`.`RecordDeleted`) is not true)"
+  },
+  {
+   "view": "Vi_SPC_DistributorDriverPermitVehicleTypes",
+   "cell": "Vi_SPC_DistributorDriverPermitVehicleTypes",
+   "modelled": false,
+   "mode": "rule",
+   "tables": [
+    "H_AAA_EntityProfile",
+    "H_DriverPermitVehicleTypes",
+    "H_Permits"
+   ],
+   "columns": [
+    "DistributorId",
+    "Id",
+    "PermitId",
+    "VehicleType",
+    "RecordKey",
+    "CreatedAt_UTC",
+    "CreatedBy",
+    "ModifiedAt_UTC",
+    "ModifiedBy",
+    "RecordDeleted",
+    "PermitTitle"
+   ],
+   "unionBranches": 1,
+   "ctes": 0,
+   "groupBy": false,
+   "plainRows": true,
+   "definition": "select `x`.`DistributorId` AS `DistributorId`,`j`.`Id` AS `Id`,`j`.`PermitId` AS `PermitId`,`j`.`VehicleType` AS `VehicleType`,`j`.`RecordKey` AS `RecordKey`,`j`.`CreatedAt_UTC` AS `CreatedAt_UTC`,`j`.`CreatedBy` AS `CreatedBy`,`j`.`ModifiedAt_UTC` AS `ModifiedAt_UTC`,`j`.`ModifiedBy` AS `ModifiedBy`,`j`.`RecordDeleted` AS `RecordDeleted`,`h0e`.`Title` AS `PermitTitle` from (((`HBloxTMSGD_DEV01`.`H_DriverPermitVehicleTypes` `j` join `HBloxTMSGD_DEV01`.`H_Permits` `x` on((`x`.`Id` = `j`.`PermitId`))) left join `HBloxTMSGD_DEV01`.`H_Permits` `h0` on((`h0`.`Id` = `j`.`PermitId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_EntityProfile` `h0e` on((`h0e`.`Id` = `h0`.`EntityId`))) where (((0 <> `j`.`RecordDeleted`) is not true) and ((0 <> `x`.`RecordDeleted`) is not true))"
   },
   {
    "view": "Vi_SPC_DistributorDrivers",
@@ -15243,6 +15333,38 @@
    "groupBy": false,
    "plainRows": true,
    "definition": "select `j`.`Id` AS `Id`,`j`.`HUBId` AS `HUBId`,`j`.`DistributorId` AS `DistributorId`,`j`.`CVOId` AS `CVOId`,`j`.`VehicleId` AS `VehicleId`,`j`.`DriverId` AS `DriverId`,`j`.`EntityId` AS `EntityId`,`j`.`UserId` AS `UserId`,`j`.`ActENUM` AS `ActENUM`,`j`.`PermitIssuerId` AS `PermitIssuerId`,`j`.`PermitTypeId` AS `PermitTypeId`,`j`.`Code` AS `Code`,`j`.`IssuedDate` AS `IssuedDate`,`j`.`RecordKey` AS `RecordKey`,`j`.`CreatedAt_UTC` AS `CreatedAt_UTC`,`j`.`CreatedBy` AS `CreatedBy`,`j`.`ModifiedAt_UTC` AS `ModifiedAt_UTC`,`j`.`ModifiedBy` AS `ModifiedBy`,`j`.`RecordDeleted` AS `RecordDeleted`,`h0e`.`Title` AS `CVOTitle`,`h1e`.`Title` AS `DistributorTitle`,`h3`.`Title` AS `EntityTitle`,`h4e`.`Title` AS `HUBTitle`,`h5e`.`Title` AS `PermitIssuerTitle`,`h6`.`Title` AS `PermitTypeTitle`,`h7`.`Firstname_fsx` AS `Firstname_fsx`,`h7`.`Lastname_fsx` AS `Lastname_fsx`,`h7`.`Username` AS `Username`,`h7`.`Email_fsx` AS `Email_fsx`,`h7`.`CellPhone_fsx` AS `CellPhone_fsx` from (((((((((((`HBloxTMSGD_DEV01`.`H_Permits` `j` left join `HBloxTMSGD_DEV01`.`H_CVOs` `h0` on((`h0`.`Id` = `j`.`CVOId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_EntityProfile` `h0e` on((`h0e`.`Id` = `h0`.`EntityId`))) left join `HBloxTMSGD_DEV01`.`H_Distributors` `h1` on((`h1`.`Id` = `j`.`DistributorId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_EntityProfile` `h1e` on((`h1e`.`Id` = `h1`.`EntityId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_EntityProfile` `h3` on((`h3`.`Id` = `j`.`EntityId`))) left join `HBloxTMSGD_DEV01`.`H_HUBs` `h4` on((`h4`.`Id` = `j`.`HUBId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_EntityProfile` `h4e` on((`h4e`.`Id` = `h4`.`EntityId`))) left join `HBloxTMSGD_DEV01`.`H_PermitIssuers` `h5` on((`h5`.`Id` = `j`.`PermitIssuerId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_EntityProfile` `h5e` on((`h5e`.`Id` = `h5`.`EntityId`))) left join `HBloxTMSGD_DEV01`.`H_PermitTypes` `h6` on((`h6`.`Id` = `j`.`PermitTypeId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_Synced_UserInfo` `h7` on((`h7`.`Id` = `j`.`UserId`))) where ((0 <> `j`.`RecordDeleted`) is not true)"
+  },
+  {
+   "view": "Vi_SPC_DistributorPermitStatuses",
+   "cell": "Vi_SPC_DistributorPermitStatuses",
+   "modelled": false,
+   "mode": "rule",
+   "tables": [
+    "H_AAA_EntityProfile",
+    "H_PermitStatuses",
+    "H_Permits"
+   ],
+   "columns": [
+    "DistributorId",
+    "Id",
+    "PermitId",
+    "ExpiryDate",
+    "ConditionENUM",
+    "ConditionEndDate",
+    "MediaRecordKey",
+    "RecordKey",
+    "CreatedAt_UTC",
+    "CreatedBy",
+    "ModifiedAt_UTC",
+    "ModifiedBy",
+    "RecordDeleted",
+    "PermitTitle"
+   ],
+   "unionBranches": 1,
+   "ctes": 0,
+   "groupBy": false,
+   "plainRows": true,
+   "definition": "select `x`.`DistributorId` AS `DistributorId`,`j`.`Id` AS `Id`,`j`.`PermitId` AS `PermitId`,`j`.`ExpiryDate` AS `ExpiryDate`,`j`.`ConditionENUM` AS `ConditionENUM`,`j`.`ConditionEndDate` AS `ConditionEndDate`,`j`.`MediaRecordKey` AS `MediaRecordKey`,`j`.`RecordKey` AS `RecordKey`,`j`.`CreatedAt_UTC` AS `CreatedAt_UTC`,`j`.`CreatedBy` AS `CreatedBy`,`j`.`ModifiedAt_UTC` AS `ModifiedAt_UTC`,`j`.`ModifiedBy` AS `ModifiedBy`,`j`.`RecordDeleted` AS `RecordDeleted`,`h0e`.`Title` AS `PermitTitle` from (((`HBloxTMSGD_DEV01`.`H_PermitStatuses` `j` join `HBloxTMSGD_DEV01`.`H_Permits` `x` on((`x`.`Id` = `j`.`PermitId`))) left join `HBloxTMSGD_DEV01`.`H_Permits` `h0` on((`h0`.`Id` = `j`.`PermitId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_EntityProfile` `h0e` on((`h0e`.`Id` = `h0`.`EntityId`))) where (((0 <> `j`.`RecordDeleted`) is not true) and ((0 <> `x`.`RecordDeleted`) is not true))"
   },
   {
    "view": "Vi_SPC_DistributorProfile",
@@ -15545,6 +15667,67 @@
    "definition": "select `j`.`Id` AS `Id`,`j`.`HUBId` AS `HUBId`,`j`.`DistributorId` AS `DistributorId`,`j`.`CVOId` AS `CVOId`,`j`.`VehicleId` AS `VehicleId`,`j`.`DriverId` AS `DriverId`,`j`.`EntityId` AS `EntityId`,`j`.`UserId` AS `UserId`,`j`.`ActENUM` AS `ActENUM`,`j`.`PermitIssuerId` AS `PermitIssuerId`,`j`.`PermitTypeId` AS `PermitTypeId`,`j`.`Code` AS `Code`,`j`.`IssuedDate` AS `IssuedDate`,`j`.`RecordKey` AS `RecordKey`,`j`.`CreatedAt_UTC` AS `CreatedAt_UTC`,`j`.`CreatedBy` AS `CreatedBy`,`j`.`ModifiedAt_UTC` AS `ModifiedAt_UTC`,`j`.`ModifiedBy` AS `ModifiedBy`,`j`.`RecordDeleted` AS `RecordDeleted`,`h0e`.`Title` AS `CVOTitle`,`h1e`.`Title` AS `DistributorTitle`,`h3`.`Title` AS `EntityTitle`,`h4e`.`Title` AS `HUBTitle`,`h5e`.`Title` AS `PermitIssuerTitle`,`h6`.`Title` AS `PermitTypeTitle`,`h7`.`Firstname_fsx` AS `Firstname_fsx`,`h7`.`Lastname_fsx` AS `Lastname_fsx`,`h7`.`Username` AS `Username`,`h7`.`Email_fsx` AS `Email_fsx`,`h7`.`CellPhone_fsx` AS `CellPhone_fsx` from (((((((((((`HBloxTMSGD_DEV01`.`H_Permits` `j` left join `HBloxTMSGD_DEV01`.`H_CVOs` `h0` on((`h0`.`Id` = `j`.`CVOId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_EntityProfile` `h0e` on((`h0e`.`Id` = `h0`.`EntityId`))) left join `HBloxTMSGD_DEV01`.`H_Distributors` `h1` on((`h1`.`Id` = `j`.`DistributorId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_EntityProfile` `h1e` on((`h1e`.`Id` = `h1`.`EntityId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_EntityProfile` `h3` on((`h3`.`Id` = `j`.`EntityId`))) left join `HBloxTMSGD_DEV01`.`H_HUBs` `h4` on((`h4`.`Id` = `j`.`HUBId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_EntityProfile` `h4e` on((`h4e`.`Id` = `h4`.`EntityId`))) left join `HBloxTMSGD_DEV01`.`H_PermitIssuers` `h5` on((`h5`.`Id` = `j`.`PermitIssuerId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_EntityProfile` `h5e` on((`h5e`.`Id` = `h5`.`EntityId`))) left join `HBloxTMSGD_DEV01`.`H_PermitTypes` `h6` on((`h6`.`Id` = `j`.`PermitTypeId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_Synced_UserInfo` `h7` on((`h7`.`Id` = `j`.`UserId`))) where ((0 <> `j`.`RecordDeleted`) is not true)"
   },
   {
+   "view": "Vi_SPC_DriverPermitStatuses",
+   "cell": "Vi_SPC_DriverPermitStatuses",
+   "modelled": false,
+   "mode": "rule",
+   "tables": [
+    "H_AAA_EntityProfile",
+    "H_PermitStatuses",
+    "H_Permits"
+   ],
+   "columns": [
+    "DriverId",
+    "Id",
+    "PermitId",
+    "ExpiryDate",
+    "ConditionENUM",
+    "ConditionEndDate",
+    "MediaRecordKey",
+    "RecordKey",
+    "CreatedAt_UTC",
+    "CreatedBy",
+    "ModifiedAt_UTC",
+    "ModifiedBy",
+    "RecordDeleted",
+    "PermitTitle"
+   ],
+   "unionBranches": 1,
+   "ctes": 0,
+   "groupBy": false,
+   "plainRows": true,
+   "definition": "select `x`.`DriverId` AS `DriverId`,`j`.`Id` AS `Id`,`j`.`PermitId` AS `PermitId`,`j`.`ExpiryDate` AS `ExpiryDate`,`j`.`ConditionENUM` AS `ConditionENUM`,`j`.`ConditionEndDate` AS `ConditionEndDate`,`j`.`MediaRecordKey` AS `MediaRecordKey`,`j`.`RecordKey` AS `RecordKey`,`j`.`CreatedAt_UTC` AS `CreatedAt_UTC`,`j`.`CreatedBy` AS `CreatedBy`,`j`.`ModifiedAt_UTC` AS `ModifiedAt_UTC`,`j`.`ModifiedBy` AS `ModifiedBy`,`j`.`RecordDeleted` AS `RecordDeleted`,`h0e`.`Title` AS `PermitTitle` from (((`HBloxTMSGD_DEV01`.`H_PermitStatuses` `j` join `HBloxTMSGD_DEV01`.`H_Permits` `x` on((`x`.`Id` = `j`.`PermitId`))) left join `HBloxTMSGD_DEV01`.`H_Permits` `h0` on((`h0`.`Id` = `j`.`PermitId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_EntityProfile` `h0e` on((`h0e`.`Id` = `h0`.`EntityId`))) where (((0 <> `j`.`RecordDeleted`) is not true) and ((0 <> `x`.`RecordDeleted`) is not true))"
+  },
+  {
+   "view": "Vi_SPC_DriverPermitVehicleTypes",
+   "cell": "Vi_SPC_DriverPermitVehicleTypes",
+   "modelled": false,
+   "mode": "rule",
+   "tables": [
+    "H_AAA_EntityProfile",
+    "H_DriverPermitVehicleTypes",
+    "H_Permits"
+   ],
+   "columns": [
+    "DriverId",
+    "Id",
+    "PermitId",
+    "VehicleType",
+    "RecordKey",
+    "CreatedAt_UTC",
+    "CreatedBy",
+    "ModifiedAt_UTC",
+    "ModifiedBy",
+    "RecordDeleted",
+    "PermitTitle"
+   ],
+   "unionBranches": 1,
+   "ctes": 0,
+   "groupBy": false,
+   "plainRows": true,
+   "definition": "select `x`.`DriverId` AS `DriverId`,`j`.`Id` AS `Id`,`j`.`PermitId` AS `PermitId`,`j`.`VehicleType` AS `VehicleType`,`j`.`RecordKey` AS `RecordKey`,`j`.`CreatedAt_UTC` AS `CreatedAt_UTC`,`j`.`CreatedBy` AS `CreatedBy`,`j`.`ModifiedAt_UTC` AS `ModifiedAt_UTC`,`j`.`ModifiedBy` AS `ModifiedBy`,`j`.`RecordDeleted` AS `RecordDeleted`,`h0e`.`Title` AS `PermitTitle` from (((`HBloxTMSGD_DEV01`.`H_DriverPermitVehicleTypes` `j` join `HBloxTMSGD_DEV01`.`H_Permits` `x` on((`x`.`Id` = `j`.`PermitId`))) left join `HBloxTMSGD_DEV01`.`H_Permits` `h0` on((`h0`.`Id` = `j`.`PermitId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_EntityProfile` `h0e` on((`h0e`.`Id` = `h0`.`EntityId`))) where (((0 <> `j`.`RecordDeleted`) is not true) and ((0 <> `x`.`RecordDeleted`) is not true))"
+  },
+  {
    "view": "Vi_SPC_DriverProfile",
    "cell": "Vi_SPC_DriverProfile",
    "modelled": false,
@@ -15833,6 +16016,35 @@
    "definition": "select `x`.`HUBId` AS `HUBId`,`j`.`Id` AS `Id`,`j`.`HUBDistributorId` AS `HUBDistributorId`,`j`.`DistributorId` AS `DistributorId`,`j`.`HUBId` AS `jHUBId`,`j`.`ParticipationCategory` AS `ParticipationCategory`,`j`.`ScheduleId` AS `ScheduleId`,`j`.`IssuedDate` AS `IssuedDate`,`j`.`ExpiryDate` AS `ExpiryDate`,`j`.`RecordKey` AS `RecordKey`,`j`.`CreatedAt_UTC` AS `CreatedAt_UTC`,`j`.`CreatedBy` AS `CreatedBy`,`j`.`ModifiedAt_UTC` AS `ModifiedAt_UTC`,`j`.`ModifiedBy` AS `ModifiedBy`,`j`.`RecordDeleted` AS `RecordDeleted` from (`HBloxTMSGD_DEV01`.`H_HUBDistributorsLog` `j` join `HBloxTMSGD_DEV01`.`H_HUBDistributors` `x` on((`x`.`Id` = `j`.`HUBDistributorId`))) where ((0 <> `x`.`RecordDeleted`) is not true)"
   },
   {
+   "view": "Vi_SPC_HUBDriverPermitVehicleTypes",
+   "cell": "Vi_SPC_HUBDriverPermitVehicleTypes",
+   "modelled": false,
+   "mode": "rule",
+   "tables": [
+    "H_AAA_EntityProfile",
+    "H_DriverPermitVehicleTypes",
+    "H_Permits"
+   ],
+   "columns": [
+    "HUBId",
+    "Id",
+    "PermitId",
+    "VehicleType",
+    "RecordKey",
+    "CreatedAt_UTC",
+    "CreatedBy",
+    "ModifiedAt_UTC",
+    "ModifiedBy",
+    "RecordDeleted",
+    "PermitTitle"
+   ],
+   "unionBranches": 1,
+   "ctes": 0,
+   "groupBy": false,
+   "plainRows": true,
+   "definition": "select `x`.`HUBId` AS `HUBId`,`j`.`Id` AS `Id`,`j`.`PermitId` AS `PermitId`,`j`.`VehicleType` AS `VehicleType`,`j`.`RecordKey` AS `RecordKey`,`j`.`CreatedAt_UTC` AS `CreatedAt_UTC`,`j`.`CreatedBy` AS `CreatedBy`,`j`.`ModifiedAt_UTC` AS `ModifiedAt_UTC`,`j`.`ModifiedBy` AS `ModifiedBy`,`j`.`RecordDeleted` AS `RecordDeleted`,`h0e`.`Title` AS `PermitTitle` from (((`HBloxTMSGD_DEV01`.`H_DriverPermitVehicleTypes` `j` join `HBloxTMSGD_DEV01`.`H_Permits` `x` on((`x`.`Id` = `j`.`PermitId`))) left join `HBloxTMSGD_DEV01`.`H_Permits` `h0` on((`h0`.`Id` = `j`.`PermitId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_EntityProfile` `h0e` on((`h0e`.`Id` = `h0`.`EntityId`))) where (((0 <> `j`.`RecordDeleted`) is not true) and ((0 <> `x`.`RecordDeleted`) is not true))"
+  },
+  {
    "view": "Vi_SPC_HUBListSummary",
    "cell": "Vi_SPC_HUBListSummary",
    "modelled": false,
@@ -15912,6 +16124,38 @@
    "definition": "select `j`.`Id` AS `Id`,`j`.`HUBId` AS `HUBId`,`j`.`DistributorId` AS `DistributorId`,`j`.`CVOId` AS `CVOId`,`j`.`VehicleId` AS `VehicleId`,`j`.`DriverId` AS `DriverId`,`j`.`EntityId` AS `EntityId`,`j`.`UserId` AS `UserId`,`j`.`ActENUM` AS `ActENUM`,`j`.`PermitIssuerId` AS `PermitIssuerId`,`j`.`PermitTypeId` AS `PermitTypeId`,`j`.`Code` AS `Code`,`j`.`IssuedDate` AS `IssuedDate`,`j`.`RecordKey` AS `RecordKey`,`j`.`CreatedAt_UTC` AS `CreatedAt_UTC`,`j`.`CreatedBy` AS `CreatedBy`,`j`.`ModifiedAt_UTC` AS `ModifiedAt_UTC`,`j`.`ModifiedBy` AS `ModifiedBy`,`j`.`RecordDeleted` AS `RecordDeleted`,`h0e`.`Title` AS `CVOTitle`,`h1e`.`Title` AS `DistributorTitle`,`h3`.`Title` AS `EntityTitle`,`h4e`.`Title` AS `HUBTitle`,`h5e`.`Title` AS `PermitIssuerTitle`,`h6`.`Title` AS `PermitTypeTitle`,`h7`.`Firstname_fsx` AS `Firstname_fsx`,`h7`.`Lastname_fsx` AS `Lastname_fsx`,`h7`.`Username` AS `Username`,`h7`.`Email_fsx` AS `Email_fsx`,`h7`.`CellPhone_fsx` AS `CellPhone_fsx` from (((((((((((`HBloxTMSGD_DEV01`.`H_Permits` `j` left join `HBloxTMSGD_DEV01`.`H_CVOs` `h0` on((`h0`.`Id` = `j`.`CVOId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_EntityProfile` `h0e` on((`h0e`.`Id` = `h0`.`EntityId`))) left join `HBloxTMSGD_DEV01`.`H_Distributors` `h1` on((`h1`.`Id` = `j`.`DistributorId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_EntityProfile` `h1e` on((`h1e`.`Id` = `h1`.`EntityId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_EntityProfile` `h3` on((`h3`.`Id` = `j`.`EntityId`))) left join `HBloxTMSGD_DEV01`.`H_HUBs` `h4` on((`h4`.`Id` = `j`.`HUBId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_EntityProfile` `h4e` on((`h4e`.`Id` = `h4`.`EntityId`))) left join `HBloxTMSGD_DEV01`.`H_PermitIssuers` `h5` on((`h5`.`Id` = `j`.`PermitIssuerId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_EntityProfile` `h5e` on((`h5e`.`Id` = `h5`.`EntityId`))) left join `HBloxTMSGD_DEV01`.`H_PermitTypes` `h6` on((`h6`.`Id` = `j`.`PermitTypeId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_Synced_UserInfo` `h7` on((`h7`.`Id` = `j`.`UserId`))) where ((0 <> `j`.`RecordDeleted`) is not true)"
   },
   {
+   "view": "Vi_SPC_HUBPermitStatuses",
+   "cell": "Vi_SPC_HUBPermitStatuses",
+   "modelled": false,
+   "mode": "rule",
+   "tables": [
+    "H_AAA_EntityProfile",
+    "H_PermitStatuses",
+    "H_Permits"
+   ],
+   "columns": [
+    "HUBId",
+    "Id",
+    "PermitId",
+    "ExpiryDate",
+    "ConditionENUM",
+    "ConditionEndDate",
+    "MediaRecordKey",
+    "RecordKey",
+    "CreatedAt_UTC",
+    "CreatedBy",
+    "ModifiedAt_UTC",
+    "ModifiedBy",
+    "RecordDeleted",
+    "PermitTitle"
+   ],
+   "unionBranches": 1,
+   "ctes": 0,
+   "groupBy": false,
+   "plainRows": true,
+   "definition": "select `x`.`HUBId` AS `HUBId`,`j`.`Id` AS `Id`,`j`.`PermitId` AS `PermitId`,`j`.`ExpiryDate` AS `ExpiryDate`,`j`.`ConditionENUM` AS `ConditionENUM`,`j`.`ConditionEndDate` AS `ConditionEndDate`,`j`.`MediaRecordKey` AS `MediaRecordKey`,`j`.`RecordKey` AS `RecordKey`,`j`.`CreatedAt_UTC` AS `CreatedAt_UTC`,`j`.`CreatedBy` AS `CreatedBy`,`j`.`ModifiedAt_UTC` AS `ModifiedAt_UTC`,`j`.`ModifiedBy` AS `ModifiedBy`,`j`.`RecordDeleted` AS `RecordDeleted`,`h0e`.`Title` AS `PermitTitle` from (((`HBloxTMSGD_DEV01`.`H_PermitStatuses` `j` join `HBloxTMSGD_DEV01`.`H_Permits` `x` on((`x`.`Id` = `j`.`PermitId`))) left join `HBloxTMSGD_DEV01`.`H_Permits` `h0` on((`h0`.`Id` = `j`.`PermitId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_EntityProfile` `h0e` on((`h0e`.`Id` = `h0`.`EntityId`))) where (((0 <> `j`.`RecordDeleted`) is not true) and ((0 <> `x`.`RecordDeleted`) is not true))"
+  },
+  {
    "view": "Vi_SPC_HUBProfile",
    "cell": "Vi_SPC_HUBProfile",
    "modelled": false,
@@ -15982,6 +16226,35 @@
    "groupBy": false,
    "plainRows": true,
    "definition": "select `r`.`Id` AS `ActorId`,`j`.`Id` AS `Id`,`j`.`EntityId` AS `EntityId`,`j`.`VehicleId` AS `VehicleId`,`j`.`UserId` AS `UserId`,`j`.`ActENUM` AS `ActENUM`,`j`.`ScenarioId` AS `ScenarioId`,`j`.`ConfigBaseId` AS `ConfigBaseId`,`j`.`Value` AS `Value`,`j`.`IsOverridable` AS `IsOverridable`,`j`.`SkipsRowScoping` AS `SkipsRowScoping`,`j`.`Signature` AS `Signature`,`j`.`CreatedAt_UTC` AS `CreatedAt_UTC`,`j`.`CreatedBy` AS `CreatedBy`,`j`.`ModifiedAt_UTC` AS `ModifiedAt_UTC`,`j`.`ModifiedBy` AS `ModifiedBy`,`j`.`RecordDeleted` AS `RecordDeleted`,`h0`.`Code` AS `ConfigBaseCode`,`h1`.`Title` AS `EntityTitle`,`h2e`.`Title` AS `ScenarioTitle`,`h3`.`Firstname_fsx` AS `Firstname_fsx`,`h3`.`Lastname_fsx` AS `Lastname_fsx`,`h3`.`Username` AS `Username`,`h3`.`Email_fsx` AS `Email_fsx`,`h3`.`CellPhone_fsx` AS `CellPhone_fsx` from ((((((`HBloxTMSGD_DEV01`.`H_CFG_ActorConfigs` `j` join `HBloxTMSGD_DEV01`.`H_PermitIssuers` `r` on(((`r`.`EntityId` = `j`.`EntityId`) and (`j`.`ActENUM` = 1)))) left join `HBloxTMSGD_DEV01`.`H_CFG_ActionConfigBases` `h0` on((`h0`.`Id` = `j`.`ConfigBaseId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_EntityProfile` `h1` on((`h1`.`Id` = `j`.`EntityId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_Scenarios` `h2` on((`h2`.`Id` = `j`.`ScenarioId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_EntityProfile` `h2e` on((`h2e`.`Id` = `h2`.`ClientEntityId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_Synced_UserInfo` `h3` on((`h3`.`Id` = `j`.`UserId`))) where (((0 <> `j`.`RecordDeleted`) is not true) and ((0 <> `r`.`RecordDeleted`) is not true))"
+  },
+  {
+   "view": "Vi_SPC_PermitIssuerDriverPermitVehicleTypes",
+   "cell": "Vi_SPC_PermitIssuerDriverPermitVehicleTypes",
+   "modelled": false,
+   "mode": "rule",
+   "tables": [
+    "H_AAA_EntityProfile",
+    "H_DriverPermitVehicleTypes",
+    "H_Permits"
+   ],
+   "columns": [
+    "PermitIssuerId",
+    "Id",
+    "PermitId",
+    "VehicleType",
+    "RecordKey",
+    "CreatedAt_UTC",
+    "CreatedBy",
+    "ModifiedAt_UTC",
+    "ModifiedBy",
+    "RecordDeleted",
+    "PermitTitle"
+   ],
+   "unionBranches": 1,
+   "ctes": 0,
+   "groupBy": false,
+   "plainRows": true,
+   "definition": "select `x`.`PermitIssuerId` AS `PermitIssuerId`,`j`.`Id` AS `Id`,`j`.`PermitId` AS `PermitId`,`j`.`VehicleType` AS `VehicleType`,`j`.`RecordKey` AS `RecordKey`,`j`.`CreatedAt_UTC` AS `CreatedAt_UTC`,`j`.`CreatedBy` AS `CreatedBy`,`j`.`ModifiedAt_UTC` AS `ModifiedAt_UTC`,`j`.`ModifiedBy` AS `ModifiedBy`,`j`.`RecordDeleted` AS `RecordDeleted`,`h0e`.`Title` AS `PermitTitle` from (((`HBloxTMSGD_DEV01`.`H_DriverPermitVehicleTypes` `j` join `HBloxTMSGD_DEV01`.`H_Permits` `x` on((`x`.`Id` = `j`.`PermitId`))) left join `HBloxTMSGD_DEV01`.`H_Permits` `h0` on((`h0`.`Id` = `j`.`PermitId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_EntityProfile` `h0e` on((`h0e`.`Id` = `h0`.`EntityId`))) where (((0 <> `j`.`RecordDeleted`) is not true) and ((0 <> `x`.`RecordDeleted`) is not true))"
   },
   {
    "view": "Vi_SPC_PermitIssuerListSummary",
@@ -16061,6 +16334,38 @@
    "groupBy": false,
    "plainRows": true,
    "definition": "select `j`.`Id` AS `Id`,`j`.`HUBId` AS `HUBId`,`j`.`DistributorId` AS `DistributorId`,`j`.`CVOId` AS `CVOId`,`j`.`VehicleId` AS `VehicleId`,`j`.`DriverId` AS `DriverId`,`j`.`EntityId` AS `EntityId`,`j`.`UserId` AS `UserId`,`j`.`ActENUM` AS `ActENUM`,`j`.`PermitIssuerId` AS `PermitIssuerId`,`j`.`PermitTypeId` AS `PermitTypeId`,`j`.`Code` AS `Code`,`j`.`IssuedDate` AS `IssuedDate`,`j`.`RecordKey` AS `RecordKey`,`j`.`CreatedAt_UTC` AS `CreatedAt_UTC`,`j`.`CreatedBy` AS `CreatedBy`,`j`.`ModifiedAt_UTC` AS `ModifiedAt_UTC`,`j`.`ModifiedBy` AS `ModifiedBy`,`j`.`RecordDeleted` AS `RecordDeleted`,`h0e`.`Title` AS `CVOTitle`,`h1e`.`Title` AS `DistributorTitle`,`h3`.`Title` AS `EntityTitle`,`h4e`.`Title` AS `HUBTitle`,`h5e`.`Title` AS `PermitIssuerTitle`,`h6`.`Title` AS `PermitTypeTitle`,`h7`.`Firstname_fsx` AS `Firstname_fsx`,`h7`.`Lastname_fsx` AS `Lastname_fsx`,`h7`.`Username` AS `Username`,`h7`.`Email_fsx` AS `Email_fsx`,`h7`.`CellPhone_fsx` AS `CellPhone_fsx` from (((((((((((`HBloxTMSGD_DEV01`.`H_Permits` `j` left join `HBloxTMSGD_DEV01`.`H_CVOs` `h0` on((`h0`.`Id` = `j`.`CVOId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_EntityProfile` `h0e` on((`h0e`.`Id` = `h0`.`EntityId`))) left join `HBloxTMSGD_DEV01`.`H_Distributors` `h1` on((`h1`.`Id` = `j`.`DistributorId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_EntityProfile` `h1e` on((`h1e`.`Id` = `h1`.`EntityId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_EntityProfile` `h3` on((`h3`.`Id` = `j`.`EntityId`))) left join `HBloxTMSGD_DEV01`.`H_HUBs` `h4` on((`h4`.`Id` = `j`.`HUBId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_EntityProfile` `h4e` on((`h4e`.`Id` = `h4`.`EntityId`))) left join `HBloxTMSGD_DEV01`.`H_PermitIssuers` `h5` on((`h5`.`Id` = `j`.`PermitIssuerId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_EntityProfile` `h5e` on((`h5e`.`Id` = `h5`.`EntityId`))) left join `HBloxTMSGD_DEV01`.`H_PermitTypes` `h6` on((`h6`.`Id` = `j`.`PermitTypeId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_Synced_UserInfo` `h7` on((`h7`.`Id` = `j`.`UserId`))) where ((0 <> `j`.`RecordDeleted`) is not true)"
+  },
+  {
+   "view": "Vi_SPC_PermitIssuerPermitStatuses",
+   "cell": "Vi_SPC_PermitIssuerPermitStatuses",
+   "modelled": false,
+   "mode": "rule",
+   "tables": [
+    "H_AAA_EntityProfile",
+    "H_PermitStatuses",
+    "H_Permits"
+   ],
+   "columns": [
+    "PermitIssuerId",
+    "Id",
+    "PermitId",
+    "ExpiryDate",
+    "ConditionENUM",
+    "ConditionEndDate",
+    "MediaRecordKey",
+    "RecordKey",
+    "CreatedAt_UTC",
+    "CreatedBy",
+    "ModifiedAt_UTC",
+    "ModifiedBy",
+    "RecordDeleted",
+    "PermitTitle"
+   ],
+   "unionBranches": 1,
+   "ctes": 0,
+   "groupBy": false,
+   "plainRows": true,
+   "definition": "select `x`.`PermitIssuerId` AS `PermitIssuerId`,`j`.`Id` AS `Id`,`j`.`PermitId` AS `PermitId`,`j`.`ExpiryDate` AS `ExpiryDate`,`j`.`ConditionENUM` AS `ConditionENUM`,`j`.`ConditionEndDate` AS `ConditionEndDate`,`j`.`MediaRecordKey` AS `MediaRecordKey`,`j`.`RecordKey` AS `RecordKey`,`j`.`CreatedAt_UTC` AS `CreatedAt_UTC`,`j`.`CreatedBy` AS `CreatedBy`,`j`.`ModifiedAt_UTC` AS `ModifiedAt_UTC`,`j`.`ModifiedBy` AS `ModifiedBy`,`j`.`RecordDeleted` AS `RecordDeleted`,`h0e`.`Title` AS `PermitTitle` from (((`HBloxTMSGD_DEV01`.`H_PermitStatuses` `j` join `HBloxTMSGD_DEV01`.`H_Permits` `x` on((`x`.`Id` = `j`.`PermitId`))) left join `HBloxTMSGD_DEV01`.`H_Permits` `h0` on((`h0`.`Id` = `j`.`PermitId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_EntityProfile` `h0e` on((`h0e`.`Id` = `h0`.`EntityId`))) where (((0 <> `j`.`RecordDeleted`) is not true) and ((0 <> `x`.`RecordDeleted`) is not true))"
   },
   {
    "view": "Vi_SPC_PermitIssuerPermitTypeIssuers",
@@ -16541,6 +16846,35 @@
    "definition": "select `x`.`VehicleId` AS `VehicleId`,`j`.`Id` AS `Id`,`j`.`CVOVehicleId` AS `CVOVehicleId`,`j`.`CVOId` AS `CVOId`,`j`.`VehicleId` AS `jVehicleId`,`j`.`ScheduleId` AS `ScheduleId`,`j`.`IssuedDate` AS `IssuedDate`,`j`.`ExpiryDate` AS `ExpiryDate`,`j`.`RecordKey` AS `RecordKey`,`j`.`CreatedAt_UTC` AS `CreatedAt_UTC`,`j`.`CreatedBy` AS `CreatedBy`,`j`.`ModifiedAt_UTC` AS `ModifiedAt_UTC`,`j`.`ModifiedBy` AS `ModifiedBy`,`j`.`RecordDeleted` AS `RecordDeleted` from (`HBloxTMSGD_DEV01`.`H_CVOVehiclesLog` `j` join `HBloxTMSGD_DEV01`.`H_CVOVehicles` `x` on((`x`.`Id` = `j`.`CVOVehicleId`))) where ((0 <> `x`.`RecordDeleted`) is not true)"
   },
   {
+   "view": "Vi_SPC_VehicleDriverPermitVehicleTypes",
+   "cell": "Vi_SPC_VehicleDriverPermitVehicleTypes",
+   "modelled": false,
+   "mode": "rule",
+   "tables": [
+    "H_AAA_EntityProfile",
+    "H_DriverPermitVehicleTypes",
+    "H_Permits"
+   ],
+   "columns": [
+    "VehicleId",
+    "Id",
+    "PermitId",
+    "VehicleType",
+    "RecordKey",
+    "CreatedAt_UTC",
+    "CreatedBy",
+    "ModifiedAt_UTC",
+    "ModifiedBy",
+    "RecordDeleted",
+    "PermitTitle"
+   ],
+   "unionBranches": 1,
+   "ctes": 0,
+   "groupBy": false,
+   "plainRows": true,
+   "definition": "select `x`.`VehicleId` AS `VehicleId`,`j`.`Id` AS `Id`,`j`.`PermitId` AS `PermitId`,`j`.`VehicleType` AS `VehicleType`,`j`.`RecordKey` AS `RecordKey`,`j`.`CreatedAt_UTC` AS `CreatedAt_UTC`,`j`.`CreatedBy` AS `CreatedBy`,`j`.`ModifiedAt_UTC` AS `ModifiedAt_UTC`,`j`.`ModifiedBy` AS `ModifiedBy`,`j`.`RecordDeleted` AS `RecordDeleted`,`h0e`.`Title` AS `PermitTitle` from (((`HBloxTMSGD_DEV01`.`H_DriverPermitVehicleTypes` `j` join `HBloxTMSGD_DEV01`.`H_Permits` `x` on((`x`.`Id` = `j`.`PermitId`))) left join `HBloxTMSGD_DEV01`.`H_Permits` `h0` on((`h0`.`Id` = `j`.`PermitId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_EntityProfile` `h0e` on((`h0e`.`Id` = `h0`.`EntityId`))) where (((0 <> `j`.`RecordDeleted`) is not true) and ((0 <> `x`.`RecordDeleted`) is not true))"
+  },
+  {
    "view": "Vi_SPC_VehicleDrivers",
    "cell": "Vi_SPC_VehicleDrivers",
    "modelled": false,
@@ -16720,6 +17054,38 @@
    "groupBy": false,
    "plainRows": true,
    "definition": "select `j`.`Id` AS `Id`,`j`.`HUBId` AS `HUBId`,`j`.`DistributorId` AS `DistributorId`,`j`.`CVOId` AS `CVOId`,`j`.`VehicleId` AS `VehicleId`,`j`.`DriverId` AS `DriverId`,`j`.`EntityId` AS `EntityId`,`j`.`UserId` AS `UserId`,`j`.`ActENUM` AS `ActENUM`,`j`.`PermitIssuerId` AS `PermitIssuerId`,`j`.`PermitTypeId` AS `PermitTypeId`,`j`.`Code` AS `Code`,`j`.`IssuedDate` AS `IssuedDate`,`j`.`RecordKey` AS `RecordKey`,`j`.`CreatedAt_UTC` AS `CreatedAt_UTC`,`j`.`CreatedBy` AS `CreatedBy`,`j`.`ModifiedAt_UTC` AS `ModifiedAt_UTC`,`j`.`ModifiedBy` AS `ModifiedBy`,`j`.`RecordDeleted` AS `RecordDeleted`,`h0e`.`Title` AS `CVOTitle`,`h1e`.`Title` AS `DistributorTitle`,`h3`.`Title` AS `EntityTitle`,`h4e`.`Title` AS `HUBTitle`,`h5e`.`Title` AS `PermitIssuerTitle`,`h6`.`Title` AS `PermitTypeTitle`,`h7`.`Firstname_fsx` AS `Firstname_fsx`,`h7`.`Lastname_fsx` AS `Lastname_fsx`,`h7`.`Username` AS `Username`,`h7`.`Email_fsx` AS `Email_fsx`,`h7`.`CellPhone_fsx` AS `CellPhone_fsx` from (((((((((((`HBloxTMSGD_DEV01`.`H_Permits` `j` left join `HBloxTMSGD_DEV01`.`H_CVOs` `h0` on((`h0`.`Id` = `j`.`CVOId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_EntityProfile` `h0e` on((`h0e`.`Id` = `h0`.`EntityId`))) left join `HBloxTMSGD_DEV01`.`H_Distributors` `h1` on((`h1`.`Id` = `j`.`DistributorId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_EntityProfile` `h1e` on((`h1e`.`Id` = `h1`.`EntityId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_EntityProfile` `h3` on((`h3`.`Id` = `j`.`EntityId`))) left join `HBloxTMSGD_DEV01`.`H_HUBs` `h4` on((`h4`.`Id` = `j`.`HUBId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_EntityProfile` `h4e` on((`h4e`.`Id` = `h4`.`EntityId`))) left join `HBloxTMSGD_DEV01`.`H_PermitIssuers` `h5` on((`h5`.`Id` = `j`.`PermitIssuerId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_EntityProfile` `h5e` on((`h5e`.`Id` = `h5`.`EntityId`))) left join `HBloxTMSGD_DEV01`.`H_PermitTypes` `h6` on((`h6`.`Id` = `j`.`PermitTypeId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_Synced_UserInfo` `h7` on((`h7`.`Id` = `j`.`UserId`))) where ((0 <> `j`.`RecordDeleted`) is not true)"
+  },
+  {
+   "view": "Vi_SPC_VehiclePermitStatuses",
+   "cell": "Vi_SPC_VehiclePermitStatuses",
+   "modelled": false,
+   "mode": "rule",
+   "tables": [
+    "H_AAA_EntityProfile",
+    "H_PermitStatuses",
+    "H_Permits"
+   ],
+   "columns": [
+    "VehicleId",
+    "Id",
+    "PermitId",
+    "ExpiryDate",
+    "ConditionENUM",
+    "ConditionEndDate",
+    "MediaRecordKey",
+    "RecordKey",
+    "CreatedAt_UTC",
+    "CreatedBy",
+    "ModifiedAt_UTC",
+    "ModifiedBy",
+    "RecordDeleted",
+    "PermitTitle"
+   ],
+   "unionBranches": 1,
+   "ctes": 0,
+   "groupBy": false,
+   "plainRows": true,
+   "definition": "select `x`.`VehicleId` AS `VehicleId`,`j`.`Id` AS `Id`,`j`.`PermitId` AS `PermitId`,`j`.`ExpiryDate` AS `ExpiryDate`,`j`.`ConditionENUM` AS `ConditionENUM`,`j`.`ConditionEndDate` AS `ConditionEndDate`,`j`.`MediaRecordKey` AS `MediaRecordKey`,`j`.`RecordKey` AS `RecordKey`,`j`.`CreatedAt_UTC` AS `CreatedAt_UTC`,`j`.`CreatedBy` AS `CreatedBy`,`j`.`ModifiedAt_UTC` AS `ModifiedAt_UTC`,`j`.`ModifiedBy` AS `ModifiedBy`,`j`.`RecordDeleted` AS `RecordDeleted`,`h0e`.`Title` AS `PermitTitle` from (((`HBloxTMSGD_DEV01`.`H_PermitStatuses` `j` join `HBloxTMSGD_DEV01`.`H_Permits` `x` on((`x`.`Id` = `j`.`PermitId`))) left join `HBloxTMSGD_DEV01`.`H_Permits` `h0` on((`h0`.`Id` = `j`.`PermitId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_EntityProfile` `h0e` on((`h0e`.`Id` = `h0`.`EntityId`))) where (((0 <> `j`.`RecordDeleted`) is not true) and ((0 <> `x`.`RecordDeleted`) is not true))"
   },
   {
    "view": "Vi_SYNC_AAA_FullUserInfo",

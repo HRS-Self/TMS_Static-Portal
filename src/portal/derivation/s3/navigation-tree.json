@@ -20,52 +20,52 @@
    "key": "transport.mapview"
   },
   {
-   "name": "Reservation",
-   "route": "/transport/reservation",
-   "node": "end",
-   "key": "transport.reservation"
-  },
-  {
    "name": "Batches",
    "route": "/transport/batches",
    "node": "direct",
    "key": "transport.batches"
   },
   {
-   "name": "Deliveries",
-   "route": "/transport/req-deliveries",
-   "node": "direct",
-   "key": "transport.req-deliveries"
+   "name": "Reservation",
+   "node": "group",
+   "items": [
+    {
+     "name": "Deliveries",
+     "route": "/transport/req-deliveries",
+     "node": "end",
+     "key": "transport.req-deliveries"
+    },
+    {
+     "name": "Rides",
+     "route": "/transport/req-rides",
+     "node": "end",
+     "key": "transport.req-rides"
+    },
+    {
+     "name": "Service Requests",
+     "route": "/transport/service-requests",
+     "node": "end",
+     "key": "transport.service-requests"
+    }
+   ]
   },
   {
-   "name": "Fare Authorities",
-   "route": "/transport/fare-authorities",
-   "node": "direct",
-   "key": "transport.fare-authorities"
-  },
-  {
-   "name": "Rides",
-   "route": "/transport/req-rides",
-   "node": "direct",
-   "key": "transport.req-rides"
-  },
-  {
-   "name": "Service Requests",
-   "route": "/transport/service-requests",
-   "node": "direct",
-   "key": "transport.service-requests"
-  },
-  {
-   "name": "Service Transacts",
-   "route": "/transport/service-transacts",
-   "node": "direct",
-   "key": "transport.service-transacts"
-  },
-  {
-   "name": "Transacts",
-   "route": "/transport/transacts",
-   "node": "direct",
-   "key": "transport.transacts"
+   "name": "Transact",
+   "node": "group",
+   "items": [
+    {
+     "name": "Service Transacts",
+     "route": "/transport/service-transacts",
+     "node": "end",
+     "key": "transport.service-transacts"
+    },
+    {
+     "name": "Transacts",
+     "route": "/transport/transacts",
+     "node": "end",
+     "key": "transport.transacts"
+    }
+   ]
   },
   {
    "name": "Reports",
@@ -83,9 +83,39 @@
      "key": "definitions.catalog.action-config-bases"
     },
     {
+     "name": "App Configs",
+     "route": "/definitions/catalog/app-configs",
+     "key": "definitions.catalog.app-configs"
+    },
+    {
+     "name": "Features",
+     "route": "/definitions/catalog/features",
+     "key": "definitions.catalog.features"
+    },
+    {
+     "name": "Global Configs",
+     "route": "/definitions/catalog/global-configs",
+     "key": "definitions.catalog.global-configs"
+    },
+    {
+     "name": "Notification Template Settings",
+     "route": "/definitions/catalog/notification-template-settings",
+     "key": "definitions.catalog.notification-template-settings"
+    },
+    {
+     "name": "Service Bases",
+     "route": "/definitions/catalog/service-bases",
+     "key": "definitions.catalog.service-bases"
+    },
+    {
      "name": "Transport Geo Fence Bases",
      "route": "/definitions/catalog/transport-geo-fence-bases",
      "key": "definitions.catalog.transport-geo-fence-bases"
+    },
+    {
+     "name": "Transport Locations",
+     "route": "/definitions/catalog/transport-locations",
+     "key": "definitions.catalog.transport-locations"
     },
     {
      "name": "Transport Zone Bases",
@@ -135,6 +165,13 @@
      "name": "Users",
      "route": "/definitions/access/users",
      "key": "definitions.access.users"
+    }
+   ],
+   "Transport Setup": [
+    {
+     "name": "Fare Authorities",
+     "route": "/definitions/transport-setup/fare-authorities",
+     "key": "definitions.transport-setup.fare-authorities"
     }
    ],
    "Requests & Approvals": [

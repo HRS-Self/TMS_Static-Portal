@@ -1,26 +1,27 @@
 {
  "stage": "s3-surfaces",
  "ruleset": "docs/stages/s3-surface-catalog/ruleset/2026-12-01-s3-surfaces-from-s2-subjects.md",
- "surfaces": 30,
+ "surfaces": 35,
  "byBasis": {
   "S3-8": 2,
   "S3-1": 2,
-  "S3-7": 3,
+  "S3-7": 9,
   "S3-2": 7,
   "S3-3": 1,
+  "S3-5a": 1,
   "S3-6": 4,
   "S3-4": 1,
-  "S3-5": 7,
-  "manual": 3
+  "S3-5": 6,
+  "manual": 2
  },
  "byArchetype": {
   "dashboard": 1,
-  "managed-list": 10,
+  "managed-list": 13,
   "read-only-list": 3,
-  "compact-catalog": 4,
+  "compact-catalog": 8,
   "requests-control-plane": 1,
   "reports": 1,
-  "production-workbench": 10
+  "production-workbench": 8
  },
  "findings": []
 }

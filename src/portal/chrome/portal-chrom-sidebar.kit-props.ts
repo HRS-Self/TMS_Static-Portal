@@ -84,9 +84,10 @@ function toSidebarTopItems(pathname: string): SidebarTopItem[] {
     title: item.title,
     name: item.id,
     componentType: "menu",
-    href: item.href,
+    ...(item.href ? { href: item.href } : {}),
     icon: item.icon,
-    active: pathname === item.href,
+    active: pathname === item.href || (item.items?.some((child) => child.href === pathname) ?? false),
+    ...(item.items ? { items: item.items.map((child) => ({ title: child.title, href: child.href, ...(child.icon ? { icon: child.icon } : {}) })) } : {}),
   }));
 }
 

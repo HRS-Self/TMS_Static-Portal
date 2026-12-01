@@ -52,6 +52,26 @@ FROM H_NotificationQueue j
   LEFT JOIN H_AAA_Synced_UserInfo h2 ON h2.Id = j.UserId
 WHERE j.RecordDeleted IS NOT TRUE;
 
+DROP VIEW IF EXISTS Vi_SPC_EntityNotificationRetryLog;
+CREATE OR REPLACE VIEW Vi_SPC_EntityNotificationRetryLog AS
+SELECT
+  x.EntityId AS EntityId,
+  j.Id,
+  j.NotificationQueueId,
+  j.Status,
+  j.Reason,
+  j.CreatedAt_UTC,
+  j.CreatedBy,
+  j.ModifiedAt_UTC,
+  j.ModifiedBy,
+  j.RecordDeleted,
+  h0e.Title AS NotificationQueueTitle
+FROM H_NotificationRetryLog j
+  JOIN H_NotificationQueue x ON x.Id = j.NotificationQueueId
+  LEFT JOIN H_NotificationQueue h0 ON h0.Id = j.NotificationQueueId
+  LEFT JOIN H_AAA_Synced_EntityProfile h0e ON h0e.Id = h0.EntityId
+WHERE j.RecordDeleted IS NOT TRUE AND x.RecordDeleted IS NOT TRUE;
+
 -- ===== definitions.access.users (aaa.user-info) =====
 DROP VIEW IF EXISTS Vi_SPC_UserNotificationQueue;
 CREATE OR REPLACE VIEW Vi_SPC_UserNotificationQueue AS
@@ -105,6 +125,26 @@ SELECT
 FROM H_UserNotificationSettings j
   LEFT JOIN H_AAA_Synced_UserInfo h0 ON h0.Id = j.UserId
 WHERE j.RecordDeleted IS NOT TRUE;
+
+DROP VIEW IF EXISTS Vi_SPC_UserNotificationRetryLog;
+CREATE OR REPLACE VIEW Vi_SPC_UserNotificationRetryLog AS
+SELECT
+  x.UserId AS UserId,
+  j.Id,
+  j.NotificationQueueId,
+  j.Status,
+  j.Reason,
+  j.CreatedAt_UTC,
+  j.CreatedBy,
+  j.ModifiedAt_UTC,
+  j.ModifiedBy,
+  j.RecordDeleted,
+  h0e.Title AS NotificationQueueTitle
+FROM H_NotificationRetryLog j
+  JOIN H_NotificationQueue x ON x.Id = j.NotificationQueueId
+  LEFT JOIN H_NotificationQueue h0 ON h0.Id = j.NotificationQueueId
+  LEFT JOIN H_AAA_Synced_EntityProfile h0e ON h0e.Id = h0.EntityId
+WHERE j.RecordDeleted IS NOT TRUE AND x.RecordDeleted IS NOT TRUE;
 
 
 -- ========== authored views (overlay) ==========

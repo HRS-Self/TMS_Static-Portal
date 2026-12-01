@@ -142,6 +142,61 @@ FROM H_TransportContactRegistry j
   LEFT JOIN H_AAA_Synced_UserInfo h2 ON h2.Id = j.PossibleUserId
 WHERE j.RecordDeleted IS NOT TRUE;
 
+DROP VIEW IF EXISTS Vi_SPC_EntityAccountTransactionDetails;
+CREATE OR REPLACE VIEW Vi_SPC_EntityAccountTransactionDetails AS
+SELECT
+  x.EntityId AS EntityId,
+  j.Id,
+  j.ProviderTransactionId,
+  j.ProviderENUM,
+  j.ScenarioId,
+  j.PerformedActENUM,
+  j.Method,
+  j.CreditedAccountId,
+  j.DebitedAccountId,
+  j.Amount,
+  j.Currency,
+  j.InitiatedAt_UTC,
+  j.ConfirmedAt_UTC,
+  j.FailedAt_UTC,
+  j.FailureReason,
+  j.InitiateRaw,
+  j.ConfirmRaw,
+  j.ProviderOrderRef,
+  h0e.Title AS CreditedAccountTitle,
+  h1e.Title AS DebitedAccountTitle,
+  h2e.Title AS ScenarioTitle
+FROM H_FIN_AccountTransactionDetails j
+  JOIN H_FIN_StoredValueAccounts x ON x.Id = j.CreditedAccountId
+  LEFT JOIN H_FIN_StoredValueAccounts h0 ON h0.Id = j.CreditedAccountId
+  LEFT JOIN H_AAA_Synced_EntityProfile h0e ON h0e.Id = h0.EntityId
+  LEFT JOIN H_FIN_StoredValueAccounts h1 ON h1.Id = j.DebitedAccountId
+  LEFT JOIN H_AAA_Synced_EntityProfile h1e ON h1e.Id = h1.EntityId
+  LEFT JOIN H_AAA_Scenarios h2 ON h2.Id = j.ScenarioId
+  LEFT JOIN H_AAA_Synced_EntityProfile h2e ON h2e.Id = h2.ClientEntityId;
+
+DROP VIEW IF EXISTS Vi_SPC_EntityContactLocations;
+CREATE OR REPLACE VIEW Vi_SPC_EntityContactLocations AS
+SELECT
+  x.PossibleEntityId AS PossibleEntityId,
+  j.Id,
+  j.ContactId,
+  j.FavouriteAddressLabel,
+  j.LocationId,
+  j.CreatedAt_UTC,
+  j.CreatedBy,
+  j.ModifiedAt_UTC,
+  j.ModifiedBy,
+  j.RecordDeleted,
+  h0e.Title AS ContactTitle,
+  h1.Title AS LocationTitle
+FROM H_TransportContactLocations j
+  JOIN H_TransportContactRegistry x ON x.Id = j.ContactId
+  LEFT JOIN H_TransportContactRegistry h0 ON h0.Id = j.ContactId
+  LEFT JOIN H_AAA_Synced_EntityProfile h0e ON h0e.Id = h0.PossibleEntityId
+  LEFT JOIN H_TransportLocations h1 ON h1.Id = j.LocationId
+WHERE j.RecordDeleted IS NOT TRUE AND x.RecordDeleted IS NOT TRUE;
+
 -- ===== definitions.access.users (aaa.user-info) =====
 DROP VIEW IF EXISTS Vi_SPC_UserProviderCustomers;
 CREATE OR REPLACE VIEW Vi_SPC_UserProviderCustomers AS
@@ -260,6 +315,118 @@ FROM H_TransportContactRegistry j
   LEFT JOIN H_TransportLocations h0 ON h0.Id = j.MainLocationId
   LEFT JOIN H_AAA_Synced_EntityProfile h1 ON h1.Id = j.PossibleEntityId
   LEFT JOIN H_AAA_Synced_UserInfo h2 ON h2.Id = j.PossibleUserId
+WHERE j.RecordDeleted IS NOT TRUE;
+
+DROP VIEW IF EXISTS Vi_SPC_UserAccountTransactionDetails;
+CREATE OR REPLACE VIEW Vi_SPC_UserAccountTransactionDetails AS
+SELECT
+  x.UserId AS UserId,
+  j.Id,
+  j.ProviderTransactionId,
+  j.ProviderENUM,
+  j.ScenarioId,
+  j.PerformedActENUM,
+  j.Method,
+  j.CreditedAccountId,
+  j.DebitedAccountId,
+  j.Amount,
+  j.Currency,
+  j.InitiatedAt_UTC,
+  j.ConfirmedAt_UTC,
+  j.FailedAt_UTC,
+  j.FailureReason,
+  j.InitiateRaw,
+  j.ConfirmRaw,
+  j.ProviderOrderRef,
+  h0e.Title AS CreditedAccountTitle,
+  h1e.Title AS DebitedAccountTitle,
+  h2e.Title AS ScenarioTitle
+FROM H_FIN_AccountTransactionDetails j
+  JOIN H_FIN_StoredValueAccounts x ON x.Id = j.CreditedAccountId
+  LEFT JOIN H_FIN_StoredValueAccounts h0 ON h0.Id = j.CreditedAccountId
+  LEFT JOIN H_AAA_Synced_EntityProfile h0e ON h0e.Id = h0.EntityId
+  LEFT JOIN H_FIN_StoredValueAccounts h1 ON h1.Id = j.DebitedAccountId
+  LEFT JOIN H_AAA_Synced_EntityProfile h1e ON h1e.Id = h1.EntityId
+  LEFT JOIN H_AAA_Scenarios h2 ON h2.Id = j.ScenarioId
+  LEFT JOIN H_AAA_Synced_EntityProfile h2e ON h2e.Id = h2.ClientEntityId;
+
+DROP VIEW IF EXISTS Vi_SPC_UserContactLocations;
+CREATE OR REPLACE VIEW Vi_SPC_UserContactLocations AS
+SELECT
+  x.PossibleUserId AS PossibleUserId,
+  j.Id,
+  j.ContactId,
+  j.FavouriteAddressLabel,
+  j.LocationId,
+  j.CreatedAt_UTC,
+  j.CreatedBy,
+  j.ModifiedAt_UTC,
+  j.ModifiedBy,
+  j.RecordDeleted,
+  h0e.Title AS ContactTitle,
+  h1.Title AS LocationTitle
+FROM H_TransportContactLocations j
+  JOIN H_TransportContactRegistry x ON x.Id = j.ContactId
+  LEFT JOIN H_TransportContactRegistry h0 ON h0.Id = j.ContactId
+  LEFT JOIN H_AAA_Synced_EntityProfile h0e ON h0e.Id = h0.PossibleEntityId
+  LEFT JOIN H_TransportLocations h1 ON h1.Id = j.LocationId
+WHERE j.RecordDeleted IS NOT TRUE AND x.RecordDeleted IS NOT TRUE;
+
+-- ===== definitions.catalog.global-configs (cfg.global-configs) =====
+DROP VIEW IF EXISTS Vi_SPC_GlobalConfigListSummary;
+CREATE OR REPLACE VIEW Vi_SPC_GlobalConfigListSummary AS
+SELECT
+  m.Id,
+  m.ConfigBaseId,
+  m.Value,
+  m.IsOverridable,
+  m.Signature,
+  m.CreatedAt_UTC,
+  m.CreatedBy,
+  m.ModifiedAt_UTC,
+  m.ModifiedBy,
+  m.RecordDeleted,
+  h0.Code AS ConfigBaseCode
+FROM H_CFG_GlobalConfigs m
+  LEFT JOIN H_CFG_ActionConfigBases h0 ON h0.Id = m.ConfigBaseId
+WHERE m.RecordDeleted IS NOT TRUE;
+
+-- ===== definitions.catalog.transport-geo-fence-bases (transport-geo-fence-bases) =====
+DROP VIEW IF EXISTS Vi_SPC_GeoFenceBaseZoneGeofences;
+CREATE OR REPLACE VIEW Vi_SPC_GeoFenceBaseZoneGeofences AS
+SELECT
+  j.Id,
+  j.ZoneId,
+  j.GeofenceBaseId,
+  j.CreatedAt_UTC,
+  j.CreatedBy,
+  j.ModifiedAt_UTC,
+  j.ModifiedBy,
+  j.RecordDeleted,
+  h0.Title AS GeofenceBaseTitle,
+  h1.Title AS ZoneTitle
+FROM H_TransportZoneGeofences j
+  LEFT JOIN H_TransportGeoFenceBases h0 ON h0.Id = j.GeofenceBaseId
+  LEFT JOIN H_TransportZoneBases h1 ON h1.Id = j.ZoneId
+WHERE j.RecordDeleted IS NOT TRUE;
+
+-- ===== definitions.catalog.transport-zone-bases (transport-zone-bases) =====
+DROP VIEW IF EXISTS Vi_SPC_ZoneBaseZoneGeofences;
+CREATE OR REPLACE VIEW Vi_SPC_ZoneBaseZoneGeofences AS
+SELECT
+  j.Id,
+  j.ZoneId,
+  j.GeofenceBaseId,
+  j.CreatedAt_UTC,
+  j.CreatedBy,
+  j.ModifiedAt_UTC,
+  j.ModifiedBy,
+  j.RecordDeleted,
+  h0.Title AS GeofenceBaseTitle,
+  h1.Title AS ZoneTitle
+FROM H_TransportZoneGeofences j
+  LEFT JOIN H_TransportGeoFenceBases h0 ON h0.Id = j.GeofenceBaseId
+  LEFT JOIN H_TransportZoneBases h1 ON h1.Id = j.ZoneId
 WHERE j.RecordDeleted IS NOT TRUE;
 
 -- ===== definitions.customers (transport-customers) =====
@@ -673,6 +840,118 @@ FROM H_ActorServices j
   LEFT JOIN H_AAA_Synced_UserInfo h4 ON h4.Id = j.UserId
 WHERE j.RecordDeleted IS NOT TRUE AND r.RecordDeleted IS NOT TRUE;
 
+-- ===== definitions.transport-setup.fare-authorities (transport-fare-authorities) =====
+DROP VIEW IF EXISTS Vi_SPC_FareAuthorityListSummary;
+CREATE OR REPLACE VIEW Vi_SPC_FareAuthorityListSummary AS
+SELECT
+  m.Id,
+  m.HUBId,
+  m.DistributorId,
+  m.CVOId,
+  m.TransportCategory,
+  m.ServiceCategory,
+  m.VehicleType,
+  m.ServiceClass,
+  m.CreatedAt_UTC,
+  m.CreatedBy,
+  m.ModifiedAt_UTC,
+  m.ModifiedBy,
+  m.RecordActive,
+  h0e.Title AS CVOTitle,
+  h1e.Title AS DistributorTitle,
+  h2e.Title AS HUBTitle
+FROM H_TransportFareAuthorities m
+  LEFT JOIN H_Synced_CVOs h0 ON h0.Id = m.CVOId
+  LEFT JOIN H_AAA_Synced_EntityProfile h0e ON h0e.Id = h0.EntityId
+  LEFT JOIN H_Synced_Distributors h1 ON h1.Id = m.DistributorId
+  LEFT JOIN H_AAA_Synced_EntityProfile h1e ON h1e.Id = h1.EntityId
+  LEFT JOIN H_Synced_HUBs h2 ON h2.Id = m.HUBId
+  LEFT JOIN H_AAA_Synced_EntityProfile h2e ON h2e.Id = h2.EntityId;
+
+DROP VIEW IF EXISTS Vi_SPC_FareAuthorityProfile;
+CREATE OR REPLACE VIEW Vi_SPC_FareAuthorityProfile AS
+SELECT
+  m.Id,
+  m.HUBId,
+  m.DistributorId,
+  m.CVOId,
+  m.TransportCategory,
+  m.ServiceCategory,
+  m.VehicleType,
+  m.ServiceClass,
+  m.CreatedAt_UTC,
+  m.CreatedBy,
+  m.ModifiedAt_UTC,
+  m.ModifiedBy,
+  m.RecordActive,
+  h0e.Title AS CVOTitle,
+  h1e.Title AS DistributorTitle,
+  h2e.Title AS HUBTitle
+FROM H_TransportFareAuthorities m
+  LEFT JOIN H_Synced_CVOs h0 ON h0.Id = m.CVOId
+  LEFT JOIN H_AAA_Synced_EntityProfile h0e ON h0e.Id = h0.EntityId
+  LEFT JOIN H_Synced_Distributors h1 ON h1.Id = m.DistributorId
+  LEFT JOIN H_AAA_Synced_EntityProfile h1e ON h1e.Id = h1.EntityId
+  LEFT JOIN H_Synced_HUBs h2 ON h2.Id = m.HUBId
+  LEFT JOIN H_AAA_Synced_EntityProfile h2e ON h2e.Id = h2.EntityId;
+
+DROP VIEW IF EXISTS Vi_SPC_FareAuthorityFareCalculations;
+CREATE OR REPLACE VIEW Vi_SPC_FareAuthorityFareCalculations AS
+SELECT
+  j.Id,
+  j.FareAuthorityId,
+  j.ServiceId,
+  j.CalculationType,
+  j.CalculateMethod,
+  j.CalculationPriority,
+  j.CalculationUnit,
+  j.UnitAmount,
+  j.Price,
+  j.Currency,
+  j.CreatedAt_UTC,
+  j.CreatedBy,
+  j.ModifiedAt_UTC,
+  j.ModifiedBy,
+  j.RecordDeleted,
+  h1.Title AS ServiceTitle
+FROM H_TransportFareCalculations j
+  LEFT JOIN H_ServiceBases h1 ON h1.Id = j.ServiceId
+WHERE j.RecordDeleted IS NOT TRUE;
+
+DROP VIEW IF EXISTS Vi_SPC_FareAuthorityFareByGeoFence;
+CREATE OR REPLACE VIEW Vi_SPC_FareAuthorityFareByGeoFence AS
+SELECT
+  x.FareAuthorityId AS FareAuthorityId,
+  j.Id,
+  j.TransportFareCalculationId,
+  j.SourceGeoFenceBaseId,
+  j.DestinationGeoFenceBaseId,
+  j.BaseFare,
+  h0.Title AS DestinationGeoFenceBaseTitle,
+  h1.Title AS SourceGeoFenceBaseTitle
+FROM H_TransportFareByGeoFence j
+  JOIN H_TransportFareCalculations x ON x.Id = j.TransportFareCalculationId
+  LEFT JOIN H_TransportGeoFenceBases h0 ON h0.Id = j.DestinationGeoFenceBaseId
+  LEFT JOIN H_TransportGeoFenceBases h1 ON h1.Id = j.SourceGeoFenceBaseId
+WHERE x.RecordDeleted IS NOT TRUE;
+
+DROP VIEW IF EXISTS Vi_SPC_FareAuthorityFareByZone;
+CREATE OR REPLACE VIEW Vi_SPC_FareAuthorityFareByZone AS
+SELECT
+  x.FareAuthorityId AS FareAuthorityId,
+  j.Id,
+  j.TransportFareCalculationId,
+  j.SourceZoneId,
+  j.DestinationZoneId,
+  j.BaseFare,
+  h0.Title AS DestinationZoneTitle,
+  h1.Title AS SourceZoneTitle
+FROM H_TransportFareByZone j
+  JOIN H_TransportFareCalculations x ON x.Id = j.TransportFareCalculationId
+  LEFT JOIN H_TransportZoneBases h0 ON h0.Id = j.DestinationZoneId
+  LEFT JOIN H_TransportZoneBases h1 ON h1.Id = j.SourceZoneId
+WHERE x.RecordDeleted IS NOT TRUE;
+
 -- ===== definitions.vehicles (vehicle-profile) =====
 DROP VIEW IF EXISTS Vi_SPC_VehicleActorServices;
 CREATE OR REPLACE VIEW Vi_SPC_VehicleActorServices AS
@@ -714,6 +993,35 @@ FROM H_ActorServices j
   LEFT JOIN H_AAA_Synced_EntityProfile h3e ON h3e.Id = h3.OwnerEntityId
   LEFT JOIN H_AAA_Synced_UserInfo h4 ON h4.Id = j.UserId
 WHERE j.RecordDeleted IS NOT TRUE;
+
+DROP VIEW IF EXISTS Vi_SPC_VehicleServicePoints;
+CREATE OR REPLACE VIEW Vi_SPC_VehicleServicePoints AS
+SELECT
+  x.VehicleId AS VehicleId,
+  j.Id,
+  j.SID,
+  j.ActorServiceId,
+  j.GeofenceBaseId,
+  j.ProviderRef,
+  j.Code,
+  j.Title,
+  j.PermittedRequesterLevelENUMs,
+  j.PermittedRequesterActENUMs,
+  j.IsActive,
+  j.Signature,
+  j.CreatedAt_UTC,
+  j.CreatedBy,
+  j.ModifiedAt_UTC,
+  j.ModifiedBy,
+  j.RecordDeleted,
+  h0e.Title AS ActorServiceTitle,
+  h1.Title AS GeofenceBaseTitle
+FROM H_ServicePoints j
+  JOIN H_ActorServices x ON x.Id = j.ActorServiceId
+  LEFT JOIN H_ActorServices h0 ON h0.Id = j.ActorServiceId
+  LEFT JOIN H_AAA_Synced_EntityProfile h0e ON h0e.Id = h0.EntityId
+  LEFT JOIN H_TransportGeoFenceBases h1 ON h1.Id = j.GeofenceBaseId
+WHERE j.RecordDeleted IS NOT TRUE AND x.RecordDeleted IS NOT TRUE;
 
 -- ===== system.aaa.entity-roles (aaa.entity-roles) [system-admin] =====
 DROP VIEW IF EXISTS Vi_SPC_EntityRolePermissions;
@@ -1123,6 +1431,65 @@ SELECT
 FROM H_FIN_StoredValueAccountsLog j
   JOIN H_FIN_StoredValueAccounts x ON x.Id = j.StoredValueAccountId;
 
+DROP VIEW IF EXISTS Vi_SPC_PaymentAccountAccountHoldTransactions;
+CREATE OR REPLACE VIEW Vi_SPC_PaymentAccountAccountHoldTransactions AS
+SELECT
+  x.PaymentAccountId AS PaymentAccountId,
+  j.Id,
+  j.AccountId,
+  j.ScenarioId,
+  j.Amount,
+  j.PerformedActENUM,
+  j.CurrentStatus,
+  j.HoldAt_UTC,
+  j.ExpiresAt_UTC,
+  j.UnHoldAt_UTC,
+  j.CollectingTransactionId,
+  j.Description,
+  j.Reference,
+  j.ServiceTitle,
+  h0e.Title AS AccountTitle,
+  h2e.Title AS ScenarioTitle
+FROM H_FIN_AccountHoldTransactions j
+  JOIN H_FIN_AccountTransactions x ON x.Id = j.CollectingTransactionId
+  LEFT JOIN H_FIN_StoredValueAccounts h0 ON h0.Id = j.AccountId
+  LEFT JOIN H_AAA_Synced_EntityProfile h0e ON h0e.Id = h0.EntityId
+  LEFT JOIN H_AAA_Scenarios h2 ON h2.Id = j.ScenarioId
+  LEFT JOIN H_AAA_Synced_EntityProfile h2e ON h2e.Id = h2.ClientEntityId;
+
+DROP VIEW IF EXISTS Vi_SPC_PaymentAccountAccountTransactionDetails;
+CREATE OR REPLACE VIEW Vi_SPC_PaymentAccountAccountTransactionDetails AS
+SELECT
+  x.PaymentAccountId AS PaymentAccountId,
+  j.Id,
+  j.ProviderTransactionId,
+  j.ProviderENUM,
+  j.ScenarioId,
+  j.PerformedActENUM,
+  j.Method,
+  j.CreditedAccountId,
+  j.DebitedAccountId,
+  j.Amount,
+  j.Currency,
+  j.InitiatedAt_UTC,
+  j.ConfirmedAt_UTC,
+  j.FailedAt_UTC,
+  j.FailureReason,
+  j.InitiateRaw,
+  j.ConfirmRaw,
+  j.ProviderOrderRef,
+  h0e.Title AS CreditedAccountTitle,
+  h1e.Title AS DebitedAccountTitle,
+  h2e.Title AS ScenarioTitle
+FROM H_FIN_AccountTransactionDetails j
+  JOIN H_FIN_StoredValueAccounts x ON x.Id = j.CreditedAccountId
+  LEFT JOIN H_FIN_StoredValueAccounts h0 ON h0.Id = j.CreditedAccountId
+  LEFT JOIN H_AAA_Synced_EntityProfile h0e ON h0e.Id = h0.EntityId
+  LEFT JOIN H_FIN_StoredValueAccounts h1 ON h1.Id = j.DebitedAccountId
+  LEFT JOIN H_AAA_Synced_EntityProfile h1e ON h1e.Id = h1.EntityId
+  LEFT JOIN H_AAA_Scenarios h2 ON h2.Id = j.ScenarioId
+  LEFT JOIN H_AAA_Synced_EntityProfile h2e ON h2e.Id = h2.ClientEntityId;
+
 -- ===== system.permit-management.permit-issuers (permit-issuers) =====
 DROP VIEW IF EXISTS Vi_SPC_PermitIssuerActorServices;
 CREATE OR REPLACE VIEW Vi_SPC_PermitIssuerActorServices AS
@@ -1367,84 +1734,6 @@ FROM H_TransportReqRides j
   LEFT JOIN H_Synced_HUBs h6 ON h6.Id = j.HUBId
   LEFT JOIN H_AAA_Synced_EntityProfile h6e ON h6e.Id = h6.EntityId
 WHERE j.RecordDeleted IS NOT TRUE AND x.RecordDeleted IS NOT TRUE;
-
--- ===== transport.fare-authorities (transport-fare-authorities) =====
-DROP VIEW IF EXISTS Vi_SPC_FareAuthorityListSummary;
-CREATE OR REPLACE VIEW Vi_SPC_FareAuthorityListSummary AS
-SELECT
-  m.Id,
-  m.HUBId,
-  m.DistributorId,
-  m.CVOId,
-  m.TransportCategory,
-  m.ServiceCategory,
-  m.VehicleType,
-  m.ServiceClass,
-  m.CreatedAt_UTC,
-  m.CreatedBy,
-  m.ModifiedAt_UTC,
-  m.ModifiedBy,
-  m.RecordActive,
-  h0e.Title AS CVOTitle,
-  h1e.Title AS DistributorTitle,
-  h2e.Title AS HUBTitle
-FROM H_TransportFareAuthorities m
-  LEFT JOIN H_Synced_CVOs h0 ON h0.Id = m.CVOId
-  LEFT JOIN H_AAA_Synced_EntityProfile h0e ON h0e.Id = h0.EntityId
-  LEFT JOIN H_Synced_Distributors h1 ON h1.Id = m.DistributorId
-  LEFT JOIN H_AAA_Synced_EntityProfile h1e ON h1e.Id = h1.EntityId
-  LEFT JOIN H_Synced_HUBs h2 ON h2.Id = m.HUBId
-  LEFT JOIN H_AAA_Synced_EntityProfile h2e ON h2e.Id = h2.EntityId;
-
-DROP VIEW IF EXISTS Vi_SPC_FareAuthorityProfile;
-CREATE OR REPLACE VIEW Vi_SPC_FareAuthorityProfile AS
-SELECT
-  m.Id,
-  m.HUBId,
-  m.DistributorId,
-  m.CVOId,
-  m.TransportCategory,
-  m.ServiceCategory,
-  m.VehicleType,
-  m.ServiceClass,
-  m.CreatedAt_UTC,
-  m.CreatedBy,
-  m.ModifiedAt_UTC,
-  m.ModifiedBy,
-  m.RecordActive,
-  h0e.Title AS CVOTitle,
-  h1e.Title AS DistributorTitle,
-  h2e.Title AS HUBTitle
-FROM H_TransportFareAuthorities m
-  LEFT JOIN H_Synced_CVOs h0 ON h0.Id = m.CVOId
-  LEFT JOIN H_AAA_Synced_EntityProfile h0e ON h0e.Id = h0.EntityId
-  LEFT JOIN H_Synced_Distributors h1 ON h1.Id = m.DistributorId
-  LEFT JOIN H_AAA_Synced_EntityProfile h1e ON h1e.Id = h1.EntityId
-  LEFT JOIN H_Synced_HUBs h2 ON h2.Id = m.HUBId
-  LEFT JOIN H_AAA_Synced_EntityProfile h2e ON h2e.Id = h2.EntityId;
-
-DROP VIEW IF EXISTS Vi_SPC_FareAuthorityFareCalculations;
-CREATE OR REPLACE VIEW Vi_SPC_FareAuthorityFareCalculations AS
-SELECT
-  j.Id,
-  j.FareAuthorityId,
-  j.ServiceId,
-  j.CalculationType,
-  j.CalculateMethod,
-  j.CalculationPriority,
-  j.CalculationUnit,
-  j.UnitAmount,
-  j.Price,
-  j.Currency,
-  j.CreatedAt_UTC,
-  j.CreatedBy,
-  j.ModifiedAt_UTC,
-  j.ModifiedBy,
-  j.RecordDeleted,
-  h1.Title AS ServiceTitle
-FROM H_TransportFareCalculations j
-  LEFT JOIN H_ServiceBases h1 ON h1.Id = j.ServiceId
-WHERE j.RecordDeleted IS NOT TRUE;
 
 -- ===== transport.req-deliveries (transport-req-deliveries) =====
 DROP VIEW IF EXISTS Vi_SPC_ReqDeliveryListSummary;
@@ -2010,6 +2299,22 @@ FROM H_ServiceTransacts m
   LEFT JOIN H_AAA_Synced_EntityProfile h4e ON h4e.Id = h4.EntityId
 WHERE m.RecordDeleted IS NOT TRUE;
 
+DROP VIEW IF EXISTS Vi_SPC_ServiceTransactItemStages;
+CREATE OR REPLACE VIEW Vi_SPC_ServiceTransactItemStages AS
+SELECT
+  x.ServiceTransactId AS ServiceTransactId,
+  j.Id,
+  j.TimeStamp_UTC,
+  j.ServiceTransactItemId,
+  j.Status,
+  j.StatusReason,
+  j.Comments,
+  j.ImageUri,
+  j.SignatureUri,
+  j.CreatedBy
+FROM H_ServiceTransactItemStages j
+  JOIN H_ServiceTransactItems x ON x.Id = j.ServiceTransactItemId;
+
 -- ===== transport.transacts (transport-transacts) =====
 DROP VIEW IF EXISTS Vi_SPC_TransactListSummary;
 CREATE OR REPLACE VIEW Vi_SPC_TransactListSummary AS
@@ -2114,4 +2419,19 @@ FROM H_FIN_AccountTransactions j
   LEFT JOIN H_AAA_Synced_EntityProfile h1e ON h1e.Id = h1.OwnerEntityId
   LEFT JOIN H_AAA_Scenarios h3 ON h3.Id = j.ScenarioId
   LEFT JOIN H_AAA_Synced_EntityProfile h3e ON h3e.Id = h3.ClientEntityId;
+
+DROP VIEW IF EXISTS Vi_SPC_TransactItemStages;
+CREATE OR REPLACE VIEW Vi_SPC_TransactItemStages AS
+SELECT
+  x.TransportTransactId AS TransportTransactId,
+  j.Id,
+  j.TimeStamp_UTC,
+  j.TransportTransactItemId,
+  j.Status,
+  j.Comments,
+  j.ImageUri,
+  j.SignatureUri,
+  j.CreatedBy
+FROM H_TransportTransactItemStages j
+  JOIN H_TransportTransactItems x ON x.Id = j.TransportTransactItemId;
 

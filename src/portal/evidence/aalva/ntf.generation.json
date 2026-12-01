@@ -6917,6 +6917,35 @@
    "definition": "select `j`.`Id` AS `Id`,`j`.`NotificationRequestId` AS `NotificationRequestId`,`j`.`UserId` AS `UserId`,`j`.`EntityId` AS `EntityId`,`j`.`ChannelType` AS `ChannelType`,`j`.`Destination_fsx` AS `Destination_fsx`,`j`.`Status` AS `Status`,`j`.`Reason` AS `Reason`,`j`.`RetryCount` AS `RetryCount`,`j`.`BroadcastedAt_UTC` AS `BroadcastedAt_UTC`,`j`.`CreatedAt_UTC` AS `CreatedAt_UTC`,`j`.`CreatedBy` AS `CreatedBy`,`j`.`ModifiedAt_UTC` AS `ModifiedAt_UTC`,`j`.`ModifiedBy` AS `ModifiedBy`,`j`.`RecordDeleted` AS `RecordDeleted`,`h0`.`Title` AS `EntityTitle`,`h2`.`Firstname_fsx` AS `Firstname_fsx`,`h2`.`Lastname_fsx` AS `Lastname_fsx`,`h2`.`Username` AS `Username`,`h2`.`Email_fsx` AS `Email_fsx`,`h2`.`CellPhone_fsx` AS `CellPhone_fsx` from ((`HBloxNTF_DEV01`.`H_NotificationQueue` `j` left join `HBloxNTF_DEV01`.`H_AAA_Synced_EntityProfile` `h0` on((`h0`.`Id` = `j`.`EntityId`))) left join `HBloxNTF_DEV01`.`H_AAA_Synced_UserInfo` `h2` on((`h2`.`Id` = `j`.`UserId`))) where ((0 <> `j`.`RecordDeleted`) is not true)"
   },
   {
+   "view": "Vi_SPC_EntityNotificationRetryLog",
+   "cell": "Vi_SPC_EntityNotificationRetryLog",
+   "modelled": false,
+   "mode": "rule",
+   "tables": [
+    "H_AAA_Synced_EntityProfile",
+    "H_NotificationQueue",
+    "H_NotificationRetryLog"
+   ],
+   "columns": [
+    "EntityId",
+    "Id",
+    "NotificationQueueId",
+    "Status",
+    "Reason",
+    "CreatedAt_UTC",
+    "CreatedBy",
+    "ModifiedAt_UTC",
+    "ModifiedBy",
+    "RecordDeleted",
+    "NotificationQueueTitle"
+   ],
+   "unionBranches": 1,
+   "ctes": 0,
+   "groupBy": false,
+   "plainRows": true,
+   "definition": "select `x`.`EntityId` AS `EntityId`,`j`.`Id` AS `Id`,`j`.`NotificationQueueId` AS `NotificationQueueId`,`j`.`Status` AS `Status`,`j`.`Reason` AS `Reason`,`j`.`CreatedAt_UTC` AS `CreatedAt_UTC`,`j`.`CreatedBy` AS `CreatedBy`,`j`.`ModifiedAt_UTC` AS `ModifiedAt_UTC`,`j`.`ModifiedBy` AS `ModifiedBy`,`j`.`RecordDeleted` AS `RecordDeleted`,`h0e`.`Title` AS `NotificationQueueTitle` from (((`HBloxNTF_DEV01`.`H_NotificationRetryLog` `j` join `HBloxNTF_DEV01`.`H_NotificationQueue` `x` on((`x`.`Id` = `j`.`NotificationQueueId`))) left join `HBloxNTF_DEV01`.`H_NotificationQueue` `h0` on((`h0`.`Id` = `j`.`NotificationQueueId`))) left join `HBloxNTF_DEV01`.`H_AAA_Synced_EntityProfile` `h0e` on((`h0e`.`Id` = `h0`.`EntityId`))) where (((0 <> `j`.`RecordDeleted`) is not true) and ((0 <> `x`.`RecordDeleted`) is not true))"
+  },
+  {
    "view": "Vi_SPC_EntityNotificationSettings",
    "cell": "Vi_SPC_EntityNotificationSettings",
    "modelled": false,
@@ -7014,6 +7043,35 @@
    "groupBy": false,
    "plainRows": true,
    "definition": "select `j`.`Id` AS `Id`,`j`.`NotificationRequestId` AS `NotificationRequestId`,`j`.`UserId` AS `UserId`,`j`.`EntityId` AS `EntityId`,`j`.`ChannelType` AS `ChannelType`,`j`.`Destination_fsx` AS `Destination_fsx`,`j`.`Status` AS `Status`,`j`.`Reason` AS `Reason`,`j`.`RetryCount` AS `RetryCount`,`j`.`BroadcastedAt_UTC` AS `BroadcastedAt_UTC`,`j`.`CreatedAt_UTC` AS `CreatedAt_UTC`,`j`.`CreatedBy` AS `CreatedBy`,`j`.`ModifiedAt_UTC` AS `ModifiedAt_UTC`,`j`.`ModifiedBy` AS `ModifiedBy`,`j`.`RecordDeleted` AS `RecordDeleted`,`h0`.`Title` AS `EntityTitle`,`h2`.`Firstname_fsx` AS `Firstname_fsx`,`h2`.`Lastname_fsx` AS `Lastname_fsx`,`h2`.`Username` AS `Username`,`h2`.`Email_fsx` AS `Email_fsx`,`h2`.`CellPhone_fsx` AS `CellPhone_fsx` from ((`HBloxNTF_DEV01`.`H_NotificationQueue` `j` left join `HBloxNTF_DEV01`.`H_AAA_Synced_EntityProfile` `h0` on((`h0`.`Id` = `j`.`EntityId`))) left join `HBloxNTF_DEV01`.`H_AAA_Synced_UserInfo` `h2` on((`h2`.`Id` = `j`.`UserId`))) where ((0 <> `j`.`RecordDeleted`) is not true)"
+  },
+  {
+   "view": "Vi_SPC_UserNotificationRetryLog",
+   "cell": "Vi_SPC_UserNotificationRetryLog",
+   "modelled": false,
+   "mode": "rule",
+   "tables": [
+    "H_AAA_Synced_EntityProfile",
+    "H_NotificationQueue",
+    "H_NotificationRetryLog"
+   ],
+   "columns": [
+    "UserId",
+    "Id",
+    "NotificationQueueId",
+    "Status",
+    "Reason",
+    "CreatedAt_UTC",
+    "CreatedBy",
+    "ModifiedAt_UTC",
+    "ModifiedBy",
+    "RecordDeleted",
+    "NotificationQueueTitle"
+   ],
+   "unionBranches": 1,
+   "ctes": 0,
+   "groupBy": false,
+   "plainRows": true,
+   "definition": "select `x`.`UserId` AS `UserId`,`j`.`Id` AS `Id`,`j`.`NotificationQueueId` AS `NotificationQueueId`,`j`.`Status` AS `Status`,`j`.`Reason` AS `Reason`,`j`.`CreatedAt_UTC` AS `CreatedAt_UTC`,`j`.`CreatedBy` AS `CreatedBy`,`j`.`ModifiedAt_UTC` AS `ModifiedAt_UTC`,`j`.`ModifiedBy` AS `ModifiedBy`,`j`.`RecordDeleted` AS `RecordDeleted`,`h0e`.`Title` AS `NotificationQueueTitle` from (((`HBloxNTF_DEV01`.`H_NotificationRetryLog` `j` join `HBloxNTF_DEV01`.`H_NotificationQueue` `x` on((`x`.`Id` = `j`.`NotificationQueueId`))) left join `HBloxNTF_DEV01`.`H_NotificationQueue` `h0` on((`h0`.`Id` = `j`.`NotificationQueueId`))) left join `HBloxNTF_DEV01`.`H_AAA_Synced_EntityProfile` `h0e` on((`h0e`.`Id` = `h0`.`EntityId`))) where (((0 <> `j`.`RecordDeleted`) is not true) and ((0 <> `x`.`RecordDeleted`) is not true))"
   },
   {
    "view": "Vi_SPC_UserNotificationSettings",

@@ -1,4 +1,14 @@
 {
+  "definitions.access.entities::AccountTransactionDetails": {
+    "kind": "child",
+    "junctionSubject": "fin.account-transaction-details",
+    "junctionTable": "H_FIN_AccountTransactionDetails",
+    "backend": "core",
+    "viewCode": null,
+    "parentFk": "EntityId",
+    "readOnly": true,
+    "through": "H_FIN_StoredValueAccounts"
+  },
   "definitions.access.entities::Audit": {
     "kind": "audit",
     "junctionSubject": "aaa.entity-profile",
@@ -16,6 +26,16 @@
     "viewCode": "User.TransportContactRegistry.Get",
     "parentFk": "PossibleEntityId"
   },
+  "definitions.access.entities::ContactLocations": {
+    "kind": "child",
+    "junctionSubject": "transport-contact-locations",
+    "junctionTable": "H_TransportContactLocations",
+    "backend": "core",
+    "viewCode": "User.TransportContactLocations.Get",
+    "parentFk": "PossibleEntityId",
+    "readOnly": true,
+    "through": "H_TransportContactRegistry"
+  },
   "definitions.access.entities::NotificationQueue": {
     "kind": "child",
     "junctionSubject": "notification-queue",
@@ -23,6 +43,16 @@
     "backend": "ntf",
     "viewCode": "User.NotificationQueue.Get",
     "parentFk": "EntityId"
+  },
+  "definitions.access.entities::NotificationRetryLog": {
+    "kind": "child",
+    "junctionSubject": "notification-retry-log",
+    "junctionTable": "H_NotificationRetryLog",
+    "backend": "ntf",
+    "viewCode": null,
+    "parentFk": "EntityId",
+    "readOnly": true,
+    "through": "H_NotificationQueue"
   },
   "definitions.access.entities::NotificationSettings": {
     "kind": "child",
@@ -81,6 +111,16 @@
     "readOnly": true,
     "visibilityScope": "system-admin"
   },
+  "definitions.access.users::AccountTransactionDetails": {
+    "kind": "child",
+    "junctionSubject": "fin.account-transaction-details",
+    "junctionTable": "H_FIN_AccountTransactionDetails",
+    "backend": "core",
+    "viewCode": null,
+    "parentFk": "UserId",
+    "readOnly": true,
+    "through": "H_FIN_StoredValueAccounts"
+  },
   "definitions.access.users::AppSettings": {
     "kind": "child",
     "junctionSubject": "aaa.user-app-settings",
@@ -114,6 +154,16 @@
     "viewCode": "User.TransportContactRegistry.Get",
     "parentFk": "PossibleUserId"
   },
+  "definitions.access.users::ContactLocations": {
+    "kind": "child",
+    "junctionSubject": "transport-contact-locations",
+    "junctionTable": "H_TransportContactLocations",
+    "backend": "core",
+    "viewCode": "User.TransportContactLocations.Get",
+    "parentFk": "PossibleUserId",
+    "readOnly": true,
+    "through": "H_TransportContactRegistry"
+  },
   "definitions.access.users::NotificationQueue": {
     "kind": "child",
     "junctionSubject": "notification-queue",
@@ -121,6 +171,16 @@
     "backend": "ntf",
     "viewCode": "User.NotificationQueue.Get",
     "parentFk": "UserId"
+  },
+  "definitions.access.users::NotificationRetryLog": {
+    "kind": "child",
+    "junctionSubject": "notification-retry-log",
+    "junctionTable": "H_NotificationRetryLog",
+    "backend": "ntf",
+    "viewCode": null,
+    "parentFk": "UserId",
+    "readOnly": true,
+    "through": "H_NotificationQueue"
   },
   "definitions.access.users::NotificationSettings": {
     "kind": "child",
@@ -162,6 +222,22 @@
     "parentFk": "UserId",
     "readOnly": true,
     "visibilityScope": "system-admin"
+  },
+  "definitions.catalog.transport-geo-fence-bases::ZoneGeofences": {
+    "kind": "child",
+    "junctionSubject": "transport-zone-geofences",
+    "junctionTable": "H_TransportZoneGeofences",
+    "backend": "core",
+    "viewCode": null,
+    "parentFk": "GeofenceBaseId"
+  },
+  "definitions.catalog.transport-zone-bases::ZoneGeofences": {
+    "kind": "child",
+    "junctionSubject": "transport-zone-geofences",
+    "junctionTable": "H_TransportZoneGeofences",
+    "backend": "core",
+    "viewCode": null,
+    "parentFk": "ZoneId"
   },
   "definitions.customers::ActorConfigs": {
     "kind": "child",
@@ -331,6 +407,16 @@
     "readOnly": true,
     "visibilityScope": "system-admin"
   },
+  "definitions.cvos::DriverPermitVehicleTypes": {
+    "kind": "child",
+    "junctionSubject": "driver-permit-vehicle-types",
+    "junctionTable": "H_DriverPermitVehicleTypes",
+    "backend": "gd",
+    "viewCode": "User.DriverPermitVehicleTypes.Get",
+    "parentFk": "CVOId",
+    "readOnly": true,
+    "through": "H_Permits"
+  },
   "definitions.cvos::Drivers": {
     "kind": "bridge",
     "relationKind": "actor-actor",
@@ -388,6 +474,16 @@
     "parentFk": "ActorId",
     "readOnly": true,
     "capture": "actor-arc"
+  },
+  "definitions.cvos::PermitStatuses": {
+    "kind": "child",
+    "junctionSubject": "permit-statuses",
+    "junctionTable": "H_PermitStatuses",
+    "backend": "gd",
+    "viewCode": "User.PermitStatuses.Get",
+    "parentFk": "CVOId",
+    "readOnly": true,
+    "through": "H_Permits"
   },
   "definitions.cvos::Permits": {
     "kind": "child",
@@ -551,6 +647,16 @@
     },
     "assignableListSource": "Vi_SPC_CustomerListSummary"
   },
+  "definitions.distributors::DriverPermitVehicleTypes": {
+    "kind": "child",
+    "junctionSubject": "driver-permit-vehicle-types",
+    "junctionTable": "H_DriverPermitVehicleTypes",
+    "backend": "gd",
+    "viewCode": "User.DriverPermitVehicleTypes.Get",
+    "parentFk": "DistributorId",
+    "readOnly": true,
+    "through": "H_Permits"
+  },
   "definitions.distributors::Drivers": {
     "kind": "bridge",
     "relationKind": "actor-actor",
@@ -656,6 +762,16 @@
     "parentFk": "ActorId",
     "readOnly": true,
     "capture": "actor-arc"
+  },
+  "definitions.distributors::PermitStatuses": {
+    "kind": "child",
+    "junctionSubject": "permit-statuses",
+    "junctionTable": "H_PermitStatuses",
+    "backend": "gd",
+    "viewCode": "User.PermitStatuses.Get",
+    "parentFk": "DistributorId",
+    "readOnly": true,
+    "through": "H_Permits"
   },
   "definitions.distributors::Permits": {
     "kind": "child",
@@ -779,6 +895,26 @@
     "readOnly": true,
     "visibilityScope": "system-admin"
   },
+  "definitions.drivers::PermitStatuses": {
+    "kind": "child",
+    "junctionSubject": "permit-statuses",
+    "junctionTable": "H_PermitStatuses",
+    "backend": "gd",
+    "viewCode": "User.PermitStatuses.Get",
+    "parentFk": "DriverId",
+    "readOnly": true,
+    "through": "H_Permits"
+  },
+  "definitions.drivers::PermitVehicleTypes": {
+    "kind": "child",
+    "junctionSubject": "driver-permit-vehicle-types",
+    "junctionTable": "H_DriverPermitVehicleTypes",
+    "backend": "gd",
+    "viewCode": "User.DriverPermitVehicleTypes.Get",
+    "parentFk": "DriverId",
+    "readOnly": true,
+    "through": "H_Permits"
+  },
   "definitions.drivers::Permits": {
     "kind": "child",
     "junctionSubject": "permits",
@@ -901,6 +1037,26 @@
     "readOnly": true,
     "visibilityScope": "system-admin"
   },
+  "definitions.hubs::DriverPermitVehicleTypes": {
+    "kind": "child",
+    "junctionSubject": "driver-permit-vehicle-types",
+    "junctionTable": "H_DriverPermitVehicleTypes",
+    "backend": "gd",
+    "viewCode": "User.DriverPermitVehicleTypes.Get",
+    "parentFk": "HUBId",
+    "readOnly": true,
+    "through": "H_Permits"
+  },
+  "definitions.hubs::PermitStatuses": {
+    "kind": "child",
+    "junctionSubject": "permit-statuses",
+    "junctionTable": "H_PermitStatuses",
+    "backend": "gd",
+    "viewCode": "User.PermitStatuses.Get",
+    "parentFk": "HUBId",
+    "readOnly": true,
+    "through": "H_Permits"
+  },
   "definitions.hubs::Permits": {
     "kind": "child",
     "junctionSubject": "permits",
@@ -948,6 +1104,42 @@
       "mode": "set-softdelete"
     },
     "assignableListSource": "H_PermitStatuses"
+  },
+  "definitions.transport-setup.fare-authorities::FareBaseInclusions": {
+    "kind": "child",
+    "junctionSubject": "transport-fare-base-inclusions",
+    "junctionTable": "H_TransportFareBaseInclusions",
+    "backend": "core",
+    "viewCode": null,
+    "parentFk": "FareAuthorityId"
+  },
+  "definitions.transport-setup.fare-authorities::FareByGeoFence": {
+    "kind": "child",
+    "junctionSubject": "transport-fare-by-geo-fence",
+    "junctionTable": "H_TransportFareByGeoFence",
+    "backend": "core",
+    "viewCode": "User.TransportFareByGeoFence.Get",
+    "parentFk": "FareAuthorityId",
+    "readOnly": true,
+    "through": "H_TransportFareCalculations"
+  },
+  "definitions.transport-setup.fare-authorities::FareByZone": {
+    "kind": "child",
+    "junctionSubject": "transport-fare-by-zone",
+    "junctionTable": "H_TransportFareByZone",
+    "backend": "core",
+    "viewCode": "User.TransportFareByZone.Get",
+    "parentFk": "FareAuthorityId",
+    "readOnly": true,
+    "through": "H_TransportFareCalculations"
+  },
+  "definitions.transport-setup.fare-authorities::FareCalculations": {
+    "kind": "child",
+    "junctionSubject": "transport-fare-calculations",
+    "junctionTable": "H_TransportFareCalculations",
+    "backend": "core",
+    "viewCode": "User.TransportFareCalculations.Get",
+    "parentFk": "FareAuthorityId"
   },
   "definitions.vehicles::ActorConfigs": {
     "kind": "child",
@@ -1023,6 +1215,16 @@
     "readOnly": true,
     "visibilityScope": "system-admin"
   },
+  "definitions.vehicles::DriverPermitVehicleTypes": {
+    "kind": "child",
+    "junctionSubject": "driver-permit-vehicle-types",
+    "junctionTable": "H_DriverPermitVehicleTypes",
+    "backend": "gd",
+    "viewCode": "User.DriverPermitVehicleTypes.Get",
+    "parentFk": "VehicleId",
+    "readOnly": true,
+    "through": "H_Permits"
+  },
   "definitions.vehicles::Drivers": {
     "kind": "bridge",
     "relationKind": "actor-actor",
@@ -1088,6 +1290,16 @@
     "readOnly": true,
     "visibilityScope": "system-admin"
   },
+  "definitions.vehicles::PermitStatuses": {
+    "kind": "child",
+    "junctionSubject": "permit-statuses",
+    "junctionTable": "H_PermitStatuses",
+    "backend": "gd",
+    "viewCode": "User.PermitStatuses.Get",
+    "parentFk": "VehicleId",
+    "readOnly": true,
+    "through": "H_Permits"
+  },
   "definitions.vehicles::Permits": {
     "kind": "child",
     "junctionSubject": "permits",
@@ -1095,6 +1307,16 @@
     "backend": "gd",
     "viewCode": "User.Permits.Get",
     "parentFk": "VehicleId"
+  },
+  "definitions.vehicles::ServicePoints": {
+    "kind": "child",
+    "junctionSubject": "service-points",
+    "junctionTable": "H_ServicePoints",
+    "backend": "core",
+    "viewCode": null,
+    "parentFk": "VehicleId",
+    "readOnly": true,
+    "through": "H_ActorServices"
   },
   "system.aaa.entity-roles::Permissions": {
     "kind": "child",
@@ -1160,6 +1382,26 @@
       "note": "no Unassign/Set endpoint for fin.scenario-payment-accounts"
     },
     "assignableListSource": "Vi_SPC_PaymentAccountListSummary"
+  },
+  "system.fin.payment-accounts::AccountHoldTransactions": {
+    "kind": "child",
+    "junctionSubject": "fin.account-hold-transactions",
+    "junctionTable": "H_FIN_AccountHoldTransactions",
+    "backend": "core",
+    "viewCode": null,
+    "parentFk": "PaymentAccountId",
+    "readOnly": true,
+    "through": "H_FIN_AccountTransactions"
+  },
+  "system.fin.payment-accounts::AccountTransactionDetails": {
+    "kind": "child",
+    "junctionSubject": "fin.account-transaction-details",
+    "junctionTable": "H_FIN_AccountTransactionDetails",
+    "backend": "core",
+    "viewCode": null,
+    "parentFk": "PaymentAccountId",
+    "readOnly": true,
+    "through": "H_FIN_StoredValueAccounts"
   },
   "system.fin.payment-accounts::AccountTransactions": {
     "kind": "child",
@@ -1262,6 +1504,26 @@
     "parentFk": "ActorId",
     "capture": "actor-arc"
   },
+  "system.permit-management.permit-issuers::DriverPermitVehicleTypes": {
+    "kind": "child",
+    "junctionSubject": "driver-permit-vehicle-types",
+    "junctionTable": "H_DriverPermitVehicleTypes",
+    "backend": "gd",
+    "viewCode": "User.DriverPermitVehicleTypes.Get",
+    "parentFk": "PermitIssuerId",
+    "readOnly": true,
+    "through": "H_Permits"
+  },
+  "system.permit-management.permit-issuers::PermitStatuses": {
+    "kind": "child",
+    "junctionSubject": "permit-statuses",
+    "junctionTable": "H_PermitStatuses",
+    "backend": "gd",
+    "viewCode": "User.PermitStatuses.Get",
+    "parentFk": "PermitIssuerId",
+    "readOnly": true,
+    "through": "H_Permits"
+  },
   "system.permit-management.permit-issuers::PermitTypeIssuers": {
     "kind": "child",
     "junctionSubject": "permit-type-issuers",
@@ -1313,22 +1575,6 @@
     "backend": "core",
     "viewCode": "User.TransportTransacts.Get",
     "parentFk": "BatchId"
-  },
-  "transport.fare-authorities::FareBaseInclusions": {
-    "kind": "child",
-    "junctionSubject": "transport-fare-base-inclusions",
-    "junctionTable": "H_TransportFareBaseInclusions",
-    "backend": "core",
-    "viewCode": null,
-    "parentFk": "FareAuthorityId"
-  },
-  "transport.fare-authorities::FareCalculations": {
-    "kind": "child",
-    "junctionSubject": "transport-fare-calculations",
-    "junctionTable": "H_TransportFareCalculations",
-    "backend": "core",
-    "viewCode": "User.TransportFareCalculations.Get",
-    "parentFk": "FareAuthorityId"
   },
   "transport.req-deliveries::Addons": {
     "kind": "child",
@@ -1470,6 +1716,16 @@
     "viewCode": null,
     "parentFk": "ServiceRequestId"
   },
+  "transport.service-transacts::ItemStages": {
+    "kind": "child",
+    "junctionSubject": "service-transact-item-stages",
+    "junctionTable": "H_ServiceTransactItemStages",
+    "backend": "core",
+    "viewCode": null,
+    "parentFk": "ServiceTransactId",
+    "readOnly": true,
+    "through": "H_ServiceTransactItems"
+  },
   "transport.service-transacts::Items": {
     "kind": "child",
     "junctionSubject": "service-transact-items",
@@ -1485,6 +1741,16 @@
     "backend": "core",
     "viewCode": null,
     "parentFk": "TransportTransactId"
+  },
+  "transport.transacts::ItemStages": {
+    "kind": "child",
+    "junctionSubject": "transport-transact-item-stages",
+    "junctionTable": "H_TransportTransactItemStages",
+    "backend": "core",
+    "viewCode": "User.TransportTransactItemStages.Get",
+    "parentFk": "TransportTransactId",
+    "readOnly": true,
+    "through": "H_TransportTransactItems"
   },
   "transport.transacts::Items": {
     "kind": "child",

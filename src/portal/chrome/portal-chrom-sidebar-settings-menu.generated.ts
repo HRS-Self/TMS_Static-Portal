@@ -13,8 +13,32 @@ export const generatedSidebarSettingsMenu: readonly PortalSidebarMenuNode[] = [
             "href": "/definitions/catalog/action-config-bases"
           },
           {
+            "title": "App Configs",
+            "href": "/definitions/catalog/app-configs"
+          },
+          {
+            "title": "Features",
+            "href": "/definitions/catalog/features"
+          },
+          {
+            "title": "Global Configs",
+            "href": "/definitions/catalog/global-configs"
+          },
+          {
+            "title": "Notification Template Settings",
+            "href": "/definitions/catalog/notification-template-settings"
+          },
+          {
+            "title": "Service Bases",
+            "href": "/definitions/catalog/service-bases"
+          },
+          {
             "title": "Transport Geo Fence Bases",
             "href": "/definitions/catalog/transport-geo-fence-bases"
+          },
+          {
+            "title": "Transport Locations",
+            "href": "/definitions/catalog/transport-locations"
           },
           {
             "title": "Transport Zone Bases",
@@ -56,6 +80,15 @@ export const generatedSidebarSettingsMenu: readonly PortalSidebarMenuNode[] = [
           {
             "title": "Users",
             "href": "/definitions/access/users"
+          }
+        ]
+      },
+      {
+        "title": "Transport Setup",
+        "items": [
+          {
+            "title": "Fare Authorities",
+            "href": "/definitions/transport-setup/fare-authorities"
           }
         ]
       },

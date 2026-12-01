@@ -2,5 +2,5 @@
 import { SurfacePage } from "@/src/portal/surface-renderers/surface-page";
 
 export default function Page() {
-  return <SurfacePage surfaceId="transport.reservation" />;
+  return <SurfacePage surfaceId="definitions.catalog.global-configs" />;
 }

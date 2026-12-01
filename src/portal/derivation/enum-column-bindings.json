@@ -21,6 +21,20 @@
     "signal": "suffix",
     "resolution": "values-missing"
   },
+  "H_NotificationTemplateSettings.NotificationPlatformENUM": {
+    "signal": "suffix",
+    "resolution": "h-enum-table",
+    "source": "H_ENUM_NotificationPlatforms"
+  },
+  "H_NotificationTemplateSettings.NotificationTemplateENUM": {
+    "signal": "suffix",
+    "resolution": "h-enum-table",
+    "source": "H_ENUM_NotificationTemplates"
+  },
+  "H_NotificationTemplateSettings.NotificationTypeENUM": {
+    "signal": "suffix",
+    "resolution": "values-missing"
+  },
   "H_PermitTypes.ActivityClassENUM": {
     "signal": "suffix",
     "resolution": "h-enum-table",
@@ -38,6 +52,11 @@
     "signal": "status",
     "resolution": "h-enum-table",
     "source": "H_ENUM_RequestStatuses"
+  },
+  "H_ServiceBases.ServiceType": {
+    "signal": "tinyint",
+    "resolution": "h-enum-table",
+    "source": "H_ENUM_ServiceTypes"
   },
   "H_ServiceRequests.Status": {
     "signal": "status",

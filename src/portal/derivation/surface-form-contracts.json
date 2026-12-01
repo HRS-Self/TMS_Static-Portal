@@ -109,6 +109,147 @@
       }
     ]
   },
+  "definitions.catalog.app-configs": {
+    "surfaceKey": "definitions.catalog.app-configs",
+    "primarySubject": "H_AppConfigs",
+    "backend": "core",
+    "fields": [
+      {
+        "name": "Item",
+        "label": "Item",
+        "required": true,
+        "type": "text"
+      },
+      {
+        "name": "Value",
+        "label": "Value",
+        "required": true,
+        "type": "text"
+      },
+      {
+        "name": "Signature",
+        "label": "Signature",
+        "required": false,
+        "type": "text"
+      }
+    ]
+  },
+  "definitions.catalog.features": {
+    "surfaceKey": "definitions.catalog.features",
+    "primarySubject": "H_Features",
+    "backend": "gd",
+    "fields": [
+      {
+        "name": "Title",
+        "label": "Title",
+        "required": true,
+        "type": "text"
+      }
+    ]
+  },
+  "definitions.catalog.global-configs": {
+    "surfaceKey": "definitions.catalog.global-configs",
+    "primarySubject": "H_CFG_GlobalConfigs",
+    "backend": "core",
+    "fields": [
+      {
+        "name": "ConfigBaseId",
+        "label": "Config Base Id",
+        "required": true,
+        "type": "select",
+        "picker": {
+          "dataSourceType": "table",
+          "source": "H_CFG_ActionConfigBases",
+          "valueKey": "Id",
+          "labelKey": "Code",
+          "mode": "lookup"
+        }
+      },
+      {
+        "name": "Value",
+        "label": "Value",
+        "required": true,
+        "type": "text"
+      },
+      {
+        "name": "IsOverridable",
+        "label": "Is Overridable",
+        "required": false,
+        "type": "boolean"
+      },
+      {
+        "name": "Signature",
+        "label": "Signature",
+        "required": false,
+        "type": "text"
+      }
+    ]
+  },
+  "definitions.catalog.notification-template-settings": {
+    "surfaceKey": "definitions.catalog.notification-template-settings",
+    "primarySubject": "H_NotificationTemplateSettings",
+    "backend": "ntf",
+    "fields": [
+      {
+        "name": "NotificationTypeENUM",
+        "label": "Notification Type ENUM",
+        "required": true,
+        "type": "number"
+      },
+      {
+        "name": "NotificationTemplateENUM",
+        "label": "Notification Template ENUM",
+        "required": true,
+        "type": "select",
+        "enumTable": "H_ENUM_NotificationTemplates"
+      },
+      {
+        "name": "NotificationPlatformENUM",
+        "label": "Notification Platform ENUM",
+        "required": true,
+        "type": "select",
+        "enumTable": "H_ENUM_NotificationPlatforms"
+      },
+      {
+        "name": "Settings",
+        "label": "Settings",
+        "required": true,
+        "type": "text"
+      }
+    ]
+  },
+  "definitions.catalog.service-bases": {
+    "surfaceKey": "definitions.catalog.service-bases",
+    "primarySubject": "H_ServiceBases",
+    "backend": "core",
+    "fields": [
+      {
+        "name": "Code",
+        "label": "Code",
+        "required": true,
+        "type": "text"
+      },
+      {
+        "name": "Title",
+        "label": "Title",
+        "required": true,
+        "type": "text"
+      },
+      {
+        "name": "ServiceType",
+        "label": "Service Type",
+        "required": true,
+        "type": "select",
+        "enumTable": "H_ENUM_ServiceTypes"
+      },
+      {
+        "name": "ServiceDetailSchema",
+        "label": "Service Detail Schema",
+        "required": false,
+        "type": "text"
+      }
+    ]
+  },
   "definitions.catalog.transport-geo-fence-bases": {
     "surfaceKey": "definitions.catalog.transport-geo-fence-bases",
     "primarySubject": "H_TransportGeoFenceBases",
@@ -137,6 +278,73 @@
         "label": "Sort Order",
         "required": false,
         "type": "number"
+      }
+    ]
+  },
+  "definitions.catalog.transport-locations": {
+    "surfaceKey": "definitions.catalog.transport-locations",
+    "primarySubject": "H_TransportLocations",
+    "backend": "core",
+    "fields": [
+      {
+        "name": "Title",
+        "label": "Title",
+        "required": false,
+        "type": "text"
+      },
+      {
+        "name": "Latitude",
+        "label": "Latitude",
+        "required": true,
+        "type": "number"
+      },
+      {
+        "name": "Longitude",
+        "label": "Longitude",
+        "required": true,
+        "type": "number"
+      },
+      {
+        "name": "Address",
+        "label": "Address",
+        "required": true,
+        "type": "text"
+      },
+      {
+        "name": "City",
+        "label": "City",
+        "required": true,
+        "type": "text"
+      },
+      {
+        "name": "Province",
+        "label": "Province",
+        "required": true,
+        "type": "text"
+      },
+      {
+        "name": "Country",
+        "label": "Country",
+        "required": false,
+        "type": "text"
+      },
+      {
+        "name": "PostalCode",
+        "label": "Postal Code",
+        "required": false,
+        "type": "text"
+      },
+      {
+        "name": "PlaceId",
+        "label": "Place Id",
+        "required": true,
+        "type": "text"
+      },
+      {
+        "name": "GoogleFullAddress",
+        "label": "Google Full Address",
+        "required": false,
+        "type": "text"
       }
     ]
   },
@@ -353,6 +561,86 @@
         "label": "Status Reason",
         "required": false,
         "type": "text"
+      }
+    ]
+  },
+  "definitions.transport-setup.fare-authorities": {
+    "surfaceKey": "definitions.transport-setup.fare-authorities",
+    "primarySubject": "H_TransportFareAuthorities",
+    "backend": "core",
+    "fields": [
+      {
+        "name": "HUBId",
+        "label": "HUBId",
+        "required": false,
+        "type": "select",
+        "picker": {
+          "dataSourceType": "table",
+          "source": "H_Synced_HUBs",
+          "valueKey": "Id",
+          "labelKey": null,
+          "mode": "lookup"
+        }
+      },
+      {
+        "name": "DistributorId",
+        "label": "Distributor Id",
+        "required": false,
+        "type": "select",
+        "picker": {
+          "dataSourceType": "table",
+          "source": "H_Synced_Distributors",
+          "valueKey": "Id",
+          "labelKey": null,
+          "mode": "lookup"
+        }
+      },
+      {
+        "name": "CVOId",
+        "label": "CVOId",
+        "required": false,
+        "type": "select",
+        "picker": {
+          "dataSourceType": "table",
+          "source": "H_Synced_CVOs",
+          "valueKey": "Id",
+          "labelKey": null,
+          "mode": "lookup"
+        }
+      },
+      {
+        "name": "TransportCategory",
+        "label": "Transport Category",
+        "required": false,
+        "type": "select",
+        "enumTable": "H_ENUM_TransportCategories"
+      },
+      {
+        "name": "ServiceCategory",
+        "label": "Service Category",
+        "required": false,
+        "type": "select",
+        "enumTable": "H_ENUM_ServiceCategories"
+      },
+      {
+        "name": "VehicleType",
+        "label": "Vehicle Type",
+        "required": false,
+        "type": "select",
+        "enumTable": "H_ENUM_VehicleTypes"
+      },
+      {
+        "name": "ServiceClass",
+        "label": "Service Class",
+        "required": false,
+        "type": "select",
+        "enumTable": "H_ENUM_ServiceClasses"
+      },
+      {
+        "name": "RecordActive",
+        "label": "Record Active",
+        "required": false,
+        "type": "boolean"
       }
     ]
   },
@@ -708,86 +996,6 @@
       {
         "name": "IsChargePerItem",
         "label": "Is Charge Per Item",
-        "required": false,
-        "type": "boolean"
-      }
-    ]
-  },
-  "transport.fare-authorities": {
-    "surfaceKey": "transport.fare-authorities",
-    "primarySubject": "H_TransportFareAuthorities",
-    "backend": "core",
-    "fields": [
-      {
-        "name": "HUBId",
-        "label": "HUBId",
-        "required": false,
-        "type": "select",
-        "picker": {
-          "dataSourceType": "table",
-          "source": "H_Synced_HUBs",
-          "valueKey": "Id",
-          "labelKey": null,
-          "mode": "lookup"
-        }
-      },
-      {
-        "name": "DistributorId",
-        "label": "Distributor Id",
-        "required": false,
-        "type": "select",
-        "picker": {
-          "dataSourceType": "table",
-          "source": "H_Synced_Distributors",
-          "valueKey": "Id",
-          "labelKey": null,
-          "mode": "lookup"
-        }
-      },
-      {
-        "name": "CVOId",
-        "label": "CVOId",
-        "required": false,
-        "type": "select",
-        "picker": {
-          "dataSourceType": "table",
-          "source": "H_Synced_CVOs",
-          "valueKey": "Id",
-          "labelKey": null,
-          "mode": "lookup"
-        }
-      },
-      {
-        "name": "TransportCategory",
-        "label": "Transport Category",
-        "required": false,
-        "type": "select",
-        "enumTable": "H_ENUM_TransportCategories"
-      },
-      {
-        "name": "ServiceCategory",
-        "label": "Service Category",
-        "required": false,
-        "type": "select",
-        "enumTable": "H_ENUM_ServiceCategories"
-      },
-      {
-        "name": "VehicleType",
-        "label": "Vehicle Type",
-        "required": false,
-        "type": "select",
-        "enumTable": "H_ENUM_VehicleTypes"
-      },
-      {
-        "name": "ServiceClass",
-        "label": "Service Class",
-        "required": false,
-        "type": "select",
-        "enumTable": "H_ENUM_ServiceClasses"
-      },
-      {
-        "name": "RecordActive",
-        "label": "Record Active",
         "required": false,
         "type": "boolean"
       }

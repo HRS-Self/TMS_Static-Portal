@@ -21,52 +21,51 @@ export const generatedSidebarTopMenu: readonly PortalSidebarTopItem[] = [
     "icon": "lucide:map"
   },
   {
-    "id": "reservation",
-    "title": "Reservation",
-    "href": "/transport/reservation",
-    "icon": "lucide:calendar-check"
-  },
-  {
     "id": "batches",
     "title": "Batches",
     "href": "/transport/batches",
     "icon": "lucide:layers"
   },
   {
-    "id": "deliveries",
-    "title": "Deliveries",
-    "href": "/transport/req-deliveries",
-    "icon": "lucide:package"
+    "id": "reservation",
+    "title": "Reservation",
+    "href": "",
+    "icon": "lucide:calendar-check",
+    "items": [
+      {
+        "title": "Deliveries",
+        "href": "/transport/req-deliveries",
+        "icon": "lucide:package"
+      },
+      {
+        "title": "Rides",
+        "href": "/transport/req-rides",
+        "icon": "lucide:car-front"
+      },
+      {
+        "title": "Service Requests",
+        "href": "/transport/service-requests",
+        "icon": "lucide:square"
+      }
+    ]
   },
   {
-    "id": "fare-authorities",
-    "title": "Fare Authorities",
-    "href": "/transport/fare-authorities",
-    "icon": "lucide:square"
-  },
-  {
-    "id": "rides",
-    "title": "Rides",
-    "href": "/transport/req-rides",
-    "icon": "lucide:car-front"
-  },
-  {
-    "id": "service-requests",
-    "title": "Service Requests",
-    "href": "/transport/service-requests",
-    "icon": "lucide:square"
-  },
-  {
-    "id": "service-transacts",
-    "title": "Service Transacts",
-    "href": "/transport/service-transacts",
-    "icon": "lucide:square"
-  },
-  {
-    "id": "transacts",
-    "title": "Transacts",
-    "href": "/transport/transacts",
-    "icon": "lucide:square"
+    "id": "transact",
+    "title": "Transact",
+    "href": "",
+    "icon": "lucide:square",
+    "items": [
+      {
+        "title": "Service Transacts",
+        "href": "/transport/service-transacts",
+        "icon": "lucide:square"
+      },
+      {
+        "title": "Transacts",
+        "href": "/transport/transacts",
+        "icon": "lucide:square"
+      }
+    ]
   },
   {
     "id": "reports",

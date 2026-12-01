@@ -28,6 +28,20 @@
       "approved": false
     }
   ],
+  "definitions.catalog.transport-geo-fence-bases": [
+    {
+      "area": "ZoneGeofences",
+      "subject": "transport-zone-geofences",
+      "approved": false
+    }
+  ],
+  "definitions.catalog.transport-zone-bases": [
+    {
+      "area": "ZoneGeofences",
+      "subject": "transport-zone-geofences",
+      "approved": false
+    }
+  ],
   "definitions.customers": [
     {
       "area": "ActorServices",
@@ -82,6 +96,16 @@
       "approved": false
     },
     {
+      "area": "DriverPermitVehicleTypes",
+      "subject": "driver-permit-vehicle-types",
+      "approved": false
+    },
+    {
+      "area": "PermitStatuses",
+      "subject": "permit-statuses",
+      "approved": false
+    },
+    {
       "area": "OpenSystem",
       "subject": "cfg.actor-configs",
       "approved": false
@@ -111,6 +135,16 @@
     {
       "area": "Permits",
       "subject": "permits",
+      "approved": false
+    },
+    {
+      "area": "DriverPermitVehicleTypes",
+      "subject": "driver-permit-vehicle-types",
+      "approved": false
+    },
+    {
+      "area": "PermitStatuses",
+      "subject": "permit-statuses",
       "approved": false
     },
     {
@@ -144,6 +178,16 @@
       "area": "Vehicles",
       "subject": "vehicle-drivers",
       "approved": false
+    },
+    {
+      "area": "PermitVehicleTypes",
+      "subject": "driver-permit-vehicle-types",
+      "approved": false
+    },
+    {
+      "area": "PermitStatuses",
+      "subject": "permit-statuses",
+      "approved": false
     }
   ],
   "definitions.hubs": [
@@ -161,12 +205,44 @@
       "area": "Permits",
       "subject": "permits",
       "approved": false
+    },
+    {
+      "area": "DriverPermitVehicleTypes",
+      "subject": "driver-permit-vehicle-types",
+      "approved": false
+    },
+    {
+      "area": "PermitStatuses",
+      "subject": "permit-statuses",
+      "approved": false
     }
   ],
   "definitions.requests": [
     {
       "area": "PermitStatuses",
       "subject": "permit-status-verifications",
+      "approved": false
+    }
+  ],
+  "definitions.transport-setup.fare-authorities": [
+    {
+      "area": "FareBaseInclusions",
+      "subject": "transport-fare-base-inclusions",
+      "approved": false
+    },
+    {
+      "area": "FareCalculations",
+      "subject": "transport-fare-calculations",
+      "approved": false
+    },
+    {
+      "area": "FareByGeoFence",
+      "subject": "transport-fare-by-geo-fence",
+      "approved": false
+    },
+    {
+      "area": "FareByZone",
+      "subject": "transport-fare-by-zone",
       "approved": false
     }
   ],
@@ -194,6 +270,16 @@
     {
       "area": "Features",
       "subject": "vehicle-features",
+      "approved": false
+    },
+    {
+      "area": "DriverPermitVehicleTypes",
+      "subject": "driver-permit-vehicle-types",
+      "approved": false
+    },
+    {
+      "area": "PermitStatuses",
+      "subject": "permit-statuses",
       "approved": false
     }
   ],
@@ -263,6 +349,16 @@
       "area": "StoredValueAccounts",
       "subject": "fin.stored-value-accounts",
       "approved": false
+    },
+    {
+      "area": "AccountHoldTransactions",
+      "subject": "fin.account-hold-transactions",
+      "approved": false
+    },
+    {
+      "area": "AccountTransactionDetails",
+      "subject": "fin.account-transaction-details",
+      "approved": false
     }
   ],
   "system.permit-management.permit-issuers": [
@@ -279,6 +375,16 @@
     {
       "area": "Permits",
       "subject": "permits",
+      "approved": false
+    },
+    {
+      "area": "DriverPermitVehicleTypes",
+      "subject": "driver-permit-vehicle-types",
+      "approved": false
+    },
+    {
+      "area": "PermitStatuses",
+      "subject": "permit-statuses",
       "approved": false
     }
   ],
@@ -301,18 +407,6 @@
     {
       "area": "ReqRides",
       "subject": "transport-req-rides",
-      "approved": false
-    }
-  ],
-  "transport.fare-authorities": [
-    {
-      "area": "FareBaseInclusions",
-      "subject": "transport-fare-base-inclusions",
-      "approved": false
-    },
-    {
-      "area": "FareCalculations",
-      "subject": "transport-fare-calculations",
       "approved": false
     }
   ],
@@ -372,6 +466,11 @@
       "area": "Items",
       "subject": "service-transact-items",
       "approved": false
+    },
+    {
+      "area": "ItemStages",
+      "subject": "service-transact-item-stages",
+      "approved": false
     }
   ],
   "transport.transacts": [
@@ -388,6 +487,11 @@
     {
       "area": "Stages",
       "subject": "transport-transact-stages",
+      "approved": false
+    },
+    {
+      "area": "ItemStages",
+      "subject": "transport-transact-item-stages",
       "approved": false
     }
   ]

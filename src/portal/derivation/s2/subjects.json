@@ -6393,7 +6393,8 @@
      "scenario": "ScenarioId"
     }
    }
-  }
+  },
+  "actionRole": "request"
  },
  "service-transact-item-stages": {
   "subject": "service-transact-item-stages",
@@ -7076,7 +7077,8 @@
      "Set"
     ]
    }
-  }
+  },
+  "actionRole": "setup"
  },
  "transport-fare-base-inclusions": {
   "subject": "transport-fare-base-inclusions",
@@ -7454,7 +7456,8 @@
      "Set"
     ]
    }
-  }
+  },
+  "actionRole": "request"
  },
  "transport-req-delivery-addons": {
   "subject": "transport-req-delivery-addons",
@@ -7828,7 +7831,8 @@
      "Set"
     ]
    }
-  }
+  },
+  "actionRole": "request"
  },
  "transport-transact-item-stages": {
   "subject": "transport-transact-item-stages",

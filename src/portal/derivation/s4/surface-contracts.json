@@ -128,7 +128,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "gd",
-            "generation": "f429c68356e8e22c8ae64c250e50391a4848da9f554b5b730381a44583bbf031"
+            "generation": "90c6402a63a5d72a4b36d1064e9ec051b5807080725833e7976c8903dcb2867b"
           },
           "parentKey": "EntityId"
         },
@@ -155,7 +155,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "ntf",
-            "generation": "dd7fc89e9ec7995ba26ce24226a3b2cb300a30e5d8b84bde895ad8d64f35c100"
+            "generation": "c960967d4199bb27dd6e7f5786615489d089ca94edce2e86ea780debeab7cb1a"
           },
           "parentKey": "EntityId"
         },
@@ -189,7 +189,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "core",
-            "generation": "aad6f9105e2ac54a944835c3cf94182b249d91a57b0e7eaf897a29b22d4ecebb"
+            "generation": "aa81dca634d2225483841ac64e3e30626e87dd74b5b6089e96b0c205a5e6bf1a"
           },
           "parentKey": "EntityId"
         },
@@ -227,7 +227,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "core",
-            "generation": "aad6f9105e2ac54a944835c3cf94182b249d91a57b0e7eaf897a29b22d4ecebb"
+            "generation": "aa81dca634d2225483841ac64e3e30626e87dd74b5b6089e96b0c205a5e6bf1a"
           },
           "parentKey": "EntityId"
         },
@@ -260,7 +260,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "core",
-            "generation": "aad6f9105e2ac54a944835c3cf94182b249d91a57b0e7eaf897a29b22d4ecebb"
+            "generation": "aa81dca634d2225483841ac64e3e30626e87dd74b5b6089e96b0c205a5e6bf1a"
           },
           "parentKey": "EntityId",
           "kind": "audit",
@@ -301,7 +301,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "ntf",
-            "generation": "dd7fc89e9ec7995ba26ce24226a3b2cb300a30e5d8b84bde895ad8d64f35c100"
+            "generation": "c960967d4199bb27dd6e7f5786615489d089ca94edce2e86ea780debeab7cb1a"
           },
           "parentKey": "EntityId"
         },
@@ -339,7 +339,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "gd",
-            "generation": "f429c68356e8e22c8ae64c250e50391a4848da9f554b5b730381a44583bbf031"
+            "generation": "90c6402a63a5d72a4b36d1064e9ec051b5807080725833e7976c8903dcb2867b"
           },
           "parentKey": "RequesterEntityId"
         },
@@ -367,7 +367,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "core",
-            "generation": "aad6f9105e2ac54a944835c3cf94182b249d91a57b0e7eaf897a29b22d4ecebb"
+            "generation": "aa81dca634d2225483841ac64e3e30626e87dd74b5b6089e96b0c205a5e6bf1a"
           },
           "parentKey": "OwnerEntityId"
         },
@@ -416,9 +416,107 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "core",
-            "generation": "aad6f9105e2ac54a944835c3cf94182b249d91a57b0e7eaf897a29b22d4ecebb"
+            "generation": "aa81dca634d2225483841ac64e3e30626e87dd74b5b6089e96b0c205a5e6bf1a"
           },
           "parentKey": "PossibleEntityId"
+        },
+        {
+          "area": "AccountTransactionDetails",
+          "backend": "core",
+          "subject": "fin.account-transaction-details",
+          "view": "Vi_SPC_EntityAccountTransactionDetails",
+          "binding": "aligned",
+          "dataSourceType": "view",
+          "dataSourceValue": "Vi_SPC_EntityAccountTransactionDetails",
+          "columns": [
+            "EntityId",
+            "Id",
+            "ProviderTransactionId",
+            "ProviderENUM",
+            "ScenarioId",
+            "PerformedActENUM",
+            "Method",
+            "CreditedAccountId",
+            "DebitedAccountId",
+            "Amount",
+            "Currency",
+            "InitiatedAt_UTC",
+            "ConfirmedAt_UTC",
+            "FailedAt_UTC",
+            "FailureReason",
+            "InitiateRaw",
+            "ConfirmRaw",
+            "ProviderOrderRef",
+            "CreditedAccountTitle",
+            "DebitedAccountTitle",
+            "ScenarioTitle"
+          ],
+          "basis": "deployed, AALVA mode rule",
+          "cite": {
+            "source": "core",
+            "generation": "aa81dca634d2225483841ac64e3e30626e87dd74b5b6089e96b0c205a5e6bf1a"
+          },
+          "parentKey": "EntityId",
+          "readOnly": true
+        },
+        {
+          "area": "NotificationRetryLog",
+          "backend": "ntf",
+          "subject": "notification-retry-log",
+          "view": "Vi_SPC_EntityNotificationRetryLog",
+          "binding": "aligned",
+          "dataSourceType": "view",
+          "dataSourceValue": "Vi_SPC_EntityNotificationRetryLog",
+          "columns": [
+            "EntityId",
+            "Id",
+            "NotificationQueueId",
+            "Status",
+            "Reason",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "RecordDeleted",
+            "NotificationQueueTitle"
+          ],
+          "basis": "deployed, AALVA mode rule",
+          "cite": {
+            "source": "ntf",
+            "generation": "c960967d4199bb27dd6e7f5786615489d089ca94edce2e86ea780debeab7cb1a"
+          },
+          "parentKey": "EntityId",
+          "readOnly": true
+        },
+        {
+          "area": "ContactLocations",
+          "backend": "core",
+          "subject": "transport-contact-locations",
+          "view": "Vi_SPC_EntityContactLocations",
+          "binding": "aligned",
+          "dataSourceType": "view",
+          "dataSourceValue": "Vi_SPC_EntityContactLocations",
+          "columns": [
+            "PossibleEntityId",
+            "Id",
+            "ContactId",
+            "FavouriteAddressLabel",
+            "LocationId",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "RecordDeleted",
+            "ContactTitle",
+            "LocationTitle"
+          ],
+          "basis": "deployed, AALVA mode rule",
+          "cite": {
+            "source": "core",
+            "generation": "aa81dca634d2225483841ac64e3e30626e87dd74b5b6089e96b0c205a5e6bf1a"
+          },
+          "parentKey": "PossibleEntityId",
+          "readOnly": true
         }
       ],
       "permits": null
@@ -446,7 +544,10 @@
         "NotificationQueue",
         "RequestBases",
         "ServiceProviderAccounts",
-        "Contact"
+        "Contact",
+        "AccountTransactionDetails",
+        "NotificationRetryLog",
+        "ContactLocations"
       ],
       "headerActions": [
         "New"
@@ -465,15 +566,15 @@
     "citations": [
       {
         "source": "core",
-        "sha256": "aad6f9105e2ac54a944835c3cf94182b249d91a57b0e7eaf897a29b22d4ecebb"
+        "sha256": "aa81dca634d2225483841ac64e3e30626e87dd74b5b6089e96b0c205a5e6bf1a"
       },
       {
         "source": "gd",
-        "sha256": "f429c68356e8e22c8ae64c250e50391a4848da9f554b5b730381a44583bbf031"
+        "sha256": "90c6402a63a5d72a4b36d1064e9ec051b5807080725833e7976c8903dcb2867b"
       },
       {
         "source": "ntf",
-        "sha256": "dd7fc89e9ec7995ba26ce24226a3b2cb300a30e5d8b84bde895ad8d64f35c100"
+        "sha256": "c960967d4199bb27dd6e7f5786615489d089ca94edce2e86ea780debeab7cb1a"
       }
     ]
   },
@@ -569,7 +670,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "gd",
-            "generation": "f429c68356e8e22c8ae64c250e50391a4848da9f554b5b730381a44583bbf031"
+            "generation": "90c6402a63a5d72a4b36d1064e9ec051b5807080725833e7976c8903dcb2867b"
           },
           "parentKey": "UserId"
         },
@@ -618,7 +719,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "gd",
-            "generation": "f429c68356e8e22c8ae64c250e50391a4848da9f554b5b730381a44583bbf031"
+            "generation": "90c6402a63a5d72a4b36d1064e9ec051b5807080725833e7976c8903dcb2867b"
           },
           "parentKey": "UserId"
         },
@@ -664,7 +765,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "gd",
-            "generation": "f429c68356e8e22c8ae64c250e50391a4848da9f554b5b730381a44583bbf031"
+            "generation": "90c6402a63a5d72a4b36d1064e9ec051b5807080725833e7976c8903dcb2867b"
           },
           "parentKey": "UserId",
           "kind": "audit",
@@ -701,7 +802,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "core",
-            "generation": "aad6f9105e2ac54a944835c3cf94182b249d91a57b0e7eaf897a29b22d4ecebb"
+            "generation": "aa81dca634d2225483841ac64e3e30626e87dd74b5b6089e96b0c205a5e6bf1a"
           },
           "parentKey": "UserId"
         },
@@ -739,7 +840,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "core",
-            "generation": "aad6f9105e2ac54a944835c3cf94182b249d91a57b0e7eaf897a29b22d4ecebb"
+            "generation": "aa81dca634d2225483841ac64e3e30626e87dd74b5b6089e96b0c205a5e6bf1a"
           },
           "parentKey": "UserId"
         },
@@ -772,7 +873,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "core",
-            "generation": "aad6f9105e2ac54a944835c3cf94182b249d91a57b0e7eaf897a29b22d4ecebb"
+            "generation": "aa81dca634d2225483841ac64e3e30626e87dd74b5b6089e96b0c205a5e6bf1a"
           },
           "parentKey": "UserId",
           "kind": "audit",
@@ -813,7 +914,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "ntf",
-            "generation": "dd7fc89e9ec7995ba26ce24226a3b2cb300a30e5d8b84bde895ad8d64f35c100"
+            "generation": "c960967d4199bb27dd6e7f5786615489d089ca94edce2e86ea780debeab7cb1a"
           },
           "parentKey": "UserId"
         },
@@ -851,7 +952,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "gd",
-            "generation": "f429c68356e8e22c8ae64c250e50391a4848da9f554b5b730381a44583bbf031"
+            "generation": "90c6402a63a5d72a4b36d1064e9ec051b5807080725833e7976c8903dcb2867b"
           },
           "parentKey": "RequesterUserId"
         },
@@ -900,7 +1001,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "core",
-            "generation": "aad6f9105e2ac54a944835c3cf94182b249d91a57b0e7eaf897a29b22d4ecebb"
+            "generation": "aa81dca634d2225483841ac64e3e30626e87dd74b5b6089e96b0c205a5e6bf1a"
           },
           "parentKey": "PossibleUserId"
         },
@@ -934,9 +1035,107 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "ntf",
-            "generation": "dd7fc89e9ec7995ba26ce24226a3b2cb300a30e5d8b84bde895ad8d64f35c100"
+            "generation": "c960967d4199bb27dd6e7f5786615489d089ca94edce2e86ea780debeab7cb1a"
           },
           "parentKey": "UserId"
+        },
+        {
+          "area": "AccountTransactionDetails",
+          "backend": "core",
+          "subject": "fin.account-transaction-details",
+          "view": "Vi_SPC_UserAccountTransactionDetails",
+          "binding": "aligned",
+          "dataSourceType": "view",
+          "dataSourceValue": "Vi_SPC_UserAccountTransactionDetails",
+          "columns": [
+            "UserId",
+            "Id",
+            "ProviderTransactionId",
+            "ProviderENUM",
+            "ScenarioId",
+            "PerformedActENUM",
+            "Method",
+            "CreditedAccountId",
+            "DebitedAccountId",
+            "Amount",
+            "Currency",
+            "InitiatedAt_UTC",
+            "ConfirmedAt_UTC",
+            "FailedAt_UTC",
+            "FailureReason",
+            "InitiateRaw",
+            "ConfirmRaw",
+            "ProviderOrderRef",
+            "CreditedAccountTitle",
+            "DebitedAccountTitle",
+            "ScenarioTitle"
+          ],
+          "basis": "deployed, AALVA mode rule",
+          "cite": {
+            "source": "core",
+            "generation": "aa81dca634d2225483841ac64e3e30626e87dd74b5b6089e96b0c205a5e6bf1a"
+          },
+          "parentKey": "UserId",
+          "readOnly": true
+        },
+        {
+          "area": "NotificationRetryLog",
+          "backend": "ntf",
+          "subject": "notification-retry-log",
+          "view": "Vi_SPC_UserNotificationRetryLog",
+          "binding": "aligned",
+          "dataSourceType": "view",
+          "dataSourceValue": "Vi_SPC_UserNotificationRetryLog",
+          "columns": [
+            "UserId",
+            "Id",
+            "NotificationQueueId",
+            "Status",
+            "Reason",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "RecordDeleted",
+            "NotificationQueueTitle"
+          ],
+          "basis": "deployed, AALVA mode rule",
+          "cite": {
+            "source": "ntf",
+            "generation": "c960967d4199bb27dd6e7f5786615489d089ca94edce2e86ea780debeab7cb1a"
+          },
+          "parentKey": "UserId",
+          "readOnly": true
+        },
+        {
+          "area": "ContactLocations",
+          "backend": "core",
+          "subject": "transport-contact-locations",
+          "view": "Vi_SPC_UserContactLocations",
+          "binding": "aligned",
+          "dataSourceType": "view",
+          "dataSourceValue": "Vi_SPC_UserContactLocations",
+          "columns": [
+            "PossibleUserId",
+            "Id",
+            "ContactId",
+            "FavouriteAddressLabel",
+            "LocationId",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "RecordDeleted",
+            "ContactTitle",
+            "LocationTitle"
+          ],
+          "basis": "deployed, AALVA mode rule",
+          "cite": {
+            "source": "core",
+            "generation": "aa81dca634d2225483841ac64e3e30626e87dd74b5b6089e96b0c205a5e6bf1a"
+          },
+          "parentKey": "PossibleUserId",
+          "readOnly": true
         }
       ],
       "permits": null
@@ -960,7 +1159,10 @@
         "NotificationQueue",
         "RequestBases",
         "Contact",
-        "NotificationSettings"
+        "NotificationSettings",
+        "AccountTransactionDetails",
+        "NotificationRetryLog",
+        "ContactLocations"
       ],
       "headerActions": [],
       "rowActions": [
@@ -974,15 +1176,15 @@
     "citations": [
       {
         "source": "core",
-        "sha256": "aad6f9105e2ac54a944835c3cf94182b249d91a57b0e7eaf897a29b22d4ecebb"
+        "sha256": "aa81dca634d2225483841ac64e3e30626e87dd74b5b6089e96b0c205a5e6bf1a"
       },
       {
         "source": "gd",
-        "sha256": "f429c68356e8e22c8ae64c250e50391a4848da9f554b5b730381a44583bbf031"
+        "sha256": "90c6402a63a5d72a4b36d1064e9ec051b5807080725833e7976c8903dcb2867b"
       },
       {
         "source": "ntf",
-        "sha256": "dd7fc89e9ec7995ba26ce24226a3b2cb300a30e5d8b84bde895ad8d64f35c100"
+        "sha256": "c960967d4199bb27dd6e7f5786615489d089ca94edce2e86ea780debeab7cb1a"
       }
     ]
   },
@@ -1051,7 +1253,347 @@
     "citations": [
       {
         "source": "core",
-        "sha256": "aad6f9105e2ac54a944835c3cf94182b249d91a57b0e7eaf897a29b22d4ecebb"
+        "sha256": "aa81dca634d2225483841ac64e3e30626e87dd74b5b6089e96b0c205a5e6bf1a"
+      }
+    ]
+  },
+  "definitions.catalog.app-configs": {
+    "surfaceKey": "definitions.catalog.app-configs",
+    "subject": "app-configs",
+    "primarySubject": "H_AppConfigs",
+    "backendOwner": "core",
+    "entranceMode": "create",
+    "read": {
+      "backend": "core",
+      "list": {
+        "area": "list",
+        "backend": "core",
+        "subject": "app-configs",
+        "view": null,
+        "binding": "aligned",
+        "dataSourceType": "table",
+        "dataSourceValue": "H_AppConfigs",
+        "columns": [
+          "Id",
+          "Item",
+          "Value",
+          "Signature",
+          "CreatedAt_UTC",
+          "CreatedBy",
+          "ModifiedAt_UTC",
+          "ModifiedBy",
+          "RecordDeleted"
+        ],
+        "basis": "base table (no join: DataGateway reads it directly)"
+      },
+      "profile": null,
+      "familyTabs": [],
+      "permits": null
+    },
+    "write": {
+      "backend": "core",
+      "base": {
+        "action": "Set",
+        "method": "POST",
+        "path": "/api/v5-m1/app-configs/Set"
+      },
+      "actions": [],
+      "exception": null
+    },
+    "render": {
+      "archetype": "compact-catalog",
+      "tabs": [],
+      "headerActions": [
+        "New"
+      ],
+      "rowActions": [
+        "Manage",
+        "Delete"
+      ]
+    },
+    "capability": {
+      "create": "User.AppConfigs.Create",
+      "delete": "User.AppConfigs.Delete",
+      "view": "User.AppConfigs.Get",
+      "manage": "User.AppConfigs.Update"
+    },
+    "citations": [
+      {
+        "source": "core",
+        "sha256": "aa81dca634d2225483841ac64e3e30626e87dd74b5b6089e96b0c205a5e6bf1a"
+      }
+    ]
+  },
+  "definitions.catalog.features": {
+    "surfaceKey": "definitions.catalog.features",
+    "subject": "features",
+    "primarySubject": "H_Features",
+    "backendOwner": "gd",
+    "entranceMode": "create",
+    "read": {
+      "backend": "gd",
+      "list": {
+        "area": "list",
+        "backend": "gd",
+        "subject": "features",
+        "view": null,
+        "binding": "aligned",
+        "dataSourceType": "table",
+        "dataSourceValue": "H_Features",
+        "columns": [
+          "Id",
+          "Title",
+          "RecordKey",
+          "CreatedAt_UTC",
+          "CreatedBy",
+          "ModifiedAt_UTC",
+          "ModifiedBy",
+          "RecordDeleted"
+        ],
+        "basis": "base table (no join: DataGateway reads it directly)"
+      },
+      "profile": null,
+      "familyTabs": [],
+      "permits": null
+    },
+    "write": {
+      "backend": "gd",
+      "base": {
+        "action": "Set",
+        "method": "POST",
+        "path": "/api/v5-m1/features/Set"
+      },
+      "actions": [],
+      "exception": null
+    },
+    "render": {
+      "archetype": "compact-catalog",
+      "tabs": [],
+      "headerActions": [
+        "New"
+      ],
+      "rowActions": [
+        "Manage",
+        "Delete"
+      ]
+    },
+    "capability": {
+      "create": "User.Features.Create",
+      "delete": "User.Features.Delete",
+      "view": "User.Features.Get",
+      "manage": "User.Features.Update"
+    },
+    "citations": [
+      {
+        "source": "gd",
+        "sha256": "90c6402a63a5d72a4b36d1064e9ec051b5807080725833e7976c8903dcb2867b"
+      }
+    ]
+  },
+  "definitions.catalog.global-configs": {
+    "surfaceKey": "definitions.catalog.global-configs",
+    "subject": "cfg.global-configs",
+    "primarySubject": "H_CFG_GlobalConfigs",
+    "backendOwner": "core",
+    "entranceMode": "create",
+    "read": {
+      "backend": "core",
+      "list": {
+        "area": "list",
+        "backend": "core",
+        "subject": "cfg.global-configs",
+        "view": "Vi_SPC_GlobalConfigListSummary",
+        "binding": "aligned",
+        "dataSourceType": "view",
+        "dataSourceValue": "Vi_SPC_GlobalConfigListSummary",
+        "columns": [
+          "Id",
+          "ConfigBaseId",
+          "Value",
+          "IsOverridable",
+          "Signature",
+          "CreatedAt_UTC",
+          "CreatedBy",
+          "ModifiedAt_UTC",
+          "ModifiedBy",
+          "RecordDeleted",
+          "ConfigBaseCode"
+        ],
+        "basis": "deployed, AALVA mode unscoped",
+        "cite": {
+          "source": "core",
+          "generation": "aa81dca634d2225483841ac64e3e30626e87dd74b5b6089e96b0c205a5e6bf1a"
+        }
+      },
+      "profile": null,
+      "familyTabs": [],
+      "permits": null
+    },
+    "write": {
+      "backend": "core",
+      "base": {
+        "action": "Set",
+        "method": "POST",
+        "path": "/api/v5-m1/cfg.global-configs/Set"
+      },
+      "actions": [],
+      "exception": null
+    },
+    "render": {
+      "archetype": "compact-catalog",
+      "tabs": [],
+      "headerActions": [
+        "New"
+      ],
+      "rowActions": [
+        "Manage",
+        "Delete"
+      ]
+    },
+    "capability": {
+      "create": "User.CfgGlobalConfigs.Create",
+      "delete": "User.CfgGlobalConfigs.Delete",
+      "view": "User.CfgGlobalConfigs.Get",
+      "manage": "User.CfgGlobalConfigs.Update"
+    },
+    "citations": [
+      {
+        "source": "core",
+        "sha256": "aa81dca634d2225483841ac64e3e30626e87dd74b5b6089e96b0c205a5e6bf1a"
+      }
+    ]
+  },
+  "definitions.catalog.notification-template-settings": {
+    "surfaceKey": "definitions.catalog.notification-template-settings",
+    "subject": "notification-template-settings",
+    "primarySubject": "H_NotificationTemplateSettings",
+    "backendOwner": "ntf",
+    "entranceMode": "create",
+    "read": {
+      "backend": "ntf",
+      "list": {
+        "area": "list",
+        "backend": "ntf",
+        "subject": "notification-template-settings",
+        "view": null,
+        "binding": "aligned",
+        "dataSourceType": "table",
+        "dataSourceValue": "H_NotificationTemplateSettings",
+        "columns": [
+          "Id",
+          "NotificationTypeENUM",
+          "NotificationTemplateENUM",
+          "NotificationPlatformENUM",
+          "Settings",
+          "CreatedAt_UTC",
+          "CreatedBy",
+          "ModifiedAt_UTC",
+          "ModifiedBy",
+          "RecordDeleted"
+        ],
+        "basis": "base table (no join: DataGateway reads it directly)"
+      },
+      "profile": null,
+      "familyTabs": [],
+      "permits": null
+    },
+    "write": {
+      "backend": "ntf",
+      "base": {
+        "action": "Set",
+        "method": "POST",
+        "path": "/api/v5-m1/notification-template-settings/Set"
+      },
+      "actions": [],
+      "exception": null
+    },
+    "render": {
+      "archetype": "compact-catalog",
+      "tabs": [],
+      "headerActions": [
+        "New"
+      ],
+      "rowActions": [
+        "Manage",
+        "Delete"
+      ]
+    },
+    "capability": {
+      "create": "User.NotificationTemplateSettings.Create",
+      "delete": "User.NotificationTemplateSettings.Delete",
+      "view": "User.NotificationTemplateSettings.Get",
+      "manage": "User.NotificationTemplateSettings.Update"
+    },
+    "citations": [
+      {
+        "source": "ntf",
+        "sha256": "c960967d4199bb27dd6e7f5786615489d089ca94edce2e86ea780debeab7cb1a"
+      }
+    ]
+  },
+  "definitions.catalog.service-bases": {
+    "surfaceKey": "definitions.catalog.service-bases",
+    "subject": "service-bases",
+    "primarySubject": "H_ServiceBases",
+    "backendOwner": "core",
+    "entranceMode": "create",
+    "read": {
+      "backend": "core",
+      "list": {
+        "area": "list",
+        "backend": "core",
+        "subject": "service-bases",
+        "view": null,
+        "binding": "aligned",
+        "dataSourceType": "table",
+        "dataSourceValue": "H_ServiceBases",
+        "columns": [
+          "Id",
+          "Code",
+          "Title",
+          "ServiceType",
+          "ServiceDetailSchema",
+          "CreatedAt_UTC",
+          "CreatedBy",
+          "ModifiedAt_UTC",
+          "ModifiedBy",
+          "RecordDeleted"
+        ],
+        "basis": "base table (no join: DataGateway reads it directly)"
+      },
+      "profile": null,
+      "familyTabs": [],
+      "permits": null
+    },
+    "write": {
+      "backend": "core",
+      "base": {
+        "action": "Set",
+        "method": "POST",
+        "path": "/api/v5-m1/service-bases/Set"
+      },
+      "actions": [],
+      "exception": null
+    },
+    "render": {
+      "archetype": "compact-catalog",
+      "tabs": [],
+      "headerActions": [
+        "New"
+      ],
+      "rowActions": [
+        "Manage",
+        "Delete"
+      ]
+    },
+    "capability": {
+      "create": "User.ServiceBases.Create",
+      "view": "User.ServiceBases.Get"
+    },
+    "citations": [
+      {
+        "source": "core",
+        "sha256": "aa81dca634d2225483841ac64e3e30626e87dd74b5b6089e96b0c205a5e6bf1a"
       }
     ]
   },
@@ -1085,8 +1627,57 @@
         ],
         "basis": "base table (no join: DataGateway reads it directly)"
       },
-      "profile": null,
-      "familyTabs": [],
+      "profile": {
+        "area": "profile",
+        "backend": "core",
+        "subject": "transport-geo-fence-bases",
+        "view": null,
+        "binding": "aligned",
+        "dataSourceType": "table",
+        "dataSourceValue": "H_TransportGeoFenceBases",
+        "columns": [
+          "Id",
+          "Code",
+          "Title",
+          "Coordinates",
+          "SortOrder",
+          "CreatedAt_UTC",
+          "CreatedBy",
+          "ModifiedAt_UTC",
+          "ModifiedBy",
+          "RecordDeleted"
+        ],
+        "basis": "base table (no join: DataGateway reads it directly)"
+      },
+      "familyTabs": [
+        {
+          "area": "ZoneGeofences",
+          "backend": "core",
+          "subject": "transport-zone-geofences",
+          "view": "Vi_SPC_GeoFenceBaseZoneGeofences",
+          "binding": "aligned",
+          "dataSourceType": "view",
+          "dataSourceValue": "Vi_SPC_GeoFenceBaseZoneGeofences",
+          "columns": [
+            "Id",
+            "ZoneId",
+            "GeofenceBaseId",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "RecordDeleted",
+            "GeofenceBaseTitle",
+            "ZoneTitle"
+          ],
+          "basis": "deployed, AALVA mode unscoped",
+          "cite": {
+            "source": "core",
+            "generation": "aa81dca634d2225483841ac64e3e30626e87dd74b5b6089e96b0c205a5e6bf1a"
+          },
+          "parentKey": "GeofenceBaseId"
+        }
+      ],
       "permits": null
     },
     "write": {
@@ -1100,8 +1691,11 @@
       "exception": null
     },
     "render": {
-      "archetype": "compact-catalog",
-      "tabs": [],
+      "archetype": "managed-list",
+      "tabs": [
+        "Profile",
+        "ZoneGeofences"
+      ],
       "headerActions": [
         "New"
       ],
@@ -1119,7 +1713,92 @@
     "citations": [
       {
         "source": "core",
-        "sha256": "aad6f9105e2ac54a944835c3cf94182b249d91a57b0e7eaf897a29b22d4ecebb"
+        "sha256": "aa81dca634d2225483841ac64e3e30626e87dd74b5b6089e96b0c205a5e6bf1a"
+      }
+    ]
+  },
+  "definitions.catalog.transport-locations": {
+    "surfaceKey": "definitions.catalog.transport-locations",
+    "subject": "transport-locations",
+    "primarySubject": "H_TransportLocations",
+    "backendOwner": "core",
+    "entranceMode": "create",
+    "read": {
+      "backend": "core",
+      "list": {
+        "area": "list",
+        "backend": "core",
+        "subject": "transport-locations",
+        "view": null,
+        "binding": "aligned",
+        "dataSourceType": "table",
+        "dataSourceValue": "H_TransportLocations",
+        "columns": [
+          "Id",
+          "Title",
+          "Latitude",
+          "Longitude",
+          "Address",
+          "City",
+          "Province",
+          "Country",
+          "PostalCode",
+          "PlaceId",
+          "GoogleFullAddress",
+          "CreatedAt_UTC",
+          "CreatedBy",
+          "ModifiedAt_UTC",
+          "ModifiedBy",
+          "RecordDeleted"
+        ],
+        "basis": "base table (no join: DataGateway reads it directly)"
+      },
+      "profile": null,
+      "familyTabs": [],
+      "permits": null
+    },
+    "write": {
+      "backend": "core",
+      "base": {
+        "action": "Set",
+        "method": "POST",
+        "path": "/api/v5-m1/transport-locations/Set"
+      },
+      "actions": [
+        {
+          "action": "FindOrCreate",
+          "method": "POST",
+          "path": "/api/v5-m1/transport-locations/FindOrCreate"
+        },
+        {
+          "action": "Register",
+          "method": "POST",
+          "path": "/api/v5-m1/transport-locations/Register"
+        }
+      ],
+      "exception": null
+    },
+    "render": {
+      "archetype": "compact-catalog",
+      "tabs": [],
+      "headerActions": [
+        "New"
+      ],
+      "rowActions": [
+        "Manage",
+        "Delete"
+      ]
+    },
+    "capability": {
+      "create": "User.TransportLocations.Create",
+      "delete": "User.TransportLocations.Delete",
+      "view": "User.TransportLocations.Get",
+      "manage": "User.TransportLocations.Update"
+    },
+    "citations": [
+      {
+        "source": "core",
+        "sha256": "aa81dca634d2225483841ac64e3e30626e87dd74b5b6089e96b0c205a5e6bf1a"
       }
     ]
   },
@@ -1153,8 +1832,57 @@
         ],
         "basis": "base table (no join: DataGateway reads it directly)"
       },
-      "profile": null,
-      "familyTabs": [],
+      "profile": {
+        "area": "profile",
+        "backend": "core",
+        "subject": "transport-zone-bases",
+        "view": null,
+        "binding": "aligned",
+        "dataSourceType": "table",
+        "dataSourceValue": "H_TransportZoneBases",
+        "columns": [
+          "Id",
+          "Code",
+          "Title",
+          "Description",
+          "ZoneType",
+          "CreatedAt_UTC",
+          "CreatedBy",
+          "ModifiedAt_UTC",
+          "ModifiedBy",
+          "RecordDeleted"
+        ],
+        "basis": "base table (no join: DataGateway reads it directly)"
+      },
+      "familyTabs": [
+        {
+          "area": "ZoneGeofences",
+          "backend": "core",
+          "subject": "transport-zone-geofences",
+          "view": "Vi_SPC_ZoneBaseZoneGeofences",
+          "binding": "aligned",
+          "dataSourceType": "view",
+          "dataSourceValue": "Vi_SPC_ZoneBaseZoneGeofences",
+          "columns": [
+            "Id",
+            "ZoneId",
+            "GeofenceBaseId",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "RecordDeleted",
+            "GeofenceBaseTitle",
+            "ZoneTitle"
+          ],
+          "basis": "deployed, AALVA mode unscoped",
+          "cite": {
+            "source": "core",
+            "generation": "aa81dca634d2225483841ac64e3e30626e87dd74b5b6089e96b0c205a5e6bf1a"
+          },
+          "parentKey": "ZoneId"
+        }
+      ],
       "permits": null
     },
     "write": {
@@ -1168,8 +1896,11 @@
       "exception": null
     },
     "render": {
-      "archetype": "compact-catalog",
-      "tabs": [],
+      "archetype": "managed-list",
+      "tabs": [
+        "Profile",
+        "ZoneGeofences"
+      ],
       "headerActions": [
         "New"
       ],
@@ -1182,7 +1913,7 @@
     "citations": [
       {
         "source": "core",
-        "sha256": "aad6f9105e2ac54a944835c3cf94182b249d91a57b0e7eaf897a29b22d4ecebb"
+        "sha256": "aa81dca634d2225483841ac64e3e30626e87dd74b5b6089e96b0c205a5e6bf1a"
       }
     ]
   },
@@ -1221,7 +1952,7 @@
         "basis": "deployed, AALVA mode rule",
         "cite": {
           "source": "core",
-          "generation": "aad6f9105e2ac54a944835c3cf94182b249d91a57b0e7eaf897a29b22d4ecebb"
+          "generation": "aa81dca634d2225483841ac64e3e30626e87dd74b5b6089e96b0c205a5e6bf1a"
         }
       },
       "profile": {
@@ -1251,7 +1982,7 @@
         "basis": "deployed, AALVA mode rule",
         "cite": {
           "source": "core",
-          "generation": "aad6f9105e2ac54a944835c3cf94182b249d91a57b0e7eaf897a29b22d4ecebb"
+          "generation": "aa81dca634d2225483841ac64e3e30626e87dd74b5b6089e96b0c205a5e6bf1a"
         }
       },
       "familyTabs": [
@@ -1297,7 +2028,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "core",
-            "generation": "aad6f9105e2ac54a944835c3cf94182b249d91a57b0e7eaf897a29b22d4ecebb"
+            "generation": "aa81dca634d2225483841ac64e3e30626e87dd74b5b6089e96b0c205a5e6bf1a"
           },
           "parentKey": "ActorId"
         },
@@ -1339,7 +2070,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "core",
-            "generation": "aad6f9105e2ac54a944835c3cf94182b249d91a57b0e7eaf897a29b22d4ecebb"
+            "generation": "aa81dca634d2225483841ac64e3e30626e87dd74b5b6089e96b0c205a5e6bf1a"
           },
           "parentKey": "ActorId"
         },
@@ -1391,7 +2122,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "core",
-            "generation": "aad6f9105e2ac54a944835c3cf94182b249d91a57b0e7eaf897a29b22d4ecebb"
+            "generation": "aa81dca634d2225483841ac64e3e30626e87dd74b5b6089e96b0c205a5e6bf1a"
           },
           "parentKey": "CustomerId"
         },
@@ -1419,7 +2150,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "core",
-            "generation": "aad6f9105e2ac54a944835c3cf94182b249d91a57b0e7eaf897a29b22d4ecebb"
+            "generation": "aa81dca634d2225483841ac64e3e30626e87dd74b5b6089e96b0c205a5e6bf1a"
           },
           "parentKey": "CustomerId"
         },
@@ -1448,7 +2179,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "core",
-            "generation": "aad6f9105e2ac54a944835c3cf94182b249d91a57b0e7eaf897a29b22d4ecebb"
+            "generation": "aa81dca634d2225483841ac64e3e30626e87dd74b5b6089e96b0c205a5e6bf1a"
           },
           "parentKey": "CustomerId"
         }
@@ -1498,7 +2229,7 @@
     "citations": [
       {
         "source": "core",
-        "sha256": "aad6f9105e2ac54a944835c3cf94182b249d91a57b0e7eaf897a29b22d4ecebb"
+        "sha256": "aa81dca634d2225483841ac64e3e30626e87dd74b5b6089e96b0c205a5e6bf1a"
       }
     ]
   },
@@ -1538,7 +2269,7 @@
         "basis": "deployed, AALVA mode rule",
         "cite": {
           "source": "gd",
-          "generation": "f429c68356e8e22c8ae64c250e50391a4848da9f554b5b730381a44583bbf031"
+          "generation": "90c6402a63a5d72a4b36d1064e9ec051b5807080725833e7976c8903dcb2867b"
         }
       },
       "profile": {
@@ -1569,7 +2300,7 @@
         "basis": "deployed, AALVA mode rule",
         "cite": {
           "source": "gd",
-          "generation": "f429c68356e8e22c8ae64c250e50391a4848da9f554b5b730381a44583bbf031"
+          "generation": "90c6402a63a5d72a4b36d1064e9ec051b5807080725833e7976c8903dcb2867b"
         }
       },
       "familyTabs": [
@@ -1615,7 +2346,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "core",
-            "generation": "aad6f9105e2ac54a944835c3cf94182b249d91a57b0e7eaf897a29b22d4ecebb"
+            "generation": "aa81dca634d2225483841ac64e3e30626e87dd74b5b6089e96b0c205a5e6bf1a"
           },
           "parentKey": "ActorId"
         },
@@ -1657,7 +2388,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "gd",
-            "generation": "f429c68356e8e22c8ae64c250e50391a4848da9f554b5b730381a44583bbf031"
+            "generation": "90c6402a63a5d72a4b36d1064e9ec051b5807080725833e7976c8903dcb2867b"
           },
           "parentKey": "ActorId"
         },
@@ -1694,7 +2425,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "gd",
-            "generation": "f429c68356e8e22c8ae64c250e50391a4848da9f554b5b730381a44583bbf031"
+            "generation": "90c6402a63a5d72a4b36d1064e9ec051b5807080725833e7976c8903dcb2867b"
           },
           "parentKey": "CVOId"
         },
@@ -1725,7 +2456,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "gd",
-            "generation": "f429c68356e8e22c8ae64c250e50391a4848da9f554b5b730381a44583bbf031"
+            "generation": "90c6402a63a5d72a4b36d1064e9ec051b5807080725833e7976c8903dcb2867b"
           },
           "parentKey": "CVOId",
           "kind": "audit",
@@ -1774,7 +2505,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "gd",
-            "generation": "f429c68356e8e22c8ae64c250e50391a4848da9f554b5b730381a44583bbf031"
+            "generation": "90c6402a63a5d72a4b36d1064e9ec051b5807080725833e7976c8903dcb2867b"
           },
           "parentKey": "CVOId"
         },
@@ -1805,7 +2536,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "gd",
-            "generation": "f429c68356e8e22c8ae64c250e50391a4848da9f554b5b730381a44583bbf031"
+            "generation": "90c6402a63a5d72a4b36d1064e9ec051b5807080725833e7976c8903dcb2867b"
           },
           "parentKey": "CVOId",
           "kind": "audit",
@@ -1841,7 +2572,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "gd",
-            "generation": "f429c68356e8e22c8ae64c250e50391a4848da9f554b5b730381a44583bbf031"
+            "generation": "90c6402a63a5d72a4b36d1064e9ec051b5807080725833e7976c8903dcb2867b"
           },
           "parentKey": "CVOId"
         },
@@ -1872,11 +2603,72 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "gd",
-            "generation": "f429c68356e8e22c8ae64c250e50391a4848da9f554b5b730381a44583bbf031"
+            "generation": "90c6402a63a5d72a4b36d1064e9ec051b5807080725833e7976c8903dcb2867b"
           },
           "parentKey": "CVOId",
           "kind": "audit",
           "visibilityScope": "system-admin",
+          "readOnly": true
+        },
+        {
+          "area": "DriverPermitVehicleTypes",
+          "backend": "gd",
+          "subject": "driver-permit-vehicle-types",
+          "view": "Vi_SPC_CVODriverPermitVehicleTypes",
+          "binding": "aligned",
+          "dataSourceType": "view",
+          "dataSourceValue": "Vi_SPC_CVODriverPermitVehicleTypes",
+          "columns": [
+            "CVOId",
+            "Id",
+            "PermitId",
+            "VehicleType",
+            "RecordKey",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "RecordDeleted",
+            "PermitTitle"
+          ],
+          "basis": "deployed, AALVA mode rule",
+          "cite": {
+            "source": "gd",
+            "generation": "90c6402a63a5d72a4b36d1064e9ec051b5807080725833e7976c8903dcb2867b"
+          },
+          "parentKey": "CVOId",
+          "readOnly": true
+        },
+        {
+          "area": "PermitStatuses",
+          "backend": "gd",
+          "subject": "permit-statuses",
+          "view": "Vi_SPC_CVOPermitStatuses",
+          "binding": "aligned",
+          "dataSourceType": "view",
+          "dataSourceValue": "Vi_SPC_CVOPermitStatuses",
+          "columns": [
+            "CVOId",
+            "Id",
+            "PermitId",
+            "ExpiryDate",
+            "ConditionENUM",
+            "ConditionEndDate",
+            "MediaRecordKey",
+            "RecordKey",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "RecordDeleted",
+            "PermitTitle"
+          ],
+          "basis": "deployed, AALVA mode rule",
+          "cite": {
+            "source": "gd",
+            "generation": "90c6402a63a5d72a4b36d1064e9ec051b5807080725833e7976c8903dcb2867b"
+          },
+          "parentKey": "CVOId",
           "readOnly": true
         },
         {
@@ -1917,7 +2709,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "gd",
-            "generation": "f429c68356e8e22c8ae64c250e50391a4848da9f554b5b730381a44583bbf031"
+            "generation": "90c6402a63a5d72a4b36d1064e9ec051b5807080725833e7976c8903dcb2867b"
           },
           "parentKey": "ActorId",
           "readOnly": true
@@ -1966,7 +2758,7 @@
         "basis": "deployed, AALVA mode rule",
         "cite": {
           "source": "gd",
-          "generation": "f429c68356e8e22c8ae64c250e50391a4848da9f554b5b730381a44583bbf031"
+          "generation": "90c6402a63a5d72a4b36d1064e9ec051b5807080725833e7976c8903dcb2867b"
         },
         "parentKey": "CVOId"
       }
@@ -1993,6 +2785,8 @@
         "audit",
         "Distributors",
         "audit",
+        "DriverPermitVehicleTypes",
+        "PermitStatuses",
         "OpenSystem",
         "Permits"
       ],
@@ -2013,11 +2807,11 @@
     "citations": [
       {
         "source": "core",
-        "sha256": "aad6f9105e2ac54a944835c3cf94182b249d91a57b0e7eaf897a29b22d4ecebb"
+        "sha256": "aa81dca634d2225483841ac64e3e30626e87dd74b5b6089e96b0c205a5e6bf1a"
       },
       {
         "source": "gd",
-        "sha256": "f429c68356e8e22c8ae64c250e50391a4848da9f554b5b730381a44583bbf031"
+        "sha256": "90c6402a63a5d72a4b36d1064e9ec051b5807080725833e7976c8903dcb2867b"
       }
     ]
   },
@@ -2051,7 +2845,7 @@
         "basis": "deployed, AALVA mode rule",
         "cite": {
           "source": "gd",
-          "generation": "f429c68356e8e22c8ae64c250e50391a4848da9f554b5b730381a44583bbf031"
+          "generation": "90c6402a63a5d72a4b36d1064e9ec051b5807080725833e7976c8903dcb2867b"
         }
       },
       "profile": {
@@ -2076,7 +2870,7 @@
         "basis": "deployed, AALVA mode rule",
         "cite": {
           "source": "gd",
-          "generation": "f429c68356e8e22c8ae64c250e50391a4848da9f554b5b730381a44583bbf031"
+          "generation": "90c6402a63a5d72a4b36d1064e9ec051b5807080725833e7976c8903dcb2867b"
         }
       },
       "familyTabs": [
@@ -2122,7 +2916,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "core",
-            "generation": "aad6f9105e2ac54a944835c3cf94182b249d91a57b0e7eaf897a29b22d4ecebb"
+            "generation": "aa81dca634d2225483841ac64e3e30626e87dd74b5b6089e96b0c205a5e6bf1a"
           },
           "parentKey": "ActorId"
         },
@@ -2164,7 +2958,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "gd",
-            "generation": "f429c68356e8e22c8ae64c250e50391a4848da9f554b5b730381a44583bbf031"
+            "generation": "90c6402a63a5d72a4b36d1064e9ec051b5807080725833e7976c8903dcb2867b"
           },
           "parentKey": "ActorId"
         },
@@ -2203,7 +2997,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "gd",
-            "generation": "f429c68356e8e22c8ae64c250e50391a4848da9f554b5b730381a44583bbf031"
+            "generation": "90c6402a63a5d72a4b36d1064e9ec051b5807080725833e7976c8903dcb2867b"
           },
           "parentKey": "DistributorId"
         },
@@ -2234,7 +3028,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "gd",
-            "generation": "f429c68356e8e22c8ae64c250e50391a4848da9f554b5b730381a44583bbf031"
+            "generation": "90c6402a63a5d72a4b36d1064e9ec051b5807080725833e7976c8903dcb2867b"
           },
           "parentKey": "DistributorId",
           "kind": "audit",
@@ -2274,7 +3068,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "gd",
-            "generation": "f429c68356e8e22c8ae64c250e50391a4848da9f554b5b730381a44583bbf031"
+            "generation": "90c6402a63a5d72a4b36d1064e9ec051b5807080725833e7976c8903dcb2867b"
           },
           "parentKey": "DistributorId"
         },
@@ -2305,7 +3099,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "gd",
-            "generation": "f429c68356e8e22c8ae64c250e50391a4848da9f554b5b730381a44583bbf031"
+            "generation": "90c6402a63a5d72a4b36d1064e9ec051b5807080725833e7976c8903dcb2867b"
           },
           "parentKey": "DistributorId",
           "kind": "audit",
@@ -2342,7 +3136,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "gd",
-            "generation": "f429c68356e8e22c8ae64c250e50391a4848da9f554b5b730381a44583bbf031"
+            "generation": "90c6402a63a5d72a4b36d1064e9ec051b5807080725833e7976c8903dcb2867b"
           },
           "parentKey": "DistributorId"
         },
@@ -2374,7 +3168,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "gd",
-            "generation": "f429c68356e8e22c8ae64c250e50391a4848da9f554b5b730381a44583bbf031"
+            "generation": "90c6402a63a5d72a4b36d1064e9ec051b5807080725833e7976c8903dcb2867b"
           },
           "parentKey": "DistributorId",
           "kind": "audit",
@@ -2411,9 +3205,70 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "core",
-            "generation": "aad6f9105e2ac54a944835c3cf94182b249d91a57b0e7eaf897a29b22d4ecebb"
+            "generation": "aa81dca634d2225483841ac64e3e30626e87dd74b5b6089e96b0c205a5e6bf1a"
           },
           "parentKey": "DistributorId"
+        },
+        {
+          "area": "DriverPermitVehicleTypes",
+          "backend": "gd",
+          "subject": "driver-permit-vehicle-types",
+          "view": "Vi_SPC_DistributorDriverPermitVehicleTypes",
+          "binding": "aligned",
+          "dataSourceType": "view",
+          "dataSourceValue": "Vi_SPC_DistributorDriverPermitVehicleTypes",
+          "columns": [
+            "DistributorId",
+            "Id",
+            "PermitId",
+            "VehicleType",
+            "RecordKey",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "RecordDeleted",
+            "PermitTitle"
+          ],
+          "basis": "deployed, AALVA mode rule",
+          "cite": {
+            "source": "gd",
+            "generation": "90c6402a63a5d72a4b36d1064e9ec051b5807080725833e7976c8903dcb2867b"
+          },
+          "parentKey": "DistributorId",
+          "readOnly": true
+        },
+        {
+          "area": "PermitStatuses",
+          "backend": "gd",
+          "subject": "permit-statuses",
+          "view": "Vi_SPC_DistributorPermitStatuses",
+          "binding": "aligned",
+          "dataSourceType": "view",
+          "dataSourceValue": "Vi_SPC_DistributorPermitStatuses",
+          "columns": [
+            "DistributorId",
+            "Id",
+            "PermitId",
+            "ExpiryDate",
+            "ConditionENUM",
+            "ConditionEndDate",
+            "MediaRecordKey",
+            "RecordKey",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "RecordDeleted",
+            "PermitTitle"
+          ],
+          "basis": "deployed, AALVA mode rule",
+          "cite": {
+            "source": "gd",
+            "generation": "90c6402a63a5d72a4b36d1064e9ec051b5807080725833e7976c8903dcb2867b"
+          },
+          "parentKey": "DistributorId",
+          "readOnly": true
         },
         {
           "area": "OpenSystem",
@@ -2453,7 +3308,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "gd",
-            "generation": "f429c68356e8e22c8ae64c250e50391a4848da9f554b5b730381a44583bbf031"
+            "generation": "90c6402a63a5d72a4b36d1064e9ec051b5807080725833e7976c8903dcb2867b"
           },
           "parentKey": "ActorId",
           "readOnly": true
@@ -2502,7 +3357,7 @@
         "basis": "deployed, AALVA mode rule",
         "cite": {
           "source": "gd",
-          "generation": "f429c68356e8e22c8ae64c250e50391a4848da9f554b5b730381a44583bbf031"
+          "generation": "90c6402a63a5d72a4b36d1064e9ec051b5807080725833e7976c8903dcb2867b"
         },
         "parentKey": "DistributorId"
       }
@@ -2530,6 +3385,8 @@
         "HUBs",
         "audit",
         "Customers",
+        "DriverPermitVehicleTypes",
+        "PermitStatuses",
         "OpenSystem",
         "Permits"
       ],
@@ -2550,11 +3407,11 @@
     "citations": [
       {
         "source": "core",
-        "sha256": "aad6f9105e2ac54a944835c3cf94182b249d91a57b0e7eaf897a29b22d4ecebb"
+        "sha256": "aa81dca634d2225483841ac64e3e30626e87dd74b5b6089e96b0c205a5e6bf1a"
       },
       {
         "source": "gd",
-        "sha256": "f429c68356e8e22c8ae64c250e50391a4848da9f554b5b730381a44583bbf031"
+        "sha256": "90c6402a63a5d72a4b36d1064e9ec051b5807080725833e7976c8903dcb2867b"
       }
     ]
   },
@@ -2598,7 +3455,7 @@
         "basis": "deployed, AALVA mode rule",
         "cite": {
           "source": "gd",
-          "generation": "f429c68356e8e22c8ae64c250e50391a4848da9f554b5b730381a44583bbf031"
+          "generation": "90c6402a63a5d72a4b36d1064e9ec051b5807080725833e7976c8903dcb2867b"
         }
       },
       "profile": {
@@ -2627,7 +3484,7 @@
         "basis": "deployed, AALVA mode rule",
         "cite": {
           "source": "gd",
-          "generation": "f429c68356e8e22c8ae64c250e50391a4848da9f554b5b730381a44583bbf031"
+          "generation": "90c6402a63a5d72a4b36d1064e9ec051b5807080725833e7976c8903dcb2867b"
         }
       },
       "familyTabs": [
@@ -2673,7 +3530,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "core",
-            "generation": "aad6f9105e2ac54a944835c3cf94182b249d91a57b0e7eaf897a29b22d4ecebb"
+            "generation": "aa81dca634d2225483841ac64e3e30626e87dd74b5b6089e96b0c205a5e6bf1a"
           },
           "parentKey": "ActorId"
         },
@@ -2715,7 +3572,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "gd",
-            "generation": "f429c68356e8e22c8ae64c250e50391a4848da9f554b5b730381a44583bbf031"
+            "generation": "90c6402a63a5d72a4b36d1064e9ec051b5807080725833e7976c8903dcb2867b"
           },
           "parentKey": "ActorId"
         },
@@ -2754,7 +3611,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "gd",
-            "generation": "f429c68356e8e22c8ae64c250e50391a4848da9f554b5b730381a44583bbf031"
+            "generation": "90c6402a63a5d72a4b36d1064e9ec051b5807080725833e7976c8903dcb2867b"
           },
           "parentKey": "DriverId"
         },
@@ -2785,7 +3642,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "gd",
-            "generation": "f429c68356e8e22c8ae64c250e50391a4848da9f554b5b730381a44583bbf031"
+            "generation": "90c6402a63a5d72a4b36d1064e9ec051b5807080725833e7976c8903dcb2867b"
           },
           "parentKey": "DriverId",
           "kind": "audit",
@@ -2821,7 +3678,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "gd",
-            "generation": "f429c68356e8e22c8ae64c250e50391a4848da9f554b5b730381a44583bbf031"
+            "generation": "90c6402a63a5d72a4b36d1064e9ec051b5807080725833e7976c8903dcb2867b"
           },
           "parentKey": "DriverId"
         },
@@ -2852,7 +3709,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "gd",
-            "generation": "f429c68356e8e22c8ae64c250e50391a4848da9f554b5b730381a44583bbf031"
+            "generation": "90c6402a63a5d72a4b36d1064e9ec051b5807080725833e7976c8903dcb2867b"
           },
           "parentKey": "DriverId",
           "kind": "audit",
@@ -2901,7 +3758,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "gd",
-            "generation": "f429c68356e8e22c8ae64c250e50391a4848da9f554b5b730381a44583bbf031"
+            "generation": "90c6402a63a5d72a4b36d1064e9ec051b5807080725833e7976c8903dcb2867b"
           },
           "parentKey": "DriverId"
         },
@@ -2932,11 +3789,72 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "gd",
-            "generation": "f429c68356e8e22c8ae64c250e50391a4848da9f554b5b730381a44583bbf031"
+            "generation": "90c6402a63a5d72a4b36d1064e9ec051b5807080725833e7976c8903dcb2867b"
           },
           "parentKey": "DriverId",
           "kind": "audit",
           "visibilityScope": "system-admin",
+          "readOnly": true
+        },
+        {
+          "area": "PermitVehicleTypes",
+          "backend": "gd",
+          "subject": "driver-permit-vehicle-types",
+          "view": "Vi_SPC_DriverPermitVehicleTypes",
+          "binding": "aligned",
+          "dataSourceType": "view",
+          "dataSourceValue": "Vi_SPC_DriverPermitVehicleTypes",
+          "columns": [
+            "DriverId",
+            "Id",
+            "PermitId",
+            "VehicleType",
+            "RecordKey",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "RecordDeleted",
+            "PermitTitle"
+          ],
+          "basis": "deployed, AALVA mode rule",
+          "cite": {
+            "source": "gd",
+            "generation": "90c6402a63a5d72a4b36d1064e9ec051b5807080725833e7976c8903dcb2867b"
+          },
+          "parentKey": "DriverId",
+          "readOnly": true
+        },
+        {
+          "area": "PermitStatuses",
+          "backend": "gd",
+          "subject": "permit-statuses",
+          "view": "Vi_SPC_DriverPermitStatuses",
+          "binding": "aligned",
+          "dataSourceType": "view",
+          "dataSourceValue": "Vi_SPC_DriverPermitStatuses",
+          "columns": [
+            "DriverId",
+            "Id",
+            "PermitId",
+            "ExpiryDate",
+            "ConditionENUM",
+            "ConditionEndDate",
+            "MediaRecordKey",
+            "RecordKey",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "RecordDeleted",
+            "PermitTitle"
+          ],
+          "basis": "deployed, AALVA mode rule",
+          "cite": {
+            "source": "gd",
+            "generation": "90c6402a63a5d72a4b36d1064e9ec051b5807080725833e7976c8903dcb2867b"
+          },
+          "parentKey": "DriverId",
           "readOnly": true
         }
       ],
@@ -2983,7 +3901,7 @@
         "basis": "deployed, AALVA mode rule",
         "cite": {
           "source": "gd",
-          "generation": "f429c68356e8e22c8ae64c250e50391a4848da9f554b5b730381a44583bbf031"
+          "generation": "90c6402a63a5d72a4b36d1064e9ec051b5807080725833e7976c8903dcb2867b"
         },
         "parentKey": "DriverId"
       }
@@ -3010,6 +3928,8 @@
         "audit",
         "Vehicles",
         "audit",
+        "PermitVehicleTypes",
+        "PermitStatuses",
         "Permits"
       ],
       "headerActions": [
@@ -3029,11 +3949,11 @@
     "citations": [
       {
         "source": "core",
-        "sha256": "aad6f9105e2ac54a944835c3cf94182b249d91a57b0e7eaf897a29b22d4ecebb"
+        "sha256": "aa81dca634d2225483841ac64e3e30626e87dd74b5b6089e96b0c205a5e6bf1a"
       },
       {
         "source": "gd",
-        "sha256": "f429c68356e8e22c8ae64c250e50391a4848da9f554b5b730381a44583bbf031"
+        "sha256": "90c6402a63a5d72a4b36d1064e9ec051b5807080725833e7976c8903dcb2867b"
       }
     ]
   },
@@ -3067,7 +3987,7 @@
         "basis": "deployed, AALVA mode rule",
         "cite": {
           "source": "gd",
-          "generation": "f429c68356e8e22c8ae64c250e50391a4848da9f554b5b730381a44583bbf031"
+          "generation": "90c6402a63a5d72a4b36d1064e9ec051b5807080725833e7976c8903dcb2867b"
         }
       },
       "profile": {
@@ -3092,7 +4012,7 @@
         "basis": "deployed, AALVA mode rule",
         "cite": {
           "source": "gd",
-          "generation": "f429c68356e8e22c8ae64c250e50391a4848da9f554b5b730381a44583bbf031"
+          "generation": "90c6402a63a5d72a4b36d1064e9ec051b5807080725833e7976c8903dcb2867b"
         }
       },
       "familyTabs": [
@@ -3138,7 +4058,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "core",
-            "generation": "aad6f9105e2ac54a944835c3cf94182b249d91a57b0e7eaf897a29b22d4ecebb"
+            "generation": "aa81dca634d2225483841ac64e3e30626e87dd74b5b6089e96b0c205a5e6bf1a"
           },
           "parentKey": "ActorId"
         },
@@ -3180,7 +4100,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "gd",
-            "generation": "f429c68356e8e22c8ae64c250e50391a4848da9f554b5b730381a44583bbf031"
+            "generation": "90c6402a63a5d72a4b36d1064e9ec051b5807080725833e7976c8903dcb2867b"
           },
           "parentKey": "ActorId"
         },
@@ -3214,7 +4134,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "gd",
-            "generation": "f429c68356e8e22c8ae64c250e50391a4848da9f554b5b730381a44583bbf031"
+            "generation": "90c6402a63a5d72a4b36d1064e9ec051b5807080725833e7976c8903dcb2867b"
           },
           "parentKey": "HUBId"
         },
@@ -3246,11 +4166,72 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "gd",
-            "generation": "f429c68356e8e22c8ae64c250e50391a4848da9f554b5b730381a44583bbf031"
+            "generation": "90c6402a63a5d72a4b36d1064e9ec051b5807080725833e7976c8903dcb2867b"
           },
           "parentKey": "HUBId",
           "kind": "audit",
           "visibilityScope": "system-admin",
+          "readOnly": true
+        },
+        {
+          "area": "DriverPermitVehicleTypes",
+          "backend": "gd",
+          "subject": "driver-permit-vehicle-types",
+          "view": "Vi_SPC_HUBDriverPermitVehicleTypes",
+          "binding": "aligned",
+          "dataSourceType": "view",
+          "dataSourceValue": "Vi_SPC_HUBDriverPermitVehicleTypes",
+          "columns": [
+            "HUBId",
+            "Id",
+            "PermitId",
+            "VehicleType",
+            "RecordKey",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "RecordDeleted",
+            "PermitTitle"
+          ],
+          "basis": "deployed, AALVA mode rule",
+          "cite": {
+            "source": "gd",
+            "generation": "90c6402a63a5d72a4b36d1064e9ec051b5807080725833e7976c8903dcb2867b"
+          },
+          "parentKey": "HUBId",
+          "readOnly": true
+        },
+        {
+          "area": "PermitStatuses",
+          "backend": "gd",
+          "subject": "permit-statuses",
+          "view": "Vi_SPC_HUBPermitStatuses",
+          "binding": "aligned",
+          "dataSourceType": "view",
+          "dataSourceValue": "Vi_SPC_HUBPermitStatuses",
+          "columns": [
+            "HUBId",
+            "Id",
+            "PermitId",
+            "ExpiryDate",
+            "ConditionENUM",
+            "ConditionEndDate",
+            "MediaRecordKey",
+            "RecordKey",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "RecordDeleted",
+            "PermitTitle"
+          ],
+          "basis": "deployed, AALVA mode rule",
+          "cite": {
+            "source": "gd",
+            "generation": "90c6402a63a5d72a4b36d1064e9ec051b5807080725833e7976c8903dcb2867b"
+          },
+          "parentKey": "HUBId",
           "readOnly": true
         }
       ],
@@ -3297,7 +4278,7 @@
         "basis": "deployed, AALVA mode rule",
         "cite": {
           "source": "gd",
-          "generation": "f429c68356e8e22c8ae64c250e50391a4848da9f554b5b730381a44583bbf031"
+          "generation": "90c6402a63a5d72a4b36d1064e9ec051b5807080725833e7976c8903dcb2867b"
         },
         "parentKey": "HUBId"
       }
@@ -3320,6 +4301,8 @@
         "ActorConfigs",
         "Distributors",
         "audit",
+        "DriverPermitVehicleTypes",
+        "PermitStatuses",
         "Permits"
       ],
       "headerActions": [
@@ -3339,11 +4322,11 @@
     "citations": [
       {
         "source": "core",
-        "sha256": "aad6f9105e2ac54a944835c3cf94182b249d91a57b0e7eaf897a29b22d4ecebb"
+        "sha256": "aa81dca634d2225483841ac64e3e30626e87dd74b5b6089e96b0c205a5e6bf1a"
       },
       {
         "source": "gd",
-        "sha256": "f429c68356e8e22c8ae64c250e50391a4848da9f554b5b730381a44583bbf031"
+        "sha256": "90c6402a63a5d72a4b36d1064e9ec051b5807080725833e7976c8903dcb2867b"
       }
     ]
   },
@@ -3386,7 +4369,7 @@
         "basis": "deployed, AALVA mode rule",
         "cite": {
           "source": "gd",
-          "generation": "f429c68356e8e22c8ae64c250e50391a4848da9f554b5b730381a44583bbf031"
+          "generation": "90c6402a63a5d72a4b36d1064e9ec051b5807080725833e7976c8903dcb2867b"
         }
       },
       "profile": {
@@ -3420,7 +4403,7 @@
         "basis": "deployed, AALVA mode rule",
         "cite": {
           "source": "gd",
-          "generation": "f429c68356e8e22c8ae64c250e50391a4848da9f554b5b730381a44583bbf031"
+          "generation": "90c6402a63a5d72a4b36d1064e9ec051b5807080725833e7976c8903dcb2867b"
         }
       },
       "familyTabs": [
@@ -3482,7 +4465,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "gd",
-            "generation": "f429c68356e8e22c8ae64c250e50391a4848da9f554b5b730381a44583bbf031"
+            "generation": "90c6402a63a5d72a4b36d1064e9ec051b5807080725833e7976c8903dcb2867b"
           },
           "parentKey": "RequestStatusId"
         }
@@ -3523,7 +4506,228 @@
     "citations": [
       {
         "source": "gd",
-        "sha256": "f429c68356e8e22c8ae64c250e50391a4848da9f554b5b730381a44583bbf031"
+        "sha256": "90c6402a63a5d72a4b36d1064e9ec051b5807080725833e7976c8903dcb2867b"
+      }
+    ]
+  },
+  "definitions.transport-setup.fare-authorities": {
+    "surfaceKey": "definitions.transport-setup.fare-authorities",
+    "subject": "transport-fare-authorities",
+    "primarySubject": "H_TransportFareAuthorities",
+    "backendOwner": "core",
+    "entranceMode": "create",
+    "read": {
+      "backend": "core",
+      "list": {
+        "area": "list",
+        "backend": "core",
+        "subject": "transport-fare-authorities",
+        "view": "Vi_SPC_FareAuthorityListSummary",
+        "binding": "aligned",
+        "dataSourceType": "view",
+        "dataSourceValue": "Vi_SPC_FareAuthorityListSummary",
+        "columns": [
+          "Id",
+          "HUBId",
+          "DistributorId",
+          "CVOId",
+          "TransportCategory",
+          "ServiceCategory",
+          "VehicleType",
+          "ServiceClass",
+          "CreatedAt_UTC",
+          "CreatedBy",
+          "ModifiedAt_UTC",
+          "ModifiedBy",
+          "RecordActive",
+          "CVOTitle",
+          "DistributorTitle",
+          "HUBTitle"
+        ],
+        "basis": "deployed, AALVA mode rule",
+        "cite": {
+          "source": "core",
+          "generation": "aa81dca634d2225483841ac64e3e30626e87dd74b5b6089e96b0c205a5e6bf1a"
+        }
+      },
+      "profile": {
+        "area": "profile",
+        "backend": "core",
+        "subject": "transport-fare-authorities",
+        "view": "Vi_SPC_FareAuthorityProfile",
+        "binding": "aligned",
+        "dataSourceType": "view",
+        "dataSourceValue": "Vi_SPC_FareAuthorityProfile",
+        "columns": [
+          "Id",
+          "HUBId",
+          "DistributorId",
+          "CVOId",
+          "TransportCategory",
+          "ServiceCategory",
+          "VehicleType",
+          "ServiceClass",
+          "CreatedAt_UTC",
+          "CreatedBy",
+          "ModifiedAt_UTC",
+          "ModifiedBy",
+          "RecordActive",
+          "CVOTitle",
+          "DistributorTitle",
+          "HUBTitle"
+        ],
+        "basis": "deployed, AALVA mode rule",
+        "cite": {
+          "source": "core",
+          "generation": "aa81dca634d2225483841ac64e3e30626e87dd74b5b6089e96b0c205a5e6bf1a"
+        }
+      },
+      "familyTabs": [
+        {
+          "area": "FareBaseInclusions",
+          "backend": "core",
+          "subject": "transport-fare-base-inclusions",
+          "view": null,
+          "binding": "aligned",
+          "dataSourceType": "table",
+          "dataSourceValue": "H_TransportFareBaseInclusions",
+          "columns": [
+            "Id",
+            "FareAuthorityId",
+            "IncludedSeatCounts",
+            "IncludedLuggageCounts",
+            "IncludedParcelCounts",
+            "IncludedWeightKg",
+            "IncludedVolumeCubicM",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "RecordDeleted"
+          ],
+          "basis": "base table (no join: DataGateway reads it directly)",
+          "parentKey": "FareAuthorityId"
+        },
+        {
+          "area": "FareCalculations",
+          "backend": "core",
+          "subject": "transport-fare-calculations",
+          "view": "Vi_SPC_FareAuthorityFareCalculations",
+          "binding": "aligned",
+          "dataSourceType": "view",
+          "dataSourceValue": "Vi_SPC_FareAuthorityFareCalculations",
+          "columns": [
+            "Id",
+            "FareAuthorityId",
+            "ServiceId",
+            "CalculationType",
+            "CalculateMethod",
+            "CalculationPriority",
+            "CalculationUnit",
+            "UnitAmount",
+            "Price",
+            "Currency",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "RecordDeleted",
+            "ServiceTitle"
+          ],
+          "basis": "deployed, AALVA mode rule",
+          "cite": {
+            "source": "core",
+            "generation": "aa81dca634d2225483841ac64e3e30626e87dd74b5b6089e96b0c205a5e6bf1a"
+          },
+          "parentKey": "FareAuthorityId"
+        },
+        {
+          "area": "FareByGeoFence",
+          "backend": "core",
+          "subject": "transport-fare-by-geo-fence",
+          "view": "Vi_SPC_FareAuthorityFareByGeoFence",
+          "binding": "aligned",
+          "dataSourceType": "view",
+          "dataSourceValue": "Vi_SPC_FareAuthorityFareByGeoFence",
+          "columns": [
+            "FareAuthorityId",
+            "Id",
+            "TransportFareCalculationId",
+            "SourceGeoFenceBaseId",
+            "DestinationGeoFenceBaseId",
+            "BaseFare",
+            "DestinationGeoFenceBaseTitle",
+            "SourceGeoFenceBaseTitle"
+          ],
+          "basis": "deployed, AALVA mode rule",
+          "cite": {
+            "source": "core",
+            "generation": "aa81dca634d2225483841ac64e3e30626e87dd74b5b6089e96b0c205a5e6bf1a"
+          },
+          "parentKey": "FareAuthorityId",
+          "readOnly": true
+        },
+        {
+          "area": "FareByZone",
+          "backend": "core",
+          "subject": "transport-fare-by-zone",
+          "view": "Vi_SPC_FareAuthorityFareByZone",
+          "binding": "aligned",
+          "dataSourceType": "view",
+          "dataSourceValue": "Vi_SPC_FareAuthorityFareByZone",
+          "columns": [
+            "FareAuthorityId",
+            "Id",
+            "TransportFareCalculationId",
+            "SourceZoneId",
+            "DestinationZoneId",
+            "BaseFare",
+            "DestinationZoneTitle",
+            "SourceZoneTitle"
+          ],
+          "basis": "deployed, AALVA mode rule",
+          "cite": {
+            "source": "core",
+            "generation": "aa81dca634d2225483841ac64e3e30626e87dd74b5b6089e96b0c205a5e6bf1a"
+          },
+          "parentKey": "FareAuthorityId",
+          "readOnly": true
+        }
+      ],
+      "permits": null
+    },
+    "write": {
+      "backend": "core",
+      "base": {
+        "action": "Set",
+        "method": "POST",
+        "path": "/api/v5-m1/transport-fare-authorities/Set"
+      },
+      "actions": [],
+      "exception": null
+    },
+    "render": {
+      "archetype": "managed-list",
+      "tabs": [
+        "Profile",
+        "FareBaseInclusions",
+        "FareCalculations",
+        "FareByGeoFence",
+        "FareByZone"
+      ],
+      "headerActions": [
+        "New"
+      ],
+      "rowActions": [
+        "Manage",
+        "Delete"
+      ]
+    },
+    "capability": {},
+    "citations": [
+      {
+        "source": "core",
+        "sha256": "aa81dca634d2225483841ac64e3e30626e87dd74b5b6089e96b0c205a5e6bf1a"
       }
     ]
   },
@@ -3684,7 +4888,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "core",
-            "generation": "aad6f9105e2ac54a944835c3cf94182b249d91a57b0e7eaf897a29b22d4ecebb"
+            "generation": "aa81dca634d2225483841ac64e3e30626e87dd74b5b6089e96b0c205a5e6bf1a"
           },
           "parentKey": "VehicleId"
         },
@@ -3725,7 +4929,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "gd",
-            "generation": "f429c68356e8e22c8ae64c250e50391a4848da9f554b5b730381a44583bbf031"
+            "generation": "90c6402a63a5d72a4b36d1064e9ec051b5807080725833e7976c8903dcb2867b"
           },
           "parentKey": "VehicleId"
         },
@@ -3764,7 +4968,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "gd",
-            "generation": "f429c68356e8e22c8ae64c250e50391a4848da9f554b5b730381a44583bbf031"
+            "generation": "90c6402a63a5d72a4b36d1064e9ec051b5807080725833e7976c8903dcb2867b"
           },
           "parentKey": "VehicleId"
         },
@@ -3795,7 +4999,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "gd",
-            "generation": "f429c68356e8e22c8ae64c250e50391a4848da9f554b5b730381a44583bbf031"
+            "generation": "90c6402a63a5d72a4b36d1064e9ec051b5807080725833e7976c8903dcb2867b"
           },
           "parentKey": "VehicleId",
           "kind": "audit",
@@ -3835,7 +5039,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "gd",
-            "generation": "f429c68356e8e22c8ae64c250e50391a4848da9f554b5b730381a44583bbf031"
+            "generation": "90c6402a63a5d72a4b36d1064e9ec051b5807080725833e7976c8903dcb2867b"
           },
           "parentKey": "VehicleId"
         },
@@ -3866,7 +5070,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "gd",
-            "generation": "f429c68356e8e22c8ae64c250e50391a4848da9f554b5b730381a44583bbf031"
+            "generation": "90c6402a63a5d72a4b36d1064e9ec051b5807080725833e7976c8903dcb2867b"
           },
           "parentKey": "VehicleId",
           "kind": "audit",
@@ -3899,7 +5103,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "gd",
-            "generation": "f429c68356e8e22c8ae64c250e50391a4848da9f554b5b730381a44583bbf031"
+            "generation": "90c6402a63a5d72a4b36d1064e9ec051b5807080725833e7976c8903dcb2867b"
           },
           "parentKey": "VehicleId"
         },
@@ -3930,11 +5134,109 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "gd",
-            "generation": "f429c68356e8e22c8ae64c250e50391a4848da9f554b5b730381a44583bbf031"
+            "generation": "90c6402a63a5d72a4b36d1064e9ec051b5807080725833e7976c8903dcb2867b"
           },
           "parentKey": "VehicleId",
           "kind": "audit",
           "visibilityScope": "system-admin",
+          "readOnly": true
+        },
+        {
+          "area": "DriverPermitVehicleTypes",
+          "backend": "gd",
+          "subject": "driver-permit-vehicle-types",
+          "view": "Vi_SPC_VehicleDriverPermitVehicleTypes",
+          "binding": "aligned",
+          "dataSourceType": "view",
+          "dataSourceValue": "Vi_SPC_VehicleDriverPermitVehicleTypes",
+          "columns": [
+            "VehicleId",
+            "Id",
+            "PermitId",
+            "VehicleType",
+            "RecordKey",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "RecordDeleted",
+            "PermitTitle"
+          ],
+          "basis": "deployed, AALVA mode rule",
+          "cite": {
+            "source": "gd",
+            "generation": "90c6402a63a5d72a4b36d1064e9ec051b5807080725833e7976c8903dcb2867b"
+          },
+          "parentKey": "VehicleId",
+          "readOnly": true
+        },
+        {
+          "area": "PermitStatuses",
+          "backend": "gd",
+          "subject": "permit-statuses",
+          "view": "Vi_SPC_VehiclePermitStatuses",
+          "binding": "aligned",
+          "dataSourceType": "view",
+          "dataSourceValue": "Vi_SPC_VehiclePermitStatuses",
+          "columns": [
+            "VehicleId",
+            "Id",
+            "PermitId",
+            "ExpiryDate",
+            "ConditionENUM",
+            "ConditionEndDate",
+            "MediaRecordKey",
+            "RecordKey",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "RecordDeleted",
+            "PermitTitle"
+          ],
+          "basis": "deployed, AALVA mode rule",
+          "cite": {
+            "source": "gd",
+            "generation": "90c6402a63a5d72a4b36d1064e9ec051b5807080725833e7976c8903dcb2867b"
+          },
+          "parentKey": "VehicleId",
+          "readOnly": true
+        },
+        {
+          "area": "ServicePoints",
+          "backend": "core",
+          "subject": "service-points",
+          "view": "Vi_SPC_VehicleServicePoints",
+          "binding": "aligned",
+          "dataSourceType": "view",
+          "dataSourceValue": "Vi_SPC_VehicleServicePoints",
+          "columns": [
+            "VehicleId",
+            "Id",
+            "SID",
+            "ActorServiceId",
+            "GeofenceBaseId",
+            "ProviderRef",
+            "Code",
+            "Title",
+            "PermittedRequesterLevelENUMs",
+            "PermittedRequesterActENUMs",
+            "IsActive",
+            "Signature",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "RecordDeleted",
+            "ActorServiceTitle",
+            "GeofenceBaseTitle"
+          ],
+          "basis": "deployed, AALVA mode rule",
+          "cite": {
+            "source": "core",
+            "generation": "aa81dca634d2225483841ac64e3e30626e87dd74b5b6089e96b0c205a5e6bf1a"
+          },
+          "parentKey": "VehicleId",
           "readOnly": true
         }
       ],
@@ -3981,7 +5283,7 @@
         "basis": "deployed, AALVA mode rule",
         "cite": {
           "source": "gd",
-          "generation": "f429c68356e8e22c8ae64c250e50391a4848da9f554b5b730381a44583bbf031"
+          "generation": "90c6402a63a5d72a4b36d1064e9ec051b5807080725833e7976c8903dcb2867b"
         },
         "parentKey": "VehicleId"
       }
@@ -4009,6 +5311,9 @@
         "audit",
         "Features",
         "audit",
+        "DriverPermitVehicleTypes",
+        "PermitStatuses",
+        "ServicePoints",
         "Permits"
       ],
       "headerActions": [
@@ -4028,11 +5333,11 @@
     "citations": [
       {
         "source": "core",
-        "sha256": "aad6f9105e2ac54a944835c3cf94182b249d91a57b0e7eaf897a29b22d4ecebb"
+        "sha256": "aa81dca634d2225483841ac64e3e30626e87dd74b5b6089e96b0c205a5e6bf1a"
       },
       {
         "source": "gd",
-        "sha256": "f429c68356e8e22c8ae64c250e50391a4848da9f554b5b730381a44583bbf031"
+        "sha256": "90c6402a63a5d72a4b36d1064e9ec051b5807080725833e7976c8903dcb2867b"
       }
     ]
   },
@@ -4113,7 +5418,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "core",
-            "generation": "aad6f9105e2ac54a944835c3cf94182b249d91a57b0e7eaf897a29b22d4ecebb"
+            "generation": "aa81dca634d2225483841ac64e3e30626e87dd74b5b6089e96b0c205a5e6bf1a"
           },
           "parentKey": "RoleId"
         },
@@ -4144,7 +5449,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "core",
-            "generation": "aad6f9105e2ac54a944835c3cf94182b249d91a57b0e7eaf897a29b22d4ecebb"
+            "generation": "aa81dca634d2225483841ac64e3e30626e87dd74b5b6089e96b0c205a5e6bf1a"
           },
           "parentKey": "EntityRoleId"
         }
@@ -4185,7 +5490,7 @@
     "citations": [
       {
         "source": "core",
-        "sha256": "aad6f9105e2ac54a944835c3cf94182b249d91a57b0e7eaf897a29b22d4ecebb"
+        "sha256": "aa81dca634d2225483841ac64e3e30626e87dd74b5b6089e96b0c205a5e6bf1a"
       }
     ]
   },
@@ -4262,7 +5567,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "core",
-            "generation": "aad6f9105e2ac54a944835c3cf94182b249d91a57b0e7eaf897a29b22d4ecebb"
+            "generation": "aa81dca634d2225483841ac64e3e30626e87dd74b5b6089e96b0c205a5e6bf1a"
           },
           "parentKey": "PermissionCodeUri"
         }
@@ -4295,7 +5600,7 @@
     "citations": [
       {
         "source": "core",
-        "sha256": "aad6f9105e2ac54a944835c3cf94182b249d91a57b0e7eaf897a29b22d4ecebb"
+        "sha256": "aa81dca634d2225483841ac64e3e30626e87dd74b5b6089e96b0c205a5e6bf1a"
       }
     ]
   },
@@ -4331,7 +5636,7 @@
         "basis": "deployed, AALVA mode rule",
         "cite": {
           "source": "core",
-          "generation": "aad6f9105e2ac54a944835c3cf94182b249d91a57b0e7eaf897a29b22d4ecebb"
+          "generation": "aa81dca634d2225483841ac64e3e30626e87dd74b5b6089e96b0c205a5e6bf1a"
         }
       },
       "profile": {
@@ -4358,7 +5663,7 @@
         "basis": "deployed, AALVA mode rule",
         "cite": {
           "source": "core",
-          "generation": "aad6f9105e2ac54a944835c3cf94182b249d91a57b0e7eaf897a29b22d4ecebb"
+          "generation": "aa81dca634d2225483841ac64e3e30626e87dd74b5b6089e96b0c205a5e6bf1a"
         }
       },
       "familyTabs": [
@@ -4387,7 +5692,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "core",
-            "generation": "aad6f9105e2ac54a944835c3cf94182b249d91a57b0e7eaf897a29b22d4ecebb"
+            "generation": "aa81dca634d2225483841ac64e3e30626e87dd74b5b6089e96b0c205a5e6bf1a"
           },
           "parentKey": "ScenarioId"
         },
@@ -4427,7 +5732,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "core",
-            "generation": "aad6f9105e2ac54a944835c3cf94182b249d91a57b0e7eaf897a29b22d4ecebb"
+            "generation": "aa81dca634d2225483841ac64e3e30626e87dd74b5b6089e96b0c205a5e6bf1a"
           },
           "parentKey": "ScenarioId"
         },
@@ -4461,7 +5766,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "core",
-            "generation": "aad6f9105e2ac54a944835c3cf94182b249d91a57b0e7eaf897a29b22d4ecebb"
+            "generation": "aa81dca634d2225483841ac64e3e30626e87dd74b5b6089e96b0c205a5e6bf1a"
           },
           "parentKey": "ScenarioId"
         }
@@ -4514,7 +5819,7 @@
     "citations": [
       {
         "source": "core",
-        "sha256": "aad6f9105e2ac54a944835c3cf94182b249d91a57b0e7eaf897a29b22d4ecebb"
+        "sha256": "aa81dca634d2225483841ac64e3e30626e87dd74b5b6089e96b0c205a5e6bf1a"
       }
     ]
   },
@@ -4550,7 +5855,7 @@
         "basis": "deployed, AALVA mode rule",
         "cite": {
           "source": "core",
-          "generation": "aad6f9105e2ac54a944835c3cf94182b249d91a57b0e7eaf897a29b22d4ecebb"
+          "generation": "aa81dca634d2225483841ac64e3e30626e87dd74b5b6089e96b0c205a5e6bf1a"
         }
       },
       "profile": {
@@ -4577,7 +5882,7 @@
         "basis": "deployed, AALVA mode rule",
         "cite": {
           "source": "core",
-          "generation": "aad6f9105e2ac54a944835c3cf94182b249d91a57b0e7eaf897a29b22d4ecebb"
+          "generation": "aa81dca634d2225483841ac64e3e30626e87dd74b5b6089e96b0c205a5e6bf1a"
         }
       },
       "familyTabs": [
@@ -4642,7 +5947,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "core",
-            "generation": "aad6f9105e2ac54a944835c3cf94182b249d91a57b0e7eaf897a29b22d4ecebb"
+            "generation": "aa81dca634d2225483841ac64e3e30626e87dd74b5b6089e96b0c205a5e6bf1a"
           },
           "parentKey": "PaymentAccountId"
         },
@@ -4680,7 +5985,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "core",
-            "generation": "aad6f9105e2ac54a944835c3cf94182b249d91a57b0e7eaf897a29b22d4ecebb"
+            "generation": "aa81dca634d2225483841ac64e3e30626e87dd74b5b6089e96b0c205a5e6bf1a"
           },
           "parentKey": "PaymentAccountId"
         },
@@ -4720,7 +6025,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "core",
-            "generation": "aad6f9105e2ac54a944835c3cf94182b249d91a57b0e7eaf897a29b22d4ecebb"
+            "generation": "aa81dca634d2225483841ac64e3e30626e87dd74b5b6089e96b0c205a5e6bf1a"
           },
           "parentKey": "PaymentAccountId"
         },
@@ -4754,7 +6059,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "core",
-            "generation": "aad6f9105e2ac54a944835c3cf94182b249d91a57b0e7eaf897a29b22d4ecebb"
+            "generation": "aa81dca634d2225483841ac64e3e30626e87dd74b5b6089e96b0c205a5e6bf1a"
           },
           "parentKey": "PaymentAccountId"
         },
@@ -4788,7 +6093,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "core",
-            "generation": "aad6f9105e2ac54a944835c3cf94182b249d91a57b0e7eaf897a29b22d4ecebb"
+            "generation": "aa81dca634d2225483841ac64e3e30626e87dd74b5b6089e96b0c205a5e6bf1a"
           },
           "parentKey": "PaymentAccountId"
         },
@@ -4826,7 +6131,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "core",
-            "generation": "aad6f9105e2ac54a944835c3cf94182b249d91a57b0e7eaf897a29b22d4ecebb"
+            "generation": "aa81dca634d2225483841ac64e3e30626e87dd74b5b6089e96b0c205a5e6bf1a"
           },
           "parentKey": "PaymentAccountId"
         },
@@ -4859,11 +6164,84 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "core",
-            "generation": "aad6f9105e2ac54a944835c3cf94182b249d91a57b0e7eaf897a29b22d4ecebb"
+            "generation": "aa81dca634d2225483841ac64e3e30626e87dd74b5b6089e96b0c205a5e6bf1a"
           },
           "parentKey": "PaymentAccountId",
           "kind": "audit",
           "visibilityScope": "system-admin",
+          "readOnly": true
+        },
+        {
+          "area": "AccountHoldTransactions",
+          "backend": "core",
+          "subject": "fin.account-hold-transactions",
+          "view": "Vi_SPC_PaymentAccountAccountHoldTransactions",
+          "binding": "aligned",
+          "dataSourceType": "view",
+          "dataSourceValue": "Vi_SPC_PaymentAccountAccountHoldTransactions",
+          "columns": [
+            "PaymentAccountId",
+            "Id",
+            "AccountId",
+            "ScenarioId",
+            "Amount",
+            "PerformedActENUM",
+            "CurrentStatus",
+            "HoldAt_UTC",
+            "ExpiresAt_UTC",
+            "UnHoldAt_UTC",
+            "CollectingTransactionId",
+            "Description",
+            "Reference",
+            "ServiceTitle",
+            "AccountTitle",
+            "ScenarioTitle"
+          ],
+          "basis": "deployed, AALVA mode rule",
+          "cite": {
+            "source": "core",
+            "generation": "aa81dca634d2225483841ac64e3e30626e87dd74b5b6089e96b0c205a5e6bf1a"
+          },
+          "parentKey": "PaymentAccountId",
+          "readOnly": true
+        },
+        {
+          "area": "AccountTransactionDetails",
+          "backend": "core",
+          "subject": "fin.account-transaction-details",
+          "view": "Vi_SPC_PaymentAccountAccountTransactionDetails",
+          "binding": "aligned",
+          "dataSourceType": "view",
+          "dataSourceValue": "Vi_SPC_PaymentAccountAccountTransactionDetails",
+          "columns": [
+            "PaymentAccountId",
+            "Id",
+            "ProviderTransactionId",
+            "ProviderENUM",
+            "ScenarioId",
+            "PerformedActENUM",
+            "Method",
+            "CreditedAccountId",
+            "DebitedAccountId",
+            "Amount",
+            "Currency",
+            "InitiatedAt_UTC",
+            "ConfirmedAt_UTC",
+            "FailedAt_UTC",
+            "FailureReason",
+            "InitiateRaw",
+            "ConfirmRaw",
+            "ProviderOrderRef",
+            "CreditedAccountTitle",
+            "DebitedAccountTitle",
+            "ScenarioTitle"
+          ],
+          "basis": "deployed, AALVA mode rule",
+          "cite": {
+            "source": "core",
+            "generation": "aa81dca634d2225483841ac64e3e30626e87dd74b5b6089e96b0c205a5e6bf1a"
+          },
+          "parentKey": "PaymentAccountId",
           "readOnly": true
         }
       ],
@@ -4886,7 +6264,9 @@
         "ProviderCustomers",
         "Scenarios",
         "StoredValueAccounts",
-        "audit"
+        "audit",
+        "AccountHoldTransactions",
+        "AccountTransactionDetails"
       ],
       "headerActions": [],
       "rowActions": [
@@ -4897,7 +6277,7 @@
     "citations": [
       {
         "source": "core",
-        "sha256": "aad6f9105e2ac54a944835c3cf94182b249d91a57b0e7eaf897a29b22d4ecebb"
+        "sha256": "aa81dca634d2225483841ac64e3e30626e87dd74b5b6089e96b0c205a5e6bf1a"
       }
     ]
   },
@@ -4931,7 +6311,7 @@
         "basis": "deployed, AALVA mode rule",
         "cite": {
           "source": "gd",
-          "generation": "f429c68356e8e22c8ae64c250e50391a4848da9f554b5b730381a44583bbf031"
+          "generation": "90c6402a63a5d72a4b36d1064e9ec051b5807080725833e7976c8903dcb2867b"
         }
       },
       "profile": {
@@ -4956,7 +6336,7 @@
         "basis": "deployed, AALVA mode rule",
         "cite": {
           "source": "gd",
-          "generation": "f429c68356e8e22c8ae64c250e50391a4848da9f554b5b730381a44583bbf031"
+          "generation": "90c6402a63a5d72a4b36d1064e9ec051b5807080725833e7976c8903dcb2867b"
         }
       },
       "familyTabs": [
@@ -5002,7 +6382,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "core",
-            "generation": "aad6f9105e2ac54a944835c3cf94182b249d91a57b0e7eaf897a29b22d4ecebb"
+            "generation": "aa81dca634d2225483841ac64e3e30626e87dd74b5b6089e96b0c205a5e6bf1a"
           },
           "parentKey": "ActorId"
         },
@@ -5044,7 +6424,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "gd",
-            "generation": "f429c68356e8e22c8ae64c250e50391a4848da9f554b5b730381a44583bbf031"
+            "generation": "90c6402a63a5d72a4b36d1064e9ec051b5807080725833e7976c8903dcb2867b"
           },
           "parentKey": "ActorId"
         },
@@ -5072,9 +6452,70 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "gd",
-            "generation": "f429c68356e8e22c8ae64c250e50391a4848da9f554b5b730381a44583bbf031"
+            "generation": "90c6402a63a5d72a4b36d1064e9ec051b5807080725833e7976c8903dcb2867b"
           },
           "parentKey": "PermitIssuerId"
+        },
+        {
+          "area": "DriverPermitVehicleTypes",
+          "backend": "gd",
+          "subject": "driver-permit-vehicle-types",
+          "view": "Vi_SPC_PermitIssuerDriverPermitVehicleTypes",
+          "binding": "aligned",
+          "dataSourceType": "view",
+          "dataSourceValue": "Vi_SPC_PermitIssuerDriverPermitVehicleTypes",
+          "columns": [
+            "PermitIssuerId",
+            "Id",
+            "PermitId",
+            "VehicleType",
+            "RecordKey",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "RecordDeleted",
+            "PermitTitle"
+          ],
+          "basis": "deployed, AALVA mode rule",
+          "cite": {
+            "source": "gd",
+            "generation": "90c6402a63a5d72a4b36d1064e9ec051b5807080725833e7976c8903dcb2867b"
+          },
+          "parentKey": "PermitIssuerId",
+          "readOnly": true
+        },
+        {
+          "area": "PermitStatuses",
+          "backend": "gd",
+          "subject": "permit-statuses",
+          "view": "Vi_SPC_PermitIssuerPermitStatuses",
+          "binding": "aligned",
+          "dataSourceType": "view",
+          "dataSourceValue": "Vi_SPC_PermitIssuerPermitStatuses",
+          "columns": [
+            "PermitIssuerId",
+            "Id",
+            "PermitId",
+            "ExpiryDate",
+            "ConditionENUM",
+            "ConditionEndDate",
+            "MediaRecordKey",
+            "RecordKey",
+            "CreatedAt_UTC",
+            "CreatedBy",
+            "ModifiedAt_UTC",
+            "ModifiedBy",
+            "RecordDeleted",
+            "PermitTitle"
+          ],
+          "basis": "deployed, AALVA mode rule",
+          "cite": {
+            "source": "gd",
+            "generation": "90c6402a63a5d72a4b36d1064e9ec051b5807080725833e7976c8903dcb2867b"
+          },
+          "parentKey": "PermitIssuerId",
+          "readOnly": true
         }
       ],
       "permits": {
@@ -5120,7 +6561,7 @@
         "basis": "deployed, AALVA mode rule",
         "cite": {
           "source": "gd",
-          "generation": "f429c68356e8e22c8ae64c250e50391a4848da9f554b5b730381a44583bbf031"
+          "generation": "90c6402a63a5d72a4b36d1064e9ec051b5807080725833e7976c8903dcb2867b"
         },
         "parentKey": "PermitIssuerId"
       }
@@ -5142,6 +6583,8 @@
         "ActorServices",
         "ActorConfigs",
         "PermitTypeIssuers",
+        "DriverPermitVehicleTypes",
+        "PermitStatuses",
         "Permits"
       ],
       "headerActions": [
@@ -5161,11 +6604,11 @@
     "citations": [
       {
         "source": "core",
-        "sha256": "aad6f9105e2ac54a944835c3cf94182b249d91a57b0e7eaf897a29b22d4ecebb"
+        "sha256": "aa81dca634d2225483841ac64e3e30626e87dd74b5b6089e96b0c205a5e6bf1a"
       },
       {
         "source": "gd",
-        "sha256": "f429c68356e8e22c8ae64c250e50391a4848da9f554b5b730381a44583bbf031"
+        "sha256": "90c6402a63a5d72a4b36d1064e9ec051b5807080725833e7976c8903dcb2867b"
       }
     ]
   },
@@ -5245,7 +6688,7 @@
     "citations": [
       {
         "source": "gd",
-        "sha256": "f429c68356e8e22c8ae64c250e50391a4848da9f554b5b730381a44583bbf031"
+        "sha256": "90c6402a63a5d72a4b36d1064e9ec051b5807080725833e7976c8903dcb2867b"
       }
     ]
   },
@@ -5286,7 +6729,7 @@
         "basis": "deployed, AALVA mode rule",
         "cite": {
           "source": "core",
-          "generation": "aad6f9105e2ac54a944835c3cf94182b249d91a57b0e7eaf897a29b22d4ecebb"
+          "generation": "aa81dca634d2225483841ac64e3e30626e87dd74b5b6089e96b0c205a5e6bf1a"
         }
       },
       "profile": {
@@ -5318,7 +6761,7 @@
         "basis": "deployed, AALVA mode rule",
         "cite": {
           "source": "core",
-          "generation": "aad6f9105e2ac54a944835c3cf94182b249d91a57b0e7eaf897a29b22d4ecebb"
+          "generation": "aa81dca634d2225483841ac64e3e30626e87dd74b5b6089e96b0c205a5e6bf1a"
         }
       },
       "familyTabs": [
@@ -5386,7 +6829,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "core",
-            "generation": "aad6f9105e2ac54a944835c3cf94182b249d91a57b0e7eaf897a29b22d4ecebb"
+            "generation": "aa81dca634d2225483841ac64e3e30626e87dd74b5b6089e96b0c205a5e6bf1a"
           },
           "parentKey": "BatchId"
         },
@@ -5444,7 +6887,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "core",
-            "generation": "aad6f9105e2ac54a944835c3cf94182b249d91a57b0e7eaf897a29b22d4ecebb"
+            "generation": "aa81dca634d2225483841ac64e3e30626e87dd74b5b6089e96b0c205a5e6bf1a"
           },
           "parentKey": "BatchId",
           "readOnly": true
@@ -5507,7 +6950,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "core",
-            "generation": "aad6f9105e2ac54a944835c3cf94182b249d91a57b0e7eaf897a29b22d4ecebb"
+            "generation": "aa81dca634d2225483841ac64e3e30626e87dd74b5b6089e96b0c205a5e6bf1a"
           },
           "parentKey": "BatchId",
           "readOnly": true
@@ -5562,174 +7005,7 @@
     "citations": [
       {
         "source": "core",
-        "sha256": "aad6f9105e2ac54a944835c3cf94182b249d91a57b0e7eaf897a29b22d4ecebb"
-      }
-    ]
-  },
-  "transport.fare-authorities": {
-    "surfaceKey": "transport.fare-authorities",
-    "subject": "transport-fare-authorities",
-    "primarySubject": "H_TransportFareAuthorities",
-    "backendOwner": "core",
-    "entranceMode": "create",
-    "read": {
-      "backend": "core",
-      "list": {
-        "area": "list",
-        "backend": "core",
-        "subject": "transport-fare-authorities",
-        "view": "Vi_SPC_FareAuthorityListSummary",
-        "binding": "aligned",
-        "dataSourceType": "view",
-        "dataSourceValue": "Vi_SPC_FareAuthorityListSummary",
-        "columns": [
-          "Id",
-          "HUBId",
-          "DistributorId",
-          "CVOId",
-          "TransportCategory",
-          "ServiceCategory",
-          "VehicleType",
-          "ServiceClass",
-          "CreatedAt_UTC",
-          "CreatedBy",
-          "ModifiedAt_UTC",
-          "ModifiedBy",
-          "RecordActive",
-          "CVOTitle",
-          "DistributorTitle",
-          "HUBTitle"
-        ],
-        "basis": "deployed, AALVA mode rule",
-        "cite": {
-          "source": "core",
-          "generation": "aad6f9105e2ac54a944835c3cf94182b249d91a57b0e7eaf897a29b22d4ecebb"
-        }
-      },
-      "profile": {
-        "area": "profile",
-        "backend": "core",
-        "subject": "transport-fare-authorities",
-        "view": "Vi_SPC_FareAuthorityProfile",
-        "binding": "aligned",
-        "dataSourceType": "view",
-        "dataSourceValue": "Vi_SPC_FareAuthorityProfile",
-        "columns": [
-          "Id",
-          "HUBId",
-          "DistributorId",
-          "CVOId",
-          "TransportCategory",
-          "ServiceCategory",
-          "VehicleType",
-          "ServiceClass",
-          "CreatedAt_UTC",
-          "CreatedBy",
-          "ModifiedAt_UTC",
-          "ModifiedBy",
-          "RecordActive",
-          "CVOTitle",
-          "DistributorTitle",
-          "HUBTitle"
-        ],
-        "basis": "deployed, AALVA mode rule",
-        "cite": {
-          "source": "core",
-          "generation": "aad6f9105e2ac54a944835c3cf94182b249d91a57b0e7eaf897a29b22d4ecebb"
-        }
-      },
-      "familyTabs": [
-        {
-          "area": "FareBaseInclusions",
-          "backend": "core",
-          "subject": "transport-fare-base-inclusions",
-          "view": null,
-          "binding": "aligned",
-          "dataSourceType": "table",
-          "dataSourceValue": "H_TransportFareBaseInclusions",
-          "columns": [
-            "Id",
-            "FareAuthorityId",
-            "IncludedSeatCounts",
-            "IncludedLuggageCounts",
-            "IncludedParcelCounts",
-            "IncludedWeightKg",
-            "IncludedVolumeCubicM",
-            "CreatedAt_UTC",
-            "CreatedBy",
-            "ModifiedAt_UTC",
-            "ModifiedBy",
-            "RecordDeleted"
-          ],
-          "basis": "base table (no join: DataGateway reads it directly)",
-          "parentKey": "FareAuthorityId"
-        },
-        {
-          "area": "FareCalculations",
-          "backend": "core",
-          "subject": "transport-fare-calculations",
-          "view": "Vi_SPC_FareAuthorityFareCalculations",
-          "binding": "aligned",
-          "dataSourceType": "view",
-          "dataSourceValue": "Vi_SPC_FareAuthorityFareCalculations",
-          "columns": [
-            "Id",
-            "FareAuthorityId",
-            "ServiceId",
-            "CalculationType",
-            "CalculateMethod",
-            "CalculationPriority",
-            "CalculationUnit",
-            "UnitAmount",
-            "Price",
-            "Currency",
-            "CreatedAt_UTC",
-            "CreatedBy",
-            "ModifiedAt_UTC",
-            "ModifiedBy",
-            "RecordDeleted",
-            "ServiceTitle"
-          ],
-          "basis": "deployed, AALVA mode rule",
-          "cite": {
-            "source": "core",
-            "generation": "aad6f9105e2ac54a944835c3cf94182b249d91a57b0e7eaf897a29b22d4ecebb"
-          },
-          "parentKey": "FareAuthorityId"
-        }
-      ],
-      "permits": null
-    },
-    "write": {
-      "backend": "core",
-      "base": {
-        "action": "Set",
-        "method": "POST",
-        "path": "/api/v5-m1/transport-fare-authorities/Set"
-      },
-      "actions": [],
-      "exception": null
-    },
-    "render": {
-      "archetype": "production-workbench",
-      "tabs": [
-        "Profile",
-        "FareBaseInclusions",
-        "FareCalculations"
-      ],
-      "headerActions": [
-        "New"
-      ],
-      "rowActions": [
-        "Manage",
-        "Delete"
-      ]
-    },
-    "capability": {},
-    "citations": [
-      {
-        "source": "core",
-        "sha256": "aad6f9105e2ac54a944835c3cf94182b249d91a57b0e7eaf897a29b22d4ecebb"
+        "sha256": "aa81dca634d2225483841ac64e3e30626e87dd74b5b6089e96b0c205a5e6bf1a"
       }
     ]
   },
@@ -5794,7 +7070,7 @@
         "basis": "deployed, AALVA mode rule",
         "cite": {
           "source": "core",
-          "generation": "aad6f9105e2ac54a944835c3cf94182b249d91a57b0e7eaf897a29b22d4ecebb"
+          "generation": "aa81dca634d2225483841ac64e3e30626e87dd74b5b6089e96b0c205a5e6bf1a"
         }
       },
       "profile": {
@@ -5850,7 +7126,7 @@
         "basis": "deployed, AALVA mode rule",
         "cite": {
           "source": "core",
-          "generation": "aad6f9105e2ac54a944835c3cf94182b249d91a57b0e7eaf897a29b22d4ecebb"
+          "generation": "aa81dca634d2225483841ac64e3e30626e87dd74b5b6089e96b0c205a5e6bf1a"
         }
       },
       "familyTabs": [
@@ -5960,7 +7236,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "core",
-            "generation": "aad6f9105e2ac54a944835c3cf94182b249d91a57b0e7eaf897a29b22d4ecebb"
+            "generation": "aa81dca634d2225483841ac64e3e30626e87dd74b5b6089e96b0c205a5e6bf1a"
           },
           "parentKey": "TransportReqDeliveryId"
         },
@@ -5991,7 +7267,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "core",
-            "generation": "aad6f9105e2ac54a944835c3cf94182b249d91a57b0e7eaf897a29b22d4ecebb"
+            "generation": "aa81dca634d2225483841ac64e3e30626e87dd74b5b6089e96b0c205a5e6bf1a"
           },
           "parentKey": "ReqDeliveryId"
         },
@@ -6025,7 +7301,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "core",
-            "generation": "aad6f9105e2ac54a944835c3cf94182b249d91a57b0e7eaf897a29b22d4ecebb"
+            "generation": "aa81dca634d2225483841ac64e3e30626e87dd74b5b6089e96b0c205a5e6bf1a"
           },
           "parentKey": "TransportReqDeliveryId",
           "readOnly": true
@@ -6070,7 +7346,7 @@
     "citations": [
       {
         "source": "core",
-        "sha256": "aad6f9105e2ac54a944835c3cf94182b249d91a57b0e7eaf897a29b22d4ecebb"
+        "sha256": "aa81dca634d2225483841ac64e3e30626e87dd74b5b6089e96b0c205a5e6bf1a"
       }
     ]
   },
@@ -6139,7 +7415,7 @@
         "basis": "deployed, AALVA mode rule",
         "cite": {
           "source": "core",
-          "generation": "aad6f9105e2ac54a944835c3cf94182b249d91a57b0e7eaf897a29b22d4ecebb"
+          "generation": "aa81dca634d2225483841ac64e3e30626e87dd74b5b6089e96b0c205a5e6bf1a"
         }
       },
       "profile": {
@@ -6199,7 +7475,7 @@
         "basis": "deployed, AALVA mode rule",
         "cite": {
           "source": "core",
-          "generation": "aad6f9105e2ac54a944835c3cf94182b249d91a57b0e7eaf897a29b22d4ecebb"
+          "generation": "aa81dca634d2225483841ac64e3e30626e87dd74b5b6089e96b0c205a5e6bf1a"
         }
       },
       "familyTabs": [
@@ -6313,7 +7589,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "core",
-            "generation": "aad6f9105e2ac54a944835c3cf94182b249d91a57b0e7eaf897a29b22d4ecebb"
+            "generation": "aa81dca634d2225483841ac64e3e30626e87dd74b5b6089e96b0c205a5e6bf1a"
           },
           "parentKey": "TransportReqRideId"
         },
@@ -6344,7 +7620,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "core",
-            "generation": "aad6f9105e2ac54a944835c3cf94182b249d91a57b0e7eaf897a29b22d4ecebb"
+            "generation": "aa81dca634d2225483841ac64e3e30626e87dd74b5b6089e96b0c205a5e6bf1a"
           },
           "parentKey": "ReqRideId"
         },
@@ -6378,7 +7654,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "core",
-            "generation": "aad6f9105e2ac54a944835c3cf94182b249d91a57b0e7eaf897a29b22d4ecebb"
+            "generation": "aa81dca634d2225483841ac64e3e30626e87dd74b5b6089e96b0c205a5e6bf1a"
           },
           "parentKey": "TransportReqRideId",
           "readOnly": true
@@ -6429,7 +7705,7 @@
     "citations": [
       {
         "source": "core",
-        "sha256": "aad6f9105e2ac54a944835c3cf94182b249d91a57b0e7eaf897a29b22d4ecebb"
+        "sha256": "aa81dca634d2225483841ac64e3e30626e87dd74b5b6089e96b0c205a5e6bf1a"
       }
     ]
   },
@@ -6489,7 +7765,7 @@
         "basis": "deployed, AALVA mode rule",
         "cite": {
           "source": "core",
-          "generation": "aad6f9105e2ac54a944835c3cf94182b249d91a57b0e7eaf897a29b22d4ecebb"
+          "generation": "aa81dca634d2225483841ac64e3e30626e87dd74b5b6089e96b0c205a5e6bf1a"
         }
       },
       "profile": {
@@ -6540,7 +7816,7 @@
         "basis": "deployed, AALVA mode rule",
         "cite": {
           "source": "core",
-          "generation": "aad6f9105e2ac54a944835c3cf94182b249d91a57b0e7eaf897a29b22d4ecebb"
+          "generation": "aa81dca634d2225483841ac64e3e30626e87dd74b5b6089e96b0c205a5e6bf1a"
         }
       },
       "familyTabs": [
@@ -6573,7 +7849,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "core",
-            "generation": "aad6f9105e2ac54a944835c3cf94182b249d91a57b0e7eaf897a29b22d4ecebb"
+            "generation": "aa81dca634d2225483841ac64e3e30626e87dd74b5b6089e96b0c205a5e6bf1a"
           },
           "parentKey": "ServiceRequestId"
         }
@@ -6601,7 +7877,7 @@
     "citations": [
       {
         "source": "core",
-        "sha256": "aad6f9105e2ac54a944835c3cf94182b249d91a57b0e7eaf897a29b22d4ecebb"
+        "sha256": "aa81dca634d2225483841ac64e3e30626e87dd74b5b6089e96b0c205a5e6bf1a"
       }
     ]
   },
@@ -6644,7 +7920,7 @@
         "basis": "deployed, AALVA mode rule",
         "cite": {
           "source": "core",
-          "generation": "aad6f9105e2ac54a944835c3cf94182b249d91a57b0e7eaf897a29b22d4ecebb"
+          "generation": "aa81dca634d2225483841ac64e3e30626e87dd74b5b6089e96b0c205a5e6bf1a"
         }
       },
       "profile": {
@@ -6678,7 +7954,7 @@
         "basis": "deployed, AALVA mode rule",
         "cite": {
           "source": "core",
-          "generation": "aad6f9105e2ac54a944835c3cf94182b249d91a57b0e7eaf897a29b22d4ecebb"
+          "generation": "aa81dca634d2225483841ac64e3e30626e87dd74b5b6089e96b0c205a5e6bf1a"
         }
       },
       "familyTabs": [
@@ -6711,6 +7987,34 @@
           ],
           "basis": "base table (no join: DataGateway reads it directly)",
           "parentKey": "ServiceTransactId"
+        },
+        {
+          "area": "ItemStages",
+          "backend": "core",
+          "subject": "service-transact-item-stages",
+          "view": "Vi_SPC_ServiceTransactItemStages",
+          "binding": "aligned",
+          "dataSourceType": "view",
+          "dataSourceValue": "Vi_SPC_ServiceTransactItemStages",
+          "columns": [
+            "ServiceTransactId",
+            "Id",
+            "TimeStamp_UTC",
+            "ServiceTransactItemId",
+            "Status",
+            "StatusReason",
+            "Comments",
+            "ImageUri",
+            "SignatureUri",
+            "CreatedBy"
+          ],
+          "basis": "deployed, AALVA mode rule",
+          "cite": {
+            "source": "core",
+            "generation": "aa81dca634d2225483841ac64e3e30626e87dd74b5b6089e96b0c205a5e6bf1a"
+          },
+          "parentKey": "ServiceTransactId",
+          "readOnly": true
         }
       ],
       "permits": null
@@ -6725,7 +8029,8 @@
       "archetype": "production-workbench",
       "tabs": [
         "Profile",
-        "Items"
+        "Items",
+        "ItemStages"
       ],
       "headerActions": [],
       "rowActions": [
@@ -6736,7 +8041,7 @@
     "citations": [
       {
         "source": "core",
-        "sha256": "aad6f9105e2ac54a944835c3cf94182b249d91a57b0e7eaf897a29b22d4ecebb"
+        "sha256": "aa81dca634d2225483841ac64e3e30626e87dd74b5b6089e96b0c205a5e6bf1a"
       }
     ]
   },
@@ -6788,7 +8093,7 @@
         "basis": "deployed, AALVA mode rule",
         "cite": {
           "source": "core",
-          "generation": "aad6f9105e2ac54a944835c3cf94182b249d91a57b0e7eaf897a29b22d4ecebb"
+          "generation": "aa81dca634d2225483841ac64e3e30626e87dd74b5b6089e96b0c205a5e6bf1a"
         }
       },
       "profile": {
@@ -6831,7 +8136,7 @@
         "basis": "deployed, AALVA mode rule",
         "cite": {
           "source": "core",
-          "generation": "aad6f9105e2ac54a944835c3cf94182b249d91a57b0e7eaf897a29b22d4ecebb"
+          "generation": "aa81dca634d2225483841ac64e3e30626e87dd74b5b6089e96b0c205a5e6bf1a"
         }
       },
       "familyTabs": [
@@ -6869,7 +8174,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "core",
-            "generation": "aad6f9105e2ac54a944835c3cf94182b249d91a57b0e7eaf897a29b22d4ecebb"
+            "generation": "aa81dca634d2225483841ac64e3e30626e87dd74b5b6089e96b0c205a5e6bf1a"
           },
           "parentKey": "TransportTransactId"
         },
@@ -6914,6 +8219,33 @@
           ],
           "basis": "base table (no join: DataGateway reads it directly)",
           "parentKey": "TransportTransactId"
+        },
+        {
+          "area": "ItemStages",
+          "backend": "core",
+          "subject": "transport-transact-item-stages",
+          "view": "Vi_SPC_TransactItemStages",
+          "binding": "aligned",
+          "dataSourceType": "view",
+          "dataSourceValue": "Vi_SPC_TransactItemStages",
+          "columns": [
+            "TransportTransactId",
+            "Id",
+            "TimeStamp_UTC",
+            "TransportTransactItemId",
+            "Status",
+            "Comments",
+            "ImageUri",
+            "SignatureUri",
+            "CreatedBy"
+          ],
+          "basis": "deployed, AALVA mode rule",
+          "cite": {
+            "source": "core",
+            "generation": "aa81dca634d2225483841ac64e3e30626e87dd74b5b6089e96b0c205a5e6bf1a"
+          },
+          "parentKey": "TransportTransactId",
+          "readOnly": true
         }
       ],
       "permits": null
@@ -6934,7 +8266,8 @@
         "Profile",
         "AccountTransactions",
         "Items",
-        "Stages"
+        "Stages",
+        "ItemStages"
       ],
       "headerActions": [
         "New"
@@ -6953,7 +8286,7 @@
     "citations": [
       {
         "source": "core",
-        "sha256": "aad6f9105e2ac54a944835c3cf94182b249d91a57b0e7eaf897a29b22d4ecebb"
+        "sha256": "aa81dca634d2225483841ac64e3e30626e87dd74b5b6089e96b0c205a5e6bf1a"
       }
     ]
   }

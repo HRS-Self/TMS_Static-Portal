@@ -4,7 +4,6 @@
   "placements": {},
   "manualMenus": [
     { "name": "Tracking", "location": { "region": "upper-sidebar", "group": "Production" }, "contractIntent": "none", "archetype": "production-workbench", "order": -530 },
-    { "name": "MapView", "location": { "region": "upper-sidebar", "group": "Production" }, "contractIntent": "none", "archetype": "production-workbench", "order": -520 },
-    { "name": "Reservation", "location": { "region": "upper-sidebar", "group": "Production" }, "contractIntent": "none", "archetype": "production-workbench", "order": -510 }
+    { "name": "MapView", "location": { "region": "upper-sidebar", "group": "Production" }, "contractIntent": "none", "archetype": "production-workbench", "order": -520 }
   ]
 }

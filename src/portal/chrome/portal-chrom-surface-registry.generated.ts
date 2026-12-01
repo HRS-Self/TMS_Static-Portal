@@ -42,21 +42,81 @@ export const generatedPortalSurfaces: readonly PortalSurface[] = [
     "readModel": "H_CFG_ActionConfigBases"
   },
   {
-    "id": "definitions.catalog.transport-geo-fence-bases",
-    "route": "/definitions/catalog/transport-geo-fence-bases",
-    "title": "Transport Geo Fence Bases",
+    "id": "definitions.catalog.app-configs",
+    "route": "/definitions/catalog/app-configs",
+    "title": "App Configs",
     "section": "definitions",
     "surfaceKind": "compact-catalog",
     "implementationStatus": "contract-only",
     "backendOwner": "core",
+    "readModel": "H_AppConfigs"
+  },
+  {
+    "id": "definitions.catalog.features",
+    "route": "/definitions/catalog/features",
+    "title": "Features",
+    "section": "definitions",
+    "surfaceKind": "compact-catalog",
+    "implementationStatus": "contract-only",
+    "backendOwner": "gd",
+    "readModel": "H_Features"
+  },
+  {
+    "id": "definitions.catalog.global-configs",
+    "route": "/definitions/catalog/global-configs",
+    "title": "Global Configs",
+    "section": "definitions",
+    "surfaceKind": "compact-catalog",
+    "implementationStatus": "contract-only",
+    "backendOwner": "core",
+    "readModel": "Vi_SPC_GlobalConfigListSummary"
+  },
+  {
+    "id": "definitions.catalog.notification-template-settings",
+    "route": "/definitions/catalog/notification-template-settings",
+    "title": "Notification Template Settings",
+    "section": "definitions",
+    "surfaceKind": "compact-catalog",
+    "implementationStatus": "contract-only",
+    "backendOwner": "notification",
+    "readModel": "H_NotificationTemplateSettings"
+  },
+  {
+    "id": "definitions.catalog.service-bases",
+    "route": "/definitions/catalog/service-bases",
+    "title": "Service Bases",
+    "section": "definitions",
+    "surfaceKind": "compact-catalog",
+    "implementationStatus": "contract-only",
+    "backendOwner": "core",
+    "readModel": "H_ServiceBases"
+  },
+  {
+    "id": "definitions.catalog.transport-geo-fence-bases",
+    "route": "/definitions/catalog/transport-geo-fence-bases",
+    "title": "Transport Geo Fence Bases",
+    "section": "definitions",
+    "surfaceKind": "managed-list",
+    "implementationStatus": "contract-only",
+    "backendOwner": "core",
     "readModel": "H_TransportGeoFenceBases"
+  },
+  {
+    "id": "definitions.catalog.transport-locations",
+    "route": "/definitions/catalog/transport-locations",
+    "title": "Transport Locations",
+    "section": "definitions",
+    "surfaceKind": "compact-catalog",
+    "implementationStatus": "contract-only",
+    "backendOwner": "core",
+    "readModel": "H_TransportLocations"
   },
   {
     "id": "definitions.catalog.transport-zone-bases",
     "route": "/definitions/catalog/transport-zone-bases",
     "title": "Transport Zone Bases",
     "section": "definitions",
-    "surfaceKind": "compact-catalog",
+    "surfaceKind": "managed-list",
     "implementationStatus": "contract-only",
     "backendOwner": "core",
     "readModel": "H_TransportZoneBases"
@@ -120,6 +180,16 @@ export const generatedPortalSurfaces: readonly PortalSurface[] = [
     "implementationStatus": "contract-only",
     "backendOwner": "gd",
     "readModel": "Vi_SPC_RequestStatusListSummary"
+  },
+  {
+    "id": "definitions.transport-setup.fare-authorities",
+    "route": "/definitions/transport-setup/fare-authorities",
+    "title": "Fare Authorities",
+    "section": "definitions",
+    "surfaceKind": "managed-list",
+    "implementationStatus": "contract-only",
+    "backendOwner": "core",
+    "readModel": "Vi_SPC_FareAuthorityListSummary"
   },
   {
     "id": "definitions.vehicles",
@@ -211,16 +281,6 @@ export const generatedPortalSurfaces: readonly PortalSurface[] = [
     "readModel": "Vi_SPC_BatchListSummary"
   },
   {
-    "id": "transport.fare-authorities",
-    "route": "/transport/fare-authorities",
-    "title": "Fare Authorities",
-    "section": "operational",
-    "surfaceKind": "production-workbench",
-    "implementationStatus": "contract-only",
-    "backendOwner": "core",
-    "readModel": "Vi_SPC_FareAuthorityListSummary"
-  },
-  {
     "id": "transport.mapview",
     "route": "/transport/mapview",
     "title": "MapView",
@@ -248,15 +308,6 @@ export const generatedPortalSurfaces: readonly PortalSurface[] = [
     "implementationStatus": "contract-only",
     "backendOwner": "core",
     "readModel": "Vi_SPC_ReqRideListSummary"
-  },
-  {
-    "id": "transport.reservation",
-    "route": "/transport/reservation",
-    "title": "Reservation",
-    "section": "operational",
-    "surfaceKind": "production-workbench",
-    "implementationStatus": "placeholder",
-    "backendOwner": "none"
   },
   {
     "id": "transport.service-requests",

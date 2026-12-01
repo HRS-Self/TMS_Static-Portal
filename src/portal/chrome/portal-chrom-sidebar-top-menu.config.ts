@@ -5,6 +5,8 @@ export type PortalSidebarTopItem = {
   title: string;
   href: string;
   icon: TMSNameIconsType;
+  /** a submenu (S3-5b): its items; the node itself has no page */
+  items?: ReadonlyArray<{ title: string; href: string; icon?: TMSNameIconsType }>;
 };
 
 // Populated by S5 from the derived surface catalog (generated projection).

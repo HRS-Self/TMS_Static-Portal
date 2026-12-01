@@ -246,6 +246,19 @@
     "ModifiedBy",
     "RecordDeleted"
   ],
+  "Vi_SPC_CVODriverPermitVehicleTypes": [
+    "CVOId",
+    "Id",
+    "PermitId",
+    "VehicleType",
+    "RecordKey",
+    "CreatedAt_UTC",
+    "CreatedBy",
+    "ModifiedAt_UTC",
+    "ModifiedBy",
+    "RecordDeleted",
+    "PermitTitle"
+  ],
   "Vi_SPC_CVODrivers": [
     "LinkId",
     "CVOId",
@@ -327,6 +340,22 @@
     "Username",
     "Email_fsx",
     "CellPhone_fsx"
+  ],
+  "Vi_SPC_CVOPermitStatuses": [
+    "CVOId",
+    "Id",
+    "PermitId",
+    "ExpiryDate",
+    "ConditionENUM",
+    "ConditionEndDate",
+    "MediaRecordKey",
+    "RecordKey",
+    "CreatedAt_UTC",
+    "CreatedBy",
+    "ModifiedAt_UTC",
+    "ModifiedBy",
+    "RecordDeleted",
+    "PermitTitle"
   ],
   "Vi_SPC_CVOPermits": [
     "Id",
@@ -695,6 +724,19 @@
     "Email_fsx",
     "CellPhone_fsx"
   ],
+  "Vi_SPC_DistributorDriverPermitVehicleTypes": [
+    "DistributorId",
+    "Id",
+    "PermitId",
+    "VehicleType",
+    "RecordKey",
+    "CreatedAt_UTC",
+    "CreatedBy",
+    "ModifiedAt_UTC",
+    "ModifiedBy",
+    "RecordDeleted",
+    "PermitTitle"
+  ],
   "Vi_SPC_DistributorDrivers": [
     "LinkId",
     "DistributorId",
@@ -806,6 +848,22 @@
     "Username",
     "Email_fsx",
     "CellPhone_fsx"
+  ],
+  "Vi_SPC_DistributorPermitStatuses": [
+    "DistributorId",
+    "Id",
+    "PermitId",
+    "ExpiryDate",
+    "ConditionENUM",
+    "ConditionEndDate",
+    "MediaRecordKey",
+    "RecordKey",
+    "CreatedAt_UTC",
+    "CreatedBy",
+    "ModifiedAt_UTC",
+    "ModifiedBy",
+    "RecordDeleted",
+    "PermitTitle"
   ],
   "Vi_SPC_DistributorPermits": [
     "Id",
@@ -1003,6 +1061,35 @@
     "NextValidPermitExpiry",
     "LicensedVehicleTypeBadges"
   ],
+  "Vi_SPC_DriverPermitStatuses": [
+    "DriverId",
+    "Id",
+    "PermitId",
+    "ExpiryDate",
+    "ConditionENUM",
+    "ConditionEndDate",
+    "MediaRecordKey",
+    "RecordKey",
+    "CreatedAt_UTC",
+    "CreatedBy",
+    "ModifiedAt_UTC",
+    "ModifiedBy",
+    "RecordDeleted",
+    "PermitTitle"
+  ],
+  "Vi_SPC_DriverPermitVehicleTypes": [
+    "DriverId",
+    "Id",
+    "PermitId",
+    "VehicleType",
+    "RecordKey",
+    "CreatedAt_UTC",
+    "CreatedBy",
+    "ModifiedAt_UTC",
+    "ModifiedBy",
+    "RecordDeleted",
+    "PermitTitle"
+  ],
   "Vi_SPC_DriverPermits": [
     "Id",
     "HUBId",
@@ -1097,6 +1184,29 @@
     "ModifiedBy",
     "RecordDeleted"
   ],
+  "Vi_SPC_EntityAccountTransactionDetails": [
+    "EntityId",
+    "Id",
+    "ProviderTransactionId",
+    "ProviderENUM",
+    "ScenarioId",
+    "PerformedActENUM",
+    "Method",
+    "CreditedAccountId",
+    "DebitedAccountId",
+    "Amount",
+    "Currency",
+    "InitiatedAt_UTC",
+    "ConfirmedAt_UTC",
+    "FailedAt_UTC",
+    "FailureReason",
+    "InitiateRaw",
+    "ConfirmRaw",
+    "ProviderOrderRef",
+    "CreditedAccountTitle",
+    "DebitedAccountTitle",
+    "ScenarioTitle"
+  ],
   "Vi_SPC_EntityContact": [
     "Id",
     "PossibleUserId",
@@ -1131,6 +1241,20 @@
     "Email_fsx",
     "CellPhone_fsx"
   ],
+  "Vi_SPC_EntityContactLocations": [
+    "PossibleEntityId",
+    "Id",
+    "ContactId",
+    "FavouriteAddressLabel",
+    "LocationId",
+    "CreatedAt_UTC",
+    "CreatedBy",
+    "ModifiedAt_UTC",
+    "ModifiedBy",
+    "RecordDeleted",
+    "ContactTitle",
+    "LocationTitle"
+  ],
   "Vi_SPC_EntityNotificationQueue": [
     "Id",
     "NotificationRequestId",
@@ -1153,6 +1277,19 @@
     "Username",
     "Email_fsx",
     "CellPhone_fsx"
+  ],
+  "Vi_SPC_EntityNotificationRetryLog": [
+    "EntityId",
+    "Id",
+    "NotificationQueueId",
+    "Status",
+    "Reason",
+    "CreatedAt_UTC",
+    "CreatedBy",
+    "ModifiedAt_UTC",
+    "ModifiedBy",
+    "RecordDeleted",
+    "NotificationQueueTitle"
   ],
   "Vi_SPC_EntityNotificationSettings": [
     "Id",
@@ -1305,6 +1442,26 @@
     "ModifiedBy",
     "IsFrozen"
   ],
+  "Vi_SPC_FareAuthorityFareByGeoFence": [
+    "FareAuthorityId",
+    "Id",
+    "TransportFareCalculationId",
+    "SourceGeoFenceBaseId",
+    "DestinationGeoFenceBaseId",
+    "BaseFare",
+    "DestinationGeoFenceBaseTitle",
+    "SourceGeoFenceBaseTitle"
+  ],
+  "Vi_SPC_FareAuthorityFareByZone": [
+    "FareAuthorityId",
+    "Id",
+    "TransportFareCalculationId",
+    "SourceZoneId",
+    "DestinationZoneId",
+    "BaseFare",
+    "DestinationZoneTitle",
+    "SourceZoneTitle"
+  ],
   "Vi_SPC_FareAuthorityFareCalculations": [
     "Id",
     "FareAuthorityId",
@@ -1358,6 +1515,31 @@
     "CVOTitle",
     "DistributorTitle",
     "HUBTitle"
+  ],
+  "Vi_SPC_GeoFenceBaseZoneGeofences": [
+    "Id",
+    "ZoneId",
+    "GeofenceBaseId",
+    "CreatedAt_UTC",
+    "CreatedBy",
+    "ModifiedAt_UTC",
+    "ModifiedBy",
+    "RecordDeleted",
+    "GeofenceBaseTitle",
+    "ZoneTitle"
+  ],
+  "Vi_SPC_GlobalConfigListSummary": [
+    "Id",
+    "ConfigBaseId",
+    "Value",
+    "IsOverridable",
+    "Signature",
+    "CreatedAt_UTC",
+    "CreatedBy",
+    "ModifiedAt_UTC",
+    "ModifiedBy",
+    "RecordDeleted",
+    "ConfigBaseCode"
   ],
   "Vi_SPC_HUBActorConfigs": [
     "ActorId",
@@ -1453,6 +1635,19 @@
     "ModifiedBy",
     "RecordDeleted"
   ],
+  "Vi_SPC_HUBDriverPermitVehicleTypes": [
+    "HUBId",
+    "Id",
+    "PermitId",
+    "VehicleType",
+    "RecordKey",
+    "CreatedAt_UTC",
+    "CreatedBy",
+    "ModifiedAt_UTC",
+    "ModifiedBy",
+    "RecordDeleted",
+    "PermitTitle"
+  ],
   "Vi_SPC_HUBListSummary": [
     "Id",
     "EntityId",
@@ -1463,6 +1658,22 @@
     "ModifiedBy",
     "RecordDeleted",
     "EntityTitle"
+  ],
+  "Vi_SPC_HUBPermitStatuses": [
+    "HUBId",
+    "Id",
+    "PermitId",
+    "ExpiryDate",
+    "ConditionENUM",
+    "ConditionEndDate",
+    "MediaRecordKey",
+    "RecordKey",
+    "CreatedAt_UTC",
+    "CreatedBy",
+    "ModifiedAt_UTC",
+    "ModifiedBy",
+    "RecordDeleted",
+    "PermitTitle"
   ],
   "Vi_SPC_HUBPermits": [
     "Id",
@@ -1506,6 +1717,47 @@
     "ModifiedBy",
     "RecordDeleted",
     "EntityTitle"
+  ],
+  "Vi_SPC_PaymentAccountAccountHoldTransactions": [
+    "PaymentAccountId",
+    "Id",
+    "AccountId",
+    "ScenarioId",
+    "Amount",
+    "PerformedActENUM",
+    "CurrentStatus",
+    "HoldAt_UTC",
+    "ExpiresAt_UTC",
+    "UnHoldAt_UTC",
+    "CollectingTransactionId",
+    "Description",
+    "Reference",
+    "ServiceTitle",
+    "AccountTitle",
+    "ScenarioTitle"
+  ],
+  "Vi_SPC_PaymentAccountAccountTransactionDetails": [
+    "PaymentAccountId",
+    "Id",
+    "ProviderTransactionId",
+    "ProviderENUM",
+    "ScenarioId",
+    "PerformedActENUM",
+    "Method",
+    "CreditedAccountId",
+    "DebitedAccountId",
+    "Amount",
+    "Currency",
+    "InitiatedAt_UTC",
+    "ConfirmedAt_UTC",
+    "FailedAt_UTC",
+    "FailureReason",
+    "InitiateRaw",
+    "ConfirmRaw",
+    "ProviderOrderRef",
+    "CreditedAccountTitle",
+    "DebitedAccountTitle",
+    "ScenarioTitle"
   ],
   "Vi_SPC_PaymentAccountAccountTransactions": [
     "Id",
@@ -1754,6 +2006,19 @@
     "Email_fsx",
     "CellPhone_fsx"
   ],
+  "Vi_SPC_PermitIssuerDriverPermitVehicleTypes": [
+    "PermitIssuerId",
+    "Id",
+    "PermitId",
+    "VehicleType",
+    "RecordKey",
+    "CreatedAt_UTC",
+    "CreatedBy",
+    "ModifiedAt_UTC",
+    "ModifiedBy",
+    "RecordDeleted",
+    "PermitTitle"
+  ],
   "Vi_SPC_PermitIssuerListSummary": [
     "Id",
     "EntityId",
@@ -1764,6 +2029,22 @@
     "ModifiedBy",
     "RecordDeleted",
     "EntityTitle"
+  ],
+  "Vi_SPC_PermitIssuerPermitStatuses": [
+    "PermitIssuerId",
+    "Id",
+    "PermitId",
+    "ExpiryDate",
+    "ConditionENUM",
+    "ConditionEndDate",
+    "MediaRecordKey",
+    "RecordKey",
+    "CreatedAt_UTC",
+    "CreatedBy",
+    "ModifiedAt_UTC",
+    "ModifiedBy",
+    "RecordDeleted",
+    "PermitTitle"
   ],
   "Vi_SPC_PermitIssuerPermitTypeIssuers": [
     "Id",
@@ -2338,6 +2619,18 @@
     "HUBTitle",
     "ScenarioTitle"
   ],
+  "Vi_SPC_ServiceTransactItemStages": [
+    "ServiceTransactId",
+    "Id",
+    "TimeStamp_UTC",
+    "ServiceTransactItemId",
+    "Status",
+    "StatusReason",
+    "Comments",
+    "ImageUri",
+    "SignatureUri",
+    "CreatedBy"
+  ],
   "Vi_SPC_ServiceTransactListSummary": [
     "Id",
     "ServiceRequestId",
@@ -2401,6 +2694,17 @@
     "PaymentAccountTitle",
     "ScenarioTitle"
   ],
+  "Vi_SPC_TransactItemStages": [
+    "TransportTransactId",
+    "Id",
+    "TimeStamp_UTC",
+    "TransportTransactItemId",
+    "Status",
+    "Comments",
+    "ImageUri",
+    "SignatureUri",
+    "CreatedBy"
+  ],
   "Vi_SPC_TransactListSummary": [
     "Id",
     "FMS_OvId",
@@ -2458,6 +2762,29 @@
     "RecordDeleted",
     "CVOTitle",
     "PickupZoneTitle"
+  ],
+  "Vi_SPC_UserAccountTransactionDetails": [
+    "UserId",
+    "Id",
+    "ProviderTransactionId",
+    "ProviderENUM",
+    "ScenarioId",
+    "PerformedActENUM",
+    "Method",
+    "CreditedAccountId",
+    "DebitedAccountId",
+    "Amount",
+    "Currency",
+    "InitiatedAt_UTC",
+    "ConfirmedAt_UTC",
+    "FailedAt_UTC",
+    "FailureReason",
+    "InitiateRaw",
+    "ConfirmRaw",
+    "ProviderOrderRef",
+    "CreditedAccountTitle",
+    "DebitedAccountTitle",
+    "ScenarioTitle"
   ],
   "Vi_SPC_UserAppSettings": [
     "Id",
@@ -2574,6 +2901,20 @@
     "Email_fsx",
     "CellPhone_fsx"
   ],
+  "Vi_SPC_UserContactLocations": [
+    "PossibleUserId",
+    "Id",
+    "ContactId",
+    "FavouriteAddressLabel",
+    "LocationId",
+    "CreatedAt_UTC",
+    "CreatedBy",
+    "ModifiedAt_UTC",
+    "ModifiedBy",
+    "RecordDeleted",
+    "ContactTitle",
+    "LocationTitle"
+  ],
   "Vi_SPC_UserNotificationQueue": [
     "Id",
     "NotificationRequestId",
@@ -2596,6 +2937,19 @@
     "Username",
     "Email_fsx",
     "CellPhone_fsx"
+  ],
+  "Vi_SPC_UserNotificationRetryLog": [
+    "UserId",
+    "Id",
+    "NotificationQueueId",
+    "Status",
+    "Reason",
+    "CreatedAt_UTC",
+    "CreatedBy",
+    "ModifiedAt_UTC",
+    "ModifiedBy",
+    "RecordDeleted",
+    "NotificationQueueTitle"
   ],
   "Vi_SPC_UserNotificationSettings": [
     "Id",
@@ -2795,6 +3149,19 @@
     "ModifiedBy",
     "RecordDeleted"
   ],
+  "Vi_SPC_VehicleDriverPermitVehicleTypes": [
+    "VehicleId",
+    "Id",
+    "PermitId",
+    "VehicleType",
+    "RecordKey",
+    "CreatedAt_UTC",
+    "CreatedBy",
+    "ModifiedAt_UTC",
+    "ModifiedBy",
+    "RecordDeleted",
+    "PermitTitle"
+  ],
   "Vi_SPC_VehicleDrivers": [
     "LinkId",
     "VehicleId",
@@ -2864,6 +3231,22 @@
     "ModifiedBy",
     "RecordDeleted"
   ],
+  "Vi_SPC_VehiclePermitStatuses": [
+    "VehicleId",
+    "Id",
+    "PermitId",
+    "ExpiryDate",
+    "ConditionENUM",
+    "ConditionEndDate",
+    "MediaRecordKey",
+    "RecordKey",
+    "CreatedAt_UTC",
+    "CreatedBy",
+    "ModifiedAt_UTC",
+    "ModifiedBy",
+    "RecordDeleted",
+    "PermitTitle"
+  ],
   "Vi_SPC_VehiclePermits": [
     "Id",
     "HUBId",
@@ -2895,5 +3278,38 @@
     "Username",
     "Email_fsx",
     "CellPhone_fsx"
+  ],
+  "Vi_SPC_VehicleServicePoints": [
+    "VehicleId",
+    "Id",
+    "SID",
+    "ActorServiceId",
+    "GeofenceBaseId",
+    "ProviderRef",
+    "Code",
+    "Title",
+    "PermittedRequesterLevelENUMs",
+    "PermittedRequesterActENUMs",
+    "IsActive",
+    "Signature",
+    "CreatedAt_UTC",
+    "CreatedBy",
+    "ModifiedAt_UTC",
+    "ModifiedBy",
+    "RecordDeleted",
+    "ActorServiceTitle",
+    "GeofenceBaseTitle"
+  ],
+  "Vi_SPC_ZoneBaseZoneGeofences": [
+    "Id",
+    "ZoneId",
+    "GeofenceBaseId",
+    "CreatedAt_UTC",
+    "CreatedBy",
+    "ModifiedAt_UTC",
+    "ModifiedBy",
+    "RecordDeleted",
+    "GeofenceBaseTitle",
+    "ZoneTitle"
   ]
 }

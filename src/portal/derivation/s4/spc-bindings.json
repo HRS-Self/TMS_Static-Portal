@@ -18,6 +18,23 @@
       "RecordDeleted"
     ]
   },
+  "Vi_SPC_AppConfigListSummary": {
+    "kind": "list",
+    "backend": "core",
+    "dataSourceType": "table",
+    "dataSourceValue": "H_AppConfigs",
+    "columns": [
+      "Id",
+      "Item",
+      "Value",
+      "Signature",
+      "CreatedAt_UTC",
+      "CreatedBy",
+      "ModifiedAt_UTC",
+      "ModifiedBy",
+      "RecordDeleted"
+    ]
+  },
   "Vi_SPC_BatchItems": {
     "kind": "tab",
     "backend": "core",
@@ -338,6 +355,25 @@
       "RecordDeleted"
     ]
   },
+  "Vi_SPC_CVODriverPermitVehicleTypes": {
+    "kind": "tab",
+    "backend": "gd",
+    "dataSourceType": "view",
+    "dataSourceValue": "Vi_SPC_CVODriverPermitVehicleTypes",
+    "columns": [
+      "CVOId",
+      "Id",
+      "PermitId",
+      "VehicleType",
+      "RecordKey",
+      "CreatedAt_UTC",
+      "CreatedBy",
+      "ModifiedAt_UTC",
+      "ModifiedBy",
+      "RecordDeleted",
+      "PermitTitle"
+    ]
+  },
   "Vi_SPC_CVODrivers": {
     "kind": "tab",
     "backend": "gd",
@@ -442,6 +478,28 @@
       "Username",
       "Email_fsx",
       "CellPhone_fsx"
+    ]
+  },
+  "Vi_SPC_CVOPermitStatuses": {
+    "kind": "tab",
+    "backend": "gd",
+    "dataSourceType": "view",
+    "dataSourceValue": "Vi_SPC_CVOPermitStatuses",
+    "columns": [
+      "CVOId",
+      "Id",
+      "PermitId",
+      "ExpiryDate",
+      "ConditionENUM",
+      "ConditionEndDate",
+      "MediaRecordKey",
+      "RecordKey",
+      "CreatedAt_UTC",
+      "CreatedBy",
+      "ModifiedAt_UTC",
+      "ModifiedBy",
+      "RecordDeleted",
+      "PermitTitle"
     ]
   },
   "Vi_SPC_CVOPermits": {
@@ -907,6 +965,25 @@
       "CellPhone_fsx"
     ]
   },
+  "Vi_SPC_DistributorDriverPermitVehicleTypes": {
+    "kind": "tab",
+    "backend": "gd",
+    "dataSourceType": "view",
+    "dataSourceValue": "Vi_SPC_DistributorDriverPermitVehicleTypes",
+    "columns": [
+      "DistributorId",
+      "Id",
+      "PermitId",
+      "VehicleType",
+      "RecordKey",
+      "CreatedAt_UTC",
+      "CreatedBy",
+      "ModifiedAt_UTC",
+      "ModifiedBy",
+      "RecordDeleted",
+      "PermitTitle"
+    ]
+  },
   "Vi_SPC_DistributorDrivers": {
     "kind": "tab",
     "backend": "gd",
@@ -1053,6 +1130,28 @@
       "Username",
       "Email_fsx",
       "CellPhone_fsx"
+    ]
+  },
+  "Vi_SPC_DistributorPermitStatuses": {
+    "kind": "tab",
+    "backend": "gd",
+    "dataSourceType": "view",
+    "dataSourceValue": "Vi_SPC_DistributorPermitStatuses",
+    "columns": [
+      "DistributorId",
+      "Id",
+      "PermitId",
+      "ExpiryDate",
+      "ConditionENUM",
+      "ConditionEndDate",
+      "MediaRecordKey",
+      "RecordKey",
+      "CreatedAt_UTC",
+      "CreatedBy",
+      "ModifiedAt_UTC",
+      "ModifiedBy",
+      "RecordDeleted",
+      "PermitTitle"
     ]
   },
   "Vi_SPC_DistributorPermits": {
@@ -1305,6 +1404,47 @@
       "LicensedVehicleTypeBadges"
     ]
   },
+  "Vi_SPC_DriverPermitStatuses": {
+    "kind": "tab",
+    "backend": "gd",
+    "dataSourceType": "view",
+    "dataSourceValue": "Vi_SPC_DriverPermitStatuses",
+    "columns": [
+      "DriverId",
+      "Id",
+      "PermitId",
+      "ExpiryDate",
+      "ConditionENUM",
+      "ConditionEndDate",
+      "MediaRecordKey",
+      "RecordKey",
+      "CreatedAt_UTC",
+      "CreatedBy",
+      "ModifiedAt_UTC",
+      "ModifiedBy",
+      "RecordDeleted",
+      "PermitTitle"
+    ]
+  },
+  "Vi_SPC_DriverPermitVehicleTypes": {
+    "kind": "tab",
+    "backend": "gd",
+    "dataSourceType": "view",
+    "dataSourceValue": "Vi_SPC_DriverPermitVehicleTypes",
+    "columns": [
+      "DriverId",
+      "Id",
+      "PermitId",
+      "VehicleType",
+      "RecordKey",
+      "CreatedAt_UTC",
+      "CreatedBy",
+      "ModifiedAt_UTC",
+      "ModifiedBy",
+      "RecordDeleted",
+      "PermitTitle"
+    ]
+  },
   "Vi_SPC_DriverPermits": {
     "kind": "tab",
     "backend": "gd",
@@ -1423,6 +1563,35 @@
       "RecordDeleted"
     ]
   },
+  "Vi_SPC_EntityAccountTransactionDetails": {
+    "kind": "tab",
+    "backend": "core",
+    "dataSourceType": "view",
+    "dataSourceValue": "Vi_SPC_EntityAccountTransactionDetails",
+    "columns": [
+      "EntityId",
+      "Id",
+      "ProviderTransactionId",
+      "ProviderENUM",
+      "ScenarioId",
+      "PerformedActENUM",
+      "Method",
+      "CreditedAccountId",
+      "DebitedAccountId",
+      "Amount",
+      "Currency",
+      "InitiatedAt_UTC",
+      "ConfirmedAt_UTC",
+      "FailedAt_UTC",
+      "FailureReason",
+      "InitiateRaw",
+      "ConfirmRaw",
+      "ProviderOrderRef",
+      "CreditedAccountTitle",
+      "DebitedAccountTitle",
+      "ScenarioTitle"
+    ]
+  },
   "Vi_SPC_EntityAudit": {
     "kind": "audit",
     "backend": "gd",
@@ -1490,6 +1659,26 @@
       "CellPhone_fsx"
     ]
   },
+  "Vi_SPC_EntityContactLocations": {
+    "kind": "tab",
+    "backend": "core",
+    "dataSourceType": "view",
+    "dataSourceValue": "Vi_SPC_EntityContactLocations",
+    "columns": [
+      "PossibleEntityId",
+      "Id",
+      "ContactId",
+      "FavouriteAddressLabel",
+      "LocationId",
+      "CreatedAt_UTC",
+      "CreatedBy",
+      "ModifiedAt_UTC",
+      "ModifiedBy",
+      "RecordDeleted",
+      "ContactTitle",
+      "LocationTitle"
+    ]
+  },
   "Vi_SPC_EntityListSummary": {
     "kind": "list",
     "backend": "gd",
@@ -1543,6 +1732,25 @@
       "Username",
       "Email_fsx",
       "CellPhone_fsx"
+    ]
+  },
+  "Vi_SPC_EntityNotificationRetryLog": {
+    "kind": "tab",
+    "backend": "ntf",
+    "dataSourceType": "view",
+    "dataSourceValue": "Vi_SPC_EntityNotificationRetryLog",
+    "columns": [
+      "EntityId",
+      "Id",
+      "NotificationQueueId",
+      "Status",
+      "Reason",
+      "CreatedAt_UTC",
+      "CreatedBy",
+      "ModifiedAt_UTC",
+      "ModifiedBy",
+      "RecordDeleted",
+      "NotificationQueueTitle"
     ]
   },
   "Vi_SPC_EntityNotificationSettings": {
@@ -1832,6 +2040,38 @@
       "RecordDeleted"
     ]
   },
+  "Vi_SPC_FareAuthorityFareByGeoFence": {
+    "kind": "tab",
+    "backend": "core",
+    "dataSourceType": "view",
+    "dataSourceValue": "Vi_SPC_FareAuthorityFareByGeoFence",
+    "columns": [
+      "FareAuthorityId",
+      "Id",
+      "TransportFareCalculationId",
+      "SourceGeoFenceBaseId",
+      "DestinationGeoFenceBaseId",
+      "BaseFare",
+      "DestinationGeoFenceBaseTitle",
+      "SourceGeoFenceBaseTitle"
+    ]
+  },
+  "Vi_SPC_FareAuthorityFareByZone": {
+    "kind": "tab",
+    "backend": "core",
+    "dataSourceType": "view",
+    "dataSourceValue": "Vi_SPC_FareAuthorityFareByZone",
+    "columns": [
+      "FareAuthorityId",
+      "Id",
+      "TransportFareCalculationId",
+      "SourceZoneId",
+      "DestinationZoneId",
+      "BaseFare",
+      "DestinationZoneTitle",
+      "SourceZoneTitle"
+    ]
+  },
   "Vi_SPC_FareAuthorityFareCalculations": {
     "kind": "tab",
     "backend": "core",
@@ -1904,6 +2144,22 @@
       "HUBTitle"
     ]
   },
+  "Vi_SPC_FeatureListSummary": {
+    "kind": "list",
+    "backend": "gd",
+    "dataSourceType": "table",
+    "dataSourceValue": "H_Features",
+    "columns": [
+      "Id",
+      "Title",
+      "RecordKey",
+      "CreatedAt_UTC",
+      "CreatedBy",
+      "ModifiedAt_UTC",
+      "ModifiedBy",
+      "RecordDeleted"
+    ]
+  },
   "Vi_SPC_GeoFenceBaseListSummary": {
     "kind": "list",
     "backend": "core",
@@ -1920,6 +2176,61 @@
       "ModifiedAt_UTC",
       "ModifiedBy",
       "RecordDeleted"
+    ]
+  },
+  "Vi_SPC_GeoFenceBaseProfile": {
+    "kind": "profile",
+    "backend": "core",
+    "dataSourceType": "table",
+    "dataSourceValue": "H_TransportGeoFenceBases",
+    "columns": [
+      "Id",
+      "Code",
+      "Title",
+      "Coordinates",
+      "SortOrder",
+      "CreatedAt_UTC",
+      "CreatedBy",
+      "ModifiedAt_UTC",
+      "ModifiedBy",
+      "RecordDeleted"
+    ]
+  },
+  "Vi_SPC_GeoFenceBaseZoneGeofences": {
+    "kind": "tab",
+    "backend": "core",
+    "dataSourceType": "view",
+    "dataSourceValue": "Vi_SPC_GeoFenceBaseZoneGeofences",
+    "columns": [
+      "Id",
+      "ZoneId",
+      "GeofenceBaseId",
+      "CreatedAt_UTC",
+      "CreatedBy",
+      "ModifiedAt_UTC",
+      "ModifiedBy",
+      "RecordDeleted",
+      "GeofenceBaseTitle",
+      "ZoneTitle"
+    ]
+  },
+  "Vi_SPC_GlobalConfigListSummary": {
+    "kind": "list",
+    "backend": "core",
+    "dataSourceType": "view",
+    "dataSourceValue": "Vi_SPC_GlobalConfigListSummary",
+    "columns": [
+      "Id",
+      "ConfigBaseId",
+      "Value",
+      "IsOverridable",
+      "Signature",
+      "CreatedAt_UTC",
+      "CreatedBy",
+      "ModifiedAt_UTC",
+      "ModifiedBy",
+      "RecordDeleted",
+      "ConfigBaseCode"
     ]
   },
   "Vi_SPC_HUBActorConfigs": {
@@ -2040,6 +2351,25 @@
       "RecordDeleted"
     ]
   },
+  "Vi_SPC_HUBDriverPermitVehicleTypes": {
+    "kind": "tab",
+    "backend": "gd",
+    "dataSourceType": "view",
+    "dataSourceValue": "Vi_SPC_HUBDriverPermitVehicleTypes",
+    "columns": [
+      "HUBId",
+      "Id",
+      "PermitId",
+      "VehicleType",
+      "RecordKey",
+      "CreatedAt_UTC",
+      "CreatedBy",
+      "ModifiedAt_UTC",
+      "ModifiedBy",
+      "RecordDeleted",
+      "PermitTitle"
+    ]
+  },
   "Vi_SPC_HUBListSummary": {
     "kind": "list",
     "backend": "gd",
@@ -2055,6 +2385,28 @@
       "ModifiedBy",
       "RecordDeleted",
       "EntityTitle"
+    ]
+  },
+  "Vi_SPC_HUBPermitStatuses": {
+    "kind": "tab",
+    "backend": "gd",
+    "dataSourceType": "view",
+    "dataSourceValue": "Vi_SPC_HUBPermitStatuses",
+    "columns": [
+      "HUBId",
+      "Id",
+      "PermitId",
+      "ExpiryDate",
+      "ConditionENUM",
+      "ConditionEndDate",
+      "MediaRecordKey",
+      "RecordKey",
+      "CreatedAt_UTC",
+      "CreatedBy",
+      "ModifiedAt_UTC",
+      "ModifiedBy",
+      "RecordDeleted",
+      "PermitTitle"
     ]
   },
   "Vi_SPC_HUBPermits": {
@@ -2110,6 +2462,101 @@
       "ModifiedBy",
       "RecordDeleted",
       "EntityTitle"
+    ]
+  },
+  "Vi_SPC_LocationListSummary": {
+    "kind": "list",
+    "backend": "core",
+    "dataSourceType": "table",
+    "dataSourceValue": "H_TransportLocations",
+    "columns": [
+      "Id",
+      "Title",
+      "Latitude",
+      "Longitude",
+      "Address",
+      "City",
+      "Province",
+      "Country",
+      "PostalCode",
+      "PlaceId",
+      "GoogleFullAddress",
+      "CreatedAt_UTC",
+      "CreatedBy",
+      "ModifiedAt_UTC",
+      "ModifiedBy",
+      "RecordDeleted"
+    ]
+  },
+  "Vi_SPC_NotificationTemplateSettingListSummary": {
+    "kind": "list",
+    "backend": "ntf",
+    "dataSourceType": "table",
+    "dataSourceValue": "H_NotificationTemplateSettings",
+    "columns": [
+      "Id",
+      "NotificationTypeENUM",
+      "NotificationTemplateENUM",
+      "NotificationPlatformENUM",
+      "Settings",
+      "CreatedAt_UTC",
+      "CreatedBy",
+      "ModifiedAt_UTC",
+      "ModifiedBy",
+      "RecordDeleted"
+    ]
+  },
+  "Vi_SPC_PaymentAccountAccountHoldTransactions": {
+    "kind": "tab",
+    "backend": "core",
+    "dataSourceType": "view",
+    "dataSourceValue": "Vi_SPC_PaymentAccountAccountHoldTransactions",
+    "columns": [
+      "PaymentAccountId",
+      "Id",
+      "AccountId",
+      "ScenarioId",
+      "Amount",
+      "PerformedActENUM",
+      "CurrentStatus",
+      "HoldAt_UTC",
+      "ExpiresAt_UTC",
+      "UnHoldAt_UTC",
+      "CollectingTransactionId",
+      "Description",
+      "Reference",
+      "ServiceTitle",
+      "AccountTitle",
+      "ScenarioTitle"
+    ]
+  },
+  "Vi_SPC_PaymentAccountAccountTransactionDetails": {
+    "kind": "tab",
+    "backend": "core",
+    "dataSourceType": "view",
+    "dataSourceValue": "Vi_SPC_PaymentAccountAccountTransactionDetails",
+    "columns": [
+      "PaymentAccountId",
+      "Id",
+      "ProviderTransactionId",
+      "ProviderENUM",
+      "ScenarioId",
+      "PerformedActENUM",
+      "Method",
+      "CreditedAccountId",
+      "DebitedAccountId",
+      "Amount",
+      "Currency",
+      "InitiatedAt_UTC",
+      "ConfirmedAt_UTC",
+      "FailedAt_UTC",
+      "FailureReason",
+      "InitiateRaw",
+      "ConfirmRaw",
+      "ProviderOrderRef",
+      "CreditedAccountTitle",
+      "DebitedAccountTitle",
+      "ScenarioTitle"
     ]
   },
   "Vi_SPC_PaymentAccountAccountTransactions": {
@@ -2482,6 +2929,25 @@
       "CellPhone_fsx"
     ]
   },
+  "Vi_SPC_PermitIssuerDriverPermitVehicleTypes": {
+    "kind": "tab",
+    "backend": "gd",
+    "dataSourceType": "view",
+    "dataSourceValue": "Vi_SPC_PermitIssuerDriverPermitVehicleTypes",
+    "columns": [
+      "PermitIssuerId",
+      "Id",
+      "PermitId",
+      "VehicleType",
+      "RecordKey",
+      "CreatedAt_UTC",
+      "CreatedBy",
+      "ModifiedAt_UTC",
+      "ModifiedBy",
+      "RecordDeleted",
+      "PermitTitle"
+    ]
+  },
   "Vi_SPC_PermitIssuerListSummary": {
     "kind": "list",
     "backend": "gd",
@@ -2497,6 +2963,28 @@
       "ModifiedBy",
       "RecordDeleted",
       "EntityTitle"
+    ]
+  },
+  "Vi_SPC_PermitIssuerPermitStatuses": {
+    "kind": "tab",
+    "backend": "gd",
+    "dataSourceType": "view",
+    "dataSourceValue": "Vi_SPC_PermitIssuerPermitStatuses",
+    "columns": [
+      "PermitIssuerId",
+      "Id",
+      "PermitId",
+      "ExpiryDate",
+      "ConditionENUM",
+      "ConditionEndDate",
+      "MediaRecordKey",
+      "RecordKey",
+      "CreatedAt_UTC",
+      "CreatedBy",
+      "ModifiedAt_UTC",
+      "ModifiedBy",
+      "RecordDeleted",
+      "PermitTitle"
     ]
   },
   "Vi_SPC_PermitIssuerPermitTypeIssuers": {
@@ -3288,6 +3776,24 @@
       "ClientEntityTitle"
     ]
   },
+  "Vi_SPC_ServiceBaseListSummary": {
+    "kind": "list",
+    "backend": "core",
+    "dataSourceType": "table",
+    "dataSourceValue": "H_ServiceBases",
+    "columns": [
+      "Id",
+      "Code",
+      "Title",
+      "ServiceType",
+      "ServiceDetailSchema",
+      "CreatedAt_UTC",
+      "CreatedBy",
+      "ModifiedAt_UTC",
+      "ModifiedBy",
+      "RecordDeleted"
+    ]
+  },
   "Vi_SPC_ServiceRequestAddons": {
     "kind": "tab",
     "backend": "core",
@@ -3398,6 +3904,24 @@
       "ScenarioTitle"
     ]
   },
+  "Vi_SPC_ServiceTransactItemStages": {
+    "kind": "tab",
+    "backend": "core",
+    "dataSourceType": "view",
+    "dataSourceValue": "Vi_SPC_ServiceTransactItemStages",
+    "columns": [
+      "ServiceTransactId",
+      "Id",
+      "TimeStamp_UTC",
+      "ServiceTransactItemId",
+      "Status",
+      "StatusReason",
+      "Comments",
+      "ImageUri",
+      "SignatureUri",
+      "CreatedBy"
+    ]
+  },
   "Vi_SPC_ServiceTransactItems": {
     "kind": "tab",
     "backend": "core",
@@ -3504,6 +4028,23 @@
       "ScenarioTitle"
     ]
   },
+  "Vi_SPC_TransactItemStages": {
+    "kind": "tab",
+    "backend": "core",
+    "dataSourceType": "view",
+    "dataSourceValue": "Vi_SPC_TransactItemStages",
+    "columns": [
+      "TransportTransactId",
+      "Id",
+      "TimeStamp_UTC",
+      "TransportTransactItemId",
+      "Status",
+      "Comments",
+      "ImageUri",
+      "SignatureUri",
+      "CreatedBy"
+    ]
+  },
   "Vi_SPC_TransactItems": {
     "kind": "tab",
     "backend": "core",
@@ -3604,6 +4145,35 @@
       "TransportTransactId",
       "Status",
       "CreatedBy"
+    ]
+  },
+  "Vi_SPC_UserAccountTransactionDetails": {
+    "kind": "tab",
+    "backend": "core",
+    "dataSourceType": "view",
+    "dataSourceValue": "Vi_SPC_UserAccountTransactionDetails",
+    "columns": [
+      "UserId",
+      "Id",
+      "ProviderTransactionId",
+      "ProviderENUM",
+      "ScenarioId",
+      "PerformedActENUM",
+      "Method",
+      "CreditedAccountId",
+      "DebitedAccountId",
+      "Amount",
+      "Currency",
+      "InitiatedAt_UTC",
+      "ConfirmedAt_UTC",
+      "FailedAt_UTC",
+      "FailureReason",
+      "InitiateRaw",
+      "ConfirmRaw",
+      "ProviderOrderRef",
+      "CreditedAccountTitle",
+      "DebitedAccountTitle",
+      "ScenarioTitle"
     ]
   },
   "Vi_SPC_UserAppSettings": {
@@ -3745,6 +4315,26 @@
       "CellPhone_fsx"
     ]
   },
+  "Vi_SPC_UserContactLocations": {
+    "kind": "tab",
+    "backend": "core",
+    "dataSourceType": "view",
+    "dataSourceValue": "Vi_SPC_UserContactLocations",
+    "columns": [
+      "PossibleUserId",
+      "Id",
+      "ContactId",
+      "FavouriteAddressLabel",
+      "LocationId",
+      "CreatedAt_UTC",
+      "CreatedBy",
+      "ModifiedAt_UTC",
+      "ModifiedBy",
+      "RecordDeleted",
+      "ContactTitle",
+      "LocationTitle"
+    ]
+  },
   "Vi_SPC_UserListSummary": {
     "kind": "list",
     "backend": "gd",
@@ -3796,6 +4386,25 @@
       "Username",
       "Email_fsx",
       "CellPhone_fsx"
+    ]
+  },
+  "Vi_SPC_UserNotificationRetryLog": {
+    "kind": "tab",
+    "backend": "ntf",
+    "dataSourceType": "view",
+    "dataSourceValue": "Vi_SPC_UserNotificationRetryLog",
+    "columns": [
+      "UserId",
+      "Id",
+      "NotificationQueueId",
+      "Status",
+      "Reason",
+      "CreatedAt_UTC",
+      "CreatedBy",
+      "ModifiedAt_UTC",
+      "ModifiedBy",
+      "RecordDeleted",
+      "NotificationQueueTitle"
     ]
   },
   "Vi_SPC_UserNotificationSettings": {
@@ -4105,6 +4714,25 @@
       "RecordDeleted"
     ]
   },
+  "Vi_SPC_VehicleDriverPermitVehicleTypes": {
+    "kind": "tab",
+    "backend": "gd",
+    "dataSourceType": "view",
+    "dataSourceValue": "Vi_SPC_VehicleDriverPermitVehicleTypes",
+    "columns": [
+      "VehicleId",
+      "Id",
+      "PermitId",
+      "VehicleType",
+      "RecordKey",
+      "CreatedAt_UTC",
+      "CreatedBy",
+      "ModifiedAt_UTC",
+      "ModifiedBy",
+      "RecordDeleted",
+      "PermitTitle"
+    ]
+  },
   "Vi_SPC_VehicleDrivers": {
     "kind": "tab",
     "backend": "gd",
@@ -4228,6 +4856,28 @@
       "RecordDeleted"
     ]
   },
+  "Vi_SPC_VehiclePermitStatuses": {
+    "kind": "tab",
+    "backend": "gd",
+    "dataSourceType": "view",
+    "dataSourceValue": "Vi_SPC_VehiclePermitStatuses",
+    "columns": [
+      "VehicleId",
+      "Id",
+      "PermitId",
+      "ExpiryDate",
+      "ConditionENUM",
+      "ConditionEndDate",
+      "MediaRecordKey",
+      "RecordKey",
+      "CreatedAt_UTC",
+      "CreatedBy",
+      "ModifiedAt_UTC",
+      "ModifiedBy",
+      "RecordDeleted",
+      "PermitTitle"
+    ]
+  },
   "Vi_SPC_VehiclePermits": {
     "kind": "tab",
     "backend": "gd",
@@ -4296,6 +4946,33 @@
       "RecordDeleted"
     ]
   },
+  "Vi_SPC_VehicleServicePoints": {
+    "kind": "tab",
+    "backend": "core",
+    "dataSourceType": "view",
+    "dataSourceValue": "Vi_SPC_VehicleServicePoints",
+    "columns": [
+      "VehicleId",
+      "Id",
+      "SID",
+      "ActorServiceId",
+      "GeofenceBaseId",
+      "ProviderRef",
+      "Code",
+      "Title",
+      "PermittedRequesterLevelENUMs",
+      "PermittedRequesterActENUMs",
+      "IsActive",
+      "Signature",
+      "CreatedAt_UTC",
+      "CreatedBy",
+      "ModifiedAt_UTC",
+      "ModifiedBy",
+      "RecordDeleted",
+      "ActorServiceTitle",
+      "GeofenceBaseTitle"
+    ]
+  },
   "Vi_SPC_ZoneBaseListSummary": {
     "kind": "list",
     "backend": "core",
@@ -4312,6 +4989,42 @@
       "ModifiedAt_UTC",
       "ModifiedBy",
       "RecordDeleted"
+    ]
+  },
+  "Vi_SPC_ZoneBaseProfile": {
+    "kind": "profile",
+    "backend": "core",
+    "dataSourceType": "table",
+    "dataSourceValue": "H_TransportZoneBases",
+    "columns": [
+      "Id",
+      "Code",
+      "Title",
+      "Description",
+      "ZoneType",
+      "CreatedAt_UTC",
+      "CreatedBy",
+      "ModifiedAt_UTC",
+      "ModifiedBy",
+      "RecordDeleted"
+    ]
+  },
+  "Vi_SPC_ZoneBaseZoneGeofences": {
+    "kind": "tab",
+    "backend": "core",
+    "dataSourceType": "view",
+    "dataSourceValue": "Vi_SPC_ZoneBaseZoneGeofences",
+    "columns": [
+      "Id",
+      "ZoneId",
+      "GeofenceBaseId",
+      "CreatedAt_UTC",
+      "CreatedBy",
+      "ModifiedAt_UTC",
+      "ModifiedBy",
+      "RecordDeleted",
+      "GeofenceBaseTitle",
+      "ZoneTitle"
     ]
   }
 }

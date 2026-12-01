@@ -148,7 +148,7 @@ TABLES (49)
 HISTORY TABLES (1)
   H_DP_ComponentsLog → H_DP_Components (ComponentId → Id)
 
-VIEWS (40)
+VIEWS (42)
   Vi_BK_AAA_AllowedActPermissions: rule
   Vi_BK_AAA_AppPermissionCheck: dead
   Vi_BK_AAA_IdentifiedUserProfile: rule
@@ -185,9 +185,11 @@ VIEWS (40)
   Vi_DPC_InAppNotifications: rule
   Vi_DPC_UserNotificationSettingsKeyed: rule
   Vi_SPC_EntityNotificationQueue: rule
+  Vi_SPC_EntityNotificationRetryLog: rule
   Vi_SPC_EntityNotificationSettings: rule
   Vi_SPC_NotificationTray: rule
   Vi_SPC_UserNotificationQueue: rule
+  Vi_SPC_UserNotificationRetryLog: rule
   Vi_SPC_UserNotificationSettings: rule
 
 WARNINGS (0)

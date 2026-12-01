@@ -15,7 +15,7 @@
    "counts": {
     "models": 132,
     "tables": 176,
-    "views": 235,
+    "views": 249,
     "history": 5,
     "dataMapRows": 21,
     "scenarios": [
@@ -31,8 +31,8 @@
    ],
    "sha256": {
     "build": "dd2198ee8535f48c8e38115a8e49c542515b92b09b72257f2692f5794cb815f8",
-    "generation": "aad6f9105e2ac54a944835c3cf94182b249d91a57b0e7eaf897a29b22d4ecebb",
-    "describe": "f857ec45a042f6af94117f197fafd3c4e8ff2fac595af3ccea0c2ae9b68d305f",
+    "generation": "aa81dca634d2225483841ac64e3e30626e87dd74b5b6089e96b0c205a5e6bf1a",
+    "describe": "d3e5bdee00d47a02e4bd7d6e77f41f34850422a6a76dc259c419a2331fabda1e",
     "enums": "f8b686509ec83e7af49b8143360157fff0232f673cf48844a3cdaf63b0f94df9"
    }
   },
@@ -50,7 +50,7 @@
    "counts": {
     "models": 73,
     "tables": 74,
-    "views": 150,
+    "views": 162,
     "history": 12,
     "dataMapRows": 18,
     "scenarios": [
@@ -66,8 +66,8 @@
    ],
    "sha256": {
     "build": "b5997b5a87014c2b4f26f59c5461a3cb6516f94917fa8944ea8bd4a4567feef7",
-    "generation": "f429c68356e8e22c8ae64c250e50391a4848da9f554b5b730381a44583bbf031",
-    "describe": "d2972599602768901d9be96dd55c7167958dd652d7537e2f6c90d05bf2267847",
+    "generation": "90c6402a63a5d72a4b36d1064e9ec051b5807080725833e7976c8903dcb2867b",
+    "describe": "f16b2e4b8c3dfabb374c7f2c1a1a22392838bfcaad096ba3a159e136a4e4e3e1",
     "enums": "3e313e826908c1166a248e6f40a7d8c11425916087fe0eaaf19f832cf50be74a"
    }
   },
@@ -85,7 +85,7 @@
    "counts": {
     "models": 43,
     "tables": 49,
-    "views": 40,
+    "views": 42,
     "history": 1,
     "dataMapRows": 0,
     "scenarios": [],
@@ -97,8 +97,8 @@
    ],
    "sha256": {
     "build": "8ed8c76a984b93a71d1ba184af775080237529963702fe57697aa460e6a7a5ff",
-    "generation": "dd7fc89e9ec7995ba26ce24226a3b2cb300a30e5d8b84bde895ad8d64f35c100",
-    "describe": "bc7234eb1bcb2ae80bceff3fbfa6e098e862d1be025679b29c2d273afd7125f4",
+    "generation": "c960967d4199bb27dd6e7f5786615489d089ca94edce2e86ea780debeab7cb1a",
+    "describe": "f764a517793acaaa5be1ef0493c3c5e7b5a228941c93d91bf603451598dba00c",
     "enums": "c86b0fc25e29d1aa495320dfd0107329c3d9d6fc9a929d868416494461892b80"
    }
   }

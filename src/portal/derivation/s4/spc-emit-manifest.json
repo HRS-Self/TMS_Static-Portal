@@ -1,12 +1,12 @@
 {
-  "views": 130,
-  "passthrough": 27,
+  "views": 158,
+  "passthrough": 34,
   "helpers": 1,
   "authored": 1,
   "viewsByBackend": {
-    "core": 66,
-    "gd": 61,
-    "ntf": 5
+    "core": 80,
+    "gd": 73,
+    "ntf": 7
   },
   "findings": [
     {

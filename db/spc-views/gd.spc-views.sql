@@ -472,6 +472,49 @@ FROM H_Permits j
   LEFT JOIN H_AAA_Synced_UserInfo h7 ON h7.Id = j.UserId
 WHERE j.RecordDeleted IS NOT TRUE;
 
+DROP VIEW IF EXISTS Vi_SPC_CVODriverPermitVehicleTypes;
+CREATE OR REPLACE VIEW Vi_SPC_CVODriverPermitVehicleTypes AS
+SELECT
+  x.CVOId AS CVOId,
+  j.Id,
+  j.PermitId,
+  j.VehicleType,
+  j.RecordKey,
+  j.CreatedAt_UTC,
+  j.CreatedBy,
+  j.ModifiedAt_UTC,
+  j.ModifiedBy,
+  j.RecordDeleted,
+  h0e.Title AS PermitTitle
+FROM H_DriverPermitVehicleTypes j
+  JOIN H_Permits x ON x.Id = j.PermitId
+  LEFT JOIN H_Permits h0 ON h0.Id = j.PermitId
+  LEFT JOIN H_AAA_EntityProfile h0e ON h0e.Id = h0.EntityId
+WHERE j.RecordDeleted IS NOT TRUE AND x.RecordDeleted IS NOT TRUE;
+
+DROP VIEW IF EXISTS Vi_SPC_CVOPermitStatuses;
+CREATE OR REPLACE VIEW Vi_SPC_CVOPermitStatuses AS
+SELECT
+  x.CVOId AS CVOId,
+  j.Id,
+  j.PermitId,
+  j.ExpiryDate,
+  j.ConditionENUM,
+  j.ConditionEndDate,
+  j.MediaRecordKey,
+  j.RecordKey,
+  j.CreatedAt_UTC,
+  j.CreatedBy,
+  j.ModifiedAt_UTC,
+  j.ModifiedBy,
+  j.RecordDeleted,
+  h0e.Title AS PermitTitle
+FROM H_PermitStatuses j
+  JOIN H_Permits x ON x.Id = j.PermitId
+  LEFT JOIN H_Permits h0 ON h0.Id = j.PermitId
+  LEFT JOIN H_AAA_EntityProfile h0e ON h0e.Id = h0.EntityId
+WHERE j.RecordDeleted IS NOT TRUE AND x.RecordDeleted IS NOT TRUE;
+
 DROP VIEW IF EXISTS Vi_SPC_CVOOpenSystem;
 CREATE OR REPLACE VIEW Vi_SPC_CVOOpenSystem AS
 SELECT
@@ -774,6 +817,49 @@ FROM H_Permits j
   LEFT JOIN H_PermitTypes h6 ON h6.Id = j.PermitTypeId
   LEFT JOIN H_AAA_Synced_UserInfo h7 ON h7.Id = j.UserId
 WHERE j.RecordDeleted IS NOT TRUE;
+
+DROP VIEW IF EXISTS Vi_SPC_DistributorDriverPermitVehicleTypes;
+CREATE OR REPLACE VIEW Vi_SPC_DistributorDriverPermitVehicleTypes AS
+SELECT
+  x.DistributorId AS DistributorId,
+  j.Id,
+  j.PermitId,
+  j.VehicleType,
+  j.RecordKey,
+  j.CreatedAt_UTC,
+  j.CreatedBy,
+  j.ModifiedAt_UTC,
+  j.ModifiedBy,
+  j.RecordDeleted,
+  h0e.Title AS PermitTitle
+FROM H_DriverPermitVehicleTypes j
+  JOIN H_Permits x ON x.Id = j.PermitId
+  LEFT JOIN H_Permits h0 ON h0.Id = j.PermitId
+  LEFT JOIN H_AAA_EntityProfile h0e ON h0e.Id = h0.EntityId
+WHERE j.RecordDeleted IS NOT TRUE AND x.RecordDeleted IS NOT TRUE;
+
+DROP VIEW IF EXISTS Vi_SPC_DistributorPermitStatuses;
+CREATE OR REPLACE VIEW Vi_SPC_DistributorPermitStatuses AS
+SELECT
+  x.DistributorId AS DistributorId,
+  j.Id,
+  j.PermitId,
+  j.ExpiryDate,
+  j.ConditionENUM,
+  j.ConditionEndDate,
+  j.MediaRecordKey,
+  j.RecordKey,
+  j.CreatedAt_UTC,
+  j.CreatedBy,
+  j.ModifiedAt_UTC,
+  j.ModifiedBy,
+  j.RecordDeleted,
+  h0e.Title AS PermitTitle
+FROM H_PermitStatuses j
+  JOIN H_Permits x ON x.Id = j.PermitId
+  LEFT JOIN H_Permits h0 ON h0.Id = j.PermitId
+  LEFT JOIN H_AAA_EntityProfile h0e ON h0e.Id = h0.EntityId
+WHERE j.RecordDeleted IS NOT TRUE AND x.RecordDeleted IS NOT TRUE;
 
 DROP VIEW IF EXISTS Vi_SPC_DistributorOpenSystem;
 CREATE OR REPLACE VIEW Vi_SPC_DistributorOpenSystem AS
@@ -1098,6 +1184,49 @@ FROM H_VehicleDriversLog j
   JOIN H_VehicleDrivers x ON x.Id = j.VehicleDriverId
 WHERE x.RecordDeleted IS NOT TRUE;
 
+DROP VIEW IF EXISTS Vi_SPC_DriverPermitVehicleTypes;
+CREATE OR REPLACE VIEW Vi_SPC_DriverPermitVehicleTypes AS
+SELECT
+  x.DriverId AS DriverId,
+  j.Id,
+  j.PermitId,
+  j.VehicleType,
+  j.RecordKey,
+  j.CreatedAt_UTC,
+  j.CreatedBy,
+  j.ModifiedAt_UTC,
+  j.ModifiedBy,
+  j.RecordDeleted,
+  h0e.Title AS PermitTitle
+FROM H_DriverPermitVehicleTypes j
+  JOIN H_Permits x ON x.Id = j.PermitId
+  LEFT JOIN H_Permits h0 ON h0.Id = j.PermitId
+  LEFT JOIN H_AAA_EntityProfile h0e ON h0e.Id = h0.EntityId
+WHERE j.RecordDeleted IS NOT TRUE AND x.RecordDeleted IS NOT TRUE;
+
+DROP VIEW IF EXISTS Vi_SPC_DriverPermitStatuses;
+CREATE OR REPLACE VIEW Vi_SPC_DriverPermitStatuses AS
+SELECT
+  x.DriverId AS DriverId,
+  j.Id,
+  j.PermitId,
+  j.ExpiryDate,
+  j.ConditionENUM,
+  j.ConditionEndDate,
+  j.MediaRecordKey,
+  j.RecordKey,
+  j.CreatedAt_UTC,
+  j.CreatedBy,
+  j.ModifiedAt_UTC,
+  j.ModifiedBy,
+  j.RecordDeleted,
+  h0e.Title AS PermitTitle
+FROM H_PermitStatuses j
+  JOIN H_Permits x ON x.Id = j.PermitId
+  LEFT JOIN H_Permits h0 ON h0.Id = j.PermitId
+  LEFT JOIN H_AAA_EntityProfile h0e ON h0e.Id = h0.EntityId
+WHERE j.RecordDeleted IS NOT TRUE AND x.RecordDeleted IS NOT TRUE;
+
 -- ===== definitions.hubs (hubs) =====
 DROP VIEW IF EXISTS Vi_SPC_HUBListSummary;
 CREATE OR REPLACE VIEW Vi_SPC_HUBListSummary AS
@@ -1261,6 +1390,49 @@ FROM H_Permits j
   LEFT JOIN H_PermitTypes h6 ON h6.Id = j.PermitTypeId
   LEFT JOIN H_AAA_Synced_UserInfo h7 ON h7.Id = j.UserId
 WHERE j.RecordDeleted IS NOT TRUE;
+
+DROP VIEW IF EXISTS Vi_SPC_HUBDriverPermitVehicleTypes;
+CREATE OR REPLACE VIEW Vi_SPC_HUBDriverPermitVehicleTypes AS
+SELECT
+  x.HUBId AS HUBId,
+  j.Id,
+  j.PermitId,
+  j.VehicleType,
+  j.RecordKey,
+  j.CreatedAt_UTC,
+  j.CreatedBy,
+  j.ModifiedAt_UTC,
+  j.ModifiedBy,
+  j.RecordDeleted,
+  h0e.Title AS PermitTitle
+FROM H_DriverPermitVehicleTypes j
+  JOIN H_Permits x ON x.Id = j.PermitId
+  LEFT JOIN H_Permits h0 ON h0.Id = j.PermitId
+  LEFT JOIN H_AAA_EntityProfile h0e ON h0e.Id = h0.EntityId
+WHERE j.RecordDeleted IS NOT TRUE AND x.RecordDeleted IS NOT TRUE;
+
+DROP VIEW IF EXISTS Vi_SPC_HUBPermitStatuses;
+CREATE OR REPLACE VIEW Vi_SPC_HUBPermitStatuses AS
+SELECT
+  x.HUBId AS HUBId,
+  j.Id,
+  j.PermitId,
+  j.ExpiryDate,
+  j.ConditionENUM,
+  j.ConditionEndDate,
+  j.MediaRecordKey,
+  j.RecordKey,
+  j.CreatedAt_UTC,
+  j.CreatedBy,
+  j.ModifiedAt_UTC,
+  j.ModifiedBy,
+  j.RecordDeleted,
+  h0e.Title AS PermitTitle
+FROM H_PermitStatuses j
+  JOIN H_Permits x ON x.Id = j.PermitId
+  LEFT JOIN H_Permits h0 ON h0.Id = j.PermitId
+  LEFT JOIN H_AAA_EntityProfile h0e ON h0e.Id = h0.EntityId
+WHERE j.RecordDeleted IS NOT TRUE AND x.RecordDeleted IS NOT TRUE;
 
 -- ===== definitions.requests (request-statuses) =====
 DROP VIEW IF EXISTS Vi_SPC_RequestStatusListSummary;
@@ -1570,6 +1742,49 @@ FROM H_VehicleFeaturesLog j
   JOIN H_VehicleFeatures x ON x.Id = j.VehicleFeatureId
 WHERE x.RecordDeleted IS NOT TRUE;
 
+DROP VIEW IF EXISTS Vi_SPC_VehicleDriverPermitVehicleTypes;
+CREATE OR REPLACE VIEW Vi_SPC_VehicleDriverPermitVehicleTypes AS
+SELECT
+  x.VehicleId AS VehicleId,
+  j.Id,
+  j.PermitId,
+  j.VehicleType,
+  j.RecordKey,
+  j.CreatedAt_UTC,
+  j.CreatedBy,
+  j.ModifiedAt_UTC,
+  j.ModifiedBy,
+  j.RecordDeleted,
+  h0e.Title AS PermitTitle
+FROM H_DriverPermitVehicleTypes j
+  JOIN H_Permits x ON x.Id = j.PermitId
+  LEFT JOIN H_Permits h0 ON h0.Id = j.PermitId
+  LEFT JOIN H_AAA_EntityProfile h0e ON h0e.Id = h0.EntityId
+WHERE j.RecordDeleted IS NOT TRUE AND x.RecordDeleted IS NOT TRUE;
+
+DROP VIEW IF EXISTS Vi_SPC_VehiclePermitStatuses;
+CREATE OR REPLACE VIEW Vi_SPC_VehiclePermitStatuses AS
+SELECT
+  x.VehicleId AS VehicleId,
+  j.Id,
+  j.PermitId,
+  j.ExpiryDate,
+  j.ConditionENUM,
+  j.ConditionEndDate,
+  j.MediaRecordKey,
+  j.RecordKey,
+  j.CreatedAt_UTC,
+  j.CreatedBy,
+  j.ModifiedAt_UTC,
+  j.ModifiedBy,
+  j.RecordDeleted,
+  h0e.Title AS PermitTitle
+FROM H_PermitStatuses j
+  JOIN H_Permits x ON x.Id = j.PermitId
+  LEFT JOIN H_Permits h0 ON h0.Id = j.PermitId
+  LEFT JOIN H_AAA_EntityProfile h0e ON h0e.Id = h0.EntityId
+WHERE j.RecordDeleted IS NOT TRUE AND x.RecordDeleted IS NOT TRUE;
+
 -- ===== system.permit-management.permit-issuers (permit-issuers) =====
 DROP VIEW IF EXISTS Vi_SPC_PermitIssuerListSummary;
 CREATE OR REPLACE VIEW Vi_SPC_PermitIssuerListSummary AS
@@ -1706,4 +1921,47 @@ FROM H_Permits j
   LEFT JOIN H_PermitTypes h6 ON h6.Id = j.PermitTypeId
   LEFT JOIN H_AAA_Synced_UserInfo h7 ON h7.Id = j.UserId
 WHERE j.RecordDeleted IS NOT TRUE;
+
+DROP VIEW IF EXISTS Vi_SPC_PermitIssuerDriverPermitVehicleTypes;
+CREATE OR REPLACE VIEW Vi_SPC_PermitIssuerDriverPermitVehicleTypes AS
+SELECT
+  x.PermitIssuerId AS PermitIssuerId,
+  j.Id,
+  j.PermitId,
+  j.VehicleType,
+  j.RecordKey,
+  j.CreatedAt_UTC,
+  j.CreatedBy,
+  j.ModifiedAt_UTC,
+  j.ModifiedBy,
+  j.RecordDeleted,
+  h0e.Title AS PermitTitle
+FROM H_DriverPermitVehicleTypes j
+  JOIN H_Permits x ON x.Id = j.PermitId
+  LEFT JOIN H_Permits h0 ON h0.Id = j.PermitId
+  LEFT JOIN H_AAA_EntityProfile h0e ON h0e.Id = h0.EntityId
+WHERE j.RecordDeleted IS NOT TRUE AND x.RecordDeleted IS NOT TRUE;
+
+DROP VIEW IF EXISTS Vi_SPC_PermitIssuerPermitStatuses;
+CREATE OR REPLACE VIEW Vi_SPC_PermitIssuerPermitStatuses AS
+SELECT
+  x.PermitIssuerId AS PermitIssuerId,
+  j.Id,
+  j.PermitId,
+  j.ExpiryDate,
+  j.ConditionENUM,
+  j.ConditionEndDate,
+  j.MediaRecordKey,
+  j.RecordKey,
+  j.CreatedAt_UTC,
+  j.CreatedBy,
+  j.ModifiedAt_UTC,
+  j.ModifiedBy,
+  j.RecordDeleted,
+  h0e.Title AS PermitTitle
+FROM H_PermitStatuses j
+  JOIN H_Permits x ON x.Id = j.PermitId
+  LEFT JOIN H_Permits h0 ON h0.Id = j.PermitId
+  LEFT JOIN H_AAA_EntityProfile h0e ON h0e.Id = h0.EntityId
+WHERE j.RecordDeleted IS NOT TRUE AND x.RecordDeleted IS NOT TRUE;
 

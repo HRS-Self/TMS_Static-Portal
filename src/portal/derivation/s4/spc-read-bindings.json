@@ -68,6 +68,94 @@
       "RecordDeleted"
     ]
   },
+  "definitions.catalog.app-configs": {
+    "kind": "list",
+    "backend": "core",
+    "dataSourceType": "table",
+    "dataSourceValue": "H_AppConfigs",
+    "columns": [
+      "Id",
+      "Item",
+      "Value",
+      "Signature",
+      "CreatedAt_UTC",
+      "CreatedBy",
+      "ModifiedAt_UTC",
+      "ModifiedBy",
+      "RecordDeleted"
+    ]
+  },
+  "definitions.catalog.features": {
+    "kind": "list",
+    "backend": "gd",
+    "dataSourceType": "table",
+    "dataSourceValue": "H_Features",
+    "columns": [
+      "Id",
+      "Title",
+      "RecordKey",
+      "CreatedAt_UTC",
+      "CreatedBy",
+      "ModifiedAt_UTC",
+      "ModifiedBy",
+      "RecordDeleted"
+    ]
+  },
+  "definitions.catalog.global-configs": {
+    "kind": "list",
+    "backend": "core",
+    "dataSourceType": "view",
+    "dataSourceValue": "Vi_SPC_GlobalConfigListSummary",
+    "columns": [
+      "Id",
+      "ConfigBaseId",
+      "Value",
+      "IsOverridable",
+      "Signature",
+      "CreatedAt_UTC",
+      "CreatedBy",
+      "ModifiedAt_UTC",
+      "ModifiedBy",
+      "RecordDeleted",
+      "ConfigBaseCode"
+    ]
+  },
+  "definitions.catalog.notification-template-settings": {
+    "kind": "list",
+    "backend": "ntf",
+    "dataSourceType": "table",
+    "dataSourceValue": "H_NotificationTemplateSettings",
+    "columns": [
+      "Id",
+      "NotificationTypeENUM",
+      "NotificationTemplateENUM",
+      "NotificationPlatformENUM",
+      "Settings",
+      "CreatedAt_UTC",
+      "CreatedBy",
+      "ModifiedAt_UTC",
+      "ModifiedBy",
+      "RecordDeleted"
+    ]
+  },
+  "definitions.catalog.service-bases": {
+    "kind": "list",
+    "backend": "core",
+    "dataSourceType": "table",
+    "dataSourceValue": "H_ServiceBases",
+    "columns": [
+      "Id",
+      "Code",
+      "Title",
+      "ServiceType",
+      "ServiceDetailSchema",
+      "CreatedAt_UTC",
+      "CreatedBy",
+      "ModifiedAt_UTC",
+      "ModifiedBy",
+      "RecordDeleted"
+    ]
+  },
   "definitions.catalog.transport-geo-fence-bases": {
     "kind": "list",
     "backend": "core",
@@ -79,6 +167,30 @@
       "Title",
       "Coordinates",
       "SortOrder",
+      "CreatedAt_UTC",
+      "CreatedBy",
+      "ModifiedAt_UTC",
+      "ModifiedBy",
+      "RecordDeleted"
+    ]
+  },
+  "definitions.catalog.transport-locations": {
+    "kind": "list",
+    "backend": "core",
+    "dataSourceType": "table",
+    "dataSourceValue": "H_TransportLocations",
+    "columns": [
+      "Id",
+      "Title",
+      "Latitude",
+      "Longitude",
+      "Address",
+      "City",
+      "Province",
+      "Country",
+      "PostalCode",
+      "PlaceId",
+      "GoogleFullAddress",
       "CreatedAt_UTC",
       "CreatedBy",
       "ModifiedAt_UTC",
@@ -234,6 +346,30 @@
       "Username",
       "Email_fsx",
       "CellPhone_fsx"
+    ]
+  },
+  "definitions.transport-setup.fare-authorities": {
+    "kind": "list",
+    "backend": "core",
+    "dataSourceType": "view",
+    "dataSourceValue": "Vi_SPC_FareAuthorityListSummary",
+    "columns": [
+      "Id",
+      "HUBId",
+      "DistributorId",
+      "CVOId",
+      "TransportCategory",
+      "ServiceCategory",
+      "VehicleType",
+      "ServiceClass",
+      "CreatedAt_UTC",
+      "CreatedBy",
+      "ModifiedAt_UTC",
+      "ModifiedBy",
+      "RecordActive",
+      "CVOTitle",
+      "DistributorTitle",
+      "HUBTitle"
     ]
   },
   "definitions.vehicles": {
@@ -407,30 +543,6 @@
       "ModifiedBy",
       "RecordDeleted",
       "DistributorTitle"
-    ]
-  },
-  "transport.fare-authorities": {
-    "kind": "list",
-    "backend": "core",
-    "dataSourceType": "view",
-    "dataSourceValue": "Vi_SPC_FareAuthorityListSummary",
-    "columns": [
-      "Id",
-      "HUBId",
-      "DistributorId",
-      "CVOId",
-      "TransportCategory",
-      "ServiceCategory",
-      "VehicleType",
-      "ServiceClass",
-      "CreatedAt_UTC",
-      "CreatedBy",
-      "ModifiedAt_UTC",
-      "ModifiedBy",
-      "RecordActive",
-      "CVOTitle",
-      "DistributorTitle",
-      "HUBTitle"
     ]
   },
   "transport.req-deliveries": {

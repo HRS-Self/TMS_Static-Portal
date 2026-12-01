@@ -321,7 +321,7 @@ HISTORY TABLES (12)
   H_VehicleFeaturesLog → H_VehicleFeatures (VehicleFeatureId → Id)
   H_VehicleProfileLog → H_VehicleProfile (VehicleProfileId → Id)
 
-VIEWS (150)
+VIEWS (162)
   H_AAA_Synced_EntityProfile: rule
   H_AAA_Synced_UserProfile: rule
   Vi_BK_AAA_AllowedActPermissions: rule
@@ -408,17 +408,20 @@ VIEWS (150)
   Vi_SPC_CVOActorConfigs: rule
   Vi_SPC_CVODistributors: rule
   Vi_SPC_CVODistributorsAudit: rule
+  Vi_SPC_CVODriverPermitVehicleTypes: rule
   Vi_SPC_CVODrivers: rule
   Vi_SPC_CVODriversAudit: rule
   Vi_SPC_CVOListSummary: rule
   Vi_SPC_CVOOpenSystem: rule
   Vi_SPC_CVOPermits: rule
+  Vi_SPC_CVOPermitStatuses: rule
   Vi_SPC_CVOProfile: rule
   Vi_SPC_CVOVehicles: rule
   Vi_SPC_CVOVehiclesAudit: rule
   Vi_SPC_DistributorActorConfigs: rule
   Vi_SPC_DistributorCVOs: rule
   Vi_SPC_DistributorCVOsAudit: rule
+  Vi_SPC_DistributorDriverPermitVehicleTypes: rule
   Vi_SPC_DistributorDrivers: rule
   Vi_SPC_DistributorDriversAudit: rule
   Vi_SPC_DistributorHUBs: rule
@@ -426,6 +429,7 @@ VIEWS (150)
   Vi_SPC_DistributorListSummary: rule
   Vi_SPC_DistributorOpenSystem: rule
   Vi_SPC_DistributorPermits: rule
+  Vi_SPC_DistributorPermitStatuses: rule
   Vi_SPC_DistributorProfile: rule
   Vi_SPC_DriverActorConfigs: rule
   Vi_SPC_DriverCVOs: rule
@@ -434,6 +438,8 @@ VIEWS (150)
   Vi_SPC_DriverDistributorsAudit: rule
   Vi_SPC_DriverListSummary: rule
   Vi_SPC_DriverPermits: rule
+  Vi_SPC_DriverPermitStatuses: rule
+  Vi_SPC_DriverPermitVehicleTypes: rule
   Vi_SPC_DriverProfile: rule
   Vi_SPC_DriverVehicles: rule
   Vi_SPC_DriverVehiclesAudit: rule
@@ -442,12 +448,16 @@ VIEWS (150)
   Vi_SPC_HUBActorConfigs: rule
   Vi_SPC_HUBDistributors: rule
   Vi_SPC_HUBDistributorsAudit: rule
+  Vi_SPC_HUBDriverPermitVehicleTypes: rule
   Vi_SPC_HUBListSummary: rule
   Vi_SPC_HUBPermits: rule
+  Vi_SPC_HUBPermitStatuses: rule
   Vi_SPC_HUBProfile: rule
   Vi_SPC_PermitIssuerActorConfigs: rule
+  Vi_SPC_PermitIssuerDriverPermitVehicleTypes: rule
   Vi_SPC_PermitIssuerListSummary: rule
   Vi_SPC_PermitIssuerPermits: rule
+  Vi_SPC_PermitIssuerPermitStatuses: rule
   Vi_SPC_PermitIssuerPermitTypeIssuers: rule
   Vi_SPC_PermitIssuerProfile: rule
   Vi_SPC_PermitLatestStatus: rule
@@ -461,11 +471,13 @@ VIEWS (150)
   Vi_SPC_VehicleActorConfigs: rule
   Vi_SPC_VehicleCVOs: rule
   Vi_SPC_VehicleCVOsAudit: rule
+  Vi_SPC_VehicleDriverPermitVehicleTypes: rule
   Vi_SPC_VehicleDrivers: rule
   Vi_SPC_VehicleDriversAudit: rule
   Vi_SPC_VehicleFeatures: rule
   Vi_SPC_VehicleFeaturesAudit: rule
   Vi_SPC_VehiclePermits: rule
+  Vi_SPC_VehiclePermitStatuses: rule
   Vi_SYNC_AAA_FullUserInfo: rule
   Vi_SYNC_ApprovedDrivers: rule
   Vi_SYNC_ApprovedPermits: rule

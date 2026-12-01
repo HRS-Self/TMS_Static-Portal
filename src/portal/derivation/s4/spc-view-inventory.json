@@ -7,7 +7,7 @@
       "table": "H_AAA_EntityProfile",
       "archetype": "managed-list",
       "visibilityScope": null,
-      "viewCount": 12,
+      "viewCount": 15,
       "views": [
         {
           "view": "Vi_SPC_EntityListSummary",
@@ -149,12 +149,58 @@
           "backend": "core",
           "table": "H_TransportContactRegistry",
           "parentCol": "PossibleEntityId"
+        },
+        {
+          "view": "Vi_SPC_EntityAccountTransactionDetails",
+          "kind": "tab",
+          "subject": "fin.account-transaction-details",
+          "backend": "core",
+          "table": "H_FIN_AccountTransactionDetails",
+          "parentCol": "EntityId",
+          "through": {
+            "table": "H_FIN_StoredValueAccounts",
+            "col": "Id",
+            "key": "CreditedAccountId"
+          },
+          "readOnly": true
+        },
+        {
+          "view": "Vi_SPC_EntityNotificationRetryLog",
+          "kind": "tab",
+          "subject": "notification-retry-log",
+          "backend": "ntf",
+          "table": "H_NotificationRetryLog",
+          "parentCol": "EntityId",
+          "through": {
+            "table": "H_NotificationQueue",
+            "col": "Id",
+            "key": "NotificationQueueId"
+          },
+          "readOnly": true
+        },
+        {
+          "view": "Vi_SPC_EntityContactLocations",
+          "kind": "tab",
+          "subject": "transport-contact-locations",
+          "backend": "core",
+          "table": "H_TransportContactLocations",
+          "parentCol": "PossibleEntityId",
+          "through": {
+            "table": "H_TransportContactRegistry",
+            "col": "Id",
+            "key": "ContactId"
+          },
+          "readOnly": true
         }
       ],
       "dropped": [
         {
           "subject": "H_EntityNotificationSettingsLog",
           "why": "unmodelled (no host model; DataGateway only)"
+        },
+        {
+          "subject": "restricted-service-provider-account-info",
+          "why": "restricted *Info detail → hidden"
         }
       ]
     },
@@ -165,7 +211,7 @@
       "table": "H_AAA_Synced_UserInfo",
       "archetype": "read-only-list",
       "visibilityScope": null,
-      "viewCount": 12,
+      "viewCount": 15,
       "views": [
         {
           "view": "Vi_SPC_UserListSummary",
@@ -323,6 +369,48 @@
           "backend": "ntf",
           "table": "H_UserNotificationSettings",
           "parentCol": "UserId"
+        },
+        {
+          "view": "Vi_SPC_UserAccountTransactionDetails",
+          "kind": "tab",
+          "subject": "fin.account-transaction-details",
+          "backend": "core",
+          "table": "H_FIN_AccountTransactionDetails",
+          "parentCol": "UserId",
+          "through": {
+            "table": "H_FIN_StoredValueAccounts",
+            "col": "Id",
+            "key": "CreditedAccountId"
+          },
+          "readOnly": true
+        },
+        {
+          "view": "Vi_SPC_UserNotificationRetryLog",
+          "kind": "tab",
+          "subject": "notification-retry-log",
+          "backend": "ntf",
+          "table": "H_NotificationRetryLog",
+          "parentCol": "UserId",
+          "through": {
+            "table": "H_NotificationQueue",
+            "col": "Id",
+            "key": "NotificationQueueId"
+          },
+          "readOnly": true
+        },
+        {
+          "view": "Vi_SPC_UserContactLocations",
+          "kind": "tab",
+          "subject": "transport-contact-locations",
+          "backend": "core",
+          "table": "H_TransportContactLocations",
+          "parentCol": "PossibleUserId",
+          "through": {
+            "table": "H_TransportContactRegistry",
+            "col": "Id",
+            "key": "ContactId"
+          },
+          "readOnly": true
         }
       ],
       "dropped": [
@@ -355,14 +443,109 @@
       ],
       "dropped": []
     },
+    "definitions.catalog.app-configs": {
+      "surfaceKey": "definitions.catalog.app-configs",
+      "subject": "app-configs",
+      "backend": "core",
+      "table": "H_AppConfigs",
+      "archetype": "compact-catalog",
+      "visibilityScope": null,
+      "viewCount": 1,
+      "views": [
+        {
+          "view": "Vi_SPC_AppConfigListSummary",
+          "kind": "list",
+          "subject": "app-configs",
+          "backend": "core",
+          "table": "H_AppConfigs"
+        }
+      ],
+      "dropped": []
+    },
+    "definitions.catalog.features": {
+      "surfaceKey": "definitions.catalog.features",
+      "subject": "features",
+      "backend": "gd",
+      "table": "H_Features",
+      "archetype": "compact-catalog",
+      "visibilityScope": null,
+      "viewCount": 1,
+      "views": [
+        {
+          "view": "Vi_SPC_FeatureListSummary",
+          "kind": "list",
+          "subject": "features",
+          "backend": "gd",
+          "table": "H_Features"
+        }
+      ],
+      "dropped": []
+    },
+    "definitions.catalog.global-configs": {
+      "surfaceKey": "definitions.catalog.global-configs",
+      "subject": "cfg.global-configs",
+      "backend": "core",
+      "table": "H_CFG_GlobalConfigs",
+      "archetype": "compact-catalog",
+      "visibilityScope": null,
+      "viewCount": 1,
+      "views": [
+        {
+          "view": "Vi_SPC_GlobalConfigListSummary",
+          "kind": "list",
+          "subject": "cfg.global-configs",
+          "backend": "core",
+          "table": "H_CFG_GlobalConfigs"
+        }
+      ],
+      "dropped": []
+    },
+    "definitions.catalog.notification-template-settings": {
+      "surfaceKey": "definitions.catalog.notification-template-settings",
+      "subject": "notification-template-settings",
+      "backend": "ntf",
+      "table": "H_NotificationTemplateSettings",
+      "archetype": "compact-catalog",
+      "visibilityScope": null,
+      "viewCount": 1,
+      "views": [
+        {
+          "view": "Vi_SPC_NotificationTemplateSettingListSummary",
+          "kind": "list",
+          "subject": "notification-template-settings",
+          "backend": "ntf",
+          "table": "H_NotificationTemplateSettings"
+        }
+      ],
+      "dropped": []
+    },
+    "definitions.catalog.service-bases": {
+      "surfaceKey": "definitions.catalog.service-bases",
+      "subject": "service-bases",
+      "backend": "core",
+      "table": "H_ServiceBases",
+      "archetype": "compact-catalog",
+      "visibilityScope": null,
+      "viewCount": 1,
+      "views": [
+        {
+          "view": "Vi_SPC_ServiceBaseListSummary",
+          "kind": "list",
+          "subject": "service-bases",
+          "backend": "core",
+          "table": "H_ServiceBases"
+        }
+      ],
+      "dropped": []
+    },
     "definitions.catalog.transport-geo-fence-bases": {
       "surfaceKey": "definitions.catalog.transport-geo-fence-bases",
       "subject": "transport-geo-fence-bases",
       "backend": "core",
       "table": "H_TransportGeoFenceBases",
-      "archetype": "compact-catalog",
+      "archetype": "managed-list",
       "visibilityScope": null,
-      "viewCount": 1,
+      "viewCount": 3,
       "views": [
         {
           "view": "Vi_SPC_GeoFenceBaseListSummary",
@@ -370,6 +553,40 @@
           "subject": "transport-geo-fence-bases",
           "backend": "core",
           "table": "H_TransportGeoFenceBases"
+        },
+        {
+          "view": "Vi_SPC_GeoFenceBaseProfile",
+          "kind": "profile",
+          "subject": "transport-geo-fence-bases",
+          "backend": "core",
+          "table": "H_TransportGeoFenceBases"
+        },
+        {
+          "view": "Vi_SPC_GeoFenceBaseZoneGeofences",
+          "kind": "tab",
+          "subject": "transport-zone-geofences",
+          "backend": "core",
+          "table": "H_TransportZoneGeofences",
+          "parentCol": "GeofenceBaseId"
+        }
+      ],
+      "dropped": []
+    },
+    "definitions.catalog.transport-locations": {
+      "surfaceKey": "definitions.catalog.transport-locations",
+      "subject": "transport-locations",
+      "backend": "core",
+      "table": "H_TransportLocations",
+      "archetype": "compact-catalog",
+      "visibilityScope": null,
+      "viewCount": 1,
+      "views": [
+        {
+          "view": "Vi_SPC_LocationListSummary",
+          "kind": "list",
+          "subject": "transport-locations",
+          "backend": "core",
+          "table": "H_TransportLocations"
         }
       ],
       "dropped": []
@@ -379,9 +596,9 @@
       "subject": "transport-zone-bases",
       "backend": "core",
       "table": "H_TransportZoneBases",
-      "archetype": "compact-catalog",
+      "archetype": "managed-list",
       "visibilityScope": null,
-      "viewCount": 1,
+      "viewCount": 3,
       "views": [
         {
           "view": "Vi_SPC_ZoneBaseListSummary",
@@ -389,6 +606,21 @@
           "subject": "transport-zone-bases",
           "backend": "core",
           "table": "H_TransportZoneBases"
+        },
+        {
+          "view": "Vi_SPC_ZoneBaseProfile",
+          "kind": "profile",
+          "subject": "transport-zone-bases",
+          "backend": "core",
+          "table": "H_TransportZoneBases"
+        },
+        {
+          "view": "Vi_SPC_ZoneBaseZoneGeofences",
+          "kind": "tab",
+          "subject": "transport-zone-geofences",
+          "backend": "core",
+          "table": "H_TransportZoneGeofences",
+          "parentCol": "ZoneId"
         }
       ],
       "dropped": []
@@ -487,6 +719,18 @@
         {
           "subject": "permits",
           "why": "no FK to transport-customers in core, gd"
+        },
+        {
+          "subject": "driver-permit-vehicle-types",
+          "why": "detail of permits: no FK path to transport-customers (the child is an ActorArc tab: two hops, not supported yet)"
+        },
+        {
+          "subject": "permit-statuses",
+          "why": "detail of permits: no FK path to transport-customers (the child is an ActorArc tab: two hops, not supported yet)"
+        },
+        {
+          "subject": "service-points",
+          "why": "detail of actor-services: no FK path to transport-customers (the child is an ActorArc tab: two hops, not supported yet)"
         }
       ]
     },
@@ -497,7 +741,7 @@
       "table": "H_CVOs",
       "archetype": "managed-list",
       "visibilityScope": null,
-      "viewCount": 12,
+      "viewCount": 14,
       "views": [
         {
           "view": "Vi_SPC_CVOListSummary",
@@ -680,6 +924,34 @@
           "parentCol": "CVOId"
         },
         {
+          "view": "Vi_SPC_CVODriverPermitVehicleTypes",
+          "kind": "tab",
+          "subject": "driver-permit-vehicle-types",
+          "backend": "gd",
+          "table": "H_DriverPermitVehicleTypes",
+          "parentCol": "CVOId",
+          "through": {
+            "table": "H_Permits",
+            "col": "Id",
+            "key": "PermitId"
+          },
+          "readOnly": true
+        },
+        {
+          "view": "Vi_SPC_CVOPermitStatuses",
+          "kind": "tab",
+          "subject": "permit-statuses",
+          "backend": "gd",
+          "table": "H_PermitStatuses",
+          "parentCol": "CVOId",
+          "through": {
+            "table": "H_Permits",
+            "col": "Id",
+            "key": "PermitId"
+          },
+          "readOnly": true
+        },
+        {
           "view": "Vi_SPC_CVOOpenSystem",
           "kind": "tab",
           "subject": "cfg.actor-configs",
@@ -707,7 +979,12 @@
           }
         }
       ],
-      "dropped": []
+      "dropped": [
+        {
+          "subject": "service-points",
+          "why": "detail of actor-services: no FK path to cvos (the child is an ActorArc tab: two hops, not supported yet)"
+        }
+      ]
     },
     "definitions.distributors": {
       "surfaceKey": "definitions.distributors",
@@ -716,7 +993,7 @@
       "table": "H_Distributors",
       "archetype": "managed-list",
       "visibilityScope": null,
-      "viewCount": 13,
+      "viewCount": 15,
       "views": [
         {
           "view": "Vi_SPC_DistributorListSummary",
@@ -913,6 +1190,34 @@
           }
         },
         {
+          "view": "Vi_SPC_DistributorDriverPermitVehicleTypes",
+          "kind": "tab",
+          "subject": "driver-permit-vehicle-types",
+          "backend": "gd",
+          "table": "H_DriverPermitVehicleTypes",
+          "parentCol": "DistributorId",
+          "through": {
+            "table": "H_Permits",
+            "col": "Id",
+            "key": "PermitId"
+          },
+          "readOnly": true
+        },
+        {
+          "view": "Vi_SPC_DistributorPermitStatuses",
+          "kind": "tab",
+          "subject": "permit-statuses",
+          "backend": "gd",
+          "table": "H_PermitStatuses",
+          "parentCol": "DistributorId",
+          "through": {
+            "table": "H_Permits",
+            "col": "Id",
+            "key": "PermitId"
+          },
+          "readOnly": true
+        },
+        {
           "view": "Vi_SPC_DistributorOpenSystem",
           "kind": "tab",
           "subject": "cfg.actor-configs",
@@ -940,7 +1245,12 @@
           }
         }
       ],
-      "dropped": []
+      "dropped": [
+        {
+          "subject": "service-points",
+          "why": "detail of actor-services: no FK path to distributors (the child is an ActorArc tab: two hops, not supported yet)"
+        }
+      ]
     },
     "definitions.drivers": {
       "surfaceKey": "definitions.drivers",
@@ -949,7 +1259,7 @@
       "table": "H_Drivers",
       "archetype": "managed-list",
       "visibilityScope": null,
-      "viewCount": 11,
+      "viewCount": 13,
       "views": [
         {
           "view": "Vi_SPC_DriverListSummary",
@@ -1130,9 +1440,42 @@
             "col": "Id",
             "key": "VehicleDriverId"
           }
+        },
+        {
+          "view": "Vi_SPC_DriverPermitVehicleTypes",
+          "kind": "tab",
+          "subject": "driver-permit-vehicle-types",
+          "backend": "gd",
+          "table": "H_DriverPermitVehicleTypes",
+          "parentCol": "DriverId",
+          "through": {
+            "table": "H_Permits",
+            "col": "Id",
+            "key": "PermitId"
+          },
+          "readOnly": true
+        },
+        {
+          "view": "Vi_SPC_DriverPermitStatuses",
+          "kind": "tab",
+          "subject": "permit-statuses",
+          "backend": "gd",
+          "table": "H_PermitStatuses",
+          "parentCol": "DriverId",
+          "through": {
+            "table": "H_Permits",
+            "col": "Id",
+            "key": "PermitId"
+          },
+          "readOnly": true
         }
       ],
-      "dropped": []
+      "dropped": [
+        {
+          "subject": "service-points",
+          "why": "detail of actor-services: no FK path to drivers (the child is an ActorArc tab: two hops, not supported yet)"
+        }
+      ]
     },
     "definitions.hubs": {
       "surfaceKey": "definitions.hubs",
@@ -1141,7 +1484,7 @@
       "table": "H_HUBs",
       "archetype": "managed-list",
       "visibilityScope": null,
-      "viewCount": 7,
+      "viewCount": 9,
       "views": [
         {
           "view": "Vi_SPC_HUBListSummary",
@@ -1239,9 +1582,42 @@
           "backend": "gd",
           "table": "H_Permits",
           "parentCol": "HUBId"
+        },
+        {
+          "view": "Vi_SPC_HUBDriverPermitVehicleTypes",
+          "kind": "tab",
+          "subject": "driver-permit-vehicle-types",
+          "backend": "gd",
+          "table": "H_DriverPermitVehicleTypes",
+          "parentCol": "HUBId",
+          "through": {
+            "table": "H_Permits",
+            "col": "Id",
+            "key": "PermitId"
+          },
+          "readOnly": true
+        },
+        {
+          "view": "Vi_SPC_HUBPermitStatuses",
+          "kind": "tab",
+          "subject": "permit-statuses",
+          "backend": "gd",
+          "table": "H_PermitStatuses",
+          "parentCol": "HUBId",
+          "through": {
+            "table": "H_Permits",
+            "col": "Id",
+            "key": "PermitId"
+          },
+          "readOnly": true
         }
       ],
-      "dropped": []
+      "dropped": [
+        {
+          "subject": "service-points",
+          "why": "detail of actor-services: no FK path to hubs (the child is an ActorArc tab: two hops, not supported yet)"
+        }
+      ]
     },
     "definitions.requests": {
       "surfaceKey": "definitions.requests",
@@ -1305,6 +1681,76 @@
       ],
       "dropped": []
     },
+    "definitions.transport-setup.fare-authorities": {
+      "surfaceKey": "definitions.transport-setup.fare-authorities",
+      "subject": "transport-fare-authorities",
+      "backend": "core",
+      "table": "H_TransportFareAuthorities",
+      "archetype": "managed-list",
+      "visibilityScope": null,
+      "viewCount": 6,
+      "views": [
+        {
+          "view": "Vi_SPC_FareAuthorityListSummary",
+          "kind": "list",
+          "subject": "transport-fare-authorities",
+          "backend": "core",
+          "table": "H_TransportFareAuthorities"
+        },
+        {
+          "view": "Vi_SPC_FareAuthorityProfile",
+          "kind": "profile",
+          "subject": "transport-fare-authorities",
+          "backend": "core",
+          "table": "H_TransportFareAuthorities"
+        },
+        {
+          "view": "Vi_SPC_FareAuthorityFareBaseInclusions",
+          "kind": "tab",
+          "subject": "transport-fare-base-inclusions",
+          "backend": "core",
+          "table": "H_TransportFareBaseInclusions",
+          "parentCol": "FareAuthorityId"
+        },
+        {
+          "view": "Vi_SPC_FareAuthorityFareCalculations",
+          "kind": "tab",
+          "subject": "transport-fare-calculations",
+          "backend": "core",
+          "table": "H_TransportFareCalculations",
+          "parentCol": "FareAuthorityId"
+        },
+        {
+          "view": "Vi_SPC_FareAuthorityFareByGeoFence",
+          "kind": "tab",
+          "subject": "transport-fare-by-geo-fence",
+          "backend": "core",
+          "table": "H_TransportFareByGeoFence",
+          "parentCol": "FareAuthorityId",
+          "through": {
+            "table": "H_TransportFareCalculations",
+            "col": "Id",
+            "key": "TransportFareCalculationId"
+          },
+          "readOnly": true
+        },
+        {
+          "view": "Vi_SPC_FareAuthorityFareByZone",
+          "kind": "tab",
+          "subject": "transport-fare-by-zone",
+          "backend": "core",
+          "table": "H_TransportFareByZone",
+          "parentCol": "FareAuthorityId",
+          "through": {
+            "table": "H_TransportFareCalculations",
+            "col": "Id",
+            "key": "TransportFareCalculationId"
+          },
+          "readOnly": true
+        }
+      ],
+      "dropped": []
+    },
     "definitions.vehicles": {
       "surfaceKey": "definitions.vehicles",
       "subject": "vehicle-profile",
@@ -1312,7 +1758,7 @@
       "table": "H_VehicleProfile",
       "archetype": "managed-list",
       "visibilityScope": null,
-      "viewCount": 12,
+      "viewCount": 15,
       "views": [
         {
           "view": "Vi_SPC_VehicleListSummary",
@@ -1506,6 +1952,48 @@
             "col": "Id",
             "key": "VehicleFeatureId"
           }
+        },
+        {
+          "view": "Vi_SPC_VehicleDriverPermitVehicleTypes",
+          "kind": "tab",
+          "subject": "driver-permit-vehicle-types",
+          "backend": "gd",
+          "table": "H_DriverPermitVehicleTypes",
+          "parentCol": "VehicleId",
+          "through": {
+            "table": "H_Permits",
+            "col": "Id",
+            "key": "PermitId"
+          },
+          "readOnly": true
+        },
+        {
+          "view": "Vi_SPC_VehiclePermitStatuses",
+          "kind": "tab",
+          "subject": "permit-statuses",
+          "backend": "gd",
+          "table": "H_PermitStatuses",
+          "parentCol": "VehicleId",
+          "through": {
+            "table": "H_Permits",
+            "col": "Id",
+            "key": "PermitId"
+          },
+          "readOnly": true
+        },
+        {
+          "view": "Vi_SPC_VehicleServicePoints",
+          "kind": "tab",
+          "subject": "service-points",
+          "backend": "core",
+          "table": "H_ServicePoints",
+          "parentCol": "VehicleId",
+          "through": {
+            "table": "H_ActorServices",
+            "col": "Id",
+            "key": "ActorServiceId"
+          },
+          "readOnly": true
         }
       ],
       "dropped": []
@@ -1648,7 +2136,7 @@
       "table": "H_FIN_PaymentAccounts",
       "archetype": "read-only-list",
       "visibilityScope": "system-admin",
-      "viewCount": 10,
+      "viewCount": 12,
       "views": [
         {
           "view": "Vi_SPC_PaymentAccountListSummary",
@@ -1769,6 +2257,34 @@
             "col": "Id",
             "key": "StoredValueAccountId"
           }
+        },
+        {
+          "view": "Vi_SPC_PaymentAccountAccountHoldTransactions",
+          "kind": "tab",
+          "subject": "fin.account-hold-transactions",
+          "backend": "core",
+          "table": "H_FIN_AccountHoldTransactions",
+          "parentCol": "PaymentAccountId",
+          "through": {
+            "table": "H_FIN_AccountTransactions",
+            "col": "Id",
+            "key": "CollectingTransactionId"
+          },
+          "readOnly": true
+        },
+        {
+          "view": "Vi_SPC_PaymentAccountAccountTransactionDetails",
+          "kind": "tab",
+          "subject": "fin.account-transaction-details",
+          "backend": "core",
+          "table": "H_FIN_AccountTransactionDetails",
+          "parentCol": "PaymentAccountId",
+          "through": {
+            "table": "H_FIN_StoredValueAccounts",
+            "col": "Id",
+            "key": "CreditedAccountId"
+          },
+          "readOnly": true
         }
       ],
       "dropped": [
@@ -1785,7 +2301,7 @@
       "table": "H_PermitIssuers",
       "archetype": "managed-list",
       "visibilityScope": null,
-      "viewCount": 6,
+      "viewCount": 8,
       "views": [
         {
           "view": "Vi_SPC_PermitIssuerListSummary",
@@ -1848,9 +2364,42 @@
           "backend": "gd",
           "table": "H_Permits",
           "parentCol": "PermitIssuerId"
+        },
+        {
+          "view": "Vi_SPC_PermitIssuerDriverPermitVehicleTypes",
+          "kind": "tab",
+          "subject": "driver-permit-vehicle-types",
+          "backend": "gd",
+          "table": "H_DriverPermitVehicleTypes",
+          "parentCol": "PermitIssuerId",
+          "through": {
+            "table": "H_Permits",
+            "col": "Id",
+            "key": "PermitId"
+          },
+          "readOnly": true
+        },
+        {
+          "view": "Vi_SPC_PermitIssuerPermitStatuses",
+          "kind": "tab",
+          "subject": "permit-statuses",
+          "backend": "gd",
+          "table": "H_PermitStatuses",
+          "parentCol": "PermitIssuerId",
+          "through": {
+            "table": "H_Permits",
+            "col": "Id",
+            "key": "PermitId"
+          },
+          "readOnly": true
         }
       ],
-      "dropped": []
+      "dropped": [
+        {
+          "subject": "service-points",
+          "why": "detail of actor-services: no FK path to permit-issuers (the child is an ActorArc tab: two hops, not supported yet)"
+        }
+      ]
     },
     "system.permit-management.permit-types": {
       "surfaceKey": "system.permit-management.permit-types",
@@ -1937,48 +2486,6 @@
             "key": "Id"
           },
           "readOnly": true
-        }
-      ],
-      "dropped": []
-    },
-    "transport.fare-authorities": {
-      "surfaceKey": "transport.fare-authorities",
-      "subject": "transport-fare-authorities",
-      "backend": "core",
-      "table": "H_TransportFareAuthorities",
-      "archetype": "production-workbench",
-      "visibilityScope": null,
-      "viewCount": 4,
-      "views": [
-        {
-          "view": "Vi_SPC_FareAuthorityListSummary",
-          "kind": "list",
-          "subject": "transport-fare-authorities",
-          "backend": "core",
-          "table": "H_TransportFareAuthorities"
-        },
-        {
-          "view": "Vi_SPC_FareAuthorityProfile",
-          "kind": "profile",
-          "subject": "transport-fare-authorities",
-          "backend": "core",
-          "table": "H_TransportFareAuthorities"
-        },
-        {
-          "view": "Vi_SPC_FareAuthorityFareBaseInclusions",
-          "kind": "tab",
-          "subject": "transport-fare-base-inclusions",
-          "backend": "core",
-          "table": "H_TransportFareBaseInclusions",
-          "parentCol": "FareAuthorityId"
-        },
-        {
-          "view": "Vi_SPC_FareAuthorityFareCalculations",
-          "kind": "tab",
-          "subject": "transport-fare-calculations",
-          "backend": "core",
-          "table": "H_TransportFareCalculations",
-          "parentCol": "FareAuthorityId"
         }
       ],
       "dropped": []
@@ -2262,7 +2769,7 @@
       "table": "H_ServiceTransacts",
       "archetype": "production-workbench",
       "visibilityScope": null,
-      "viewCount": 3,
+      "viewCount": 4,
       "views": [
         {
           "view": "Vi_SPC_ServiceTransactListSummary",
@@ -2285,6 +2792,20 @@
           "backend": "core",
           "table": "H_ServiceTransactItems",
           "parentCol": "ServiceTransactId"
+        },
+        {
+          "view": "Vi_SPC_ServiceTransactItemStages",
+          "kind": "tab",
+          "subject": "service-transact-item-stages",
+          "backend": "core",
+          "table": "H_ServiceTransactItemStages",
+          "parentCol": "ServiceTransactId",
+          "through": {
+            "table": "H_ServiceTransactItems",
+            "col": "Id",
+            "key": "ServiceTransactItemId"
+          },
+          "readOnly": true
         }
       ],
       "dropped": []
@@ -2296,7 +2817,7 @@
       "table": "H_TransportTransacts",
       "archetype": "production-workbench",
       "visibilityScope": null,
-      "viewCount": 5,
+      "viewCount": 6,
       "views": [
         {
           "view": "Vi_SPC_TransactListSummary",
@@ -2335,6 +2856,20 @@
           "backend": "core",
           "table": "H_TransportTransactStages",
           "parentCol": "TransportTransactId"
+        },
+        {
+          "view": "Vi_SPC_TransactItemStages",
+          "kind": "tab",
+          "subject": "transport-transact-item-stages",
+          "backend": "core",
+          "table": "H_TransportTransactItemStages",
+          "parentCol": "TransportTransactId",
+          "through": {
+            "table": "H_TransportTransactItems",
+            "col": "Id",
+            "key": "TransportTransactItemId"
+          },
+          "readOnly": true
         }
       ],
       "dropped": []
@@ -2390,6 +2925,12 @@
       "why": "unmodelled (no host model; DataGateway only)"
     },
     {
+      "kind": "embedded-not-a-tab",
+      "surfaceKey": "definitions.access.entities",
+      "subject": "restricted-service-provider-account-info",
+      "why": "restricted *Info detail → hidden"
+    },
+    {
       "kind": "tab-in-other-backend",
       "surfaceKey": "definitions.access.users",
       "view": "Vi_SPC_UserProviderCustomers",
@@ -2443,11 +2984,35 @@
       "why": "no FK to transport-customers in core, gd"
     },
     {
+      "kind": "embedded-not-a-tab",
+      "surfaceKey": "definitions.customers",
+      "subject": "driver-permit-vehicle-types",
+      "why": "detail of permits: no FK path to transport-customers (the child is an ActorArc tab: two hops, not supported yet)"
+    },
+    {
+      "kind": "embedded-not-a-tab",
+      "surfaceKey": "definitions.customers",
+      "subject": "permit-statuses",
+      "why": "detail of permits: no FK path to transport-customers (the child is an ActorArc tab: two hops, not supported yet)"
+    },
+    {
+      "kind": "embedded-not-a-tab",
+      "surfaceKey": "definitions.customers",
+      "subject": "service-points",
+      "why": "detail of actor-services: no FK path to transport-customers (the child is an ActorArc tab: two hops, not supported yet)"
+    },
+    {
       "kind": "tab-in-other-backend",
       "surfaceKey": "definitions.cvos",
       "view": "Vi_SPC_CVOActorServices",
       "surfaceBackend": "gd",
       "tabBackend": "core"
+    },
+    {
+      "kind": "embedded-not-a-tab",
+      "surfaceKey": "definitions.cvos",
+      "subject": "service-points",
+      "why": "detail of actor-services: no FK path to cvos (the child is an ActorArc tab: two hops, not supported yet)"
     },
     {
       "kind": "tab-in-other-backend",
@@ -2464,6 +3029,12 @@
       "tabBackend": "core"
     },
     {
+      "kind": "embedded-not-a-tab",
+      "surfaceKey": "definitions.distributors",
+      "subject": "service-points",
+      "why": "detail of actor-services: no FK path to distributors (the child is an ActorArc tab: two hops, not supported yet)"
+    },
+    {
       "kind": "tab-in-other-backend",
       "surfaceKey": "definitions.drivers",
       "view": "Vi_SPC_DriverActorServices",
@@ -2471,11 +3042,23 @@
       "tabBackend": "core"
     },
     {
+      "kind": "embedded-not-a-tab",
+      "surfaceKey": "definitions.drivers",
+      "subject": "service-points",
+      "why": "detail of actor-services: no FK path to drivers (the child is an ActorArc tab: two hops, not supported yet)"
+    },
+    {
       "kind": "tab-in-other-backend",
       "surfaceKey": "definitions.hubs",
       "view": "Vi_SPC_HUBActorServices",
       "surfaceBackend": "gd",
       "tabBackend": "core"
+    },
+    {
+      "kind": "embedded-not-a-tab",
+      "surfaceKey": "definitions.hubs",
+      "subject": "service-points",
+      "why": "detail of actor-services: no FK path to hubs (the child is an ActorArc tab: two hops, not supported yet)"
     },
     {
       "kind": "tab-in-other-backend",
@@ -2496,6 +3079,12 @@
       "view": "Vi_SPC_PermitIssuerActorServices",
       "surfaceBackend": "gd",
       "tabBackend": "core"
+    },
+    {
+      "kind": "embedded-not-a-tab",
+      "surfaceKey": "system.permit-management.permit-issuers",
+      "subject": "service-points",
+      "why": "detail of actor-services: no FK path to permit-issuers (the child is an ActorArc tab: two hops, not supported yet)"
     }
   ],
   "cites": {
