@@ -87,6 +87,12 @@ export async function POST(request: NextRequest) {
           entityId: previousSession.entityId,
           entityBackends: previousSession.entityBackends,
           entityTitle: previousSession.entityTitle,
+          // the same scenario of the same entity (re-login keeps the binding)
+          scenarioId: previousSession.scenarioId,
+          scenarioTitle: previousSession.scenarioTitle,
+          activityClass: previousSession.activityClass,
+          scenarioActs: previousSession.scenarioActs,
+          isSystemAdmin: previousSession.isSystemAdmin,
         }
       : session;
 

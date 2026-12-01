@@ -7,7 +7,7 @@ import { useEffect, useMemo, useRef, useState, type ComponentProps, type ReactNo
 import { getPortalSurfaceByRoute } from "@/src/portal/chrome/portal-chrom-surface-registry.config";
 import { logger } from "@/src/logger";
 import { portalChromLocalUIOverrides } from "@/src/portal/chrome/portal-chrom.local-ui-overrides";
-import { CompanySelectorModal, type CompanyChoice } from "@/src/portal/chrome/company-selector-modal";
+import { CompanySelectorModal, companyChoiceKey, type CompanyChoice } from "@/src/portal/chrome/company-selector-modal";
 import { searchRegistry } from "@/src/portal/derivation/search-registry";
 import { buildPortalChromHeaderProps } from "@/src/portal/chrome/portal-chrom-header.kit-props";
 import { buildPortalChromSidebarProps } from "@/src/portal/chrome/portal-chrom-sidebar.kit-props";
@@ -17,6 +17,7 @@ import { PortalSearchbar } from "@/src/portal/chrome/portal-searchbar";
 type PortalShellProps = {
   children: ReactNode;
   currentEntityId?: number;
+  currentScenarioId?: number;
   currentEntityTitle?: string;
   currentUserName?: string;
   currentUserInitials?: string;
@@ -29,6 +30,7 @@ type PortalShellProps = {
 export function PortalShell({
   children,
   currentEntityId,
+  currentScenarioId,
   currentEntityTitle,
   currentUserName,
   currentUserInitials,
@@ -73,14 +75,15 @@ export function PortalShell({
 
   // Selecting a company (header switcher OR modal) runs the SAME flow as first login: GET
   // /api/entity/select → sets session.entityId → server redirect → full reload re-renders the app.
-  const selectEntity = (entityId: number) => {
-    const choice = entityChoices.find((c) => c.entityId === entityId);
+  const selectEntity = (key: string) => {
+    const choice = entityChoices.find((c) => companyChoiceKey(c) === key);
     if (!choice) return;
     const params = new URLSearchParams({
       entityId: String(choice.entityId),
       entityTitle: choice.entityTitle,
       sources: JSON.stringify(choice.sources),
       returnUrl: pathname || "/dashboard",
+      ...(choice.scenarioId != null ? { scenarioId: String(choice.scenarioId) } : {}),
     });
     window.location.assign(`/api/entity/select?${params.toString()}`);
   };
@@ -116,12 +119,13 @@ export function PortalShell({
       buildPortalChromHeaderProps({
         isMobile,
         currentEntityId,
+        currentScenarioId,
         currentEntityTitle,
         currentUserName,
         currentUserInitials,
         entityChoices,
       }),
-    [currentEntityId, currentEntityTitle, currentUserInitials, currentUserName, entityChoices, isMobile],
+    [currentEntityId, currentScenarioId, currentEntityTitle, currentUserInitials, currentUserName, entityChoices, isMobile],
   );
 
   const sidebarProps = useMemo(
@@ -247,7 +251,7 @@ export function PortalShell({
               closeMobileSidebar();
             }
           }}
-          onCompanySelectorChange={(value) => selectEntity(Number(value))}
+          onCompanySelectorChange={(value) => selectEntity(String(value))}
           onClickSeeAllNotif={() => {
             router.push("/inbox/notifications");
           }}

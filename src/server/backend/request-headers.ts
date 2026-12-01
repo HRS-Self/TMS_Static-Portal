@@ -3,6 +3,7 @@ import 'server-only';
 import { getEnv } from '@/src/config/env.server';
 import type { AuthSession, BackendName } from '@/src/server/auth/types';
 import { logger } from '@/src/server/logger';
+import sessionScope from '@/src/portal/derivation/session-scope.json';
 
 function basicAuthorization(): string {
   const env = getEnv();
@@ -48,6 +49,10 @@ export function buildBackendRequestHeaders({
 
   const entityId = includeEntityId ? getEntityId(session) : undefined;
   if (typeof entityId === 'number') headers['x-entity-id'] = String(entityId);
+  // one scenario of one entity: the scenario narrows every entity-scoped call (AAA legality act-context X-Scenario-Id)
+  if (typeof entityId === 'number' && typeof session.scenarioId === 'number' && session.scenarioId > 0) {
+    headers[sessionScope.scenarioHeader] = String(session.scenarioId);
+  }
 
   logger.debug('Build backend request headers', {
     hasAccessKey: Boolean(session.idpToken),

@@ -7,7 +7,13 @@ export type CompanyChoice = {
   entityId: number;
   entityTitle: string;
   sources: string[];
+  /** the enrolment the choice binds: one scenario of one entity */
+  scenarioId?: number;
+  scenarioTitle?: string;
 };
+
+/** A choice's selection key (entity and scenario); the header switcher and the modal pass it back. */
+export const companyChoiceKey = (c: { entityId: number; scenarioId?: number }): string => `${c.entityId}:${c.scenarioId ?? ""}`;
 
 type CompanySelectorModalProps = {
   choices: CompanyChoice[];
@@ -53,13 +59,14 @@ export function CompanySelectorModal({ choices, returnUrl, onClose }: CompanySel
         ) : (
           choices.map((choice) => (
             <form
-              key={choice.entityId}
+              key={companyChoiceKey(choice)}
               ref={single ? autoFormRef : undefined}
               action="/api/entity/select"
               method="post"
               className="flex items-center justify-between tms-governed-gap-md tms-governed-surface-page tms-governed-radius-control tms-governed-padding-md"
             >
               <input type="hidden" name="entityId" value={String(choice.entityId)} />
+              {choice.scenarioId != null ? <input type="hidden" name="scenarioId" value={String(choice.scenarioId)} /> : null}
               <input type="hidden" name="entityTitle" value={choice.entityTitle} />
               <input type="hidden" name="sources" value={JSON.stringify(choice.sources)} />
               <input type="hidden" name="returnUrl" value={returnUrl} />
@@ -69,7 +76,7 @@ export function CompanySelectorModal({ choices, returnUrl, onClose }: CompanySel
                   {choice.entityTitle}
                 </div>
                 <div className="tms-governed-stack-sm tms-governed-type-caption tms-governed-text-secondary">
-                  Entity ID: {choice.entityId}
+                  Entity ID: {choice.entityId}{choice.scenarioTitle ? ` · ${choice.scenarioTitle}` : ""}
                 </div>
                 <div className="flex flex-wrap tms-governed-gap-sm tms-governed-stack-sm">
                   {choice.sources.map((source) => (

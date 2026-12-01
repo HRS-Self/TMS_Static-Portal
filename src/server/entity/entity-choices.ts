@@ -2,6 +2,7 @@ import 'server-only';
 
 import type { AuthSession } from '@/src/server/auth/types';
 import { getBackends } from '@/src/server/backend';
+import { listEntityScenarios } from '@/src/server/entity/entity-scenarios';
 import { logger } from '@/src/server/logger';
 
 export type EntityChoice = {
@@ -11,6 +12,10 @@ export type EntityChoice = {
       entityTitle: string;
       /** Which backends report this entity for the user. */
       sources: Array<'core' | 'gd' | 'notification'>;
+      /** The enrolment this choice binds (one scenario of one entity); absent when the entity has none. */
+      scenarioId?: number;
+      scenarioTitle?: string;
+      activityClass?: number | null;
 };
 
 function normalizeEntities(
@@ -132,13 +137,21 @@ export async function listEntityChoices(
             ),
       }));
 
-      const choices = groupByEntityId(sets);
+      // one choice per (entity, scenario) enrolment: a session is bound to one scenario of one entity
+      const entities = groupByEntityId(sets);
+      const choices: EntityChoice[] = [];
+      for (const e of entities) {
+            const scenarios = await listEntityScenarios(session, e.entityId);
+            if (!scenarios.length) { choices.push(e); continue; }
+            for (const sc of scenarios) choices.push({ ...e, scenarioId: sc.scenarioId, scenarioTitle: sc.scenarioTitle, activityClass: sc.activityClass });
+      }
 
       logger.info('Entity choices grouped', {
             choices: choices.map((choice) => ({
                   entityId: choice.entityId,
                   entityTitle: choice.entityTitle,
                   sources: choice.sources,
+                  scenarioId: choice.scenarioId ?? null,
             })),
       });
 

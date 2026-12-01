@@ -8,11 +8,12 @@ import type { ComponentProps } from "react";
 export type PortalChromHeaderRuntimeState = {
   isMobile: boolean;
   currentEntityId?: number;
+  currentScenarioId?: number;
   currentEntityTitle?: string;
   currentUserName?: string;
   currentUserInitials?: string;
   /** All company choices (cached at login) — feed the header switcher; id = entityId string. */
-  entityChoices?: Array<{ entityId: number; entityTitle: string }>;
+  entityChoices?: Array<{ entityId: number; entityTitle: string; scenarioId?: number; scenarioTitle?: string }>;
 };
 
 type PortalChromHeaderProps = ComponentProps<typeof TMSHeader>;
@@ -20,6 +21,7 @@ type PortalChromHeaderProps = ComponentProps<typeof TMSHeader>;
 export function buildPortalChromHeaderProps({
   isMobile,
   currentEntityId,
+  currentScenarioId,
   currentEntityTitle,
   currentUserName,
   currentUserInitials,
@@ -27,8 +29,9 @@ export function buildPortalChromHeaderProps({
 }: PortalChromHeaderRuntimeState): PortalChromHeaderProps {
   // selector options keyed by entityId so onCompanySelectorChange yields the id to select
   const companySelectorOptions = (entityChoices ?? []).map((choice) => ({
-    id: String(choice.entityId),
-    title: choice.entityTitle,
+    // one option per (entity, scenario): the key carries both
+    id: `${choice.entityId}:${choice.scenarioId ?? ""}`,
+    title: choice.scenarioTitle ? `${choice.entityTitle} · ${choice.scenarioTitle}` : choice.entityTitle,
   }));
 
   return {
@@ -80,7 +83,7 @@ export function buildPortalChromHeaderProps({
     companySelectorTitle: "Company",
     companySelectorPlaceholder: "Active company",
     companySelectorName: "portal-company-context",
-    companySelectorValue: currentEntityId != null ? String(currentEntityId) : "",
+    companySelectorValue: currentEntityId != null ? `${currentEntityId}:${currentScenarioId ?? ""}` : "",
     companySelectorOptions,
     helpButtonProps: { message: "Help" },
     notificationButtonProps: { message: "Notifications" },

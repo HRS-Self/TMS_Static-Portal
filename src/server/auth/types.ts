@@ -41,11 +41,18 @@ export type AuthSession = {
       entityRecordKey?: string;
       /** Which backends have this entity active. */
       entityBackends?: BackendName[];
-      /** Company choices resolved at login — drives the selector modal + header company switcher. */
-      entityChoices?: Array<{ entityId: number; entityTitle: string; sources: BackendName[] }>;
+      /** Company choices resolved at login — one per (entity, scenario) enrolment; drives the selector modal + header switcher. */
+      entityChoices?: Array<{ entityId: number; entityTitle: string; sources: BackendName[]; scenarioId?: number; scenarioTitle?: string; activityClass?: number | null }>;
+      /** The session's one scenario of its one entity (DOMAIN-VISION §3.6); sent as x-scenario-id on every call. */
+      scenarioId?: number;
+      scenarioTitle?: string;
+      /** The scenario's activity class (0 = system administration). */
+      activityClass?: number;
+      /** The acts the session's entity holds in its scenario. */
+      scenarioActs?: number[];
       userSettings?: PortalUserSettings;
       surfaceCapabilities?: SurfaceCapabilities;
-      /** SYSTEM ADMIN (act 0) session: audit tabs and the relation Set backdoor. Unset = not an admin (fail closed);
-       *  nothing sets it yet — which evidence marks a SYSTEM ADMIN session is an open question for the Architect. */
+      /** SYSTEM ADMIN: the entity holds act 0 in its scenario and the scenario's activity class is 0 (DOMAIN-VISION §3.4,
+       *  §3.5). Audit tabs and the relation Set backdoor. Unset = not an admin (fail closed). */
       isSystemAdmin?: boolean;
 };

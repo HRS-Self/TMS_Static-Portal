@@ -6,6 +6,8 @@ import {
   applyPortalSessionCookie,
   getOptionalSession,
 } from '@/src/server/auth/session';
+import type { AuthSession } from '@/src/server/auth/types';
+import { listEntityScenarios, scenarioSessionFields } from '@/src/server/entity/entity-scenarios';
 import { logger } from '@/src/server/logger';
 import { warmBackendPermissionCache } from '@/src/server/permissions/backend-permissions';
 import { hydrateSurfaceCapabilities } from '@/src/server/permissions/surface-capabilities';
@@ -31,6 +33,18 @@ function parseSources(raw: string | null): Array<'core' | 'gd' | 'notification'>
     });
     return [];
   }
+}
+
+/**
+ * One scenario of one entity (DOMAIN-VISION §3.6): bind the requested enrolment of the entity, or its only one.
+ * A scenario the entity is not enrolled in binds nothing (and so no SYSTEM ADMIN).
+ */
+async function bindScenario(session: AuthSession, entityId: number, scenarioIdRaw: string | null) {
+  const scenarios = await listEntityScenarios(session, entityId);
+  const wanted = scenarioIdRaw ? Number.parseInt(scenarioIdRaw, 10) : NaN;
+  const chosen = Number.isNaN(wanted) ? (scenarios.length === 1 ? scenarios[0] : undefined) : scenarios.find((x) => x.scenarioId === wanted);
+  logger.debug('Bind session scenario', { entityId, requested: Number.isNaN(wanted) ? null : wanted, enrolments: scenarios.length, bound: chosen?.scenarioId ?? null });
+  return scenarioSessionFields(chosen);
 }
 
 export async function GET(request: NextRequest) {
@@ -73,6 +87,7 @@ export async function GET(request: NextRequest) {
     entityId,
     entityTitle: entityTitleRaw,
     entityBackends: sources,
+    ...(await bindScenario(session, entityId, request.nextUrl.searchParams.get('scenarioId'))),
   };
 
   const backendPermissionIds = await warmBackendPermissionCache(
@@ -112,6 +127,7 @@ export async function POST(request: NextRequest) {
   const entityTitleRaw = form.get('entityTitle');
   const sourcesRaw = form.get('sources');
   const returnUrlRaw = form.get('returnUrl');
+  const scenarioIdRaw = form.get('scenarioId');
 
   if (!session) {
     return NextResponse.redirect(new URL(buildIdpLoginUrl('/entity')), 302);
@@ -141,6 +157,7 @@ export async function POST(request: NextRequest) {
     entityId,
     entityTitle,
     entityBackends: sources,
+    ...(await bindScenario(session, entityId, typeof scenarioIdRaw === 'string' ? scenarioIdRaw : null)),
   };
 
   const backendPermissionIds = await warmBackendPermissionCache(

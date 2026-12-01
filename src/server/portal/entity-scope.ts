@@ -48,6 +48,7 @@ export async function ensureEntityScope(
     params.set('entityId', String(only.entityId));
     params.set('entityTitle', only.entityTitle);
     params.set('sources', JSON.stringify(only.sources));
+    if (only.scenarioId != null) params.set('scenarioId', String(only.scenarioId));
     params.set('returnUrl', returnUrl);
     redirect(`/api/entity/select?${params.toString()}`);
   }
