@@ -2,25 +2,28 @@
   {
     "source": "gd",
     "baseUrl": "https://gdapidev.fidaride.com/",
-    "sha256": "9d6524b8d03a560c32ada1c41d2eccef70f49962a6c033ce985460ecd8a53ea8",
+    "client": "413-11",
+    "sha256": "d63b4bb354e5087aca62b14523833167ecee3b2ff720509c6a16b053ddbd2a7a",
     "capturedAt": "2026-06-23",
-    "endpointCount": 98,
-    "status": "kept-previous (fetch failed: HTTP 401)"
+    "endpointCount": 129,
+    "status": "ok"
   },
   {
     "source": "core",
     "baseUrl": "https://tmsapidev.fidaride.com/",
-    "sha256": "68463857b98fb0d2b5f9d7681d00e77d33ffe495c4abf1aef9e83ece5f2fc9c7",
+    "client": "413-11",
+    "sha256": "772c4d4ffd34fe4bee62765b2ab095564f36e4ab07ea7872558cce016ada7c8a",
     "capturedAt": "2026-06-23",
-    "endpointCount": 146,
-    "status": "kept-previous (fetch failed: HTTP 401)"
+    "endpointCount": 192,
+    "status": "ok"
   },
   {
     "source": "ntf",
     "baseUrl": "https://ntfapidev.fidaride.com/",
-    "sha256": "7ce3820cd253652174f0d9cdf601e2047bf03cb83abc33ace9eeb7a90be41de2",
+    "client": "413-11",
+    "sha256": "794ba89c9b65e67123eb203647e667a3244685c6110fe16bbd820bbd0dd0219e",
     "capturedAt": "2026-06-23",
-    "endpointCount": 47,
-    "status": "kept-previous (fetch failed: HTTP 401)"
+    "endpointCount": 56,
+    "status": "ok"
   }
 ]

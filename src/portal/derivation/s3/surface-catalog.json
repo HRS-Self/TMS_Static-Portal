@@ -133,6 +133,38 @@
   "archetype": "read-only-list",
   "pageWorthinessBasis": "S3-1 identity (personal)"
  },
+ "definitions.catalog.transport-zone-bases": {
+  "exceptionStatus": "default",
+  "menuSubgroup": "Catalog",
+  "embeddedChildren": [
+   "_AlivenessSessionLocationZoneDwell",
+   "_AlivenessSessionQueueZoneDwell"
+  ],
+  "embeddedSubjects": [
+   "_AlivenessSessionLocationZoneDwell",
+   "_AlivenessSessionQueueZoneDwell"
+  ],
+  "order": 0,
+  "origin": "derived",
+  "visibilityScope": null,
+  "subject": "transport-zone-bases",
+  "primarySubject": "H_TransportZoneBases",
+  "sourceRecord": "H_TransportZoneBases",
+  "backendOwner": "core",
+  "homes": [
+   "core"
+  ],
+  "surfaceKey": "definitions.catalog.transport-zone-bases",
+  "displayName": "Transport Zone Bases",
+  "domainFamily": "Definition",
+  "layerScope": "catalog",
+  "shellRegion": "lower-sidebar",
+  "menuGroup": "Definitions",
+  "menuNodeType": "end",
+  "route": "/definitions/catalog/transport-zone-bases",
+  "archetype": "compact-catalog",
+  "pageWorthinessBasis": "S3-7 writable catalog referenced by a surface"
+ },
  "definitions.customers": {
   "exceptionStatus": "default",
   "menuSubgroup": null,
@@ -180,8 +212,7 @@
    "H_DistributorCVOs",
    "H_Permits",
    "H_ServiceRequests",
-   "H_ServiceTransacts",
-   "H_TransportFareAuthorities"
+   "H_ServiceTransacts"
   ],
   "embeddedSubjects": [
    "_ActivitySessions",
@@ -191,8 +222,7 @@
    "distributor-cvos",
    "permits",
    "service-requests",
-   "service-transacts",
-   "transport-fare-authorities"
+   "service-transacts"
   ],
   "order": 0,
   "origin": "derived",
@@ -228,8 +258,7 @@
    "H_Permits",
    "H_ServiceRequests",
    "H_ServiceTransacts",
-   "H_TransportDistributorCustomers",
-   "H_TransportFareAuthorities"
+   "H_TransportDistributorCustomers"
   ],
   "embeddedSubjects": [
    "_ActivitySessions",
@@ -240,8 +269,7 @@
    "permits",
    "service-requests",
    "service-transacts",
-   "transport-distributor-customers",
-   "transport-fare-authorities"
+   "transport-distributor-customers"
   ],
   "order": 0,
   "origin": "derived",
@@ -319,8 +347,7 @@
    "H_HUBDistributors",
    "H_Permits",
    "H_ServiceRequests",
-   "H_ServiceTransacts",
-   "H_TransportFareAuthorities"
+   "H_ServiceTransacts"
   ],
   "embeddedSubjects": [
    "_ActivitySessions",
@@ -328,8 +355,7 @@
    "hubdistributors",
    "permits",
    "service-requests",
-   "service-transacts",
-   "transport-fare-authorities"
+   "service-transacts"
   ],
   "order": 0,
   "origin": "derived",
@@ -865,6 +891,38 @@
   "route": "/transport/transport-batches",
   "archetype": "production-workbench",
   "pageWorthinessBasis": "S3-5 declared container"
+ },
+ "transport.transport-fare-authorities": {
+  "exceptionStatus": "default",
+  "menuSubgroup": null,
+  "embeddedChildren": [
+   "H_TransportFareBaseInclusions",
+   "H_TransportFareCalculations"
+  ],
+  "embeddedSubjects": [
+   "transport-fare-base-inclusions",
+   "transport-fare-calculations"
+  ],
+  "order": 0,
+  "origin": "derived",
+  "visibilityScope": null,
+  "subject": "transport-fare-authorities",
+  "primarySubject": "H_TransportFareAuthorities",
+  "sourceRecord": "H_TransportFareAuthorities",
+  "backendOwner": "core",
+  "homes": [
+   "core"
+  ],
+  "surfaceKey": "transport.transport-fare-authorities",
+  "displayName": "Transport Fare Authorities",
+  "domainFamily": "Production",
+  "layerScope": "action",
+  "shellRegion": "upper-sidebar",
+  "menuGroup": "Transport",
+  "menuNodeType": "direct",
+  "route": "/transport/transport-fare-authorities",
+  "archetype": "production-workbench",
+  "pageWorthinessBasis": "S3-5 writable multi-act record of the Action"
  },
  "transport.transport-req-deliveries": {
   "exceptionStatus": "default",

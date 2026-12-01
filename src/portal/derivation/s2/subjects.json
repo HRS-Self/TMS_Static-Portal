@@ -2052,6 +2052,17 @@
   "master": null,
   "lead": "core",
   "ownership": "system",
+  "writable": {
+   "core": [
+    "Set"
+   ],
+   "gd": [
+    "Set"
+   ],
+   "ntf": [
+    "Set"
+   ]
+  },
   "references": [],
   "sources": {
    "core": {
@@ -2065,7 +2076,10 @@
     "keywords": {
      "act": "ActENUM",
      "deleted": "RecordDeleted"
-    }
+    },
+    "apiWrites": [
+     "Set"
+    ]
    },
    "gd": {
     "home": "provincial",
@@ -2078,7 +2092,10 @@
     "keywords": {
      "act": "ActENUM",
      "deleted": "RecordDeleted"
-    }
+    },
+    "apiWrites": [
+     "Set"
+    ]
    },
    "ntf": {
     "home": "provincial",
@@ -2091,7 +2108,10 @@
     "keywords": {
      "act": "ActENUM",
      "deleted": "RecordDeleted"
-    }
+    },
+    "apiWrites": [
+     "Set"
+    ]
    }
   }
  },
@@ -2212,13 +2232,19 @@
   "ownership": "system",
   "writable": {
    "core": [
-    "Set"
+    "Assign",
+    "Set",
+    "Unassign"
    ],
    "gd": [
-    "Set"
+    "Assign",
+    "Set",
+    "Unassign"
    ],
    "ntf": [
-    "Set"
+    "Assign",
+    "Set",
+    "Unassign"
    ]
   },
   "references": [
@@ -2241,7 +2267,9 @@
      "deleted": "RecordDeleted"
     },
     "apiWrites": [
-     "Set"
+     "Assign",
+     "Set",
+     "Unassign"
     ]
    },
    "gd": {
@@ -2259,7 +2287,9 @@
      "deleted": "RecordDeleted"
     },
     "apiWrites": [
-     "Set"
+     "Assign",
+     "Set",
+     "Unassign"
     ]
    },
    "ntf": {
@@ -2277,7 +2307,9 @@
      "deleted": "RecordDeleted"
     },
     "apiWrites": [
-     "Set"
+     "Assign",
+     "Set",
+     "Unassign"
     ]
    }
   }
@@ -2343,7 +2375,6 @@
   "identityLevel": "legal",
   "writable": {
    "gd": [
-    "Create",
     "Set"
    ]
   },
@@ -2360,10 +2391,7 @@
     "owners": [],
     "keywords": {
      "deleted": "RecordDeleted"
-    },
-    "apiWrites": [
-     "Create"
-    ]
+    }
    },
    "gd": {
     "home": "master",
@@ -2381,7 +2409,6 @@
      "H_AAA_EntityProfileLog"
     ],
     "apiWrites": [
-     "Create",
      "Set"
     ]
    },
@@ -2396,10 +2423,7 @@
     "owners": [],
     "keywords": {
      "deleted": "RecordDeleted"
-    },
-    "apiWrites": [
-     "Create"
-    ]
+    }
    }
   }
  },
@@ -2585,13 +2609,16 @@
   "ownership": "identity-owned",
   "writable": {
    "core": [
-    "Assign"
+    "Assign",
+    "Subscribe"
    ],
    "gd": [
-    "Assign"
+    "Assign",
+    "Subscribe"
    ],
    "ntf": [
-    "Assign"
+    "Assign",
+    "Subscribe"
    ]
   },
   "references": [
@@ -2623,7 +2650,8 @@
      "scenario": "ScenarioId"
     },
     "apiWrites": [
-     "Assign"
+     "Assign",
+     "Subscribe"
     ]
    },
    "gd": {
@@ -2650,7 +2678,8 @@
      "scenario": "ScenarioId"
     },
     "apiWrites": [
-     "Assign"
+     "Assign",
+     "Subscribe"
     ]
    },
    "ntf": {
@@ -2677,7 +2706,8 @@
      "scenario": "ScenarioId"
     },
     "apiWrites": [
-     "Assign"
+     "Assign",
+     "Subscribe"
     ]
    }
   }
@@ -2841,12 +2871,18 @@
   "ownership": "system",
   "writable": {
    "core": [
+    "Create-full",
+    "Onboard",
     "Set"
    ],
    "gd": [
+    "Create-full",
+    "Onboard",
     "Set"
    ],
    "ntf": [
+    "Create-full",
+    "Onboard",
     "Set"
    ]
   },
@@ -2868,6 +2904,8 @@
      "deleted": "RecordDeleted"
     },
     "apiWrites": [
+     "Create-full",
+     "Onboard",
      "Set"
     ]
    },
@@ -2885,6 +2923,8 @@
      "deleted": "RecordDeleted"
     },
     "apiWrites": [
+     "Create-full",
+     "Onboard",
      "Set"
     ]
    },
@@ -2902,6 +2942,8 @@
      "deleted": "RecordDeleted"
     },
     "apiWrites": [
+     "Create-full",
+     "Onboard",
      "Set"
     ]
    }
@@ -3351,6 +3393,11 @@
   "master": null,
   "lead": "core",
   "ownership": "act-owned",
+  "writable": {
+   "core": [
+    "Set"
+   ]
+  },
   "references": [
    "aaa.entity-profile",
    "aaa.scenarios",
@@ -3403,7 +3450,10 @@
      "act": "ActENUM",
      "deleted": "RecordDeleted",
      "scenario": "ScenarioId"
-    }
+    },
+    "apiWrites": [
+     "Set"
+    ]
    }
   }
  },
@@ -3421,6 +3471,9 @@
     "Set"
    ],
    "gd": [
+    "Set"
+   ],
+   "ntf": [
     "Set"
    ]
   },
@@ -3466,7 +3519,10 @@
     "owners": [],
     "keywords": {
      "deleted": "RecordDeleted"
-    }
+    },
+    "apiWrites": [
+     "Set"
+    ]
    }
   }
  },
@@ -3532,6 +3588,9 @@
   "ownership": "act-owned",
   "writable": {
    "core": [
+    "Set"
+   ],
+   "gd": [
     "Set"
    ]
   },
@@ -3628,7 +3687,10 @@
      "deleted": "RecordDeleted",
      "scenario": "ScenarioId",
      "skip": "SkipsRowScoping"
-    }
+    },
+    "apiWrites": [
+     "Set"
+    ]
    }
   }
  },
@@ -3926,6 +3988,7 @@
   "ownership": "relation",
   "writable": {
    "gd": [
+    "Assign",
     "Set",
     "Unassign"
    ]
@@ -4047,6 +4110,7 @@
      "scheduled": true
     },
     "apiWrites": [
+     "Assign",
      "Set",
      "Unassign"
     ]
@@ -6262,11 +6326,6 @@
   "master": null,
   "lead": "ntf",
   "ownership": "identity-owned",
-  "writable": {
-   "ntf": [
-    "Set"
-   ]
-  },
   "references": [
    "aaa.entity-profile",
    "aaa.user-info",
@@ -6301,10 +6360,7 @@
     ],
     "keywords": {
      "deleted": "RecordDeleted"
-    },
-    "apiWrites": [
-     "Set"
-    ]
+    }
    }
   }
  },
@@ -6319,7 +6375,7 @@
   "ownership": "catalog",
   "writable": {
    "ntf": [
-    "Set"
+    "Submit"
    ]
   },
   "references": [],
@@ -6336,7 +6392,7 @@
      "deleted": "RecordDeleted"
     },
     "apiWrites": [
-     "Set"
+     "Submit"
     ]
    }
   }
@@ -7189,6 +7245,11 @@
   "master": null,
   "lead": "core",
   "ownership": "catalog",
+  "writable": {
+   "core": [
+    "Set"
+   ]
+  },
   "references": [],
   "sources": {
    "core": {
@@ -7201,7 +7262,10 @@
     "owners": [],
     "keywords": {
      "deleted": "RecordDeleted"
-    }
+    },
+    "apiWrites": [
+     "Set"
+    ]
    }
   }
  },
@@ -7214,6 +7278,11 @@
   "master": null,
   "lead": "core",
   "ownership": "child",
+  "writable": {
+   "core": [
+    "Set"
+   ]
+  },
   "references": [
    "actor-services",
    "transport-geo-fence-bases"
@@ -7235,7 +7304,10 @@
     ],
     "keywords": {
      "deleted": "RecordDeleted"
-    }
+    },
+    "apiWrites": [
+     "Set"
+    ]
    }
   }
  },
@@ -7248,6 +7320,12 @@
   "master": null,
   "lead": "core",
   "ownership": "identity-owned",
+  "writable": {
+   "core": [
+    "Set",
+    "SetCredentials"
+   ]
+  },
   "references": [
    "aaa.entity-profile"
   ],
@@ -7270,7 +7348,11 @@
       "guaranteed": true
      }
     ],
-    "keywords": {}
+    "keywords": {},
+    "apiWrites": [
+     "Set",
+     "SetCredentials"
+    ]
    }
   }
  },
@@ -8019,6 +8101,11 @@
   "master": null,
   "lead": "core",
   "ownership": "multi-act",
+  "writable": {
+   "core": [
+    "Set"
+   ]
+  },
   "references": [
    "cvos",
    "distributors",
@@ -8060,7 +8147,10 @@
       "guaranteed": true
      }
     ],
-    "keywords": {}
+    "keywords": {},
+    "apiWrites": [
+     "Set"
+    ]
    }
   }
  },
@@ -8073,6 +8163,11 @@
   "master": null,
   "lead": "core",
   "ownership": "child",
+  "writable": {
+   "core": [
+    "Set"
+   ]
+  },
   "references": [
    "transport-fare-authorities"
   ],
@@ -8092,7 +8187,10 @@
     ],
     "keywords": {
      "deleted": "RecordDeleted"
-    }
+    },
+    "apiWrites": [
+     "Set"
+    ]
    }
   }
  },
@@ -8145,6 +8243,11 @@
   "master": null,
   "lead": "core",
   "ownership": "child",
+  "writable": {
+   "core": [
+    "Set"
+   ]
+  },
   "references": [
    "transport-fare-calculations",
    "transport-zone-bases"
@@ -8164,7 +8267,10 @@
     "parents": [
      "transport-fare-calculations"
     ],
-    "keywords": {}
+    "keywords": {},
+    "apiWrites": [
+     "Set"
+    ]
    }
   }
  },
@@ -8615,6 +8721,7 @@
   "ownership": "multi-act",
   "writable": {
    "core": [
+    "Register",
     "Set"
    ]
   },
@@ -8701,6 +8808,7 @@
      "H_TransportReqRidesLog"
     ],
     "apiWrites": [
+     "Register",
      "Set"
     ]
    }
@@ -8903,6 +9011,11 @@
   "master": null,
   "lead": "core",
   "ownership": "catalog",
+  "writable": {
+   "core": [
+    "Set"
+   ]
+  },
   "references": [],
   "sources": {
    "core": {
@@ -8915,7 +9028,10 @@
     "owners": [],
     "keywords": {
      "deleted": "RecordDeleted"
-    }
+    },
+    "apiWrites": [
+     "Set"
+    ]
    }
   }
  },
@@ -8928,6 +9044,11 @@
   "master": null,
   "lead": "core",
   "ownership": "catalog",
+  "writable": {
+   "core": [
+    "Set"
+   ]
+  },
   "references": [
    "transport-geo-fence-bases",
    "transport-zone-bases"
@@ -8946,7 +9067,10 @@
     "owners": [],
     "keywords": {
      "deleted": "RecordDeleted"
-    }
+    },
+    "apiWrites": [
+     "Set"
+    ]
    }
   }
  },

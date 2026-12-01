@@ -1,5 +1,40 @@
 [
   {
+    "id": 301299170001,
+    "url": "/api/v5-m1/aaa.actor.playmates/Get",
+    "resource": "aaa.actor.playmates",
+    "action": "Get",
+    "kind": "read"
+  },
+  {
+    "id": 301100290101,
+    "url": "/api/v5-m1/aaa.acts/Get",
+    "resource": "aaa.acts",
+    "action": "Get",
+    "kind": "read"
+  },
+  {
+    "id": 301299130001,
+    "url": "/api/v5-m1/aaa.acts/Set",
+    "resource": "aaa.acts",
+    "action": "Set",
+    "kind": "write"
+  },
+  {
+    "id": 301399010101,
+    "url": "/api/v5-m1/aaa.allowed-act-permissions/Get",
+    "resource": "aaa.allowed-act-permissions",
+    "action": "Get",
+    "kind": "read"
+  },
+  {
+    "id": 301299180001,
+    "url": "/api/v5-m1/aaa.app-type-permissions/Assign",
+    "resource": "aaa.app-type-permissions",
+    "action": "Assign",
+    "kind": "write"
+  },
+  {
     "id": 301100110501,
     "url": "/api/v5-m1/aaa.app-type-permissions/Set",
     "resource": "aaa.app-type-permissions",
@@ -7,10 +42,10 @@
     "kind": "write"
   },
   {
-    "id": 301200070001,
-    "url": "/api/v5-m1/aaa.entity-profile/Create",
-    "resource": "aaa.entity-profile",
-    "action": "Create",
+    "id": 301299190001,
+    "url": "/api/v5-m1/aaa.app-type-permissions/Unassign",
+    "resource": "aaa.app-type-permissions",
+    "action": "Unassign",
     "kind": "write"
   },
   {
@@ -21,14 +56,14 @@
     "kind": "read"
   },
   {
-    "id": 301200020001,
+    "id": 301299020001,
     "url": "/api/v5-m1/aaa.entity-role-permissions/Assign",
     "resource": "aaa.entity-role-permissions",
     "action": "Assign",
     "kind": "write"
   },
   {
-    "id": 301200080001,
+    "id": 301299080001,
     "url": "/api/v5-m1/aaa.entity-role-permissions/Assign-unassign",
     "resource": "aaa.entity-role-permissions",
     "action": "Assign-unassign",
@@ -42,7 +77,7 @@
     "kind": "write"
   },
   {
-    "id": 301200030001,
+    "id": 301299030001,
     "url": "/api/v5-m1/aaa.entity-role-permissions/Unassign",
     "resource": "aaa.entity-role-permissions",
     "action": "Unassign",
@@ -63,28 +98,63 @@
     "kind": "write"
   },
   {
-    "id": 301200060001,
+    "id": 301299090001,
+    "url": "/api/v5-m1/aaa.entity-roles/Set",
+    "resource": "aaa.entity-roles",
+    "action": "Set",
+    "kind": "write"
+  },
+  {
+    "id": 301299060001,
     "url": "/api/v5-m1/aaa.entity-scenarios/Assign",
     "resource": "aaa.entity-scenarios",
     "action": "Assign",
     "kind": "write"
   },
   {
-    "id": 301200050001,
+    "id": 301299120001,
+    "url": "/api/v5-m1/aaa.entity-scenarios/Subscribe",
+    "resource": "aaa.entity-scenarios",
+    "action": "Subscribe",
+    "kind": "write"
+  },
+  {
+    "id": 301399030101,
+    "url": "/api/v5-m1/aaa.identified-user-profile/Get",
+    "resource": "aaa.identified-user-profile",
+    "action": "Get",
+    "kind": "read"
+  },
+  {
+    "id": 301299100001,
+    "url": "/api/v5-m1/aaa.scenarios/Create-full",
+    "resource": "aaa.scenarios",
+    "action": "Create-full",
+    "kind": "write"
+  },
+  {
+    "id": 301299110001,
+    "url": "/api/v5-m1/aaa.scenarios/Onboard",
+    "resource": "aaa.scenarios",
+    "action": "Onboard",
+    "kind": "write"
+  },
+  {
+    "id": 301299050001,
     "url": "/api/v5-m1/aaa.scenarios/Set",
     "resource": "aaa.scenarios",
     "action": "Set",
     "kind": "write"
   },
   {
-    "id": 301100215101,
+    "id": 301299150001,
     "url": "/api/v5-m1/aaa.user-app-settings/Get",
     "resource": "aaa.user-app-settings",
     "action": "Get",
     "kind": "read"
   },
   {
-    "id": 301100215501,
+    "id": 301299160001,
     "url": "/api/v5-m1/aaa.user-app-settings/Set",
     "resource": "aaa.user-app-settings",
     "action": "Set",
@@ -98,14 +168,14 @@
     "kind": "read"
   },
   {
-    "id": 301200010001,
+    "id": 301299010001,
     "url": "/api/v5-m1/aaa.user-entity-roles/Create",
     "resource": "aaa.user-entity-roles",
     "action": "Create",
     "kind": "write"
   },
   {
-    "id": 301200040001,
+    "id": 301299040001,
     "url": "/api/v5-m1/aaa.user-entity-roles/Delete",
     "resource": "aaa.user-entity-roles",
     "action": "Delete",
@@ -133,58 +203,58 @@
     "kind": "read"
   },
   {
-    "id": 300100130101,
-    "url": "/api/v5-m1/aaa.user-permission-check/Get",
-    "resource": "aaa.user-permission-check",
+    "id": 301100280101,
+    "url": "/api/v5-m1/app-configs/Get",
+    "resource": "app-configs",
     "action": "Get",
     "kind": "read"
   },
   {
-    "id": 301100220101,
-    "url": "/api/v5-m1/aaa.user-profile/Get",
-    "resource": "aaa.user-profile",
-    "action": "Get",
-    "kind": "read"
+    "id": 301100280501,
+    "url": "/api/v5-m1/app-configs/Set",
+    "resource": "app-configs",
+    "action": "Set",
+    "kind": "write"
   },
   {
     "id": 300100010101,
-    "url": "/api/v5-m1/actor-versions/Get",
-    "resource": "actor-versions",
+    "url": "/api/v5-m1/dp.actor-components/Get",
+    "resource": "dp.actor-components",
     "action": "Get",
     "kind": "read"
   },
   {
     "id": 300100010501,
-    "url": "/api/v5-m1/actor-versions/Set",
-    "resource": "actor-versions",
+    "url": "/api/v5-m1/dp.actor-components/Set",
+    "resource": "dp.actor-components",
     "action": "Set",
     "kind": "write"
   },
   {
     "id": 300100030101,
-    "url": "/api/v5-m1/component-children/Get",
-    "resource": "component-children",
+    "url": "/api/v5-m1/dp.component-children/Get",
+    "resource": "dp.component-children",
     "action": "Get",
     "kind": "read"
   },
   {
     "id": 300100030501,
-    "url": "/api/v5-m1/component-children/Set",
-    "resource": "component-children",
+    "url": "/api/v5-m1/dp.component-children/Set",
+    "resource": "dp.component-children",
     "action": "Set",
     "kind": "write"
   },
   {
     "id": 300100020101,
-    "url": "/api/v5-m1/components-bases/Get",
-    "resource": "components-bases",
+    "url": "/api/v5-m1/dp.components/Get",
+    "resource": "dp.components",
     "action": "Get",
     "kind": "read"
   },
   {
     "id": 300100020501,
-    "url": "/api/v5-m1/components-bases/Set",
-    "resource": "components-bases",
+    "url": "/api/v5-m1/dp.components/Set",
+    "resource": "dp.components",
     "action": "Set",
     "kind": "write"
   },
@@ -259,13 +329,6 @@
     "kind": "read"
   },
   {
-    "id": 301100030501,
-    "url": "/api/v5-m1/notification-queue/Set",
-    "resource": "notification-queue",
-    "action": "Set",
-    "kind": "write"
-  },
-  {
     "id": 301100010101,
     "url": "/api/v5-m1/notification-requests/Get",
     "resource": "notification-requests",
@@ -273,10 +336,10 @@
     "kind": "read"
   },
   {
-    "id": 301100010501,
-    "url": "/api/v5-m1/notification-requests/Set",
+    "id": 301200010001,
+    "url": "/api/v5-m1/notification-requests/Submit",
     "resource": "notification-requests",
-    "action": "Set",
+    "action": "Submit",
     "kind": "write"
   },
   {
@@ -309,8 +372,8 @@
   },
   {
     "id": 301300020101,
-    "url": "/api/v5-m1/user-notification-settings-with-user-record-key/Get",
-    "resource": "user-notification-settings-with-user-record-key",
+    "url": "/api/v5-m1/user-notification-settings-keyed/Get",
+    "resource": "user-notification-settings-keyed",
     "action": "Get",
     "kind": "read"
   },

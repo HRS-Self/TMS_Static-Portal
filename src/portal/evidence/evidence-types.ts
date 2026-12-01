@@ -70,6 +70,8 @@ export interface ApiEndpointEvidence {
 export interface ApiSourceManifest {
   source: string;
   baseUrl: string;
+  /** The app client the list was fetched as (Basic auth), or null when none was registered. */
+  client: string | null;
   sha256: string | null;
   capturedAt: string;
   endpointCount: number;

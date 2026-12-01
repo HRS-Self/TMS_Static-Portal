@@ -32,6 +32,12 @@
    "key": "transport.transport-batches"
   },
   {
+   "name": "Transport Fare Authorities",
+   "route": "/transport/transport-fare-authorities",
+   "node": "direct",
+   "key": "transport.transport-fare-authorities"
+  },
+  {
    "name": "Transport Req Deliveries",
    "route": "/transport/transport-req-deliveries",
    "node": "direct",
@@ -107,6 +113,13 @@
      "name": "Requests & Approvals",
      "route": "/definitions/requests",
      "key": "definitions.requests"
+    }
+   ],
+   "Catalog": [
+    {
+     "name": "Transport Zone Bases",
+     "route": "/definitions/catalog/transport-zone-bases",
+     "key": "definitions.catalog.transport-zone-bases"
     }
    ]
   },
