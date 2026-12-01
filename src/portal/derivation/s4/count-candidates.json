@@ -187,25 +187,6 @@
       "approved": false
     }
   ],
-  "system.aaa.app-permissions": [
-    {
-      "area": "AppTypePermissions",
-      "subject": "aaa.app-type-permissions",
-      "approved": false
-    }
-  ],
-  "system.aaa.app-types": [
-    {
-      "area": "AppClients",
-      "subject": "aaa.app-clients",
-      "approved": false
-    },
-    {
-      "area": "Permissions",
-      "subject": "aaa.app-type-permissions",
-      "approved": false
-    }
-  ],
   "system.aaa.entity-roles": [
     {
       "area": "Permissions",

@@ -807,30 +807,6 @@
     "viewCode": null,
     "parentFk": "VehicleId"
   },
-  "system.aaa.app-permissions::AppTypePermissions": {
-    "kind": "child",
-    "junctionSubject": "aaa.app-type-permissions",
-    "junctionTable": "H_AAA_AppTypePermissions",
-    "backend": "core",
-    "viewCode": "User.AaaAppTypePermissions.Get",
-    "parentFk": "AppPermissionCodeUri"
-  },
-  "system.aaa.app-types::AppClients": {
-    "kind": "child",
-    "junctionSubject": "aaa.app-clients",
-    "junctionTable": "H_AAA_AppClients",
-    "backend": "core",
-    "viewCode": "User.AaaAppClients.Get",
-    "parentFk": "AppTypeId"
-  },
-  "system.aaa.app-types::Permissions": {
-    "kind": "child",
-    "junctionSubject": "aaa.app-type-permissions",
-    "junctionTable": "H_AAA_AppTypePermissions",
-    "backend": "core",
-    "viewCode": "User.AaaAppTypePermissions.Get",
-    "parentFk": "AppTypeId"
-  },
   "system.aaa.entity-roles::Permissions": {
     "kind": "child",
     "junctionSubject": "aaa.entity-role-permissions",

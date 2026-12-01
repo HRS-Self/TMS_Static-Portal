@@ -675,7 +675,7 @@ HISTORY TABLES (5)
   H_TransportReqDeliveriesLog → H_TransportReqDeliveries (TransportReqDeliveryId → Id)
   H_TransportReqRidesLog → H_TransportReqRides (TransportReqRideId → Id)
 
-VIEWS (169)
+VIEWS (233)
   H_AAA_EntityProfile: rule
   Vi_BK_AAA_AllowedActPermissions: rule
   Vi_BK_AAA_AppPermissionCheck: dead
@@ -845,6 +845,70 @@ VIEWS (169)
   Vi_DPC_TransportTrackingDetail_OLD: rule
   Vi_DPC_UserEntityRoleDetail: rule
   Vi_DPC_UserInfoSummary: rule
+  Vi_SPC_ActionConfigBaseActorConfigs: rule
+  Vi_SPC_ActionConfigBaseGlobalConfigs: unscoped
+  Vi_SPC_BatchListSummary: rule
+  Vi_SPC_BatchProfile: rule
+  Vi_SPC_CustomerContact: rule
+  Vi_SPC_CustomerDistributors: rule
+  Vi_SPC_CustomerListSummary: rule
+  Vi_SPC_CustomerMasterGoods: rule
+  Vi_SPC_CustomerProfile: rule
+  Vi_SPC_CustomerServiceRequests: rule
+  Vi_SPC_CVOServiceRequests: rule
+  Vi_SPC_CVOServiceTransacts: rule
+  Vi_SPC_DistributorCustomers: rule
+  Vi_SPC_DistributorServiceRequests: rule
+  Vi_SPC_DistributorServiceTransacts: rule
+  Vi_SPC_DriverServiceRequests: rule
+  Vi_SPC_DriverServiceTransacts: rule
+  Vi_SPC_EntityActorServices: rule
+  Vi_SPC_EntityContact: rule
+  Vi_SPC_EntityProviderCustomers: rule
+  Vi_SPC_EntityRolePermissions: rule
+  Vi_SPC_EntityRoleUserEntityRoles: rule
+  Vi_SPC_EntityServiceProviderAccounts: rule
+  Vi_SPC_EntityStoredValueAccounts: rule
+  Vi_SPC_FareAuthorityFareCalculations: rule
+  Vi_SPC_FareAuthorityListSummary: rule
+  Vi_SPC_FareAuthorityProfile: rule
+  Vi_SPC_HUBServiceRequests: rule
+  Vi_SPC_HUBServiceTransacts: rule
+  Vi_SPC_PaymentAccountAccountTransactions: rule
+  Vi_SPC_PaymentAccountGuestTransactionDetails: rule
+  Vi_SPC_PaymentAccountGuestTransactions: rule
+  Vi_SPC_PaymentAccountListSummary: rule
+  Vi_SPC_PaymentAccountProfile: rule
+  Vi_SPC_PaymentAccountProviderCustomers: rule
+  Vi_SPC_PaymentAccountScenarios: rule
+  Vi_SPC_PaymentAccountStoredValueAccounts: rule
+  Vi_SPC_PermissionEntityRolePermissions: rule
+  Vi_SPC_ReqDeliveryAddons: rule
+  Vi_SPC_ReqDeliveryCustomerMasterGoods: rule
+  Vi_SPC_ReqDeliveryListSummary: rule
+  Vi_SPC_ReqDeliveryProfile: rule
+  Vi_SPC_ReqRideAddons: rule
+  Vi_SPC_ReqRideCustomerContacts: rule
+  Vi_SPC_ReqRideListSummary: rule
+  Vi_SPC_ReqRideProfile: rule
+  Vi_SPC_ScenarioDataMap: rule
+  Vi_SPC_ScenarioEntityScenarios: rule
+  Vi_SPC_ScenarioListSummary: rule
+  Vi_SPC_ScenarioPaymentAccounts: rule
+  Vi_SPC_ScenarioProfile: rule
+  Vi_SPC_TransactAccountTransactions: rule
+  Vi_SPC_TransactListSummary: rule
+  Vi_SPC_TransactProfile: rule
+  Vi_SPC_TransactServiceTransacts: rule
+  Vi_SPC_UserActorConfigs: rule
+  Vi_SPC_UserActorServices: rule
+  Vi_SPC_UserAppSettings: rule
+  Vi_SPC_UserContact: rule
+  Vi_SPC_UserProviderCustomers: rule
+  Vi_SPC_UserStoredValueAccounts: rule
+  Vi_SPC_VehicleActorServices: rule
+  Vi_SPC_VehicleServiceRequests: rule
+  Vi_SPC_VehicleServiceTransacts: rule
 
 WARNINGS (5)
   AALVA_CHECK_UNRECOGNISED: H_TransportFareCalculations: CHECK chk_transportfarecalculations_price_by_type tests several columns with IS NOT NULL but has no known form: (((`CalculationType` = 1) and (`Price` is not null) and (`UnitAmount` is null) and (`CalculationUnit` is null)) or ((`CalculationType` = 2) and (`UnitAmount` is not null) and (`CalculationUnit` is not null) and (`Price` is null)) or ((`CalculationType` in (3,4)) and (`Price` is null) and (`UnitAmount` is null)))

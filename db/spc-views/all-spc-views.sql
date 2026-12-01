@@ -174,14 +174,12 @@ SELECT
   j.ModifiedAt_UTC,
   j.ModifiedBy,
   j.RecordDeleted,
-  h0.Title AS AppClientTitle,
   h1.Firstname_fsx,
   h1.Lastname_fsx,
   h1.Username,
   h1.Email_fsx,
   h1.CellPhone_fsx
 FROM H_AAA_UserAppSettings j
-  LEFT JOIN H_AAA_AppClients h0 ON h0.Id = j.AppClientId
   LEFT JOIN H_AAA_Synced_UserInfo h1 ON h1.Id = j.UserId
 WHERE j.RecordDeleted IS NOT TRUE;
 
@@ -1019,65 +1017,6 @@ FROM H_ServiceTransacts j
   LEFT JOIN H_AAA_Synced_EntityProfile h1e ON h1e.Id = h1.EntityId
   LEFT JOIN H_Synced_HUBs h4 ON h4.Id = j.HUBId
   LEFT JOIN H_AAA_Synced_EntityProfile h4e ON h4e.Id = h4.EntityId
-WHERE j.RecordDeleted IS NOT TRUE;
-
--- ===== system.aaa.app-permissions (aaa.app-permissions) [system-admin] =====
-DROP VIEW IF EXISTS Vi_SPC_AppPermissionAppTypePermissions;
-CREATE OR REPLACE VIEW Vi_SPC_AppPermissionAppTypePermissions AS
-SELECT
-  j.Id,
-  j.AppTypeId,
-  j.AppPermissionCodeUri,
-  j.Signature,
-  j.CreatedAt_UTC,
-  j.CreatedBy,
-  j.ModifiedAt_UTC,
-  j.ModifiedBy,
-  j.RecordDeleted,
-  h0.Title AS AppPermissionCodeUriTitle,
-  h1.Title AS AppTypeTitle
-FROM H_AAA_AppTypePermissions j
-  LEFT JOIN H_AAA_AppPermissions h0 ON h0.CodeUri = j.AppPermissionCodeUri
-  LEFT JOIN H_AAA_AppTypes h1 ON h1.Id = j.AppTypeId
-WHERE j.RecordDeleted IS NOT TRUE;
-
--- ===== system.aaa.app-types (aaa.app-types) [system-admin] =====
-DROP VIEW IF EXISTS Vi_SPC_AppTypeAppClients;
-CREATE OR REPLACE VIEW Vi_SPC_AppTypeAppClients AS
-SELECT
-  j.Id,
-  j.Title,
-  j.ClientId,
-  j.AppTypeId,
-  j.IsActive,
-  j.TimeZone,
-  j.CreatedAt_UTC,
-  j.CreatedBy,
-  j.ModifiedAt_UTC,
-  j.ModifiedBy,
-  j.RecordDeleted,
-  h0.Title AS AppTypeTitle
-FROM H_AAA_AppClients j
-  LEFT JOIN H_AAA_AppTypes h0 ON h0.Id = j.AppTypeId
-WHERE j.RecordDeleted IS NOT TRUE;
-
-DROP VIEW IF EXISTS Vi_SPC_AppTypePermissions;
-CREATE OR REPLACE VIEW Vi_SPC_AppTypePermissions AS
-SELECT
-  j.Id,
-  j.AppTypeId,
-  j.AppPermissionCodeUri,
-  j.Signature,
-  j.CreatedAt_UTC,
-  j.CreatedBy,
-  j.ModifiedAt_UTC,
-  j.ModifiedBy,
-  j.RecordDeleted,
-  h0.Title AS AppPermissionCodeUriTitle,
-  h1.Title AS AppTypeTitle
-FROM H_AAA_AppTypePermissions j
-  LEFT JOIN H_AAA_AppPermissions h0 ON h0.CodeUri = j.AppPermissionCodeUri
-  LEFT JOIN H_AAA_AppTypes h1 ON h1.Id = j.AppTypeId
 WHERE j.RecordDeleted IS NOT TRUE;
 
 -- ===== system.aaa.entity-roles (aaa.entity-roles) [system-admin] =====

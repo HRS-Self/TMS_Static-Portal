@@ -1,10 +1,10 @@
 {
-  "views": 111,
-  "passthrough": 24,
+  "views": 108,
+  "passthrough": 20,
   "helpers": 0,
   "authored": 1,
   "viewsByBackend": {
-    "core": 67,
+    "core": 64,
     "gd": 40,
     "ntf": 5
   },
@@ -32,6 +32,48 @@
         "no column H_Permits.IssuedDate_UTC in gd",
         "uses the invalid helper Vi_SPC_PermitLatestStatus"
       ]
+    },
+    {
+      "kind": "auth-gate-read",
+      "surfaceKey": "system.aaa.app-permissions",
+      "view": "Vi_SPC_AppPermissionListSummary",
+      "table": "H_AAA_AppPermissions"
+    },
+    {
+      "kind": "auth-gate-read",
+      "surfaceKey": "system.aaa.app-permissions",
+      "view": "Vi_SPC_AppPermissionProfile",
+      "table": "H_AAA_AppPermissions"
+    },
+    {
+      "kind": "auth-gate-read",
+      "surfaceKey": "system.aaa.app-permissions",
+      "view": "Vi_SPC_AppPermissionAppTypePermissions",
+      "table": "H_AAA_AppTypePermissions"
+    },
+    {
+      "kind": "auth-gate-read",
+      "surfaceKey": "system.aaa.app-types",
+      "view": "Vi_SPC_AppTypeListSummary",
+      "table": "H_AAA_AppTypes"
+    },
+    {
+      "kind": "auth-gate-read",
+      "surfaceKey": "system.aaa.app-types",
+      "view": "Vi_SPC_AppTypeProfile",
+      "table": "H_AAA_AppTypes"
+    },
+    {
+      "kind": "auth-gate-read",
+      "surfaceKey": "system.aaa.app-types",
+      "view": "Vi_SPC_AppTypeAppClients",
+      "table": "H_AAA_AppClients"
+    },
+    {
+      "kind": "auth-gate-read",
+      "surfaceKey": "system.aaa.app-types",
+      "view": "Vi_SPC_AppTypePermissions",
+      "table": "H_AAA_AppTypePermissions"
     }
   ]
 }

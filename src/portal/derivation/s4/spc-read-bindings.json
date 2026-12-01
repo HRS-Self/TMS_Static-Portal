@@ -226,34 +226,18 @@
   "system.aaa.app-permissions": {
     "kind": "list",
     "backend": "core",
-    "dataSourceType": "table",
-    "dataSourceValue": "H_AAA_AppPermissions",
-    "columns": [
-      "Id",
-      "Title",
-      "CodeUri",
-      "CreatedAt_UTC",
-      "CreatedBy",
-      "ModifiedAt_UTC",
-      "ModifiedBy",
-      "RecordDeleted"
-    ]
+    "dataSourceType": null,
+    "dataSourceValue": null,
+    "dead": true,
+    "columns": []
   },
   "system.aaa.app-types": {
     "kind": "list",
     "backend": "core",
-    "dataSourceType": "table",
-    "dataSourceValue": "H_AAA_AppTypes",
-    "columns": [
-      "Id",
-      "Code",
-      "Title",
-      "CreatedAt_UTC",
-      "CreatedBy",
-      "ModifiedAt_UTC",
-      "ModifiedBy",
-      "RecordDeleted"
-    ]
+    "dataSourceType": null,
+    "dataSourceValue": null,
+    "dead": true,
+    "columns": []
   },
   "system.aaa.entity-roles": {
     "kind": "list",

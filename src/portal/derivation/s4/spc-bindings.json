@@ -91,124 +91,58 @@
   "Vi_SPC_AppPermissionAppTypePermissions": {
     "kind": "tab",
     "backend": "core",
-    "dataSourceType": "view",
-    "dataSourceValue": "Vi_SPC_AppPermissionAppTypePermissions",
-    "columns": [
-      "Id",
-      "AppTypeId",
-      "AppPermissionCodeUri",
-      "Signature",
-      "CreatedAt_UTC",
-      "CreatedBy",
-      "ModifiedAt_UTC",
-      "ModifiedBy",
-      "RecordDeleted",
-      "AppPermissionCodeUriTitle",
-      "AppTypeTitle"
-    ]
+    "dataSourceType": null,
+    "dataSourceValue": null,
+    "dead": true,
+    "columns": []
   },
   "Vi_SPC_AppPermissionListSummary": {
     "kind": "list",
     "backend": "core",
-    "dataSourceType": "table",
-    "dataSourceValue": "H_AAA_AppPermissions",
-    "columns": [
-      "Id",
-      "Title",
-      "CodeUri",
-      "CreatedAt_UTC",
-      "CreatedBy",
-      "ModifiedAt_UTC",
-      "ModifiedBy",
-      "RecordDeleted"
-    ]
+    "dataSourceType": null,
+    "dataSourceValue": null,
+    "dead": true,
+    "columns": []
   },
   "Vi_SPC_AppPermissionProfile": {
     "kind": "profile",
     "backend": "core",
-    "dataSourceType": "table",
-    "dataSourceValue": "H_AAA_AppPermissions",
-    "columns": [
-      "Id",
-      "Title",
-      "CodeUri",
-      "CreatedAt_UTC",
-      "CreatedBy",
-      "ModifiedAt_UTC",
-      "ModifiedBy",
-      "RecordDeleted"
-    ]
+    "dataSourceType": null,
+    "dataSourceValue": null,
+    "dead": true,
+    "columns": []
   },
   "Vi_SPC_AppTypeAppClients": {
     "kind": "tab",
     "backend": "core",
-    "dataSourceType": "view",
-    "dataSourceValue": "Vi_SPC_AppTypeAppClients",
-    "columns": [
-      "Id",
-      "Title",
-      "ClientId",
-      "AppTypeId",
-      "IsActive",
-      "TimeZone",
-      "CreatedAt_UTC",
-      "CreatedBy",
-      "ModifiedAt_UTC",
-      "ModifiedBy",
-      "RecordDeleted",
-      "AppTypeTitle"
-    ]
+    "dataSourceType": null,
+    "dataSourceValue": null,
+    "dead": true,
+    "columns": []
   },
   "Vi_SPC_AppTypeListSummary": {
     "kind": "list",
     "backend": "core",
-    "dataSourceType": "table",
-    "dataSourceValue": "H_AAA_AppTypes",
-    "columns": [
-      "Id",
-      "Code",
-      "Title",
-      "CreatedAt_UTC",
-      "CreatedBy",
-      "ModifiedAt_UTC",
-      "ModifiedBy",
-      "RecordDeleted"
-    ]
+    "dataSourceType": null,
+    "dataSourceValue": null,
+    "dead": true,
+    "columns": []
   },
   "Vi_SPC_AppTypePermissions": {
     "kind": "tab",
     "backend": "core",
-    "dataSourceType": "view",
-    "dataSourceValue": "Vi_SPC_AppTypePermissions",
-    "columns": [
-      "Id",
-      "AppTypeId",
-      "AppPermissionCodeUri",
-      "Signature",
-      "CreatedAt_UTC",
-      "CreatedBy",
-      "ModifiedAt_UTC",
-      "ModifiedBy",
-      "RecordDeleted",
-      "AppPermissionCodeUriTitle",
-      "AppTypeTitle"
-    ]
+    "dataSourceType": null,
+    "dataSourceValue": null,
+    "dead": true,
+    "columns": []
   },
   "Vi_SPC_AppTypeProfile": {
     "kind": "profile",
     "backend": "core",
-    "dataSourceType": "table",
-    "dataSourceValue": "H_AAA_AppTypes",
-    "columns": [
-      "Id",
-      "Code",
-      "Title",
-      "CreatedAt_UTC",
-      "CreatedBy",
-      "ModifiedAt_UTC",
-      "ModifiedBy",
-      "RecordDeleted"
-    ]
+    "dataSourceType": null,
+    "dataSourceValue": null,
+    "dead": true,
+    "columns": []
   },
   "Vi_SPC_BatchItems": {
     "kind": "tab",
@@ -3018,7 +2952,6 @@
       "ModifiedAt_UTC",
       "ModifiedBy",
       "RecordDeleted",
-      "AppClientTitle",
       "Firstname_fsx",
       "Lastname_fsx",
       "Username",

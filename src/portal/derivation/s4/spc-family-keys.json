@@ -1,9 +1,6 @@
 {
   "Vi_SPC_ActionConfigBaseActorConfigs": "ConfigBaseId",
   "Vi_SPC_ActionConfigBaseGlobalConfigs": "ConfigBaseId",
-  "Vi_SPC_AppPermissionAppTypePermissions": "AppPermissionCodeUri",
-  "Vi_SPC_AppTypeAppClients": "AppTypeId",
-  "Vi_SPC_AppTypePermissions": "AppTypeId",
   "Vi_SPC_BatchItems": "BatchId",
   "Vi_SPC_CVODistributors": "CVOId",
   "Vi_SPC_CVODrivers": "CVOId",

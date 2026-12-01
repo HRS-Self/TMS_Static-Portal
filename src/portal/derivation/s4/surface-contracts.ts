@@ -75,11 +75,10 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
           "area": "Scenarios",
           "backend": "gd",
           "subject": "aaa.entity-scenarios",
-          "view": null,
-          "binding": "order",
-          "viewOrder": "Vi_SPC_EntityScenarios",
+          "view": "Vi_SPC_EntityScenarios",
+          "binding": "aligned",
           "dataSourceType": "view",
-          "dataSourceValue": null,
+          "dataSourceValue": "Vi_SPC_EntityScenarios",
           "columns": [
             "Id",
             "EntityId",
@@ -94,18 +93,21 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
             "EntityTitle",
             "ScenarioTitle"
           ],
-          "basis": "missing",
+          "basis": "deployed, AALVA mode rule",
+          "cite": {
+            "source": "gd",
+            "generation": "5db19a219ae0ef4329df2f1897a974e1fb31b6a8af35f96335dc02ca157c880b"
+          },
           "parentKey": "EntityId"
         },
         {
           "area": "ActorServices",
           "backend": "core",
           "subject": "actor-services",
-          "view": null,
-          "binding": "order",
-          "viewOrder": "Vi_SPC_EntityActorServices",
+          "view": "Vi_SPC_EntityActorServices",
+          "binding": "aligned",
           "dataSourceType": "view",
-          "dataSourceValue": null,
+          "dataSourceValue": "Vi_SPC_EntityActorServices",
           "columns": [
             "Id",
             "ScenarioId",
@@ -136,18 +138,21 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
             "Email_fsx",
             "CellPhone_fsx"
           ],
-          "basis": "missing",
+          "basis": "deployed, AALVA mode rule",
+          "cite": {
+            "source": "core",
+            "generation": "0d927adbe08ef18f4e4b1210c86cadc8b68570e575d56d32996098b7b15867e7"
+          },
           "parentKey": "EntityId"
         },
         {
           "area": "ActorConfigs",
           "backend": "gd",
           "subject": "cfg.actor-configs",
-          "view": null,
-          "binding": "order",
-          "viewOrder": "Vi_SPC_EntityActorConfigs",
+          "view": "Vi_SPC_EntityActorConfigs",
+          "binding": "aligned",
           "dataSourceType": "view",
-          "dataSourceValue": null,
+          "dataSourceValue": "Vi_SPC_EntityActorConfigs",
           "columns": [
             "Id",
             "EntityId",
@@ -174,18 +179,21 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
             "Email_fsx",
             "CellPhone_fsx"
           ],
-          "basis": "missing",
+          "basis": "deployed, AALVA mode rule",
+          "cite": {
+            "source": "gd",
+            "generation": "5db19a219ae0ef4329df2f1897a974e1fb31b6a8af35f96335dc02ca157c880b"
+          },
           "parentKey": "EntityId"
         },
         {
           "area": "NotificationSettings",
           "backend": "ntf",
           "subject": "entity-notification-settings",
-          "view": null,
-          "binding": "order",
-          "viewOrder": "Vi_SPC_EntityNotificationSettings",
+          "view": "Vi_SPC_EntityNotificationSettings",
+          "binding": "aligned",
           "dataSourceType": "view",
-          "dataSourceValue": null,
+          "dataSourceValue": "Vi_SPC_EntityNotificationSettings",
           "columns": [
             "Id",
             "EntityId",
@@ -198,18 +206,21 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
             "RecordDeleted",
             "EntityTitle"
           ],
-          "basis": "missing",
+          "basis": "deployed, AALVA mode rule",
+          "cite": {
+            "source": "ntf",
+            "generation": "04c79515bb5943318b38a1c4b1a720dd7e90506aaa0fda6760c5022f975b2ed7"
+          },
           "parentKey": "EntityId"
         },
         {
           "area": "ProviderCustomers",
           "backend": "core",
           "subject": "fin.provider-customers",
-          "view": null,
-          "binding": "order",
-          "viewOrder": "Vi_SPC_EntityProviderCustomers",
+          "view": "Vi_SPC_EntityProviderCustomers",
+          "binding": "aligned",
           "dataSourceType": "view",
-          "dataSourceValue": null,
+          "dataSourceValue": "Vi_SPC_EntityProviderCustomers",
           "columns": [
             "Id",
             "PaymentAccountId",
@@ -229,18 +240,21 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
             "Email_fsx",
             "CellPhone_fsx"
           ],
-          "basis": "missing",
+          "basis": "deployed, AALVA mode rule",
+          "cite": {
+            "source": "core",
+            "generation": "0d927adbe08ef18f4e4b1210c86cadc8b68570e575d56d32996098b7b15867e7"
+          },
           "parentKey": "EntityId"
         },
         {
           "area": "StoredValueAccounts",
           "backend": "core",
           "subject": "fin.stored-value-accounts",
-          "view": null,
-          "binding": "order",
-          "viewOrder": "Vi_SPC_EntityStoredValueAccounts",
+          "view": "Vi_SPC_EntityStoredValueAccounts",
+          "binding": "aligned",
           "dataSourceType": "view",
-          "dataSourceValue": null,
+          "dataSourceValue": "Vi_SPC_EntityStoredValueAccounts",
           "columns": [
             "Id",
             "PaymentAccountId",
@@ -264,18 +278,21 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
             "Email_fsx",
             "CellPhone_fsx"
           ],
-          "basis": "missing",
+          "basis": "deployed, AALVA mode rule",
+          "cite": {
+            "source": "core",
+            "generation": "0d927adbe08ef18f4e4b1210c86cadc8b68570e575d56d32996098b7b15867e7"
+          },
           "parentKey": "EntityId"
         },
         {
           "area": "NotificationQueue",
           "backend": "ntf",
           "subject": "notification-queue",
-          "view": null,
-          "binding": "order",
-          "viewOrder": "Vi_SPC_EntityNotificationQueue",
+          "view": "Vi_SPC_EntityNotificationQueue",
+          "binding": "aligned",
           "dataSourceType": "view",
-          "dataSourceValue": null,
+          "dataSourceValue": "Vi_SPC_EntityNotificationQueue",
           "columns": [
             "Id",
             "NotificationRequestId",
@@ -299,18 +316,21 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
             "Email_fsx",
             "CellPhone_fsx"
           ],
-          "basis": "missing",
+          "basis": "deployed, AALVA mode rule",
+          "cite": {
+            "source": "ntf",
+            "generation": "04c79515bb5943318b38a1c4b1a720dd7e90506aaa0fda6760c5022f975b2ed7"
+          },
           "parentKey": "EntityId"
         },
         {
           "area": "RequestBases",
           "backend": "gd",
           "subject": "request-bases",
-          "view": null,
-          "binding": "order",
-          "viewOrder": "Vi_SPC_EntityRequestBases",
+          "view": "Vi_SPC_EntityRequestBases",
+          "binding": "aligned",
           "dataSourceType": "view",
-          "dataSourceValue": null,
+          "dataSourceValue": "Vi_SPC_EntityRequestBases",
           "columns": [
             "Id",
             "RequesterUserId",
@@ -334,18 +354,21 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
             "CellPhone_fsx",
             "ScenarioTitle"
           ],
-          "basis": "missing",
+          "basis": "deployed, AALVA mode rule",
+          "cite": {
+            "source": "gd",
+            "generation": "5db19a219ae0ef4329df2f1897a974e1fb31b6a8af35f96335dc02ca157c880b"
+          },
           "parentKey": "RequesterEntityId"
         },
         {
           "area": "ServiceProviderAccounts",
           "backend": "core",
           "subject": "service-provider-accounts",
-          "view": null,
-          "binding": "order",
-          "viewOrder": "Vi_SPC_EntityServiceProviderAccounts",
+          "view": "Vi_SPC_EntityServiceProviderAccounts",
+          "binding": "aligned",
           "dataSourceType": "view",
-          "dataSourceValue": null,
+          "dataSourceValue": "Vi_SPC_EntityServiceProviderAccounts",
           "columns": [
             "Id",
             "OwnerEntityId",
@@ -359,18 +382,21 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
             "ModifiedBy",
             "OwnerEntityTitle"
           ],
-          "basis": "missing",
+          "basis": "deployed, AALVA mode rule",
+          "cite": {
+            "source": "core",
+            "generation": "0d927adbe08ef18f4e4b1210c86cadc8b68570e575d56d32996098b7b15867e7"
+          },
           "parentKey": "OwnerEntityId"
         },
         {
           "area": "Contact",
           "backend": "core",
           "subject": "transport-contact-registry",
-          "view": null,
-          "binding": "order",
-          "viewOrder": "Vi_SPC_EntityContact",
+          "view": "Vi_SPC_EntityContact",
+          "binding": "aligned",
           "dataSourceType": "view",
-          "dataSourceValue": null,
+          "dataSourceValue": "Vi_SPC_EntityContact",
           "columns": [
             "Id",
             "PossibleUserId",
@@ -405,7 +431,11 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
             "Email_fsx",
             "CellPhone_fsx"
           ],
-          "basis": "missing",
+          "basis": "deployed, AALVA mode rule",
+          "cite": {
+            "source": "core",
+            "generation": "0d927adbe08ef18f4e4b1210c86cadc8b68570e575d56d32996098b7b15867e7"
+          },
           "parentKey": "PossibleEntityId"
         }
       ],
@@ -413,11 +443,10 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
         "area": "Permits",
         "backend": "gd",
         "subject": "permits",
-        "view": null,
-        "binding": "order",
-        "viewOrder": "Vi_SPC_EntityPermits",
+        "view": "Vi_SPC_EntityPermits",
+        "binding": "aligned",
         "dataSourceType": "view",
-        "dataSourceValue": null,
+        "dataSourceValue": "Vi_SPC_EntityPermits",
         "columns": [
           "Id",
           "HUBId",
@@ -450,7 +479,11 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
           "Email_fsx",
           "CellPhone_fsx"
         ],
-        "basis": "missing",
+        "basis": "deployed, AALVA mode rule",
+        "cite": {
+          "source": "gd",
+          "generation": "5db19a219ae0ef4329df2f1897a974e1fb31b6a8af35f96335dc02ca157c880b"
+        },
         "parentKey": "EntityId"
       }
     },
@@ -497,15 +530,15 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
     "citations": [
       {
         "source": "core",
-        "sha256": "f1c1403d780eaf9acb5df96131bb9107b1efea88b1cfde88ab04e4ea15c6bd0e"
+        "sha256": "0d927adbe08ef18f4e4b1210c86cadc8b68570e575d56d32996098b7b15867e7"
       },
       {
         "source": "gd",
-        "sha256": "0c82447d1aa523d2b4a0d1ab1f50c9db73899d5f89d6d4be77e61004cb6ddcc4"
+        "sha256": "5db19a219ae0ef4329df2f1897a974e1fb31b6a8af35f96335dc02ca157c880b"
       },
       {
         "source": "ntf",
-        "sha256": "82078d9cb86ac66cc201c7d2e1ed47d6c2592dc5913363d4ccc91c4e43f64562"
+        "sha256": "04c79515bb5943318b38a1c4b1a720dd7e90506aaa0fda6760c5022f975b2ed7"
       }
     ]
   },
@@ -578,11 +611,10 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
           "area": "AppSettings",
           "backend": "core",
           "subject": "aaa.user-app-settings",
-          "view": null,
-          "binding": "order",
-          "viewOrder": "Vi_SPC_UserAppSettings",
+          "view": "Vi_SPC_UserAppSettings",
+          "binding": "aligned",
           "dataSourceType": "view",
-          "dataSourceValue": null,
+          "dataSourceValue": "Vi_SPC_UserAppSettings",
           "columns": [
             "Id",
             "UserId",
@@ -593,25 +625,27 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
             "ModifiedAt_UTC",
             "ModifiedBy",
             "RecordDeleted",
-            "AppClientTitle",
             "Firstname_fsx",
             "Lastname_fsx",
             "Username",
             "Email_fsx",
             "CellPhone_fsx"
           ],
-          "basis": "missing",
+          "basis": "deployed, AALVA mode rule",
+          "cite": {
+            "source": "core",
+            "generation": "0d927adbe08ef18f4e4b1210c86cadc8b68570e575d56d32996098b7b15867e7"
+          },
           "parentKey": "UserId"
         },
         {
           "area": "ActorServices",
           "backend": "core",
           "subject": "actor-services",
-          "view": null,
-          "binding": "order",
-          "viewOrder": "Vi_SPC_UserActorServices",
+          "view": "Vi_SPC_UserActorServices",
+          "binding": "aligned",
           "dataSourceType": "view",
-          "dataSourceValue": null,
+          "dataSourceValue": "Vi_SPC_UserActorServices",
           "columns": [
             "Id",
             "ScenarioId",
@@ -642,18 +676,21 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
             "Email_fsx",
             "CellPhone_fsx"
           ],
-          "basis": "missing",
+          "basis": "deployed, AALVA mode rule",
+          "cite": {
+            "source": "core",
+            "generation": "0d927adbe08ef18f4e4b1210c86cadc8b68570e575d56d32996098b7b15867e7"
+          },
           "parentKey": "UserId"
         },
         {
           "area": "ActorConfigs",
           "backend": "core",
           "subject": "cfg.actor-configs",
-          "view": null,
-          "binding": "order",
-          "viewOrder": "Vi_SPC_UserActorConfigs",
+          "view": "Vi_SPC_UserActorConfigs",
+          "binding": "aligned",
           "dataSourceType": "view",
-          "dataSourceValue": null,
+          "dataSourceValue": "Vi_SPC_UserActorConfigs",
           "columns": [
             "Id",
             "EntityId",
@@ -680,18 +717,21 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
             "Email_fsx",
             "CellPhone_fsx"
           ],
-          "basis": "missing",
+          "basis": "deployed, AALVA mode rule",
+          "cite": {
+            "source": "core",
+            "generation": "0d927adbe08ef18f4e4b1210c86cadc8b68570e575d56d32996098b7b15867e7"
+          },
           "parentKey": "UserId"
         },
         {
           "area": "ProviderCustomers",
           "backend": "core",
           "subject": "fin.provider-customers",
-          "view": null,
-          "binding": "order",
-          "viewOrder": "Vi_SPC_UserProviderCustomers",
+          "view": "Vi_SPC_UserProviderCustomers",
+          "binding": "aligned",
           "dataSourceType": "view",
-          "dataSourceValue": null,
+          "dataSourceValue": "Vi_SPC_UserProviderCustomers",
           "columns": [
             "Id",
             "PaymentAccountId",
@@ -711,18 +751,21 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
             "Email_fsx",
             "CellPhone_fsx"
           ],
-          "basis": "missing",
+          "basis": "deployed, AALVA mode rule",
+          "cite": {
+            "source": "core",
+            "generation": "0d927adbe08ef18f4e4b1210c86cadc8b68570e575d56d32996098b7b15867e7"
+          },
           "parentKey": "UserId"
         },
         {
           "area": "StoredValueAccounts",
           "backend": "core",
           "subject": "fin.stored-value-accounts",
-          "view": null,
-          "binding": "order",
-          "viewOrder": "Vi_SPC_UserStoredValueAccounts",
+          "view": "Vi_SPC_UserStoredValueAccounts",
+          "binding": "aligned",
           "dataSourceType": "view",
-          "dataSourceValue": null,
+          "dataSourceValue": "Vi_SPC_UserStoredValueAccounts",
           "columns": [
             "Id",
             "PaymentAccountId",
@@ -746,18 +789,21 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
             "Email_fsx",
             "CellPhone_fsx"
           ],
-          "basis": "missing",
+          "basis": "deployed, AALVA mode rule",
+          "cite": {
+            "source": "core",
+            "generation": "0d927adbe08ef18f4e4b1210c86cadc8b68570e575d56d32996098b7b15867e7"
+          },
           "parentKey": "UserId"
         },
         {
           "area": "NotificationQueue",
           "backend": "ntf",
           "subject": "notification-queue",
-          "view": null,
-          "binding": "order",
-          "viewOrder": "Vi_SPC_UserNotificationQueue",
+          "view": "Vi_SPC_UserNotificationQueue",
+          "binding": "aligned",
           "dataSourceType": "view",
-          "dataSourceValue": null,
+          "dataSourceValue": "Vi_SPC_UserNotificationQueue",
           "columns": [
             "Id",
             "NotificationRequestId",
@@ -781,18 +827,21 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
             "Email_fsx",
             "CellPhone_fsx"
           ],
-          "basis": "missing",
+          "basis": "deployed, AALVA mode rule",
+          "cite": {
+            "source": "ntf",
+            "generation": "04c79515bb5943318b38a1c4b1a720dd7e90506aaa0fda6760c5022f975b2ed7"
+          },
           "parentKey": "UserId"
         },
         {
           "area": "RequestBases",
           "backend": "gd",
           "subject": "request-bases",
-          "view": null,
-          "binding": "order",
-          "viewOrder": "Vi_SPC_UserRequestBases",
+          "view": "Vi_SPC_UserRequestBases",
+          "binding": "aligned",
           "dataSourceType": "view",
-          "dataSourceValue": null,
+          "dataSourceValue": "Vi_SPC_UserRequestBases",
           "columns": [
             "Id",
             "RequesterUserId",
@@ -816,18 +865,21 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
             "CellPhone_fsx",
             "ScenarioTitle"
           ],
-          "basis": "missing",
+          "basis": "deployed, AALVA mode rule",
+          "cite": {
+            "source": "gd",
+            "generation": "5db19a219ae0ef4329df2f1897a974e1fb31b6a8af35f96335dc02ca157c880b"
+          },
           "parentKey": "RequesterUserId"
         },
         {
           "area": "Contact",
           "backend": "core",
           "subject": "transport-contact-registry",
-          "view": null,
-          "binding": "order",
-          "viewOrder": "Vi_SPC_UserContact",
+          "view": "Vi_SPC_UserContact",
+          "binding": "aligned",
           "dataSourceType": "view",
-          "dataSourceValue": null,
+          "dataSourceValue": "Vi_SPC_UserContact",
           "columns": [
             "Id",
             "PossibleUserId",
@@ -862,18 +914,21 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
             "Email_fsx",
             "CellPhone_fsx"
           ],
-          "basis": "missing",
+          "basis": "deployed, AALVA mode rule",
+          "cite": {
+            "source": "core",
+            "generation": "0d927adbe08ef18f4e4b1210c86cadc8b68570e575d56d32996098b7b15867e7"
+          },
           "parentKey": "PossibleUserId"
         },
         {
           "area": "NotificationSettings",
           "backend": "ntf",
           "subject": "user-notification-settings",
-          "view": null,
-          "binding": "order",
-          "viewOrder": "Vi_SPC_UserNotificationSettings",
+          "view": "Vi_SPC_UserNotificationSettings",
+          "binding": "aligned",
           "dataSourceType": "view",
-          "dataSourceValue": null,
+          "dataSourceValue": "Vi_SPC_UserNotificationSettings",
           "columns": [
             "Id",
             "UserId",
@@ -893,7 +948,11 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
             "Email_fsx",
             "CellPhone_fsx"
           ],
-          "basis": "missing",
+          "basis": "deployed, AALVA mode rule",
+          "cite": {
+            "source": "ntf",
+            "generation": "04c79515bb5943318b38a1c4b1a720dd7e90506aaa0fda6760c5022f975b2ed7"
+          },
           "parentKey": "UserId"
         }
       ],
@@ -901,11 +960,10 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
         "area": "Permits",
         "backend": "gd",
         "subject": "permits",
-        "view": null,
-        "binding": "order",
-        "viewOrder": "Vi_SPC_UserPermits",
+        "view": "Vi_SPC_UserPermits",
+        "binding": "aligned",
         "dataSourceType": "view",
-        "dataSourceValue": null,
+        "dataSourceValue": "Vi_SPC_UserPermits",
         "columns": [
           "Id",
           "HUBId",
@@ -938,7 +996,11 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
           "Email_fsx",
           "CellPhone_fsx"
         ],
-        "basis": "missing",
+        "basis": "deployed, AALVA mode rule",
+        "cite": {
+          "source": "gd",
+          "generation": "5db19a219ae0ef4329df2f1897a974e1fb31b6a8af35f96335dc02ca157c880b"
+        },
         "parentKey": "UserId"
       }
     },
@@ -976,15 +1038,15 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
     "citations": [
       {
         "source": "core",
-        "sha256": "f1c1403d780eaf9acb5df96131bb9107b1efea88b1cfde88ab04e4ea15c6bd0e"
+        "sha256": "0d927adbe08ef18f4e4b1210c86cadc8b68570e575d56d32996098b7b15867e7"
       },
       {
         "source": "gd",
-        "sha256": "0c82447d1aa523d2b4a0d1ab1f50c9db73899d5f89d6d4be77e61004cb6ddcc4"
+        "sha256": "5db19a219ae0ef4329df2f1897a974e1fb31b6a8af35f96335dc02ca157c880b"
       },
       {
         "source": "ntf",
-        "sha256": "82078d9cb86ac66cc201c7d2e1ed47d6c2592dc5913363d4ccc91c4e43f64562"
+        "sha256": "04c79515bb5943318b38a1c4b1a720dd7e90506aaa0fda6760c5022f975b2ed7"
       }
     ]
   },
@@ -1047,7 +1109,7 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
     "citations": [
       {
         "source": "core",
-        "sha256": "f1c1403d780eaf9acb5df96131bb9107b1efea88b1cfde88ab04e4ea15c6bd0e"
+        "sha256": "0d927adbe08ef18f4e4b1210c86cadc8b68570e575d56d32996098b7b15867e7"
       }
     ]
   },
@@ -1063,11 +1125,10 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
         "area": "list",
         "backend": "core",
         "subject": "transport-customers",
-        "view": null,
-        "binding": "order",
-        "viewOrder": "Vi_SPC_CustomerListSummary",
+        "view": "Vi_SPC_CustomerListSummary",
+        "binding": "aligned",
         "dataSourceType": "view",
-        "dataSourceValue": null,
+        "dataSourceValue": "Vi_SPC_CustomerListSummary",
         "columns": [
           "Id",
           "EntityId",
@@ -1084,17 +1145,20 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
           "Email_fsx",
           "CellPhone_fsx"
         ],
-        "basis": "missing"
+        "basis": "deployed, AALVA mode rule",
+        "cite": {
+          "source": "core",
+          "generation": "0d927adbe08ef18f4e4b1210c86cadc8b68570e575d56d32996098b7b15867e7"
+        }
       },
       "profile": {
         "area": "profile",
         "backend": "core",
         "subject": "transport-customers",
-        "view": null,
-        "binding": "order",
-        "viewOrder": "Vi_SPC_CustomerProfile",
+        "view": "Vi_SPC_CustomerProfile",
+        "binding": "aligned",
         "dataSourceType": "view",
-        "dataSourceValue": null,
+        "dataSourceValue": "Vi_SPC_CustomerProfile",
         "columns": [
           "Id",
           "EntityId",
@@ -1111,18 +1175,21 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
           "Email_fsx",
           "CellPhone_fsx"
         ],
-        "basis": "missing"
+        "basis": "deployed, AALVA mode rule",
+        "cite": {
+          "source": "core",
+          "generation": "0d927adbe08ef18f4e4b1210c86cadc8b68570e575d56d32996098b7b15867e7"
+        }
       },
       "familyTabs": [
         {
           "area": "ServiceRequests",
           "backend": "core",
           "subject": "service-requests",
-          "view": null,
-          "binding": "order",
-          "viewOrder": "Vi_SPC_CustomerServiceRequests",
+          "view": "Vi_SPC_CustomerServiceRequests",
+          "binding": "aligned",
           "dataSourceType": "view",
-          "dataSourceValue": null,
+          "dataSourceValue": "Vi_SPC_CustomerServiceRequests",
           "columns": [
             "Id",
             "ScenarioId",
@@ -1160,18 +1227,21 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
             "HUBTitle",
             "ScenarioTitle"
           ],
-          "basis": "missing",
+          "basis": "deployed, AALVA mode rule",
+          "cite": {
+            "source": "core",
+            "generation": "0d927adbe08ef18f4e4b1210c86cadc8b68570e575d56d32996098b7b15867e7"
+          },
           "parentKey": "CustomerId"
         },
         {
           "area": "Contact",
           "backend": "core",
           "subject": "transport-customer-contacts",
-          "view": null,
-          "binding": "order",
-          "viewOrder": "Vi_SPC_CustomerContact",
+          "view": "Vi_SPC_CustomerContact",
+          "binding": "aligned",
           "dataSourceType": "view",
-          "dataSourceValue": null,
+          "dataSourceValue": "Vi_SPC_CustomerContact",
           "columns": [
             "LinkId",
             "ContactId",
@@ -1209,18 +1279,21 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
             "Email_fsx",
             "CellPhone_fsx"
           ],
-          "basis": "missing",
+          "basis": "deployed, AALVA mode rule",
+          "cite": {
+            "source": "core",
+            "generation": "0d927adbe08ef18f4e4b1210c86cadc8b68570e575d56d32996098b7b15867e7"
+          },
           "parentKey": "CustomerId"
         },
         {
           "area": "MasterGoods",
           "backend": "core",
           "subject": "transport-customer-master-goods",
-          "view": null,
-          "binding": "order",
-          "viewOrder": "Vi_SPC_CustomerMasterGoods",
+          "view": "Vi_SPC_CustomerMasterGoods",
+          "binding": "aligned",
           "dataSourceType": "view",
-          "dataSourceValue": null,
+          "dataSourceValue": "Vi_SPC_CustomerMasterGoods",
           "columns": [
             "Id",
             "Code",
@@ -1234,18 +1307,21 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
             "RecordDeleted",
             "CustomerTitle"
           ],
-          "basis": "missing",
+          "basis": "deployed, AALVA mode rule",
+          "cite": {
+            "source": "core",
+            "generation": "0d927adbe08ef18f4e4b1210c86cadc8b68570e575d56d32996098b7b15867e7"
+          },
           "parentKey": "CustomerId"
         },
         {
           "area": "Distributors",
           "backend": "core",
           "subject": "transport-distributor-customers",
-          "view": null,
-          "binding": "order",
-          "viewOrder": "Vi_SPC_CustomerDistributors",
+          "view": "Vi_SPC_CustomerDistributors",
+          "binding": "aligned",
           "dataSourceType": "view",
-          "dataSourceValue": null,
+          "dataSourceValue": "Vi_SPC_CustomerDistributors",
           "columns": [
             "LinkId",
             "DistributorId",
@@ -1260,7 +1336,11 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
             "RecordDeleted",
             "EntityTitle"
           ],
-          "basis": "missing",
+          "basis": "deployed, AALVA mode rule",
+          "cite": {
+            "source": "core",
+            "generation": "0d927adbe08ef18f4e4b1210c86cadc8b68570e575d56d32996098b7b15867e7"
+          },
           "parentKey": "CustomerId"
         }
       ],
@@ -1308,7 +1388,7 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
     "citations": [
       {
         "source": "core",
-        "sha256": "f1c1403d780eaf9acb5df96131bb9107b1efea88b1cfde88ab04e4ea15c6bd0e"
+        "sha256": "0d927adbe08ef18f4e4b1210c86cadc8b68570e575d56d32996098b7b15867e7"
       }
     ]
   },
@@ -1324,11 +1404,10 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
         "area": "list",
         "backend": "gd",
         "subject": "cvos",
-        "view": null,
-        "binding": "order",
-        "viewOrder": "Vi_SPC_CVOListSummary",
+        "view": "Vi_SPC_CVOListSummary",
+        "binding": "aligned",
         "dataSourceType": "view",
-        "dataSourceValue": null,
+        "dataSourceValue": "Vi_SPC_CVOListSummary",
         "columns": [
           "Id",
           "EntityId",
@@ -1346,17 +1425,20 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
           "Email_fsx",
           "CellPhone_fsx"
         ],
-        "basis": "missing"
+        "basis": "deployed, AALVA mode rule",
+        "cite": {
+          "source": "gd",
+          "generation": "5db19a219ae0ef4329df2f1897a974e1fb31b6a8af35f96335dc02ca157c880b"
+        }
       },
       "profile": {
         "area": "profile",
         "backend": "gd",
         "subject": "cvos",
-        "view": null,
-        "binding": "order",
-        "viewOrder": "Vi_SPC_CVOProfile",
+        "view": "Vi_SPC_CVOProfile",
+        "binding": "aligned",
         "dataSourceType": "view",
-        "dataSourceValue": null,
+        "dataSourceValue": "Vi_SPC_CVOProfile",
         "columns": [
           "Id",
           "EntityId",
@@ -1374,18 +1456,21 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
           "Email_fsx",
           "CellPhone_fsx"
         ],
-        "basis": "missing"
+        "basis": "deployed, AALVA mode rule",
+        "cite": {
+          "source": "gd",
+          "generation": "5db19a219ae0ef4329df2f1897a974e1fb31b6a8af35f96335dc02ca157c880b"
+        }
       },
       "familyTabs": [
         {
           "area": "Drivers",
           "backend": "gd",
           "subject": "cvodrivers",
-          "view": null,
-          "binding": "order",
-          "viewOrder": "Vi_SPC_CVODrivers",
+          "view": "Vi_SPC_CVODrivers",
+          "binding": "aligned",
           "dataSourceType": "view",
-          "dataSourceValue": null,
+          "dataSourceValue": "Vi_SPC_CVODrivers",
           "columns": [
             "LinkId",
             "CVOId",
@@ -1408,18 +1493,21 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
             "Email_fsx",
             "CellPhone_fsx"
           ],
-          "basis": "missing",
+          "basis": "deployed, AALVA mode rule",
+          "cite": {
+            "source": "gd",
+            "generation": "5db19a219ae0ef4329df2f1897a974e1fb31b6a8af35f96335dc02ca157c880b"
+          },
           "parentKey": "CVOId"
         },
         {
           "area": "Vehicles",
           "backend": "gd",
           "subject": "cvovehicles",
-          "view": null,
-          "binding": "order",
-          "viewOrder": "Vi_SPC_CVOVehicles",
+          "view": "Vi_SPC_CVOVehicles",
+          "binding": "aligned",
           "dataSourceType": "view",
-          "dataSourceValue": null,
+          "dataSourceValue": "Vi_SPC_CVOVehicles",
           "columns": [
             "LinkId",
             "CVOId",
@@ -1451,18 +1539,21 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
             "ModifiedBy",
             "RecordDeleted"
           ],
-          "basis": "missing",
+          "basis": "deployed, AALVA mode rule",
+          "cite": {
+            "source": "gd",
+            "generation": "5db19a219ae0ef4329df2f1897a974e1fb31b6a8af35f96335dc02ca157c880b"
+          },
           "parentKey": "CVOId"
         },
         {
           "area": "Distributors",
           "backend": "gd",
           "subject": "distributor-cvos",
-          "view": null,
-          "binding": "order",
-          "viewOrder": "Vi_SPC_CVODistributors",
+          "view": "Vi_SPC_CVODistributors",
+          "binding": "aligned",
           "dataSourceType": "view",
-          "dataSourceValue": null,
+          "dataSourceValue": "Vi_SPC_CVODistributors",
           "columns": [
             "LinkId",
             "DistributorId",
@@ -1481,18 +1572,21 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
             "RecordDeleted",
             "EntityTitle"
           ],
-          "basis": "missing",
+          "basis": "deployed, AALVA mode rule",
+          "cite": {
+            "source": "gd",
+            "generation": "5db19a219ae0ef4329df2f1897a974e1fb31b6a8af35f96335dc02ca157c880b"
+          },
           "parentKey": "CVOId"
         },
         {
           "area": "ServiceRequests",
           "backend": "core",
           "subject": "service-requests",
-          "view": null,
-          "binding": "order",
-          "viewOrder": "Vi_SPC_CVOServiceRequests",
+          "view": "Vi_SPC_CVOServiceRequests",
+          "binding": "aligned",
           "dataSourceType": "view",
-          "dataSourceValue": null,
+          "dataSourceValue": "Vi_SPC_CVOServiceRequests",
           "columns": [
             "Id",
             "ScenarioId",
@@ -1530,18 +1624,21 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
             "HUBTitle",
             "ScenarioTitle"
           ],
-          "basis": "missing",
+          "basis": "deployed, AALVA mode rule",
+          "cite": {
+            "source": "core",
+            "generation": "0d927adbe08ef18f4e4b1210c86cadc8b68570e575d56d32996098b7b15867e7"
+          },
           "parentKey": "CVOId"
         },
         {
           "area": "ServiceTransacts",
           "backend": "core",
           "subject": "service-transacts",
-          "view": null,
-          "binding": "order",
-          "viewOrder": "Vi_SPC_CVOServiceTransacts",
+          "view": "Vi_SPC_CVOServiceTransacts",
+          "binding": "aligned",
           "dataSourceType": "view",
-          "dataSourceValue": null,
+          "dataSourceValue": "Vi_SPC_CVOServiceTransacts",
           "columns": [
             "Id",
             "ServiceRequestId",
@@ -1562,7 +1659,11 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
             "DistributorTitle",
             "HUBTitle"
           ],
-          "basis": "missing",
+          "basis": "deployed, AALVA mode rule",
+          "cite": {
+            "source": "core",
+            "generation": "0d927adbe08ef18f4e4b1210c86cadc8b68570e575d56d32996098b7b15867e7"
+          },
           "parentKey": "CVOId"
         }
       ],
@@ -1570,11 +1671,10 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
         "area": "Permits",
         "backend": "gd",
         "subject": "permits",
-        "view": null,
-        "binding": "order",
-        "viewOrder": "Vi_SPC_CVOPermits",
+        "view": "Vi_SPC_CVOPermits",
+        "binding": "aligned",
         "dataSourceType": "view",
-        "dataSourceValue": null,
+        "dataSourceValue": "Vi_SPC_CVOPermits",
         "columns": [
           "Id",
           "HUBId",
@@ -1607,7 +1707,11 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
           "Email_fsx",
           "CellPhone_fsx"
         ],
-        "basis": "missing",
+        "basis": "deployed, AALVA mode rule",
+        "cite": {
+          "source": "gd",
+          "generation": "5db19a219ae0ef4329df2f1897a974e1fb31b6a8af35f96335dc02ca157c880b"
+        },
         "parentKey": "CVOId"
       }
     },
@@ -1649,11 +1753,11 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
     "citations": [
       {
         "source": "core",
-        "sha256": "f1c1403d780eaf9acb5df96131bb9107b1efea88b1cfde88ab04e4ea15c6bd0e"
+        "sha256": "0d927adbe08ef18f4e4b1210c86cadc8b68570e575d56d32996098b7b15867e7"
       },
       {
         "source": "gd",
-        "sha256": "0c82447d1aa523d2b4a0d1ab1f50c9db73899d5f89d6d4be77e61004cb6ddcc4"
+        "sha256": "5db19a219ae0ef4329df2f1897a974e1fb31b6a8af35f96335dc02ca157c880b"
       }
     ]
   },
@@ -1669,11 +1773,10 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
         "area": "list",
         "backend": "gd",
         "subject": "distributors",
-        "view": null,
-        "binding": "order",
-        "viewOrder": "Vi_SPC_DistributorListSummary",
+        "view": "Vi_SPC_DistributorListSummary",
+        "binding": "aligned",
         "dataSourceType": "view",
-        "dataSourceValue": null,
+        "dataSourceValue": "Vi_SPC_DistributorListSummary",
         "columns": [
           "Id",
           "EntityId",
@@ -1685,17 +1788,20 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
           "RecordDeleted",
           "EntityTitle"
         ],
-        "basis": "missing"
+        "basis": "deployed, AALVA mode rule",
+        "cite": {
+          "source": "gd",
+          "generation": "5db19a219ae0ef4329df2f1897a974e1fb31b6a8af35f96335dc02ca157c880b"
+        }
       },
       "profile": {
         "area": "profile",
         "backend": "gd",
         "subject": "distributors",
-        "view": null,
-        "binding": "order",
-        "viewOrder": "Vi_SPC_DistributorProfile",
+        "view": "Vi_SPC_DistributorProfile",
+        "binding": "aligned",
         "dataSourceType": "view",
-        "dataSourceValue": null,
+        "dataSourceValue": "Vi_SPC_DistributorProfile",
         "columns": [
           "Id",
           "EntityId",
@@ -1707,18 +1813,21 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
           "RecordDeleted",
           "EntityTitle"
         ],
-        "basis": "missing"
+        "basis": "deployed, AALVA mode rule",
+        "cite": {
+          "source": "gd",
+          "generation": "5db19a219ae0ef4329df2f1897a974e1fb31b6a8af35f96335dc02ca157c880b"
+        }
       },
       "familyTabs": [
         {
           "area": "CVOs",
           "backend": "gd",
           "subject": "distributor-cvos",
-          "view": null,
-          "binding": "order",
-          "viewOrder": "Vi_SPC_DistributorCVOs",
+          "view": "Vi_SPC_DistributorCVOs",
+          "binding": "aligned",
           "dataSourceType": "view",
-          "dataSourceValue": null,
+          "dataSourceValue": "Vi_SPC_DistributorCVOs",
           "columns": [
             "LinkId",
             "DistributorId",
@@ -1743,18 +1852,21 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
             "Email_fsx",
             "CellPhone_fsx"
           ],
-          "basis": "missing",
+          "basis": "deployed, AALVA mode rule",
+          "cite": {
+            "source": "gd",
+            "generation": "5db19a219ae0ef4329df2f1897a974e1fb31b6a8af35f96335dc02ca157c880b"
+          },
           "parentKey": "DistributorId"
         },
         {
           "area": "Drivers",
           "backend": "gd",
           "subject": "distributor-drivers",
-          "view": null,
-          "binding": "order",
-          "viewOrder": "Vi_SPC_DistributorDrivers",
+          "view": "Vi_SPC_DistributorDrivers",
+          "binding": "aligned",
           "dataSourceType": "view",
-          "dataSourceValue": null,
+          "dataSourceValue": "Vi_SPC_DistributorDrivers",
           "columns": [
             "LinkId",
             "DistributorId",
@@ -1777,18 +1889,21 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
             "Email_fsx",
             "CellPhone_fsx"
           ],
-          "basis": "missing",
+          "basis": "deployed, AALVA mode rule",
+          "cite": {
+            "source": "gd",
+            "generation": "5db19a219ae0ef4329df2f1897a974e1fb31b6a8af35f96335dc02ca157c880b"
+          },
           "parentKey": "DistributorId"
         },
         {
           "area": "HUBs",
           "backend": "gd",
           "subject": "hubdistributors",
-          "view": null,
-          "binding": "order",
-          "viewOrder": "Vi_SPC_DistributorHUBs",
+          "view": "Vi_SPC_DistributorHUBs",
+          "binding": "aligned",
           "dataSourceType": "view",
-          "dataSourceValue": null,
+          "dataSourceValue": "Vi_SPC_DistributorHUBs",
           "columns": [
             "LinkId",
             "DistributorId",
@@ -1808,18 +1923,21 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
             "RecordDeleted",
             "EntityTitle"
           ],
-          "basis": "missing",
+          "basis": "deployed, AALVA mode rule",
+          "cite": {
+            "source": "gd",
+            "generation": "5db19a219ae0ef4329df2f1897a974e1fb31b6a8af35f96335dc02ca157c880b"
+          },
           "parentKey": "DistributorId"
         },
         {
           "area": "ServiceRequests",
           "backend": "core",
           "subject": "service-requests",
-          "view": null,
-          "binding": "order",
-          "viewOrder": "Vi_SPC_DistributorServiceRequests",
+          "view": "Vi_SPC_DistributorServiceRequests",
+          "binding": "aligned",
           "dataSourceType": "view",
-          "dataSourceValue": null,
+          "dataSourceValue": "Vi_SPC_DistributorServiceRequests",
           "columns": [
             "Id",
             "ScenarioId",
@@ -1857,18 +1975,21 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
             "HUBTitle",
             "ScenarioTitle"
           ],
-          "basis": "missing",
+          "basis": "deployed, AALVA mode rule",
+          "cite": {
+            "source": "core",
+            "generation": "0d927adbe08ef18f4e4b1210c86cadc8b68570e575d56d32996098b7b15867e7"
+          },
           "parentKey": "DistributorId"
         },
         {
           "area": "ServiceTransacts",
           "backend": "core",
           "subject": "service-transacts",
-          "view": null,
-          "binding": "order",
-          "viewOrder": "Vi_SPC_DistributorServiceTransacts",
+          "view": "Vi_SPC_DistributorServiceTransacts",
+          "binding": "aligned",
           "dataSourceType": "view",
-          "dataSourceValue": null,
+          "dataSourceValue": "Vi_SPC_DistributorServiceTransacts",
           "columns": [
             "Id",
             "ServiceRequestId",
@@ -1889,18 +2010,21 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
             "DistributorTitle",
             "HUBTitle"
           ],
-          "basis": "missing",
+          "basis": "deployed, AALVA mode rule",
+          "cite": {
+            "source": "core",
+            "generation": "0d927adbe08ef18f4e4b1210c86cadc8b68570e575d56d32996098b7b15867e7"
+          },
           "parentKey": "DistributorId"
         },
         {
           "area": "Customers",
           "backend": "core",
           "subject": "transport-distributor-customers",
-          "view": null,
-          "binding": "order",
-          "viewOrder": "Vi_SPC_DistributorCustomers",
+          "view": "Vi_SPC_DistributorCustomers",
+          "binding": "aligned",
           "dataSourceType": "view",
-          "dataSourceValue": null,
+          "dataSourceValue": "Vi_SPC_DistributorCustomers",
           "columns": [
             "LinkId",
             "DistributorId",
@@ -1920,7 +2044,11 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
             "Email_fsx",
             "CellPhone_fsx"
           ],
-          "basis": "missing",
+          "basis": "deployed, AALVA mode rule",
+          "cite": {
+            "source": "core",
+            "generation": "0d927adbe08ef18f4e4b1210c86cadc8b68570e575d56d32996098b7b15867e7"
+          },
           "parentKey": "DistributorId"
         }
       ],
@@ -1928,11 +2056,10 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
         "area": "Permits",
         "backend": "gd",
         "subject": "permits",
-        "view": null,
-        "binding": "order",
-        "viewOrder": "Vi_SPC_DistributorPermits",
+        "view": "Vi_SPC_DistributorPermits",
+        "binding": "aligned",
         "dataSourceType": "view",
-        "dataSourceValue": null,
+        "dataSourceValue": "Vi_SPC_DistributorPermits",
         "columns": [
           "Id",
           "HUBId",
@@ -1965,7 +2092,11 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
           "Email_fsx",
           "CellPhone_fsx"
         ],
-        "basis": "missing",
+        "basis": "deployed, AALVA mode rule",
+        "cite": {
+          "source": "gd",
+          "generation": "5db19a219ae0ef4329df2f1897a974e1fb31b6a8af35f96335dc02ca157c880b"
+        },
         "parentKey": "DistributorId"
       }
     },
@@ -2008,11 +2139,11 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
     "citations": [
       {
         "source": "core",
-        "sha256": "f1c1403d780eaf9acb5df96131bb9107b1efea88b1cfde88ab04e4ea15c6bd0e"
+        "sha256": "0d927adbe08ef18f4e4b1210c86cadc8b68570e575d56d32996098b7b15867e7"
       },
       {
         "source": "gd",
-        "sha256": "0c82447d1aa523d2b4a0d1ab1f50c9db73899d5f89d6d4be77e61004cb6ddcc4"
+        "sha256": "5db19a219ae0ef4329df2f1897a974e1fb31b6a8af35f96335dc02ca157c880b"
       }
     ]
   },
@@ -2028,11 +2159,10 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
         "area": "list",
         "backend": "gd",
         "subject": "drivers",
-        "view": null,
-        "binding": "order",
-        "viewOrder": "Vi_SPC_DriverListSummary",
+        "view": "Vi_SPC_DriverListSummary",
+        "binding": "aligned",
         "dataSourceType": "view",
-        "dataSourceValue": null,
+        "dataSourceValue": "Vi_SPC_DriverListSummary",
         "columns": [
           "Id",
           "UserId",
@@ -2048,17 +2178,20 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
           "Email_fsx",
           "CellPhone_fsx"
         ],
-        "basis": "missing"
+        "basis": "deployed, AALVA mode rule",
+        "cite": {
+          "source": "gd",
+          "generation": "5db19a219ae0ef4329df2f1897a974e1fb31b6a8af35f96335dc02ca157c880b"
+        }
       },
       "profile": {
         "area": "profile",
         "backend": "gd",
         "subject": "drivers",
-        "view": null,
-        "binding": "order",
-        "viewOrder": "Vi_SPC_DriverProfile",
+        "view": "Vi_SPC_DriverProfile",
+        "binding": "aligned",
         "dataSourceType": "view",
-        "dataSourceValue": null,
+        "dataSourceValue": "Vi_SPC_DriverProfile",
         "columns": [
           "Id",
           "UserId",
@@ -2074,18 +2207,21 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
           "Email_fsx",
           "CellPhone_fsx"
         ],
-        "basis": "missing"
+        "basis": "deployed, AALVA mode rule",
+        "cite": {
+          "source": "gd",
+          "generation": "5db19a219ae0ef4329df2f1897a974e1fb31b6a8af35f96335dc02ca157c880b"
+        }
       },
       "familyTabs": [
         {
           "area": "CVOs",
           "backend": "gd",
           "subject": "cvodrivers",
-          "view": null,
-          "binding": "order",
-          "viewOrder": "Vi_SPC_DriverCVOs",
+          "view": "Vi_SPC_DriverCVOs",
+          "binding": "aligned",
           "dataSourceType": "view",
-          "dataSourceValue": null,
+          "dataSourceValue": "Vi_SPC_DriverCVOs",
           "columns": [
             "LinkId",
             "CVOId",
@@ -2110,18 +2246,21 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
             "Email_fsx",
             "CellPhone_fsx"
           ],
-          "basis": "missing",
+          "basis": "deployed, AALVA mode rule",
+          "cite": {
+            "source": "gd",
+            "generation": "5db19a219ae0ef4329df2f1897a974e1fb31b6a8af35f96335dc02ca157c880b"
+          },
           "parentKey": "DriverId"
         },
         {
           "area": "Distributors",
           "backend": "gd",
           "subject": "distributor-drivers",
-          "view": null,
-          "binding": "order",
-          "viewOrder": "Vi_SPC_DriverDistributors",
+          "view": "Vi_SPC_DriverDistributors",
+          "binding": "aligned",
           "dataSourceType": "view",
-          "dataSourceValue": null,
+          "dataSourceValue": "Vi_SPC_DriverDistributors",
           "columns": [
             "LinkId",
             "DistributorId",
@@ -2140,18 +2279,21 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
             "RecordDeleted",
             "EntityTitle"
           ],
-          "basis": "missing",
+          "basis": "deployed, AALVA mode rule",
+          "cite": {
+            "source": "gd",
+            "generation": "5db19a219ae0ef4329df2f1897a974e1fb31b6a8af35f96335dc02ca157c880b"
+          },
           "parentKey": "DriverId"
         },
         {
           "area": "ServiceRequests",
           "backend": "core",
           "subject": "service-requests",
-          "view": null,
-          "binding": "order",
-          "viewOrder": "Vi_SPC_DriverServiceRequests",
+          "view": "Vi_SPC_DriverServiceRequests",
+          "binding": "aligned",
           "dataSourceType": "view",
-          "dataSourceValue": null,
+          "dataSourceValue": "Vi_SPC_DriverServiceRequests",
           "columns": [
             "Id",
             "ScenarioId",
@@ -2189,18 +2331,21 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
             "HUBTitle",
             "ScenarioTitle"
           ],
-          "basis": "missing",
+          "basis": "deployed, AALVA mode rule",
+          "cite": {
+            "source": "core",
+            "generation": "0d927adbe08ef18f4e4b1210c86cadc8b68570e575d56d32996098b7b15867e7"
+          },
           "parentKey": "DriverId"
         },
         {
           "area": "ServiceTransacts",
           "backend": "core",
           "subject": "service-transacts",
-          "view": null,
-          "binding": "order",
-          "viewOrder": "Vi_SPC_DriverServiceTransacts",
+          "view": "Vi_SPC_DriverServiceTransacts",
+          "binding": "aligned",
           "dataSourceType": "view",
-          "dataSourceValue": null,
+          "dataSourceValue": "Vi_SPC_DriverServiceTransacts",
           "columns": [
             "Id",
             "ServiceRequestId",
@@ -2221,18 +2366,21 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
             "DistributorTitle",
             "HUBTitle"
           ],
-          "basis": "missing",
+          "basis": "deployed, AALVA mode rule",
+          "cite": {
+            "source": "core",
+            "generation": "0d927adbe08ef18f4e4b1210c86cadc8b68570e575d56d32996098b7b15867e7"
+          },
           "parentKey": "DriverId"
         },
         {
           "area": "Vehicles",
           "backend": "gd",
           "subject": "vehicle-drivers",
-          "view": null,
-          "binding": "order",
-          "viewOrder": "Vi_SPC_DriverVehicles",
+          "view": "Vi_SPC_DriverVehicles",
+          "binding": "aligned",
           "dataSourceType": "view",
-          "dataSourceValue": null,
+          "dataSourceValue": "Vi_SPC_DriverVehicles",
           "columns": [
             "LinkId",
             "VehicleId",
@@ -2264,7 +2412,11 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
             "ModifiedBy",
             "RecordDeleted"
           ],
-          "basis": "missing",
+          "basis": "deployed, AALVA mode rule",
+          "cite": {
+            "source": "gd",
+            "generation": "5db19a219ae0ef4329df2f1897a974e1fb31b6a8af35f96335dc02ca157c880b"
+          },
           "parentKey": "DriverId"
         }
       ],
@@ -2272,11 +2424,10 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
         "area": "Permits",
         "backend": "gd",
         "subject": "permits",
-        "view": null,
-        "binding": "order",
-        "viewOrder": "Vi_SPC_DriverPermits",
+        "view": "Vi_SPC_DriverPermits",
+        "binding": "aligned",
         "dataSourceType": "view",
-        "dataSourceValue": null,
+        "dataSourceValue": "Vi_SPC_DriverPermits",
         "columns": [
           "Id",
           "HUBId",
@@ -2309,7 +2460,11 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
           "Email_fsx",
           "CellPhone_fsx"
         ],
-        "basis": "missing",
+        "basis": "deployed, AALVA mode rule",
+        "cite": {
+          "source": "gd",
+          "generation": "5db19a219ae0ef4329df2f1897a974e1fb31b6a8af35f96335dc02ca157c880b"
+        },
         "parentKey": "DriverId"
       }
     },
@@ -2351,11 +2506,11 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
     "citations": [
       {
         "source": "core",
-        "sha256": "f1c1403d780eaf9acb5df96131bb9107b1efea88b1cfde88ab04e4ea15c6bd0e"
+        "sha256": "0d927adbe08ef18f4e4b1210c86cadc8b68570e575d56d32996098b7b15867e7"
       },
       {
         "source": "gd",
-        "sha256": "0c82447d1aa523d2b4a0d1ab1f50c9db73899d5f89d6d4be77e61004cb6ddcc4"
+        "sha256": "5db19a219ae0ef4329df2f1897a974e1fb31b6a8af35f96335dc02ca157c880b"
       }
     ]
   },
@@ -2371,11 +2526,10 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
         "area": "list",
         "backend": "gd",
         "subject": "hubs",
-        "view": null,
-        "binding": "order",
-        "viewOrder": "Vi_SPC_HUBListSummary",
+        "view": "Vi_SPC_HUBListSummary",
+        "binding": "aligned",
         "dataSourceType": "view",
-        "dataSourceValue": null,
+        "dataSourceValue": "Vi_SPC_HUBListSummary",
         "columns": [
           "Id",
           "EntityId",
@@ -2387,17 +2541,20 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
           "RecordDeleted",
           "EntityTitle"
         ],
-        "basis": "missing"
+        "basis": "deployed, AALVA mode rule",
+        "cite": {
+          "source": "gd",
+          "generation": "5db19a219ae0ef4329df2f1897a974e1fb31b6a8af35f96335dc02ca157c880b"
+        }
       },
       "profile": {
         "area": "profile",
         "backend": "gd",
         "subject": "hubs",
-        "view": null,
-        "binding": "order",
-        "viewOrder": "Vi_SPC_HUBProfile",
+        "view": "Vi_SPC_HUBProfile",
+        "binding": "aligned",
         "dataSourceType": "view",
-        "dataSourceValue": null,
+        "dataSourceValue": "Vi_SPC_HUBProfile",
         "columns": [
           "Id",
           "EntityId",
@@ -2409,18 +2566,21 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
           "RecordDeleted",
           "EntityTitle"
         ],
-        "basis": "missing"
+        "basis": "deployed, AALVA mode rule",
+        "cite": {
+          "source": "gd",
+          "generation": "5db19a219ae0ef4329df2f1897a974e1fb31b6a8af35f96335dc02ca157c880b"
+        }
       },
       "familyTabs": [
         {
           "area": "Distributors",
           "backend": "gd",
           "subject": "hubdistributors",
-          "view": null,
-          "binding": "order",
-          "viewOrder": "Vi_SPC_HUBDistributors",
+          "view": "Vi_SPC_HUBDistributors",
+          "binding": "aligned",
           "dataSourceType": "view",
-          "dataSourceValue": null,
+          "dataSourceValue": "Vi_SPC_HUBDistributors",
           "columns": [
             "LinkId",
             "DistributorId",
@@ -2440,18 +2600,21 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
             "RecordDeleted",
             "EntityTitle"
           ],
-          "basis": "missing",
+          "basis": "deployed, AALVA mode rule",
+          "cite": {
+            "source": "gd",
+            "generation": "5db19a219ae0ef4329df2f1897a974e1fb31b6a8af35f96335dc02ca157c880b"
+          },
           "parentKey": "HUBId"
         },
         {
           "area": "ServiceRequests",
           "backend": "core",
           "subject": "service-requests",
-          "view": null,
-          "binding": "order",
-          "viewOrder": "Vi_SPC_HUBServiceRequests",
+          "view": "Vi_SPC_HUBServiceRequests",
+          "binding": "aligned",
           "dataSourceType": "view",
-          "dataSourceValue": null,
+          "dataSourceValue": "Vi_SPC_HUBServiceRequests",
           "columns": [
             "Id",
             "ScenarioId",
@@ -2489,18 +2652,21 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
             "HUBTitle",
             "ScenarioTitle"
           ],
-          "basis": "missing",
+          "basis": "deployed, AALVA mode rule",
+          "cite": {
+            "source": "core",
+            "generation": "0d927adbe08ef18f4e4b1210c86cadc8b68570e575d56d32996098b7b15867e7"
+          },
           "parentKey": "HUBId"
         },
         {
           "area": "ServiceTransacts",
           "backend": "core",
           "subject": "service-transacts",
-          "view": null,
-          "binding": "order",
-          "viewOrder": "Vi_SPC_HUBServiceTransacts",
+          "view": "Vi_SPC_HUBServiceTransacts",
+          "binding": "aligned",
           "dataSourceType": "view",
-          "dataSourceValue": null,
+          "dataSourceValue": "Vi_SPC_HUBServiceTransacts",
           "columns": [
             "Id",
             "ServiceRequestId",
@@ -2521,7 +2687,11 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
             "DistributorTitle",
             "HUBTitle"
           ],
-          "basis": "missing",
+          "basis": "deployed, AALVA mode rule",
+          "cite": {
+            "source": "core",
+            "generation": "0d927adbe08ef18f4e4b1210c86cadc8b68570e575d56d32996098b7b15867e7"
+          },
           "parentKey": "HUBId"
         }
       ],
@@ -2529,11 +2699,10 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
         "area": "Permits",
         "backend": "gd",
         "subject": "permits",
-        "view": null,
-        "binding": "order",
-        "viewOrder": "Vi_SPC_HUBPermits",
+        "view": "Vi_SPC_HUBPermits",
+        "binding": "aligned",
         "dataSourceType": "view",
-        "dataSourceValue": null,
+        "dataSourceValue": "Vi_SPC_HUBPermits",
         "columns": [
           "Id",
           "HUBId",
@@ -2566,7 +2735,11 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
           "Email_fsx",
           "CellPhone_fsx"
         ],
-        "basis": "missing",
+        "basis": "deployed, AALVA mode rule",
+        "cite": {
+          "source": "gd",
+          "generation": "5db19a219ae0ef4329df2f1897a974e1fb31b6a8af35f96335dc02ca157c880b"
+        },
         "parentKey": "HUBId"
       }
     },
@@ -2606,11 +2779,11 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
     "citations": [
       {
         "source": "core",
-        "sha256": "f1c1403d780eaf9acb5df96131bb9107b1efea88b1cfde88ab04e4ea15c6bd0e"
+        "sha256": "0d927adbe08ef18f4e4b1210c86cadc8b68570e575d56d32996098b7b15867e7"
       },
       {
         "source": "gd",
-        "sha256": "0c82447d1aa523d2b4a0d1ab1f50c9db73899d5f89d6d4be77e61004cb6ddcc4"
+        "sha256": "5db19a219ae0ef4329df2f1897a974e1fb31b6a8af35f96335dc02ca157c880b"
       }
     ]
   },
@@ -2626,11 +2799,10 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
         "area": "list",
         "backend": "gd",
         "subject": "request-statuses",
-        "view": null,
-        "binding": "order",
-        "viewOrder": "Vi_SPC_RequestStatusListSummary",
+        "view": "Vi_SPC_RequestStatusListSummary",
+        "binding": "aligned",
         "dataSourceType": "view",
-        "dataSourceValue": null,
+        "dataSourceValue": "Vi_SPC_RequestStatusListSummary",
         "columns": [
           "Id",
           "RequestId",
@@ -2651,17 +2823,20 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
           "Email_fsx",
           "CellPhone_fsx"
         ],
-        "basis": "missing"
+        "basis": "deployed, AALVA mode rule",
+        "cite": {
+          "source": "gd",
+          "generation": "5db19a219ae0ef4329df2f1897a974e1fb31b6a8af35f96335dc02ca157c880b"
+        }
       },
       "profile": {
         "area": "profile",
         "backend": "gd",
         "subject": "request-statuses",
-        "view": null,
-        "binding": "order",
-        "viewOrder": "Vi_SPC_RequestStatusProfile",
+        "view": "Vi_SPC_RequestStatusProfile",
+        "binding": "aligned",
         "dataSourceType": "view",
-        "dataSourceValue": null,
+        "dataSourceValue": "Vi_SPC_RequestStatusProfile",
         "columns": [
           "Id",
           "RequestId",
@@ -2682,18 +2857,21 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
           "Email_fsx",
           "CellPhone_fsx"
         ],
-        "basis": "missing"
+        "basis": "deployed, AALVA mode rule",
+        "cite": {
+          "source": "gd",
+          "generation": "5db19a219ae0ef4329df2f1897a974e1fb31b6a8af35f96335dc02ca157c880b"
+        }
       },
       "familyTabs": [
         {
           "area": "PermitStatuses",
           "backend": "gd",
           "subject": "permit-status-verifications",
-          "view": null,
-          "binding": "order",
-          "viewOrder": "Vi_SPC_RequestStatusPermitStatuses",
+          "view": "Vi_SPC_RequestStatusPermitStatuses",
+          "binding": "aligned",
           "dataSourceType": "view",
-          "dataSourceValue": null,
+          "dataSourceValue": "Vi_SPC_RequestStatusPermitStatuses",
           "columns": [
             "LinkId",
             "PermitStatusId",
@@ -2713,7 +2891,11 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
             "RecordDeleted",
             "PermitTitle"
           ],
-          "basis": "missing",
+          "basis": "deployed, AALVA mode rule",
+          "cite": {
+            "source": "gd",
+            "generation": "5db19a219ae0ef4329df2f1897a974e1fb31b6a8af35f96335dc02ca157c880b"
+          },
           "parentKey": "RequestStatusId"
         }
       ],
@@ -2752,7 +2934,7 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
     "citations": [
       {
         "source": "gd",
-        "sha256": "0c82447d1aa523d2b4a0d1ab1f50c9db73899d5f89d6d4be77e61004cb6ddcc4"
+        "sha256": "5db19a219ae0ef4329df2f1897a974e1fb31b6a8af35f96335dc02ca157c880b"
       }
     ]
   },
@@ -2837,11 +3019,10 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
           "area": "ActorServices",
           "backend": "core",
           "subject": "actor-services",
-          "view": null,
-          "binding": "order",
-          "viewOrder": "Vi_SPC_VehicleActorServices",
+          "view": "Vi_SPC_VehicleActorServices",
+          "binding": "aligned",
           "dataSourceType": "view",
-          "dataSourceValue": null,
+          "dataSourceValue": "Vi_SPC_VehicleActorServices",
           "columns": [
             "Id",
             "ScenarioId",
@@ -2872,18 +3053,21 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
             "Email_fsx",
             "CellPhone_fsx"
           ],
-          "basis": "missing",
+          "basis": "deployed, AALVA mode rule",
+          "cite": {
+            "source": "core",
+            "generation": "0d927adbe08ef18f4e4b1210c86cadc8b68570e575d56d32996098b7b15867e7"
+          },
           "parentKey": "VehicleId"
         },
         {
           "area": "ActorConfigs",
           "backend": "gd",
           "subject": "cfg.actor-configs",
-          "view": null,
-          "binding": "order",
-          "viewOrder": "Vi_SPC_VehicleActorConfigs",
+          "view": "Vi_SPC_VehicleActorConfigs",
+          "binding": "aligned",
           "dataSourceType": "view",
-          "dataSourceValue": null,
+          "dataSourceValue": "Vi_SPC_VehicleActorConfigs",
           "columns": [
             "Id",
             "EntityId",
@@ -2910,18 +3094,21 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
             "Email_fsx",
             "CellPhone_fsx"
           ],
-          "basis": "missing",
+          "basis": "deployed, AALVA mode rule",
+          "cite": {
+            "source": "gd",
+            "generation": "5db19a219ae0ef4329df2f1897a974e1fb31b6a8af35f96335dc02ca157c880b"
+          },
           "parentKey": "VehicleId"
         },
         {
           "area": "CVOs",
           "backend": "gd",
           "subject": "cvovehicles",
-          "view": null,
-          "binding": "order",
-          "viewOrder": "Vi_SPC_VehicleCVOs",
+          "view": "Vi_SPC_VehicleCVOs",
+          "binding": "aligned",
           "dataSourceType": "view",
-          "dataSourceValue": null,
+          "dataSourceValue": "Vi_SPC_VehicleCVOs",
           "columns": [
             "LinkId",
             "CVOId",
@@ -2946,18 +3133,21 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
             "Email_fsx",
             "CellPhone_fsx"
           ],
-          "basis": "missing",
+          "basis": "deployed, AALVA mode rule",
+          "cite": {
+            "source": "gd",
+            "generation": "5db19a219ae0ef4329df2f1897a974e1fb31b6a8af35f96335dc02ca157c880b"
+          },
           "parentKey": "VehicleId"
         },
         {
           "area": "ServiceRequests",
           "backend": "core",
           "subject": "service-requests",
-          "view": null,
-          "binding": "order",
-          "viewOrder": "Vi_SPC_VehicleServiceRequests",
+          "view": "Vi_SPC_VehicleServiceRequests",
+          "binding": "aligned",
           "dataSourceType": "view",
-          "dataSourceValue": null,
+          "dataSourceValue": "Vi_SPC_VehicleServiceRequests",
           "columns": [
             "Id",
             "ScenarioId",
@@ -2995,18 +3185,21 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
             "HUBTitle",
             "ScenarioTitle"
           ],
-          "basis": "missing",
+          "basis": "deployed, AALVA mode rule",
+          "cite": {
+            "source": "core",
+            "generation": "0d927adbe08ef18f4e4b1210c86cadc8b68570e575d56d32996098b7b15867e7"
+          },
           "parentKey": "VehicleId"
         },
         {
           "area": "ServiceTransacts",
           "backend": "core",
           "subject": "service-transacts",
-          "view": null,
-          "binding": "order",
-          "viewOrder": "Vi_SPC_VehicleServiceTransacts",
+          "view": "Vi_SPC_VehicleServiceTransacts",
+          "binding": "aligned",
           "dataSourceType": "view",
-          "dataSourceValue": null,
+          "dataSourceValue": "Vi_SPC_VehicleServiceTransacts",
           "columns": [
             "Id",
             "ServiceRequestId",
@@ -3027,18 +3220,21 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
             "DistributorTitle",
             "HUBTitle"
           ],
-          "basis": "missing",
+          "basis": "deployed, AALVA mode rule",
+          "cite": {
+            "source": "core",
+            "generation": "0d927adbe08ef18f4e4b1210c86cadc8b68570e575d56d32996098b7b15867e7"
+          },
           "parentKey": "VehicleId"
         },
         {
           "area": "Drivers",
           "backend": "gd",
           "subject": "vehicle-drivers",
-          "view": null,
-          "binding": "order",
-          "viewOrder": "Vi_SPC_VehicleDrivers",
+          "view": "Vi_SPC_VehicleDrivers",
+          "binding": "aligned",
           "dataSourceType": "view",
-          "dataSourceValue": null,
+          "dataSourceValue": "Vi_SPC_VehicleDrivers",
           "columns": [
             "LinkId",
             "VehicleId",
@@ -3061,18 +3257,21 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
             "Email_fsx",
             "CellPhone_fsx"
           ],
-          "basis": "missing",
+          "basis": "deployed, AALVA mode rule",
+          "cite": {
+            "source": "gd",
+            "generation": "5db19a219ae0ef4329df2f1897a974e1fb31b6a8af35f96335dc02ca157c880b"
+          },
           "parentKey": "VehicleId"
         },
         {
           "area": "Features",
           "backend": "gd",
           "subject": "vehicle-features",
-          "view": null,
-          "binding": "order",
-          "viewOrder": "Vi_SPC_VehicleFeatures",
+          "view": "Vi_SPC_VehicleFeatures",
+          "binding": "aligned",
           "dataSourceType": "view",
-          "dataSourceValue": null,
+          "dataSourceValue": "Vi_SPC_VehicleFeatures",
           "columns": [
             "Id",
             "FeatureId",
@@ -3088,7 +3287,11 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
             "RecordDeleted",
             "FeatureTitle"
           ],
-          "basis": "missing",
+          "basis": "deployed, AALVA mode rule",
+          "cite": {
+            "source": "gd",
+            "generation": "5db19a219ae0ef4329df2f1897a974e1fb31b6a8af35f96335dc02ca157c880b"
+          },
           "parentKey": "VehicleId"
         }
       ],
@@ -3096,11 +3299,10 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
         "area": "Permits",
         "backend": "gd",
         "subject": "permits",
-        "view": null,
-        "binding": "order",
-        "viewOrder": "Vi_SPC_VehiclePermits",
+        "view": "Vi_SPC_VehiclePermits",
+        "binding": "aligned",
         "dataSourceType": "view",
-        "dataSourceValue": null,
+        "dataSourceValue": "Vi_SPC_VehiclePermits",
         "columns": [
           "Id",
           "HUBId",
@@ -3133,7 +3335,11 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
           "Email_fsx",
           "CellPhone_fsx"
         ],
-        "basis": "missing",
+        "basis": "deployed, AALVA mode rule",
+        "cite": {
+          "source": "gd",
+          "generation": "5db19a219ae0ef4329df2f1897a974e1fb31b6a8af35f96335dc02ca157c880b"
+        },
         "parentKey": "VehicleId"
       }
     },
@@ -3177,11 +3383,11 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
     "citations": [
       {
         "source": "core",
-        "sha256": "f1c1403d780eaf9acb5df96131bb9107b1efea88b1cfde88ab04e4ea15c6bd0e"
+        "sha256": "0d927adbe08ef18f4e4b1210c86cadc8b68570e575d56d32996098b7b15867e7"
       },
       {
         "source": "gd",
-        "sha256": "0c82447d1aa523d2b4a0d1ab1f50c9db73899d5f89d6d4be77e61004cb6ddcc4"
+        "sha256": "5db19a219ae0ef4329df2f1897a974e1fb31b6a8af35f96335dc02ca157c880b"
       }
     ]
   },
@@ -3198,40 +3404,22 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
         "backend": "core",
         "subject": "aaa.app-permissions",
         "view": null,
-        "binding": "aligned",
-        "dataSourceType": "table",
-        "dataSourceValue": "H_AAA_AppPermissions",
-        "columns": [
-          "Id",
-          "Title",
-          "CodeUri",
-          "CreatedAt_UTC",
-          "CreatedBy",
-          "ModifiedAt_UTC",
-          "ModifiedBy",
-          "RecordDeleted"
-        ],
-        "basis": "base table (no join: DataGateway reads it directly)"
+        "binding": "dead",
+        "dataSourceType": null,
+        "dataSourceValue": null,
+        "columns": [],
+        "basis": "reads the authentication gate: DEAD under AALVA (no rows for any caller)"
       },
       "profile": {
         "area": "profile",
         "backend": "core",
         "subject": "aaa.app-permissions",
         "view": null,
-        "binding": "aligned",
-        "dataSourceType": "table",
-        "dataSourceValue": "H_AAA_AppPermissions",
-        "columns": [
-          "Id",
-          "Title",
-          "CodeUri",
-          "CreatedAt_UTC",
-          "CreatedBy",
-          "ModifiedAt_UTC",
-          "ModifiedBy",
-          "RecordDeleted"
-        ],
-        "basis": "base table (no join: DataGateway reads it directly)"
+        "binding": "dead",
+        "dataSourceType": null,
+        "dataSourceValue": null,
+        "columns": [],
+        "basis": "reads the authentication gate: DEAD under AALVA (no rows for any caller)"
       },
       "familyTabs": [
         {
@@ -3239,24 +3427,11 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
           "backend": "core",
           "subject": "aaa.app-type-permissions",
           "view": null,
-          "binding": "order",
-          "viewOrder": "Vi_SPC_AppPermissionAppTypePermissions",
-          "dataSourceType": "view",
+          "binding": "dead",
+          "dataSourceType": null,
           "dataSourceValue": null,
-          "columns": [
-            "Id",
-            "AppTypeId",
-            "AppPermissionCodeUri",
-            "Signature",
-            "CreatedAt_UTC",
-            "CreatedBy",
-            "ModifiedAt_UTC",
-            "ModifiedBy",
-            "RecordDeleted",
-            "AppPermissionCodeUriTitle",
-            "AppTypeTitle"
-          ],
-          "basis": "missing",
+          "columns": [],
+          "basis": "reads the authentication gate: DEAD under AALVA (no rows for any caller)",
           "parentKey": "AppPermissionCodeUri"
         }
       ],
@@ -3288,7 +3463,7 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
     "citations": [
       {
         "source": "core",
-        "sha256": "f1c1403d780eaf9acb5df96131bb9107b1efea88b1cfde88ab04e4ea15c6bd0e"
+        "sha256": "0d927adbe08ef18f4e4b1210c86cadc8b68570e575d56d32996098b7b15867e7"
       }
     ]
   },
@@ -3305,40 +3480,22 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
         "backend": "core",
         "subject": "aaa.app-types",
         "view": null,
-        "binding": "aligned",
-        "dataSourceType": "table",
-        "dataSourceValue": "H_AAA_AppTypes",
-        "columns": [
-          "Id",
-          "Code",
-          "Title",
-          "CreatedAt_UTC",
-          "CreatedBy",
-          "ModifiedAt_UTC",
-          "ModifiedBy",
-          "RecordDeleted"
-        ],
-        "basis": "base table (no join: DataGateway reads it directly)"
+        "binding": "dead",
+        "dataSourceType": null,
+        "dataSourceValue": null,
+        "columns": [],
+        "basis": "reads the authentication gate: DEAD under AALVA (no rows for any caller)"
       },
       "profile": {
         "area": "profile",
         "backend": "core",
         "subject": "aaa.app-types",
         "view": null,
-        "binding": "aligned",
-        "dataSourceType": "table",
-        "dataSourceValue": "H_AAA_AppTypes",
-        "columns": [
-          "Id",
-          "Code",
-          "Title",
-          "CreatedAt_UTC",
-          "CreatedBy",
-          "ModifiedAt_UTC",
-          "ModifiedBy",
-          "RecordDeleted"
-        ],
-        "basis": "base table (no join: DataGateway reads it directly)"
+        "binding": "dead",
+        "dataSourceType": null,
+        "dataSourceValue": null,
+        "columns": [],
+        "basis": "reads the authentication gate: DEAD under AALVA (no rows for any caller)"
       },
       "familyTabs": [
         {
@@ -3346,25 +3503,11 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
           "backend": "core",
           "subject": "aaa.app-clients",
           "view": null,
-          "binding": "order",
-          "viewOrder": "Vi_SPC_AppTypeAppClients",
-          "dataSourceType": "view",
+          "binding": "dead",
+          "dataSourceType": null,
           "dataSourceValue": null,
-          "columns": [
-            "Id",
-            "Title",
-            "ClientId",
-            "AppTypeId",
-            "IsActive",
-            "TimeZone",
-            "CreatedAt_UTC",
-            "CreatedBy",
-            "ModifiedAt_UTC",
-            "ModifiedBy",
-            "RecordDeleted",
-            "AppTypeTitle"
-          ],
-          "basis": "missing",
+          "columns": [],
+          "basis": "reads the authentication gate: DEAD under AALVA (no rows for any caller)",
           "parentKey": "AppTypeId"
         },
         {
@@ -3372,24 +3515,11 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
           "backend": "core",
           "subject": "aaa.app-type-permissions",
           "view": null,
-          "binding": "order",
-          "viewOrder": "Vi_SPC_AppTypePermissions",
-          "dataSourceType": "view",
+          "binding": "dead",
+          "dataSourceType": null,
           "dataSourceValue": null,
-          "columns": [
-            "Id",
-            "AppTypeId",
-            "AppPermissionCodeUri",
-            "Signature",
-            "CreatedAt_UTC",
-            "CreatedBy",
-            "ModifiedAt_UTC",
-            "ModifiedBy",
-            "RecordDeleted",
-            "AppPermissionCodeUriTitle",
-            "AppTypeTitle"
-          ],
-          "basis": "missing",
+          "columns": [],
+          "basis": "reads the authentication gate: DEAD under AALVA (no rows for any caller)",
           "parentKey": "AppTypeId"
         }
       ],
@@ -3422,7 +3552,7 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
     "citations": [
       {
         "source": "core",
-        "sha256": "f1c1403d780eaf9acb5df96131bb9107b1efea88b1cfde88ab04e4ea15c6bd0e"
+        "sha256": "0d927adbe08ef18f4e4b1210c86cadc8b68570e575d56d32996098b7b15867e7"
       }
     ]
   },
@@ -3483,11 +3613,10 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
           "area": "Permissions",
           "backend": "core",
           "subject": "aaa.entity-role-permissions",
-          "view": null,
-          "binding": "order",
-          "viewOrder": "Vi_SPC_EntityRolePermissions",
+          "view": "Vi_SPC_EntityRolePermissions",
+          "binding": "aligned",
           "dataSourceType": "view",
-          "dataSourceValue": null,
+          "dataSourceValue": "Vi_SPC_EntityRolePermissions",
           "columns": [
             "Id",
             "RoleId",
@@ -3501,18 +3630,21 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
             "PermissionCodeUriTitle",
             "RoleTitle"
           ],
-          "basis": "missing",
+          "basis": "deployed, AALVA mode rule",
+          "cite": {
+            "source": "core",
+            "generation": "0d927adbe08ef18f4e4b1210c86cadc8b68570e575d56d32996098b7b15867e7"
+          },
           "parentKey": "RoleId"
         },
         {
           "area": "UserEntityRoles",
           "backend": "core",
           "subject": "aaa.user-entity-roles",
-          "view": null,
-          "binding": "order",
-          "viewOrder": "Vi_SPC_EntityRoleUserEntityRoles",
+          "view": "Vi_SPC_EntityRoleUserEntityRoles",
+          "binding": "aligned",
           "dataSourceType": "view",
-          "dataSourceValue": null,
+          "dataSourceValue": "Vi_SPC_EntityRoleUserEntityRoles",
           "columns": [
             "Id",
             "UserId",
@@ -3529,7 +3661,11 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
             "Email_fsx",
             "CellPhone_fsx"
           ],
-          "basis": "missing",
+          "basis": "deployed, AALVA mode rule",
+          "cite": {
+            "source": "core",
+            "generation": "0d927adbe08ef18f4e4b1210c86cadc8b68570e575d56d32996098b7b15867e7"
+          },
           "parentKey": "EntityRoleId"
         }
       ],
@@ -3569,7 +3705,7 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
     "citations": [
       {
         "source": "core",
-        "sha256": "f1c1403d780eaf9acb5df96131bb9107b1efea88b1cfde88ab04e4ea15c6bd0e"
+        "sha256": "0d927adbe08ef18f4e4b1210c86cadc8b68570e575d56d32996098b7b15867e7"
       }
     ]
   },
@@ -3626,11 +3762,10 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
           "area": "EntityRolePermissions",
           "backend": "core",
           "subject": "aaa.entity-role-permissions",
-          "view": null,
-          "binding": "order",
-          "viewOrder": "Vi_SPC_PermissionEntityRolePermissions",
+          "view": "Vi_SPC_PermissionEntityRolePermissions",
+          "binding": "aligned",
           "dataSourceType": "view",
-          "dataSourceValue": null,
+          "dataSourceValue": "Vi_SPC_PermissionEntityRolePermissions",
           "columns": [
             "Id",
             "RoleId",
@@ -3644,7 +3779,11 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
             "PermissionCodeUriTitle",
             "RoleTitle"
           ],
-          "basis": "missing",
+          "basis": "deployed, AALVA mode rule",
+          "cite": {
+            "source": "core",
+            "generation": "0d927adbe08ef18f4e4b1210c86cadc8b68570e575d56d32996098b7b15867e7"
+          },
           "parentKey": "PermissionCodeUri"
         }
       ],
@@ -3676,7 +3815,7 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
     "citations": [
       {
         "source": "core",
-        "sha256": "f1c1403d780eaf9acb5df96131bb9107b1efea88b1cfde88ab04e4ea15c6bd0e"
+        "sha256": "0d927adbe08ef18f4e4b1210c86cadc8b68570e575d56d32996098b7b15867e7"
       }
     ]
   },
@@ -3692,11 +3831,10 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
         "area": "list",
         "backend": "core",
         "subject": "aaa.scenarios",
-        "view": null,
-        "binding": "order",
-        "viewOrder": "Vi_SPC_ScenarioListSummary",
+        "view": "Vi_SPC_ScenarioListSummary",
+        "binding": "aligned",
         "dataSourceType": "view",
-        "dataSourceValue": null,
+        "dataSourceValue": "Vi_SPC_ScenarioListSummary",
         "columns": [
           "Id",
           "Description",
@@ -3710,17 +3848,20 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
           "RecordDeleted",
           "ClientEntityTitle"
         ],
-        "basis": "missing"
+        "basis": "deployed, AALVA mode rule",
+        "cite": {
+          "source": "core",
+          "generation": "0d927adbe08ef18f4e4b1210c86cadc8b68570e575d56d32996098b7b15867e7"
+        }
       },
       "profile": {
         "area": "profile",
         "backend": "core",
         "subject": "aaa.scenarios",
-        "view": null,
-        "binding": "order",
-        "viewOrder": "Vi_SPC_ScenarioProfile",
+        "view": "Vi_SPC_ScenarioProfile",
+        "binding": "aligned",
         "dataSourceType": "view",
-        "dataSourceValue": null,
+        "dataSourceValue": "Vi_SPC_ScenarioProfile",
         "columns": [
           "Id",
           "Description",
@@ -3734,18 +3875,21 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
           "RecordDeleted",
           "ClientEntityTitle"
         ],
-        "basis": "missing"
+        "basis": "deployed, AALVA mode rule",
+        "cite": {
+          "source": "core",
+          "generation": "0d927adbe08ef18f4e4b1210c86cadc8b68570e575d56d32996098b7b15867e7"
+        }
       },
       "familyTabs": [
         {
           "area": "EntityScenarios",
           "backend": "core",
           "subject": "aaa.entity-scenarios",
-          "view": null,
-          "binding": "order",
-          "viewOrder": "Vi_SPC_ScenarioEntityScenarios",
+          "view": "Vi_SPC_ScenarioEntityScenarios",
+          "binding": "aligned",
           "dataSourceType": "view",
-          "dataSourceValue": null,
+          "dataSourceValue": "Vi_SPC_ScenarioEntityScenarios",
           "columns": [
             "Id",
             "EntityId",
@@ -3760,18 +3904,21 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
             "EntityTitle",
             "ScenarioTitle"
           ],
-          "basis": "missing",
+          "basis": "deployed, AALVA mode rule",
+          "cite": {
+            "source": "core",
+            "generation": "0d927adbe08ef18f4e4b1210c86cadc8b68570e575d56d32996098b7b15867e7"
+          },
           "parentKey": "ScenarioId"
         },
         {
           "area": "DataMap",
           "backend": "core",
           "subject": "aaa.scenario-data-map",
-          "view": null,
-          "binding": "order",
-          "viewOrder": "Vi_SPC_ScenarioDataMap",
+          "view": "Vi_SPC_ScenarioDataMap",
+          "binding": "aligned",
           "dataSourceType": "view",
-          "dataSourceValue": null,
+          "dataSourceValue": "Vi_SPC_ScenarioDataMap",
           "columns": [
             "Id",
             "ScenarioId",
@@ -3797,18 +3944,21 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
             "EntityTitle",
             "ScenarioTitle"
           ],
-          "basis": "missing",
+          "basis": "deployed, AALVA mode rule",
+          "cite": {
+            "source": "core",
+            "generation": "0d927adbe08ef18f4e4b1210c86cadc8b68570e575d56d32996098b7b15867e7"
+          },
           "parentKey": "ScenarioId"
         },
         {
           "area": "PaymentAccounts",
           "backend": "core",
           "subject": "fin.scenario-payment-accounts",
-          "view": null,
-          "binding": "order",
-          "viewOrder": "Vi_SPC_ScenarioPaymentAccounts",
+          "view": "Vi_SPC_ScenarioPaymentAccounts",
+          "binding": "aligned",
           "dataSourceType": "view",
-          "dataSourceValue": null,
+          "dataSourceValue": "Vi_SPC_ScenarioPaymentAccounts",
           "columns": [
             "LinkId",
             "ScenarioId",
@@ -3828,7 +3978,11 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
             "ModifiedBy",
             "OwnerEntityTitle"
           ],
-          "basis": "missing",
+          "basis": "deployed, AALVA mode rule",
+          "cite": {
+            "source": "core",
+            "generation": "0d927adbe08ef18f4e4b1210c86cadc8b68570e575d56d32996098b7b15867e7"
+          },
           "parentKey": "ScenarioId"
         }
       ],
@@ -3880,7 +4034,7 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
     "citations": [
       {
         "source": "core",
-        "sha256": "f1c1403d780eaf9acb5df96131bb9107b1efea88b1cfde88ab04e4ea15c6bd0e"
+        "sha256": "0d927adbe08ef18f4e4b1210c86cadc8b68570e575d56d32996098b7b15867e7"
       }
     ]
   },
@@ -3943,11 +4097,10 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
           "area": "ActorConfigs",
           "backend": "core",
           "subject": "cfg.actor-configs",
-          "view": null,
-          "binding": "order",
-          "viewOrder": "Vi_SPC_ActionConfigBaseActorConfigs",
+          "view": "Vi_SPC_ActionConfigBaseActorConfigs",
+          "binding": "aligned",
           "dataSourceType": "view",
-          "dataSourceValue": null,
+          "dataSourceValue": "Vi_SPC_ActionConfigBaseActorConfigs",
           "columns": [
             "Id",
             "EntityId",
@@ -3974,18 +4127,21 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
             "Email_fsx",
             "CellPhone_fsx"
           ],
-          "basis": "missing",
+          "basis": "deployed, AALVA mode rule",
+          "cite": {
+            "source": "core",
+            "generation": "0d927adbe08ef18f4e4b1210c86cadc8b68570e575d56d32996098b7b15867e7"
+          },
           "parentKey": "ConfigBaseId"
         },
         {
           "area": "GlobalConfigs",
           "backend": "core",
           "subject": "cfg.global-configs",
-          "view": null,
-          "binding": "order",
-          "viewOrder": "Vi_SPC_ActionConfigBaseGlobalConfigs",
+          "view": "Vi_SPC_ActionConfigBaseGlobalConfigs",
+          "binding": "aligned",
           "dataSourceType": "view",
-          "dataSourceValue": null,
+          "dataSourceValue": "Vi_SPC_ActionConfigBaseGlobalConfigs",
           "columns": [
             "Id",
             "ConfigBaseId",
@@ -3999,7 +4155,11 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
             "RecordDeleted",
             "ConfigBaseCode"
           ],
-          "basis": "missing",
+          "basis": "deployed, AALVA mode unscoped",
+          "cite": {
+            "source": "core",
+            "generation": "0d927adbe08ef18f4e4b1210c86cadc8b68570e575d56d32996098b7b15867e7"
+          },
           "parentKey": "ConfigBaseId"
         }
       ],
@@ -4039,7 +4199,7 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
     "citations": [
       {
         "source": "core",
-        "sha256": "f1c1403d780eaf9acb5df96131bb9107b1efea88b1cfde88ab04e4ea15c6bd0e"
+        "sha256": "0d927adbe08ef18f4e4b1210c86cadc8b68570e575d56d32996098b7b15867e7"
       }
     ]
   },
@@ -4055,11 +4215,10 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
         "area": "list",
         "backend": "core",
         "subject": "fin.payment-accounts",
-        "view": null,
-        "binding": "order",
-        "viewOrder": "Vi_SPC_PaymentAccountListSummary",
+        "view": "Vi_SPC_PaymentAccountListSummary",
+        "binding": "aligned",
         "dataSourceType": "view",
-        "dataSourceValue": null,
+        "dataSourceValue": "Vi_SPC_PaymentAccountListSummary",
         "columns": [
           "Id",
           "OwnerEntityId",
@@ -4073,17 +4232,20 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
           "ModifiedBy",
           "OwnerEntityTitle"
         ],
-        "basis": "missing"
+        "basis": "deployed, AALVA mode rule",
+        "cite": {
+          "source": "core",
+          "generation": "0d927adbe08ef18f4e4b1210c86cadc8b68570e575d56d32996098b7b15867e7"
+        }
       },
       "profile": {
         "area": "profile",
         "backend": "core",
         "subject": "fin.payment-accounts",
-        "view": null,
-        "binding": "order",
-        "viewOrder": "Vi_SPC_PaymentAccountProfile",
+        "view": "Vi_SPC_PaymentAccountProfile",
+        "binding": "aligned",
         "dataSourceType": "view",
-        "dataSourceValue": null,
+        "dataSourceValue": "Vi_SPC_PaymentAccountProfile",
         "columns": [
           "Id",
           "OwnerEntityId",
@@ -4097,18 +4259,21 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
           "ModifiedBy",
           "OwnerEntityTitle"
         ],
-        "basis": "missing"
+        "basis": "deployed, AALVA mode rule",
+        "cite": {
+          "source": "core",
+          "generation": "0d927adbe08ef18f4e4b1210c86cadc8b68570e575d56d32996098b7b15867e7"
+        }
       },
       "familyTabs": [
         {
           "area": "AccountTransactions",
           "backend": "core",
           "subject": "fin.account-transactions",
-          "view": null,
-          "binding": "order",
-          "viewOrder": "Vi_SPC_PaymentAccountAccountTransactions",
+          "view": "Vi_SPC_PaymentAccountAccountTransactions",
+          "binding": "aligned",
           "dataSourceType": "view",
-          "dataSourceValue": null,
+          "dataSourceValue": "Vi_SPC_PaymentAccountAccountTransactions",
           "columns": [
             "Id",
             "AccountId",
@@ -4132,18 +4297,21 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
             "PaymentAccountTitle",
             "ScenarioTitle"
           ],
-          "basis": "missing",
+          "basis": "deployed, AALVA mode rule",
+          "cite": {
+            "source": "core",
+            "generation": "0d927adbe08ef18f4e4b1210c86cadc8b68570e575d56d32996098b7b15867e7"
+          },
           "parentKey": "PaymentAccountId"
         },
         {
           "area": "GuestTransactionDetails",
           "backend": "core",
           "subject": "fin.guest-transaction-details",
-          "view": null,
-          "binding": "order",
-          "viewOrder": "Vi_SPC_PaymentAccountGuestTransactionDetails",
+          "view": "Vi_SPC_PaymentAccountGuestTransactionDetails",
+          "binding": "aligned",
           "dataSourceType": "view",
-          "dataSourceValue": null,
+          "dataSourceValue": "Vi_SPC_PaymentAccountGuestTransactionDetails",
           "columns": [
             "Id",
             "GuestTransactionId",
@@ -4167,18 +4335,21 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
             "PaymentAccountTitle",
             "ScenarioTitle"
           ],
-          "basis": "missing",
+          "basis": "deployed, AALVA mode rule",
+          "cite": {
+            "source": "core",
+            "generation": "0d927adbe08ef18f4e4b1210c86cadc8b68570e575d56d32996098b7b15867e7"
+          },
           "parentKey": "PaymentAccountId"
         },
         {
           "area": "GuestTransactions",
           "backend": "core",
           "subject": "fin.guest-transactions",
-          "view": null,
-          "binding": "order",
-          "viewOrder": "Vi_SPC_PaymentAccountGuestTransactions",
+          "view": "Vi_SPC_PaymentAccountGuestTransactions",
+          "binding": "aligned",
           "dataSourceType": "view",
-          "dataSourceValue": null,
+          "dataSourceValue": "Vi_SPC_PaymentAccountGuestTransactions",
           "columns": [
             "Id",
             "GuestRef",
@@ -4204,18 +4375,21 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
             "PaymentAccountTitle",
             "ScenarioTitle"
           ],
-          "basis": "missing",
+          "basis": "deployed, AALVA mode rule",
+          "cite": {
+            "source": "core",
+            "generation": "0d927adbe08ef18f4e4b1210c86cadc8b68570e575d56d32996098b7b15867e7"
+          },
           "parentKey": "PaymentAccountId"
         },
         {
           "area": "ProviderCustomers",
           "backend": "core",
           "subject": "fin.provider-customers",
-          "view": null,
-          "binding": "order",
-          "viewOrder": "Vi_SPC_PaymentAccountProviderCustomers",
+          "view": "Vi_SPC_PaymentAccountProviderCustomers",
+          "binding": "aligned",
           "dataSourceType": "view",
-          "dataSourceValue": null,
+          "dataSourceValue": "Vi_SPC_PaymentAccountProviderCustomers",
           "columns": [
             "Id",
             "PaymentAccountId",
@@ -4235,18 +4409,21 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
             "Email_fsx",
             "CellPhone_fsx"
           ],
-          "basis": "missing",
+          "basis": "deployed, AALVA mode rule",
+          "cite": {
+            "source": "core",
+            "generation": "0d927adbe08ef18f4e4b1210c86cadc8b68570e575d56d32996098b7b15867e7"
+          },
           "parentKey": "PaymentAccountId"
         },
         {
           "area": "Scenarios",
           "backend": "core",
           "subject": "fin.scenario-payment-accounts",
-          "view": null,
-          "binding": "order",
-          "viewOrder": "Vi_SPC_PaymentAccountScenarios",
+          "view": "Vi_SPC_PaymentAccountScenarios",
+          "binding": "aligned",
           "dataSourceType": "view",
-          "dataSourceValue": null,
+          "dataSourceValue": "Vi_SPC_PaymentAccountScenarios",
           "columns": [
             "LinkId",
             "ScenarioId",
@@ -4266,18 +4443,21 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
             "RecordDeleted",
             "ClientEntityTitle"
           ],
-          "basis": "missing",
+          "basis": "deployed, AALVA mode rule",
+          "cite": {
+            "source": "core",
+            "generation": "0d927adbe08ef18f4e4b1210c86cadc8b68570e575d56d32996098b7b15867e7"
+          },
           "parentKey": "PaymentAccountId"
         },
         {
           "area": "StoredValueAccounts",
           "backend": "core",
           "subject": "fin.stored-value-accounts",
-          "view": null,
-          "binding": "order",
-          "viewOrder": "Vi_SPC_PaymentAccountStoredValueAccounts",
+          "view": "Vi_SPC_PaymentAccountStoredValueAccounts",
+          "binding": "aligned",
           "dataSourceType": "view",
-          "dataSourceValue": null,
+          "dataSourceValue": "Vi_SPC_PaymentAccountStoredValueAccounts",
           "columns": [
             "Id",
             "PaymentAccountId",
@@ -4301,7 +4481,11 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
             "Email_fsx",
             "CellPhone_fsx"
           ],
-          "basis": "missing",
+          "basis": "deployed, AALVA mode rule",
+          "cite": {
+            "source": "core",
+            "generation": "0d927adbe08ef18f4e4b1210c86cadc8b68570e575d56d32996098b7b15867e7"
+          },
           "parentKey": "PaymentAccountId"
         }
       ],
@@ -4333,7 +4517,7 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
     "citations": [
       {
         "source": "core",
-        "sha256": "f1c1403d780eaf9acb5df96131bb9107b1efea88b1cfde88ab04e4ea15c6bd0e"
+        "sha256": "0d927adbe08ef18f4e4b1210c86cadc8b68570e575d56d32996098b7b15867e7"
       }
     ]
   },
@@ -4349,11 +4533,10 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
         "area": "list",
         "backend": "gd",
         "subject": "permit-issuers",
-        "view": null,
-        "binding": "order",
-        "viewOrder": "Vi_SPC_PermitIssuerListSummary",
+        "view": "Vi_SPC_PermitIssuerListSummary",
+        "binding": "aligned",
         "dataSourceType": "view",
-        "dataSourceValue": null,
+        "dataSourceValue": "Vi_SPC_PermitIssuerListSummary",
         "columns": [
           "Id",
           "EntityId",
@@ -4365,17 +4548,20 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
           "RecordDeleted",
           "EntityTitle"
         ],
-        "basis": "missing"
+        "basis": "deployed, AALVA mode rule",
+        "cite": {
+          "source": "gd",
+          "generation": "5db19a219ae0ef4329df2f1897a974e1fb31b6a8af35f96335dc02ca157c880b"
+        }
       },
       "profile": {
         "area": "profile",
         "backend": "gd",
         "subject": "permit-issuers",
-        "view": null,
-        "binding": "order",
-        "viewOrder": "Vi_SPC_PermitIssuerProfile",
+        "view": "Vi_SPC_PermitIssuerProfile",
+        "binding": "aligned",
         "dataSourceType": "view",
-        "dataSourceValue": null,
+        "dataSourceValue": "Vi_SPC_PermitIssuerProfile",
         "columns": [
           "Id",
           "EntityId",
@@ -4387,18 +4573,21 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
           "RecordDeleted",
           "EntityTitle"
         ],
-        "basis": "missing"
+        "basis": "deployed, AALVA mode rule",
+        "cite": {
+          "source": "gd",
+          "generation": "5db19a219ae0ef4329df2f1897a974e1fb31b6a8af35f96335dc02ca157c880b"
+        }
       },
       "familyTabs": [
         {
           "area": "PermitTypeIssuers",
           "backend": "gd",
           "subject": "permit-type-issuers",
-          "view": null,
-          "binding": "order",
-          "viewOrder": "Vi_SPC_PermitIssuerPermitTypeIssuers",
+          "view": "Vi_SPC_PermitIssuerPermitTypeIssuers",
+          "binding": "aligned",
           "dataSourceType": "view",
-          "dataSourceValue": null,
+          "dataSourceValue": "Vi_SPC_PermitIssuerPermitTypeIssuers",
           "columns": [
             "Id",
             "PermitIssuerId",
@@ -4412,7 +4601,11 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
             "PermitIssuerTitle",
             "PermitTypeTitle"
           ],
-          "basis": "missing",
+          "basis": "deployed, AALVA mode rule",
+          "cite": {
+            "source": "gd",
+            "generation": "5db19a219ae0ef4329df2f1897a974e1fb31b6a8af35f96335dc02ca157c880b"
+          },
           "parentKey": "PermitIssuerId"
         }
       ],
@@ -4420,11 +4613,10 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
         "area": "Permits",
         "backend": "gd",
         "subject": "permits",
-        "view": null,
-        "binding": "order",
-        "viewOrder": "Vi_SPC_PermitIssuerPermits",
+        "view": "Vi_SPC_PermitIssuerPermits",
+        "binding": "aligned",
         "dataSourceType": "view",
-        "dataSourceValue": null,
+        "dataSourceValue": "Vi_SPC_PermitIssuerPermits",
         "columns": [
           "Id",
           "HUBId",
@@ -4457,7 +4649,11 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
           "Email_fsx",
           "CellPhone_fsx"
         ],
-        "basis": "missing",
+        "basis": "deployed, AALVA mode rule",
+        "cite": {
+          "source": "gd",
+          "generation": "5db19a219ae0ef4329df2f1897a974e1fb31b6a8af35f96335dc02ca157c880b"
+        },
         "parentKey": "PermitIssuerId"
       }
     },
@@ -4495,7 +4691,7 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
     "citations": [
       {
         "source": "gd",
-        "sha256": "0c82447d1aa523d2b4a0d1ab1f50c9db73899d5f89d6d4be77e61004cb6ddcc4"
+        "sha256": "5db19a219ae0ef4329df2f1897a974e1fb31b6a8af35f96335dc02ca157c880b"
       }
     ]
   },
@@ -4575,7 +4771,7 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
     "citations": [
       {
         "source": "gd",
-        "sha256": "0c82447d1aa523d2b4a0d1ab1f50c9db73899d5f89d6d4be77e61004cb6ddcc4"
+        "sha256": "5db19a219ae0ef4329df2f1897a974e1fb31b6a8af35f96335dc02ca157c880b"
       }
     ]
   },
@@ -4591,11 +4787,10 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
         "area": "list",
         "backend": "core",
         "subject": "transport-batches",
-        "view": null,
-        "binding": "order",
-        "viewOrder": "Vi_SPC_BatchListSummary",
+        "view": "Vi_SPC_BatchListSummary",
+        "binding": "aligned",
         "dataSourceType": "view",
-        "dataSourceValue": null,
+        "dataSourceValue": "Vi_SPC_BatchListSummary",
         "columns": [
           "Id",
           "FMS_OId",
@@ -4614,17 +4809,20 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
           "RecordDeleted",
           "DistributorTitle"
         ],
-        "basis": "missing"
+        "basis": "deployed, AALVA mode rule",
+        "cite": {
+          "source": "core",
+          "generation": "0d927adbe08ef18f4e4b1210c86cadc8b68570e575d56d32996098b7b15867e7"
+        }
       },
       "profile": {
         "area": "profile",
         "backend": "core",
         "subject": "transport-batches",
-        "view": null,
-        "binding": "order",
-        "viewOrder": "Vi_SPC_BatchProfile",
+        "view": "Vi_SPC_BatchProfile",
+        "binding": "aligned",
         "dataSourceType": "view",
-        "dataSourceValue": null,
+        "dataSourceValue": "Vi_SPC_BatchProfile",
         "columns": [
           "Id",
           "FMS_OId",
@@ -4643,7 +4841,11 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
           "RecordDeleted",
           "DistributorTitle"
         ],
-        "basis": "missing"
+        "basis": "deployed, AALVA mode rule",
+        "cite": {
+          "source": "core",
+          "generation": "0d927adbe08ef18f4e4b1210c86cadc8b68570e575d56d32996098b7b15867e7"
+        }
       },
       "familyTabs": [
         {
@@ -4717,7 +4919,7 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
     "citations": [
       {
         "source": "core",
-        "sha256": "f1c1403d780eaf9acb5df96131bb9107b1efea88b1cfde88ab04e4ea15c6bd0e"
+        "sha256": "0d927adbe08ef18f4e4b1210c86cadc8b68570e575d56d32996098b7b15867e7"
       }
     ]
   },
@@ -4733,11 +4935,10 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
         "area": "list",
         "backend": "core",
         "subject": "transport-fare-authorities",
-        "view": null,
-        "binding": "order",
-        "viewOrder": "Vi_SPC_FareAuthorityListSummary",
+        "view": "Vi_SPC_FareAuthorityListSummary",
+        "binding": "aligned",
         "dataSourceType": "view",
-        "dataSourceValue": null,
+        "dataSourceValue": "Vi_SPC_FareAuthorityListSummary",
         "columns": [
           "Id",
           "HUBId",
@@ -4756,17 +4957,20 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
           "DistributorTitle",
           "HUBTitle"
         ],
-        "basis": "missing"
+        "basis": "deployed, AALVA mode rule",
+        "cite": {
+          "source": "core",
+          "generation": "0d927adbe08ef18f4e4b1210c86cadc8b68570e575d56d32996098b7b15867e7"
+        }
       },
       "profile": {
         "area": "profile",
         "backend": "core",
         "subject": "transport-fare-authorities",
-        "view": null,
-        "binding": "order",
-        "viewOrder": "Vi_SPC_FareAuthorityProfile",
+        "view": "Vi_SPC_FareAuthorityProfile",
+        "binding": "aligned",
         "dataSourceType": "view",
-        "dataSourceValue": null,
+        "dataSourceValue": "Vi_SPC_FareAuthorityProfile",
         "columns": [
           "Id",
           "HUBId",
@@ -4785,7 +4989,11 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
           "DistributorTitle",
           "HUBTitle"
         ],
-        "basis": "missing"
+        "basis": "deployed, AALVA mode rule",
+        "cite": {
+          "source": "core",
+          "generation": "0d927adbe08ef18f4e4b1210c86cadc8b68570e575d56d32996098b7b15867e7"
+        }
       },
       "familyTabs": [
         {
@@ -4817,11 +5025,10 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
           "area": "FareCalculations",
           "backend": "core",
           "subject": "transport-fare-calculations",
-          "view": null,
-          "binding": "order",
-          "viewOrder": "Vi_SPC_FareAuthorityFareCalculations",
+          "view": "Vi_SPC_FareAuthorityFareCalculations",
+          "binding": "aligned",
           "dataSourceType": "view",
-          "dataSourceValue": null,
+          "dataSourceValue": "Vi_SPC_FareAuthorityFareCalculations",
           "columns": [
             "Id",
             "FareAuthorityId",
@@ -4840,7 +5047,11 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
             "RecordDeleted",
             "ServiceTitle"
           ],
-          "basis": "missing",
+          "basis": "deployed, AALVA mode rule",
+          "cite": {
+            "source": "core",
+            "generation": "0d927adbe08ef18f4e4b1210c86cadc8b68570e575d56d32996098b7b15867e7"
+          },
           "parentKey": "FareAuthorityId"
         }
       ],
@@ -4875,7 +5086,7 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
     "citations": [
       {
         "source": "core",
-        "sha256": "f1c1403d780eaf9acb5df96131bb9107b1efea88b1cfde88ab04e4ea15c6bd0e"
+        "sha256": "0d927adbe08ef18f4e4b1210c86cadc8b68570e575d56d32996098b7b15867e7"
       }
     ]
   },
@@ -4891,11 +5102,10 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
         "area": "list",
         "backend": "core",
         "subject": "transport-req-deliveries",
-        "view": null,
-        "binding": "order",
-        "viewOrder": "Vi_SPC_ReqDeliveryListSummary",
+        "view": "Vi_SPC_ReqDeliveryListSummary",
+        "binding": "aligned",
         "dataSourceType": "view",
-        "dataSourceValue": null,
+        "dataSourceValue": "Vi_SPC_ReqDeliveryListSummary",
         "columns": [
           "Id",
           "IsEditable",
@@ -4938,17 +5148,20 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
           "DistributorTitle",
           "HUBTitle"
         ],
-        "basis": "missing"
+        "basis": "deployed, AALVA mode rule",
+        "cite": {
+          "source": "core",
+          "generation": "0d927adbe08ef18f4e4b1210c86cadc8b68570e575d56d32996098b7b15867e7"
+        }
       },
       "profile": {
         "area": "profile",
         "backend": "core",
         "subject": "transport-req-deliveries",
-        "view": null,
-        "binding": "order",
-        "viewOrder": "Vi_SPC_ReqDeliveryProfile",
+        "view": "Vi_SPC_ReqDeliveryProfile",
+        "binding": "aligned",
         "dataSourceType": "view",
-        "dataSourceValue": null,
+        "dataSourceValue": "Vi_SPC_ReqDeliveryProfile",
         "columns": [
           "Id",
           "IsEditable",
@@ -4991,7 +5204,11 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
           "DistributorTitle",
           "HUBTitle"
         ],
-        "basis": "missing"
+        "basis": "deployed, AALVA mode rule",
+        "cite": {
+          "source": "core",
+          "generation": "0d927adbe08ef18f4e4b1210c86cadc8b68570e575d56d32996098b7b15867e7"
+        }
       },
       "familyTabs": [
         {
@@ -5022,11 +5239,10 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
           "area": "Addons",
           "backend": "core",
           "subject": "transport-req-delivery-addons",
-          "view": null,
-          "binding": "order",
-          "viewOrder": "Vi_SPC_ReqDeliveryAddons",
+          "view": "Vi_SPC_ReqDeliveryAddons",
+          "binding": "aligned",
           "dataSourceType": "view",
-          "dataSourceValue": null,
+          "dataSourceValue": "Vi_SPC_ReqDeliveryAddons",
           "columns": [
             "Id",
             "TransportReqDeliveryId",
@@ -5045,18 +5261,21 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
             "ServiceTitle",
             "ServicePointTitle"
           ],
-          "basis": "missing",
+          "basis": "deployed, AALVA mode rule",
+          "cite": {
+            "source": "core",
+            "generation": "0d927adbe08ef18f4e4b1210c86cadc8b68570e575d56d32996098b7b15867e7"
+          },
           "parentKey": "TransportReqDeliveryId"
         },
         {
           "area": "CustomerMasterGoods",
           "backend": "core",
           "subject": "transport-req-delivery-goods",
-          "view": null,
-          "binding": "order",
-          "viewOrder": "Vi_SPC_ReqDeliveryCustomerMasterGoods",
+          "view": "Vi_SPC_ReqDeliveryCustomerMasterGoods",
+          "binding": "aligned",
           "dataSourceType": "view",
-          "dataSourceValue": null,
+          "dataSourceValue": "Vi_SPC_ReqDeliveryCustomerMasterGoods",
           "columns": [
             "LinkId",
             "ReqDeliveryId",
@@ -5073,7 +5292,11 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
             "RecordDeleted",
             "CustomerTitle"
           ],
-          "basis": "missing",
+          "basis": "deployed, AALVA mode rule",
+          "cite": {
+            "source": "core",
+            "generation": "0d927adbe08ef18f4e4b1210c86cadc8b68570e575d56d32996098b7b15867e7"
+          },
           "parentKey": "ReqDeliveryId"
         }
       ],
@@ -5114,7 +5337,7 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
     "citations": [
       {
         "source": "core",
-        "sha256": "f1c1403d780eaf9acb5df96131bb9107b1efea88b1cfde88ab04e4ea15c6bd0e"
+        "sha256": "0d927adbe08ef18f4e4b1210c86cadc8b68570e575d56d32996098b7b15867e7"
       }
     ]
   },
@@ -5130,11 +5353,10 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
         "area": "list",
         "backend": "core",
         "subject": "transport-req-rides",
-        "view": null,
-        "binding": "order",
-        "viewOrder": "Vi_SPC_ReqRideListSummary",
+        "view": "Vi_SPC_ReqRideListSummary",
+        "binding": "aligned",
         "dataSourceType": "view",
-        "dataSourceValue": null,
+        "dataSourceValue": "Vi_SPC_ReqRideListSummary",
         "columns": [
           "Id",
           "IsEditable",
@@ -5181,17 +5403,20 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
           "DistributorTitle",
           "HUBTitle"
         ],
-        "basis": "missing"
+        "basis": "deployed, AALVA mode rule",
+        "cite": {
+          "source": "core",
+          "generation": "0d927adbe08ef18f4e4b1210c86cadc8b68570e575d56d32996098b7b15867e7"
+        }
       },
       "profile": {
         "area": "profile",
         "backend": "core",
         "subject": "transport-req-rides",
-        "view": null,
-        "binding": "order",
-        "viewOrder": "Vi_SPC_ReqRideProfile",
+        "view": "Vi_SPC_ReqRideProfile",
+        "binding": "aligned",
         "dataSourceType": "view",
-        "dataSourceValue": null,
+        "dataSourceValue": "Vi_SPC_ReqRideProfile",
         "columns": [
           "Id",
           "IsEditable",
@@ -5238,7 +5463,11 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
           "DistributorTitle",
           "HUBTitle"
         ],
-        "basis": "missing"
+        "basis": "deployed, AALVA mode rule",
+        "cite": {
+          "source": "core",
+          "generation": "0d927adbe08ef18f4e4b1210c86cadc8b68570e575d56d32996098b7b15867e7"
+        }
       },
       "familyTabs": [
         {
@@ -5269,11 +5498,10 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
           "area": "Addons",
           "backend": "core",
           "subject": "transport-req-ride-addons",
-          "view": null,
-          "binding": "order",
-          "viewOrder": "Vi_SPC_ReqRideAddons",
+          "view": "Vi_SPC_ReqRideAddons",
+          "binding": "aligned",
           "dataSourceType": "view",
-          "dataSourceValue": null,
+          "dataSourceValue": "Vi_SPC_ReqRideAddons",
           "columns": [
             "Id",
             "TransportReqRideId",
@@ -5292,18 +5520,21 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
             "ServiceTitle",
             "ServicePointTitle"
           ],
-          "basis": "missing",
+          "basis": "deployed, AALVA mode rule",
+          "cite": {
+            "source": "core",
+            "generation": "0d927adbe08ef18f4e4b1210c86cadc8b68570e575d56d32996098b7b15867e7"
+          },
           "parentKey": "TransportReqRideId"
         },
         {
           "area": "CustomerContacts",
           "backend": "core",
           "subject": "transport-req-ride-passengers",
-          "view": null,
-          "binding": "order",
-          "viewOrder": "Vi_SPC_ReqRideCustomerContacts",
+          "view": "Vi_SPC_ReqRideCustomerContacts",
+          "binding": "aligned",
           "dataSourceType": "view",
-          "dataSourceValue": null,
+          "dataSourceValue": "Vi_SPC_ReqRideCustomerContacts",
           "columns": [
             "LinkId",
             "ReqRideId",
@@ -5320,7 +5551,11 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
             "ContactTitle",
             "CustomerTitle"
           ],
-          "basis": "missing",
+          "basis": "deployed, AALVA mode rule",
+          "cite": {
+            "source": "core",
+            "generation": "0d927adbe08ef18f4e4b1210c86cadc8b68570e575d56d32996098b7b15867e7"
+          },
           "parentKey": "ReqRideId"
         }
       ],
@@ -5367,7 +5602,7 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
     "citations": [
       {
         "source": "core",
-        "sha256": "f1c1403d780eaf9acb5df96131bb9107b1efea88b1cfde88ab04e4ea15c6bd0e"
+        "sha256": "0d927adbe08ef18f4e4b1210c86cadc8b68570e575d56d32996098b7b15867e7"
       }
     ]
   },
@@ -5383,11 +5618,10 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
         "area": "list",
         "backend": "core",
         "subject": "transport-transacts",
-        "view": null,
-        "binding": "order",
-        "viewOrder": "Vi_SPC_TransactListSummary",
+        "view": "Vi_SPC_TransactListSummary",
+        "binding": "aligned",
         "dataSourceType": "view",
-        "dataSourceValue": null,
+        "dataSourceValue": "Vi_SPC_TransactListSummary",
         "columns": [
           "Id",
           "FMS_OvId",
@@ -5417,17 +5651,20 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
           "CVOTitle",
           "PickupZoneTitle"
         ],
-        "basis": "missing"
+        "basis": "deployed, AALVA mode rule",
+        "cite": {
+          "source": "core",
+          "generation": "0d927adbe08ef18f4e4b1210c86cadc8b68570e575d56d32996098b7b15867e7"
+        }
       },
       "profile": {
         "area": "profile",
         "backend": "core",
         "subject": "transport-transacts",
-        "view": null,
-        "binding": "order",
-        "viewOrder": "Vi_SPC_TransactProfile",
+        "view": "Vi_SPC_TransactProfile",
+        "binding": "aligned",
         "dataSourceType": "view",
-        "dataSourceValue": null,
+        "dataSourceValue": "Vi_SPC_TransactProfile",
         "columns": [
           "Id",
           "FMS_OvId",
@@ -5457,18 +5694,21 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
           "CVOTitle",
           "PickupZoneTitle"
         ],
-        "basis": "missing"
+        "basis": "deployed, AALVA mode rule",
+        "cite": {
+          "source": "core",
+          "generation": "0d927adbe08ef18f4e4b1210c86cadc8b68570e575d56d32996098b7b15867e7"
+        }
       },
       "familyTabs": [
         {
           "area": "AccountTransactions",
           "backend": "core",
           "subject": "fin.account-transactions",
-          "view": null,
-          "binding": "order",
-          "viewOrder": "Vi_SPC_TransactAccountTransactions",
+          "view": "Vi_SPC_TransactAccountTransactions",
+          "binding": "aligned",
           "dataSourceType": "view",
-          "dataSourceValue": null,
+          "dataSourceValue": "Vi_SPC_TransactAccountTransactions",
           "columns": [
             "Id",
             "AccountId",
@@ -5492,18 +5732,21 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
             "PaymentAccountTitle",
             "ScenarioTitle"
           ],
-          "basis": "missing",
+          "basis": "deployed, AALVA mode rule",
+          "cite": {
+            "source": "core",
+            "generation": "0d927adbe08ef18f4e4b1210c86cadc8b68570e575d56d32996098b7b15867e7"
+          },
           "parentKey": "TransportTransactId"
         },
         {
           "area": "ServiceTransacts",
           "backend": "core",
           "subject": "service-transacts",
-          "view": null,
-          "binding": "order",
-          "viewOrder": "Vi_SPC_TransactServiceTransacts",
+          "view": "Vi_SPC_TransactServiceTransacts",
+          "binding": "aligned",
           "dataSourceType": "view",
-          "dataSourceValue": null,
+          "dataSourceValue": "Vi_SPC_TransactServiceTransacts",
           "columns": [
             "Id",
             "ServiceRequestId",
@@ -5524,7 +5767,11 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
             "DistributorTitle",
             "HUBTitle"
           ],
-          "basis": "missing",
+          "basis": "deployed, AALVA mode rule",
+          "cite": {
+            "source": "core",
+            "generation": "0d927adbe08ef18f4e4b1210c86cadc8b68570e575d56d32996098b7b15867e7"
+          },
           "parentKey": "TransportTransactId"
         },
         {
@@ -5608,7 +5855,7 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
     "citations": [
       {
         "source": "core",
-        "sha256": "f1c1403d780eaf9acb5df96131bb9107b1efea88b1cfde88ab04e4ea15c6bd0e"
+        "sha256": "0d927adbe08ef18f4e4b1210c86cadc8b68570e575d56d32996098b7b15867e7"
       }
     ]
   }
