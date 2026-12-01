@@ -111,9 +111,29 @@ export const scaffoldManifest = {
       "file": "app/system/permit-management/permit-types/page.tsx"
     },
     {
+      "surfaceKey": "transport.batches",
+      "route": "/transport/batches",
+      "file": "app/transport/batches/page.tsx"
+    },
+    {
+      "surfaceKey": "transport.fare-authorities",
+      "route": "/transport/fare-authorities",
+      "file": "app/transport/fare-authorities/page.tsx"
+    },
+    {
       "surfaceKey": "transport.mapview",
       "route": "/transport/mapview",
       "file": "app/transport/mapview/page.tsx"
+    },
+    {
+      "surfaceKey": "transport.req-deliveries",
+      "route": "/transport/req-deliveries",
+      "file": "app/transport/req-deliveries/page.tsx"
+    },
+    {
+      "surfaceKey": "transport.req-rides",
+      "route": "/transport/req-rides",
+      "file": "app/transport/req-rides/page.tsx"
     },
     {
       "surfaceKey": "transport.reservation",
@@ -126,29 +146,9 @@ export const scaffoldManifest = {
       "file": "app/transport/tracking/page.tsx"
     },
     {
-      "surfaceKey": "transport.transport-batches",
-      "route": "/transport/transport-batches",
-      "file": "app/transport/transport-batches/page.tsx"
-    },
-    {
-      "surfaceKey": "transport.transport-fare-authorities",
-      "route": "/transport/transport-fare-authorities",
-      "file": "app/transport/transport-fare-authorities/page.tsx"
-    },
-    {
-      "surfaceKey": "transport.transport-req-deliveries",
-      "route": "/transport/transport-req-deliveries",
-      "file": "app/transport/transport-req-deliveries/page.tsx"
-    },
-    {
-      "surfaceKey": "transport.transport-req-rides",
-      "route": "/transport/transport-req-rides",
-      "file": "app/transport/transport-req-rides/page.tsx"
-    },
-    {
-      "surfaceKey": "transport.transport-transacts",
-      "route": "/transport/transport-transacts",
-      "file": "app/transport/transport-transacts/page.tsx"
+      "surfaceKey": "transport.transacts",
+      "route": "/transport/transacts",
+      "file": "app/transport/transacts/page.tsx"
     }
   ]
 } as const;

@@ -1459,7 +1459,7 @@ FROM H_FIN_StoredValueAccounts j
   LEFT JOIN H_AAA_Synced_EntityProfile h1e ON h1e.Id = h1.OwnerEntityId
   LEFT JOIN H_AAA_Synced_UserInfo h2 ON h2.Id = j.UserId;
 
--- ===== transport.transport-batches (transport-batches) =====
+-- ===== transport.batches (transport-batches) =====
 DROP VIEW IF EXISTS Vi_SPC_BatchListSummary;
 CREATE OR REPLACE VIEW Vi_SPC_BatchListSummary AS
 SELECT
@@ -1508,7 +1508,7 @@ FROM H_TransportBatches m
   LEFT JOIN H_AAA_Synced_EntityProfile h0e ON h0e.Id = h0.EntityId
 WHERE m.RecordDeleted IS NOT TRUE;
 
--- ===== transport.transport-fare-authorities (transport-fare-authorities) =====
+-- ===== transport.fare-authorities (transport-fare-authorities) =====
 DROP VIEW IF EXISTS Vi_SPC_FareAuthorityListSummary;
 CREATE OR REPLACE VIEW Vi_SPC_FareAuthorityListSummary AS
 SELECT
@@ -1586,7 +1586,7 @@ FROM H_TransportFareCalculations j
   LEFT JOIN H_ServiceBases h1 ON h1.Id = j.ServiceId
 WHERE j.RecordDeleted IS NOT TRUE;
 
--- ===== transport.transport-req-deliveries (transport-req-deliveries) =====
+-- ===== transport.req-deliveries (transport-req-deliveries) =====
 DROP VIEW IF EXISTS Vi_SPC_ReqDeliveryListSummary;
 CREATE OR REPLACE VIEW Vi_SPC_ReqDeliveryListSummary AS
 SELECT
@@ -1742,7 +1742,7 @@ FROM H_TransportReqDeliveryGoods j
   LEFT JOIN H_AAA_Synced_EntityProfile rh0e ON rh0e.Id = rh0.EntityId
 WHERE j.RecordDeleted IS NOT TRUE AND rel.RecordDeleted IS NOT TRUE;
 
--- ===== transport.transport-req-rides (transport-req-rides) =====
+-- ===== transport.req-rides (transport-req-rides) =====
 DROP VIEW IF EXISTS Vi_SPC_ReqRideListSummary;
 CREATE OR REPLACE VIEW Vi_SPC_ReqRideListSummary AS
 SELECT
@@ -1908,7 +1908,7 @@ FROM H_TransportReqRidePassengers j
   LEFT JOIN H_AAA_Synced_EntityProfile rh1e ON rh1e.Id = rh1.EntityId
 WHERE j.RecordDeleted IS NOT TRUE AND rel.RecordDeleted IS NOT TRUE;
 
--- ===== transport.transport-transacts (transport-transacts) =====
+-- ===== transport.transacts (transport-transacts) =====
 DROP VIEW IF EXISTS Vi_SPC_TransactListSummary;
 CREATE OR REPLACE VIEW Vi_SPC_TransactListSummary AS
 SELECT
@@ -2042,6 +2042,10 @@ FROM H_ServiceTransacts j
   LEFT JOIN H_Synced_HUBs h4 ON h4.Id = j.HUBId
   LEFT JOIN H_AAA_Synced_EntityProfile h4e ON h4e.Id = h4.EntityId
 WHERE j.RecordDeleted IS NOT TRUE;
+
+-- ========== helpers (overlay) ==========
+DROP VIEW IF EXISTS Vi_SPC_PermitLatestStatus;
+CREATE OR REPLACE VIEW Vi_SPC_PermitLatestStatus AS SELECT ranked.Id AS PermitStatusId, ranked.PermitId, ranked.ExpiryDate, ranked.ConditionENUM, ranked.ConditionEndDate, ranked.MediaRecordKey, ranked.RecordKey, ranked.CreatedAt_UTC, ranked.CreatedBy, ranked.ModifiedAt_UTC, ranked.ModifiedBy, CASE WHEN ranked.ConditionENUM = 0 THEN 'Archived' WHEN ranked.ConditionENUM = 4 THEN 'Revoked' WHEN ranked.ExpiryDate < UTC_TIMESTAMP() THEN 'Expired' WHEN ranked.ConditionENUM = 1 THEN 'Suspended' WHEN ranked.ConditionENUM IS NULL OR ranked.ConditionENUM IN (2,3) THEN 'Valid' ELSE 'Unknown' END AS StatusCategory, CASE ranked.ConditionENUM WHEN 0 THEN 'Archived' WHEN 1 THEN 'TempSuspended' WHEN 2 THEN 'TempValid' WHEN 3 THEN 'TempExtended' WHEN 4 THEN 'Revoked' ELSE 'Normal' END AS ConditionTitle, CASE WHEN ranked.ConditionENUM = 0 THEN NULL WHEN ranked.ConditionENUM = 4 THEN FALSE WHEN ranked.ExpiryDate < UTC_TIMESTAMP() THEN FALSE WHEN ranked.ConditionENUM = 1 THEN FALSE WHEN ranked.ConditionENUM IS NULL OR ranked.ConditionENUM IN (2,3) THEN TRUE ELSE NULL END AS IsCurrentlyValid, DATEDIFF(ranked.ExpiryDate, UTC_TIMESTAMP()) AS DaysUntilExpiry, CASE WHEN ranked.ExpiryDate IS NULL THEN NULL WHEN ranked.ExpiryDate < UTC_TIMESTAMP() THEN FALSE WHEN DATEDIFF(ranked.ExpiryDate, UTC_TIMESTAMP()) <= 30 THEN TRUE ELSE FALSE END AS IsExpiringSoon FROM (SELECT ps.*, ROW_NUMBER() OVER (PARTITION BY ps.PermitId ORDER BY ps.CreatedAt_UTC DESC, ps.Id DESC) AS RowNum FROM H_PermitStatuses ps WHERE ps.RecordDeleted IS NULL) AS ranked WHERE ranked.RowNum = 1;
 
 -- ===== definitions.access.entities (aaa.entity-profile) =====
 DROP VIEW IF EXISTS Vi_SPC_EntityScenarios;
@@ -2619,7 +2623,13 @@ SELECT
   h0.Lastname_fsx,
   h0.Username,
   h0.Email_fsx,
-  h0.CellPhone_fsx
+  h0.CellPhone_fsx,
+  (SELECT p.Code FROM H_Permits p WHERE p.DriverId = m.Id AND p.PermitTypeId = 5001 AND p.RecordDeleted IS NULL ORDER BY p.IssuedDate DESC, p.Id DESC LIMIT 1) AS DriverLicense,
+  (SELECT pls.ExpiryDate FROM H_Permits p LEFT JOIN Vi_SPC_PermitLatestStatus pls ON pls.PermitId = p.Id WHERE p.DriverId = m.Id AND p.PermitTypeId = 5001 AND p.RecordDeleted IS NULL ORDER BY p.IssuedDate DESC, p.Id DESC LIMIT 1) AS DriverLicenseExpiry,
+  (SELECT COALESCE(pls.StatusCategory,'Unknown') FROM H_Permits p LEFT JOIN Vi_SPC_PermitLatestStatus pls ON pls.PermitId = p.Id WHERE p.DriverId = m.Id AND p.PermitTypeId = 5001 AND p.RecordDeleted IS NULL ORDER BY p.IssuedDate DESC, p.Id DESC LIMIT 1) AS DriverLicenseStatus,
+  (SELECT CASE WHEN COUNT(*) = 0 THEN 'All Valid' ELSE CONCAT('Invalid (', COUNT(*), ')') END FROM H_Permits p JOIN Vi_SPC_PermitLatestStatus pls ON pls.PermitId = p.Id WHERE p.DriverId = m.Id AND pls.IsCurrentlyValid = FALSE AND p.RecordDeleted IS NULL) AS PermitStatus,
+  (SELECT MAX(pls.ExpiryDate) FROM H_Permits p JOIN Vi_SPC_PermitLatestStatus pls ON pls.PermitId = p.Id WHERE p.DriverId = m.Id AND pls.IsCurrentlyValid = TRUE AND p.RecordDeleted IS NULL) AS NextValidPermitExpiry,
+  (SELECT JSON_ARRAYAGG(b.VehicleTypeTitle) FROM (SELECT vt.Title AS VehicleTypeTitle FROM H_DriverPermitVehicleTypes dpvt JOIN H_Permits p ON p.Id = dpvt.PermitId JOIN H_ENUM_VehicleTypes vt ON vt.ENUM = dpvt.VehicleType WHERE p.DriverId = m.Id AND p.PermitTypeId = 5001 AND dpvt.RecordDeleted IS NULL AND p.RecordDeleted IS NULL ORDER BY vt.Title, dpvt.Id LIMIT 3) AS b) AS LicensedVehicleTypeBadges
 FROM H_Drivers m
   LEFT JOIN H_AAA_Synced_UserInfo h0 ON h0.Id = m.UserId
 WHERE m.RecordDeleted IS NOT TRUE;

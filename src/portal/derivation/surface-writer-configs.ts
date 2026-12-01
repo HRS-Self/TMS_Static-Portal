@@ -366,9 +366,9 @@ export const surfaceWriterConfigs: Record<string, Record<string, SurfaceWriterCo
       "buttonId": "delete"
     }
   },
-  "transport.transport-batches": {
+  "transport.batches": {
     "new": {
-      "surfaceId": "transport.transport-batches",
+      "surfaceId": "transport.batches",
       "backend": "core",
       "method": "POST",
       "path": "/api/v5-m1/transport-batches/Set",
@@ -376,7 +376,7 @@ export const surfaceWriterConfigs: Record<string, Record<string, SurfaceWriterCo
       "buttonId": "new"
     },
     "manage": {
-      "surfaceId": "transport.transport-batches",
+      "surfaceId": "transport.batches",
       "backend": "core",
       "method": "POST",
       "path": "/api/v5-m1/transport-batches/Set",
@@ -384,7 +384,7 @@ export const surfaceWriterConfigs: Record<string, Record<string, SurfaceWriterCo
       "buttonId": "manage"
     },
     "delete": {
-      "surfaceId": "transport.transport-batches",
+      "surfaceId": "transport.batches",
       "backend": "core",
       "method": "POST",
       "path": "/api/v5-m1/transport-batches/Set",
@@ -392,9 +392,9 @@ export const surfaceWriterConfigs: Record<string, Record<string, SurfaceWriterCo
       "buttonId": "delete"
     }
   },
-  "transport.transport-fare-authorities": {
+  "transport.fare-authorities": {
     "new": {
-      "surfaceId": "transport.transport-fare-authorities",
+      "surfaceId": "transport.fare-authorities",
       "backend": "core",
       "method": "POST",
       "path": "/api/v5-m1/transport-fare-authorities/Set",
@@ -402,7 +402,7 @@ export const surfaceWriterConfigs: Record<string, Record<string, SurfaceWriterCo
       "buttonId": "new"
     },
     "manage": {
-      "surfaceId": "transport.transport-fare-authorities",
+      "surfaceId": "transport.fare-authorities",
       "backend": "core",
       "method": "POST",
       "path": "/api/v5-m1/transport-fare-authorities/Set",
@@ -410,7 +410,7 @@ export const surfaceWriterConfigs: Record<string, Record<string, SurfaceWriterCo
       "buttonId": "manage"
     },
     "delete": {
-      "surfaceId": "transport.transport-fare-authorities",
+      "surfaceId": "transport.fare-authorities",
       "backend": "core",
       "method": "POST",
       "path": "/api/v5-m1/transport-fare-authorities/Set",
@@ -418,9 +418,9 @@ export const surfaceWriterConfigs: Record<string, Record<string, SurfaceWriterCo
       "buttonId": "delete"
     }
   },
-  "transport.transport-req-deliveries": {
+  "transport.req-deliveries": {
     "new": {
-      "surfaceId": "transport.transport-req-deliveries",
+      "surfaceId": "transport.req-deliveries",
       "backend": "core",
       "method": "POST",
       "path": "/api/v5-m1/transport-req-deliveries/Set",
@@ -428,7 +428,7 @@ export const surfaceWriterConfigs: Record<string, Record<string, SurfaceWriterCo
       "buttonId": "new"
     },
     "manage": {
-      "surfaceId": "transport.transport-req-deliveries",
+      "surfaceId": "transport.req-deliveries",
       "backend": "core",
       "method": "POST",
       "path": "/api/v5-m1/transport-req-deliveries/Set",
@@ -436,7 +436,7 @@ export const surfaceWriterConfigs: Record<string, Record<string, SurfaceWriterCo
       "buttonId": "manage"
     },
     "delete": {
-      "surfaceId": "transport.transport-req-deliveries",
+      "surfaceId": "transport.req-deliveries",
       "backend": "core",
       "method": "POST",
       "path": "/api/v5-m1/transport-req-deliveries/Set",
@@ -444,9 +444,9 @@ export const surfaceWriterConfigs: Record<string, Record<string, SurfaceWriterCo
       "buttonId": "delete"
     }
   },
-  "transport.transport-req-rides": {
+  "transport.req-rides": {
     "new": {
-      "surfaceId": "transport.transport-req-rides",
+      "surfaceId": "transport.req-rides",
       "backend": "core",
       "method": "POST",
       "path": "/api/v5-m1/transport-req-rides/Set",
@@ -454,7 +454,7 @@ export const surfaceWriterConfigs: Record<string, Record<string, SurfaceWriterCo
       "buttonId": "new"
     },
     "manage": {
-      "surfaceId": "transport.transport-req-rides",
+      "surfaceId": "transport.req-rides",
       "backend": "core",
       "method": "POST",
       "path": "/api/v5-m1/transport-req-rides/Set",
@@ -462,7 +462,7 @@ export const surfaceWriterConfigs: Record<string, Record<string, SurfaceWriterCo
       "buttonId": "manage"
     },
     "delete": {
-      "surfaceId": "transport.transport-req-rides",
+      "surfaceId": "transport.req-rides",
       "backend": "core",
       "method": "POST",
       "path": "/api/v5-m1/transport-req-rides/Set",
@@ -470,9 +470,9 @@ export const surfaceWriterConfigs: Record<string, Record<string, SurfaceWriterCo
       "buttonId": "delete"
     }
   },
-  "transport.transport-transacts": {
+  "transport.transacts": {
     "new": {
-      "surfaceId": "transport.transport-transacts",
+      "surfaceId": "transport.transacts",
       "backend": "core",
       "method": "POST",
       "path": "/api/v5-m1/transport-transacts/Set",
@@ -480,7 +480,7 @@ export const surfaceWriterConfigs: Record<string, Record<string, SurfaceWriterCo
       "buttonId": "new"
     },
     "manage": {
-      "surfaceId": "transport.transport-transacts",
+      "surfaceId": "transport.transacts",
       "backend": "core",
       "method": "POST",
       "path": "/api/v5-m1/transport-transacts/Set",
@@ -488,7 +488,7 @@ export const surfaceWriterConfigs: Record<string, Record<string, SurfaceWriterCo
       "buttonId": "manage"
     },
     "delete": {
-      "surfaceId": "transport.transport-transacts",
+      "surfaceId": "transport.transacts",
       "backend": "core",
       "method": "POST",
       "path": "/api/v5-m1/transport-transacts/Set",

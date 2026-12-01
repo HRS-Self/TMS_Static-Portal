@@ -1253,8 +1253,8 @@ export const spcViewInventory: Record<string, SpcSurfaceInventory> = {
     ],
     "dropped": []
   },
-  "transport.transport-batches": {
-    "surfaceKey": "transport.transport-batches",
+  "transport.batches": {
+    "surfaceKey": "transport.batches",
     "subject": "transport-batches",
     "backend": "core",
     "table": "H_TransportBatches",
@@ -1287,8 +1287,8 @@ export const spcViewInventory: Record<string, SpcSurfaceInventory> = {
     ],
     "dropped": []
   },
-  "transport.transport-fare-authorities": {
-    "surfaceKey": "transport.transport-fare-authorities",
+  "transport.fare-authorities": {
+    "surfaceKey": "transport.fare-authorities",
     "subject": "transport-fare-authorities",
     "backend": "core",
     "table": "H_TransportFareAuthorities",
@@ -1329,8 +1329,8 @@ export const spcViewInventory: Record<string, SpcSurfaceInventory> = {
     ],
     "dropped": []
   },
-  "transport.transport-req-deliveries": {
-    "surfaceKey": "transport.transport-req-deliveries",
+  "transport.req-deliveries": {
+    "surfaceKey": "transport.req-deliveries",
     "subject": "transport-req-deliveries",
     "backend": "core",
     "table": "H_TransportReqDeliveries",
@@ -1384,8 +1384,8 @@ export const spcViewInventory: Record<string, SpcSurfaceInventory> = {
     ],
     "dropped": []
   },
-  "transport.transport-req-rides": {
-    "surfaceKey": "transport.transport-req-rides",
+  "transport.req-rides": {
+    "surfaceKey": "transport.req-rides",
     "subject": "transport-req-rides",
     "backend": "core",
     "table": "H_TransportReqRides",
@@ -1439,8 +1439,8 @@ export const spcViewInventory: Record<string, SpcSurfaceInventory> = {
     ],
     "dropped": []
   },
-  "transport.transport-transacts": {
-    "surfaceKey": "transport.transport-transacts",
+  "transport.transacts": {
+    "surfaceKey": "transport.transacts",
     "subject": "transport-transacts",
     "backend": "core",
     "table": "H_TransportTransacts",

@@ -209,6 +209,26 @@ export const generatedPortalSurfaces: readonly PortalSurface[] = [
     "readModel": "H_PermitTypes"
   },
   {
+    "id": "transport.batches",
+    "route": "/transport/batches",
+    "title": "Batches",
+    "section": "operational",
+    "surfaceKind": "production-workbench",
+    "implementationStatus": "contract-only",
+    "backendOwner": "core",
+    "readModel": "Vi_SPC_BatchListSummary"
+  },
+  {
+    "id": "transport.fare-authorities",
+    "route": "/transport/fare-authorities",
+    "title": "Fare Authorities",
+    "section": "operational",
+    "surfaceKind": "production-workbench",
+    "implementationStatus": "contract-only",
+    "backendOwner": "core",
+    "readModel": "Vi_SPC_FareAuthorityListSummary"
+  },
+  {
     "id": "transport.mapview",
     "route": "/transport/mapview",
     "title": "MapView",
@@ -216,6 +236,26 @@ export const generatedPortalSurfaces: readonly PortalSurface[] = [
     "surfaceKind": "production-workbench",
     "implementationStatus": "placeholder",
     "backendOwner": "none"
+  },
+  {
+    "id": "transport.req-deliveries",
+    "route": "/transport/req-deliveries",
+    "title": "Deliveries",
+    "section": "operational",
+    "surfaceKind": "production-workbench",
+    "implementationStatus": "contract-only",
+    "backendOwner": "core",
+    "readModel": "Vi_SPC_ReqDeliveryListSummary"
+  },
+  {
+    "id": "transport.req-rides",
+    "route": "/transport/req-rides",
+    "title": "Rides",
+    "section": "operational",
+    "surfaceKind": "production-workbench",
+    "implementationStatus": "contract-only",
+    "backendOwner": "core",
+    "readModel": "Vi_SPC_ReqRideListSummary"
   },
   {
     "id": "transport.reservation",
@@ -236,49 +276,9 @@ export const generatedPortalSurfaces: readonly PortalSurface[] = [
     "backendOwner": "none"
   },
   {
-    "id": "transport.transport-batches",
-    "route": "/transport/transport-batches",
-    "title": "Transport Batches",
-    "section": "operational",
-    "surfaceKind": "production-workbench",
-    "implementationStatus": "contract-only",
-    "backendOwner": "core",
-    "readModel": "Vi_SPC_BatchListSummary"
-  },
-  {
-    "id": "transport.transport-fare-authorities",
-    "route": "/transport/transport-fare-authorities",
-    "title": "Transport Fare Authorities",
-    "section": "operational",
-    "surfaceKind": "production-workbench",
-    "implementationStatus": "contract-only",
-    "backendOwner": "core",
-    "readModel": "Vi_SPC_FareAuthorityListSummary"
-  },
-  {
-    "id": "transport.transport-req-deliveries",
-    "route": "/transport/transport-req-deliveries",
-    "title": "Transport Req Deliveries",
-    "section": "operational",
-    "surfaceKind": "production-workbench",
-    "implementationStatus": "contract-only",
-    "backendOwner": "core",
-    "readModel": "Vi_SPC_ReqDeliveryListSummary"
-  },
-  {
-    "id": "transport.transport-req-rides",
-    "route": "/transport/transport-req-rides",
-    "title": "Transport Req Rides",
-    "section": "operational",
-    "surfaceKind": "production-workbench",
-    "implementationStatus": "contract-only",
-    "backendOwner": "core",
-    "readModel": "Vi_SPC_ReqRideListSummary"
-  },
-  {
-    "id": "transport.transport-transacts",
-    "route": "/transport/transport-transacts",
-    "title": "Transport Transacts",
+    "id": "transport.transacts",
+    "route": "/transport/transacts",
+    "title": "Transacts",
     "section": "operational",
     "surfaceKind": "production-workbench",
     "implementationStatus": "contract-only",

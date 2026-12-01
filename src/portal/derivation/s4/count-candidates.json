@@ -279,14 +279,14 @@
       "approved": false
     }
   ],
-  "transport.transport-batches": [
+  "transport.batches": [
     {
       "area": "Items",
       "subject": "transport-batch-items",
       "approved": false
     }
   ],
-  "transport.transport-fare-authorities": [
+  "transport.fare-authorities": [
     {
       "area": "FareBaseInclusions",
       "subject": "transport-fare-base-inclusions",
@@ -298,7 +298,7 @@
       "approved": false
     }
   ],
-  "transport.transport-req-deliveries": [
+  "transport.req-deliveries": [
     {
       "area": "BatchItems",
       "subject": "transport-batch-items",
@@ -315,7 +315,7 @@
       "approved": false
     }
   ],
-  "transport.transport-req-rides": [
+  "transport.req-rides": [
     {
       "area": "BatchItems",
       "subject": "transport-batch-items",
@@ -332,7 +332,7 @@
       "approved": false
     }
   ],
-  "transport.transport-transacts": [
+  "transport.transacts": [
     {
       "area": "AccountTransactions",
       "subject": "fin.account-transactions",

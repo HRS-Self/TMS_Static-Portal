@@ -14191,7 +14191,11 @@
    "mode": "rule",
    "tables": [
     "H_AAA_Synced_UserInfo",
-    "H_Drivers"
+    "H_DriverPermitVehicleTypes",
+    "H_Drivers",
+    "H_ENUM_VehicleTypes",
+    "H_PermitStatuses",
+    "H_Permits"
    ],
    "columns": [
     "Id",
@@ -14206,13 +14210,19 @@
     "Lastname_fsx",
     "Username",
     "Email_fsx",
-    "CellPhone_fsx"
+    "CellPhone_fsx",
+    "DriverLicense",
+    "DriverLicenseExpiry",
+    "DriverLicenseStatus",
+    "PermitStatus",
+    "NextValidPermitExpiry",
+    "LicensedVehicleTypeBadges"
    ],
    "unionBranches": 1,
    "ctes": 0,
    "groupBy": false,
-   "plainRows": true,
-   "definition": "select `m`.`Id` AS `Id`,`m`.`UserId` AS `UserId`,`m`.`RecordKey` AS `RecordKey`,`m`.`CreatedAt_UTC` AS `CreatedAt_UTC`,`m`.`CreatedBy` AS `CreatedBy`,`m`.`ModifiedAt_UTC` AS `ModifiedAt_UTC`,`m`.`ModifiedBy` AS `ModifiedBy`,`m`.`RecordDeleted` AS `RecordDeleted`,`h0`.`Firstname_fsx` AS `Firstname_fsx`,`h0`.`Lastname_fsx` AS `Lastname_fsx`,`h0`.`Username` AS `Username`,`h0`.`Email_fsx` AS `Email_fsx`,`h0`.`CellPhone_fsx` AS `CellPhone_fsx` from (`HBloxTMSGD_DEV01`.`H_Drivers` `m` left join `HBloxTMSGD_DEV01`.`H_AAA_Synced_UserInfo` `h0` on((`h0`.`Id` = `m`.`UserId`))) where ((0 <> `m`.`RecordDeleted`) is not true)"
+   "plainRows": false,
+   "definition": "select `m`.`Id` AS `Id`,`m`.`UserId` AS `UserId`,`m`.`RecordKey` AS `RecordKey`,`m`.`CreatedAt_UTC` AS `CreatedAt_UTC`,`m`.`CreatedBy` AS `CreatedBy`,`m`.`ModifiedAt_UTC` AS `ModifiedAt_UTC`,`m`.`ModifiedBy` AS `ModifiedBy`,`m`.`RecordDeleted` AS `RecordDeleted`,`h0`.`Firstname_fsx` AS `Firstname_fsx`,`h0`.`Lastname_fsx` AS `Lastname_fsx`,`h0`.`Username` AS `Username`,`h0`.`Email_fsx` AS `Email_fsx`,`h0`.`CellPhone_fsx` AS `CellPhone_fsx`,(select `p`.`Code` from `HBloxTMSGD_DEV01`.`H_Permits` `p` where ((`p`.`DriverId` = `m`.`Id`) and (`p`.`PermitTypeId` = 5001) and (`p`.`RecordDeleted` is null)) order by `p`.`IssuedDate` desc,`p`.`Id` desc limit 1) AS `DriverLicense`,(select `HBloxTMSGD_DEV01`.`pls`.`ExpiryDate` from (`HBloxTMSGD_DEV01`.`H_Permits` `p` left join `HBloxTMSGD_DEV01`.`Vi_SPC_PermitLatestStatus` `pls` on((`HBloxTMSGD_DEV01`.`pls`.`PermitId` = `p`.`Id`))) where ((`p`.`DriverId` = `m`.`Id`) and (`p`.`PermitTypeId` = 5001) and (`p`.`RecordDeleted` is null)) order by `p`.`IssuedDate` desc,`p`.`Id` desc limit 1) AS `DriverLicenseExpiry`,(select coalesce(`HBloxTMSGD_DEV01`.`pls`.`StatusCategory`,'Unknown') from (`HBloxTMSGD_DEV01`.`H_Permits` `p` left join `HBloxTMSGD_DEV01`.`Vi_SPC_PermitLatestStatus` `pls` on((`HBloxTMSGD_DEV01`.`pls`.`PermitId` = `p`.`Id`))) where ((`p`.`DriverId` = `m`.`Id`) and (`p`.`PermitTypeId` = 5001) and (`p`.`RecordDeleted` is null)) order by `p`.`IssuedDate` desc,`p`.`Id` desc limit 1) AS `DriverLicenseStatus`,(select (case when (count(0) = 0) then 'All Valid' else concat('Invalid (',count(0),')') end) from (`HBloxTMSGD_DEV01`.`H_Permits` `p` join `HBloxTMSGD_DEV01`.`Vi_SPC_PermitLatestStatus` `pls` on((`HBloxTMSGD_DEV01`.`pls`.`PermitId` = `p`.`Id`))) where ((`p`.`DriverId` = `m`.`Id`) and (`HBloxTMSGD_DEV01`.`pls`.`IsCurrentlyValid` = false) and (`p`.`RecordDeleted` is null))) AS `PermitStatus`,(select max(`HBloxTMSGD_DEV01`.`pls`.`ExpiryDate`) from (`HBloxTMSGD_DEV01`.`H_Permits` `p` join `HBloxTMSGD_DEV01`.`Vi_SPC_PermitLatestStatus` `pls` on((`HBloxTMSGD_DEV01`.`pls`.`PermitId` = `p`.`Id`))) where ((`p`.`DriverId` = `m`.`Id`) and (`HBloxTMSGD_DEV01`.`pls`.`IsCurrentlyValid` = true) and (`p`.`RecordDeleted` is null))) AS `NextValidPermitExpiry`,(select json_arrayagg(`b`.`VehicleTypeTitle`) from (select `vt`.`Title` AS `VehicleTypeTitle` from ((`HBloxTMSGD_DEV01`.`H_DriverPermitVehicleTypes` `dpvt` join `HBloxTMSGD_DEV01`.`H_Permits` `p` on((`p`.`Id` = `dpvt`.`PermitId`))) join `HBloxTMSGD_DEV01`.`H_ENUM_VehicleTypes` `vt` on((`vt`.`ENUM` = `dpvt`.`VehicleType`))) where ((`p`.`DriverId` = `m`.`Id`) and (`p`.`PermitTypeId` = 5001) and (`dpvt`.`RecordDeleted` is null) and (`p`.`RecordDeleted` is null)) order by `vt`.`Title`,`dpvt`.`Id` limit 3) `b`) AS `LicensedVehicleTypeBadges` from (`HBloxTMSGD_DEV01`.`H_Drivers` `m` left join `HBloxTMSGD_DEV01`.`H_AAA_Synced_UserInfo` `h0` on((`h0`.`Id` = `m`.`UserId`))) where ((0 <> `m`.`RecordDeleted`) is not true)"
   },
   {
    "view": "Vi_SPC_DriverPermits",
@@ -14784,6 +14794,38 @@
    "groupBy": false,
    "plainRows": true,
    "definition": "select `m`.`Id` AS `Id`,`m`.`EntityId` AS `EntityId`,`m`.`RecordKey` AS `RecordKey`,`m`.`CreatedAt_UTC` AS `CreatedAt_UTC`,`m`.`CreatedBy` AS `CreatedBy`,`m`.`ModifiedAt_UTC` AS `ModifiedAt_UTC`,`m`.`ModifiedBy` AS `ModifiedBy`,`m`.`RecordDeleted` AS `RecordDeleted`,`h0`.`Title` AS `EntityTitle` from (`HBloxTMSGD_DEV01`.`H_PermitIssuers` `m` left join `HBloxTMSGD_DEV01`.`H_AAA_EntityProfile` `h0` on((`h0`.`Id` = `m`.`EntityId`))) where ((0 <> `m`.`RecordDeleted`) is not true)"
+  },
+  {
+   "view": "Vi_SPC_PermitLatestStatus",
+   "cell": "Vi_SPC_PermitLatestStatus",
+   "modelled": false,
+   "mode": "rule",
+   "tables": [
+    "H_PermitStatuses"
+   ],
+   "columns": [
+    "PermitStatusId",
+    "PermitId",
+    "ExpiryDate",
+    "ConditionENUM",
+    "ConditionEndDate",
+    "MediaRecordKey",
+    "RecordKey",
+    "CreatedAt_UTC",
+    "CreatedBy",
+    "ModifiedAt_UTC",
+    "ModifiedBy",
+    "StatusCategory",
+    "ConditionTitle",
+    "IsCurrentlyValid",
+    "DaysUntilExpiry",
+    "IsExpiringSoon"
+   ],
+   "unionBranches": 1,
+   "ctes": 0,
+   "groupBy": false,
+   "plainRows": true,
+   "definition": "select `ranked`.`Id` AS `PermitStatusId`,`ranked`.`PermitId` AS `PermitId`,`ranked`.`ExpiryDate` AS `ExpiryDate`,`ranked`.`ConditionENUM` AS `ConditionENUM`,`ranked`.`ConditionEndDate` AS `ConditionEndDate`,`ranked`.`MediaRecordKey` AS `MediaRecordKey`,`ranked`.`RecordKey` AS `RecordKey`,`ranked`.`CreatedAt_UTC` AS `CreatedAt_UTC`,`ranked`.`CreatedBy` AS `CreatedBy`,`ranked`.`ModifiedAt_UTC` AS `ModifiedAt_UTC`,`ranked`.`ModifiedBy` AS `ModifiedBy`,(case when (`ranked`.`ConditionENUM` = 0) then 'Archived' when (`ranked`.`ConditionENUM` = 4) then 'Revoked' when (`ranked`.`ExpiryDate` < utc_timestamp()) then 'Expired' when (`ranked`.`ConditionENUM` = 1) then 'Suspended' when ((`ranked`.`ConditionENUM` is null) or (`ranked`.`ConditionENUM` in (2,3))) then 'Valid' else 'Unknown' end) AS `StatusCategory`,(case `ranked`.`ConditionENUM` when 0 then 'Archived' when 1 then 'TempSuspended' when 2 then 'TempValid' when 3 then 'TempExtended' when 4 then 'Revoked' else 'Normal' end) AS `ConditionTitle`,(case when (`ranked`.`ConditionENUM` = 0) then NULL when (`ranked`.`ConditionENUM` = 4) then false when (`ranked`.`ExpiryDate` < utc_timestamp()) then false when (`ranked`.`ConditionENUM` = 1) then false when ((`ranked`.`ConditionENUM` is null) or (`ranked`.`ConditionENUM` in (2,3))) then true else NULL end) AS `IsCurrentlyValid`,(to_days(`ranked`.`ExpiryDate`) - to_days(utc_timestamp())) AS `DaysUntilExpiry`,(case when (`ranked`.`ExpiryDate` is null) then NULL when (`ranked`.`ExpiryDate` < utc_timestamp()) then false when ((to_days(`ranked`.`ExpiryDate`) - to_days(utc_timestamp())) <= 30) then true else false end) AS `IsExpiringSoon` from (select `ps`.`Id` AS `Id`,`ps`.`PermitId` AS `PermitId`,`ps`.`ExpiryDate` AS `ExpiryDate`,`ps`.`ConditionENUM` AS `ConditionENUM`,`ps`.`ConditionEndDate` AS `ConditionEndDate`,`ps`.`MediaRecordKey` AS `MediaRecordKey`,`ps`.`RecordKey` AS `RecordKey`,`ps`.`CreatedAt_UTC` AS `CreatedAt_UTC`,`ps`.`CreatedBy` AS `CreatedBy`,`ps`.`ModifiedAt_UTC` AS `ModifiedAt_UTC`,`ps`.`ModifiedBy` AS `ModifiedBy`,`ps`.`RecordDeleted` AS `RecordDeleted`,row_number() OVER (PARTITION BY `ps`.`PermitId` ORDER BY `ps`.`CreatedAt_UTC` desc,`ps`.`Id` desc )  AS `RowNum` from `HBloxTMSGD_DEV01`.`H_PermitStatuses` `ps` where (`ps`.`RecordDeleted` is null)) `ranked` where (`ranked`.`RowNum` = 1)"
   },
   {
    "view": "Vi_SPC_RequestStatusListSummary",

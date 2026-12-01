@@ -1,37 +1,19 @@
 {
   "views": 108,
   "passthrough": 20,
-  "helpers": 0,
+  "helpers": 1,
   "authored": 1,
   "viewsByBackend": {
     "core": 64,
-    "gd": 40,
+    "gd": 41,
     "ntf": 5
   },
   "findings": [
-    {
-      "kind": "overlay-entry-invalid",
-      "name": "Vi_SPC_PermitLatestStatus",
-      "backend": "gd",
-      "problems": [
-        "no column H_PermitStatuses.ConditionEndDate_UTC in gd",
-        "no column H_PermitStatuses.ExpiryDate_UTC in gd"
-      ]
-    },
     {
       "kind": "overlay-id-literal",
       "name": "Vi_SPC_DriverListSummary",
       "backend": "gd",
       "expr": "H_Permits.PermitTypeId = 5001"
-    },
-    {
-      "kind": "overlay-entry-invalid",
-      "name": "Vi_SPC_DriverListSummary",
-      "backend": "gd",
-      "problems": [
-        "no column H_Permits.IssuedDate_UTC in gd",
-        "uses the invalid helper Vi_SPC_PermitLatestStatus"
-      ]
     },
     {
       "kind": "auth-gate-read",

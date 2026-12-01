@@ -26,34 +26,34 @@
    "key": "transport.reservation"
   },
   {
-   "name": "Transport Batches",
-   "route": "/transport/transport-batches",
+   "name": "Batches",
+   "route": "/transport/batches",
    "node": "direct",
-   "key": "transport.transport-batches"
+   "key": "transport.batches"
   },
   {
-   "name": "Transport Fare Authorities",
-   "route": "/transport/transport-fare-authorities",
+   "name": "Deliveries",
+   "route": "/transport/req-deliveries",
    "node": "direct",
-   "key": "transport.transport-fare-authorities"
+   "key": "transport.req-deliveries"
   },
   {
-   "name": "Transport Req Deliveries",
-   "route": "/transport/transport-req-deliveries",
+   "name": "Fare Authorities",
+   "route": "/transport/fare-authorities",
    "node": "direct",
-   "key": "transport.transport-req-deliveries"
+   "key": "transport.fare-authorities"
   },
   {
-   "name": "Transport Req Rides",
-   "route": "/transport/transport-req-rides",
+   "name": "Rides",
+   "route": "/transport/req-rides",
    "node": "direct",
-   "key": "transport.transport-req-rides"
+   "key": "transport.req-rides"
   },
   {
-   "name": "Transport Transacts",
-   "route": "/transport/transport-transacts",
+   "name": "Transacts",
+   "route": "/transport/transacts",
    "node": "direct",
-   "key": "transport.transport-transacts"
+   "key": "transport.transacts"
   },
   {
    "name": "Reports",

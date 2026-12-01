@@ -787,6 +787,68 @@
   "archetype": "compact-catalog",
   "pageWorthinessBasis": "S3-4 permit-type catalog"
  },
+ "transport.batches": {
+  "exceptionStatus": "default",
+  "menuSubgroup": null,
+  "embeddedChildren": [
+   "H_TransportBatchItems"
+  ],
+  "embeddedSubjects": [
+   "transport-batch-items"
+  ],
+  "order": 0,
+  "origin": "derived",
+  "visibilityScope": null,
+  "subject": "transport-batches",
+  "primarySubject": "H_TransportBatches",
+  "sourceRecord": "H_TransportBatches",
+  "backendOwner": "core",
+  "homes": [
+   "core"
+  ],
+  "surfaceKey": "transport.batches",
+  "displayName": "Batches",
+  "domainFamily": "Production",
+  "layerScope": "action",
+  "shellRegion": "upper-sidebar",
+  "menuGroup": "Transport",
+  "menuNodeType": "direct",
+  "route": "/transport/batches",
+  "archetype": "production-workbench",
+  "pageWorthinessBasis": "S3-5 declared container"
+ },
+ "transport.fare-authorities": {
+  "exceptionStatus": "default",
+  "menuSubgroup": null,
+  "embeddedChildren": [
+   "H_TransportFareBaseInclusions",
+   "H_TransportFareCalculations"
+  ],
+  "embeddedSubjects": [
+   "transport-fare-base-inclusions",
+   "transport-fare-calculations"
+  ],
+  "order": 0,
+  "origin": "derived",
+  "visibilityScope": null,
+  "subject": "transport-fare-authorities",
+  "primarySubject": "H_TransportFareAuthorities",
+  "sourceRecord": "H_TransportFareAuthorities",
+  "backendOwner": "core",
+  "homes": [
+   "core"
+  ],
+  "surfaceKey": "transport.fare-authorities",
+  "displayName": "Fare Authorities",
+  "domainFamily": "Production",
+  "layerScope": "action",
+  "shellRegion": "upper-sidebar",
+  "menuGroup": "Transport",
+  "menuNodeType": "direct",
+  "route": "/transport/fare-authorities",
+  "archetype": "production-workbench",
+  "pageWorthinessBasis": "S3-5 writable multi-act record of the Action"
+ },
  "transport.mapview": {
   "exceptionStatus": "justified-exception",
   "menuSubgroup": null,
@@ -811,6 +873,74 @@
   "archetype": "production-workbench",
   "pageWorthinessBasis": "manual surface (overlay)",
   "contractIntent": "none"
+ },
+ "transport.req-deliveries": {
+  "exceptionStatus": "default",
+  "menuSubgroup": null,
+  "embeddedChildren": [
+   "H_TransportBatchItems",
+   "H_TransportReqDeliveryAddons",
+   "H_TransportReqDeliveryGoods"
+  ],
+  "embeddedSubjects": [
+   "transport-batch-items",
+   "transport-req-delivery-addons",
+   "transport-req-delivery-goods"
+  ],
+  "order": 0,
+  "origin": "derived",
+  "visibilityScope": null,
+  "subject": "transport-req-deliveries",
+  "primarySubject": "H_TransportReqDeliveries",
+  "sourceRecord": "H_TransportReqDeliveries",
+  "backendOwner": "core",
+  "homes": [
+   "core"
+  ],
+  "surfaceKey": "transport.req-deliveries",
+  "displayName": "Deliveries",
+  "domainFamily": "Production",
+  "layerScope": "action",
+  "shellRegion": "upper-sidebar",
+  "menuGroup": "Transport",
+  "menuNodeType": "direct",
+  "route": "/transport/req-deliveries",
+  "archetype": "production-workbench",
+  "pageWorthinessBasis": "S3-5 writable multi-act record of the Action"
+ },
+ "transport.req-rides": {
+  "exceptionStatus": "default",
+  "menuSubgroup": null,
+  "embeddedChildren": [
+   "H_TransportBatchItems",
+   "H_TransportReqRideAddons",
+   "H_TransportReqRidePassengers"
+  ],
+  "embeddedSubjects": [
+   "transport-batch-items",
+   "transport-req-ride-addons",
+   "transport-req-ride-passengers"
+  ],
+  "order": 0,
+  "origin": "derived",
+  "visibilityScope": null,
+  "subject": "transport-req-rides",
+  "primarySubject": "H_TransportReqRides",
+  "sourceRecord": "H_TransportReqRides",
+  "backendOwner": "core",
+  "homes": [
+   "core"
+  ],
+  "surfaceKey": "transport.req-rides",
+  "displayName": "Rides",
+  "domainFamily": "Production",
+  "layerScope": "action",
+  "shellRegion": "upper-sidebar",
+  "menuGroup": "Transport",
+  "menuNodeType": "direct",
+  "route": "/transport/req-rides",
+  "archetype": "production-workbench",
+  "pageWorthinessBasis": "S3-5 writable multi-act record of the Action"
  },
  "transport.reservation": {
   "exceptionStatus": "justified-exception",
@@ -862,137 +992,7 @@
   "pageWorthinessBasis": "manual surface (overlay)",
   "contractIntent": "none"
  },
- "transport.transport-batches": {
-  "exceptionStatus": "default",
-  "menuSubgroup": null,
-  "embeddedChildren": [
-   "H_TransportBatchItems"
-  ],
-  "embeddedSubjects": [
-   "transport-batch-items"
-  ],
-  "order": 0,
-  "origin": "derived",
-  "visibilityScope": null,
-  "subject": "transport-batches",
-  "primarySubject": "H_TransportBatches",
-  "sourceRecord": "H_TransportBatches",
-  "backendOwner": "core",
-  "homes": [
-   "core"
-  ],
-  "surfaceKey": "transport.transport-batches",
-  "displayName": "Transport Batches",
-  "domainFamily": "Production",
-  "layerScope": "action",
-  "shellRegion": "upper-sidebar",
-  "menuGroup": "Transport",
-  "menuNodeType": "direct",
-  "route": "/transport/transport-batches",
-  "archetype": "production-workbench",
-  "pageWorthinessBasis": "S3-5 declared container"
- },
- "transport.transport-fare-authorities": {
-  "exceptionStatus": "default",
-  "menuSubgroup": null,
-  "embeddedChildren": [
-   "H_TransportFareBaseInclusions",
-   "H_TransportFareCalculations"
-  ],
-  "embeddedSubjects": [
-   "transport-fare-base-inclusions",
-   "transport-fare-calculations"
-  ],
-  "order": 0,
-  "origin": "derived",
-  "visibilityScope": null,
-  "subject": "transport-fare-authorities",
-  "primarySubject": "H_TransportFareAuthorities",
-  "sourceRecord": "H_TransportFareAuthorities",
-  "backendOwner": "core",
-  "homes": [
-   "core"
-  ],
-  "surfaceKey": "transport.transport-fare-authorities",
-  "displayName": "Transport Fare Authorities",
-  "domainFamily": "Production",
-  "layerScope": "action",
-  "shellRegion": "upper-sidebar",
-  "menuGroup": "Transport",
-  "menuNodeType": "direct",
-  "route": "/transport/transport-fare-authorities",
-  "archetype": "production-workbench",
-  "pageWorthinessBasis": "S3-5 writable multi-act record of the Action"
- },
- "transport.transport-req-deliveries": {
-  "exceptionStatus": "default",
-  "menuSubgroup": null,
-  "embeddedChildren": [
-   "H_TransportBatchItems",
-   "H_TransportReqDeliveryAddons",
-   "H_TransportReqDeliveryGoods"
-  ],
-  "embeddedSubjects": [
-   "transport-batch-items",
-   "transport-req-delivery-addons",
-   "transport-req-delivery-goods"
-  ],
-  "order": 0,
-  "origin": "derived",
-  "visibilityScope": null,
-  "subject": "transport-req-deliveries",
-  "primarySubject": "H_TransportReqDeliveries",
-  "sourceRecord": "H_TransportReqDeliveries",
-  "backendOwner": "core",
-  "homes": [
-   "core"
-  ],
-  "surfaceKey": "transport.transport-req-deliveries",
-  "displayName": "Transport Req Deliveries",
-  "domainFamily": "Production",
-  "layerScope": "action",
-  "shellRegion": "upper-sidebar",
-  "menuGroup": "Transport",
-  "menuNodeType": "direct",
-  "route": "/transport/transport-req-deliveries",
-  "archetype": "production-workbench",
-  "pageWorthinessBasis": "S3-5 writable multi-act record of the Action"
- },
- "transport.transport-req-rides": {
-  "exceptionStatus": "default",
-  "menuSubgroup": null,
-  "embeddedChildren": [
-   "H_TransportBatchItems",
-   "H_TransportReqRideAddons",
-   "H_TransportReqRidePassengers"
-  ],
-  "embeddedSubjects": [
-   "transport-batch-items",
-   "transport-req-ride-addons",
-   "transport-req-ride-passengers"
-  ],
-  "order": 0,
-  "origin": "derived",
-  "visibilityScope": null,
-  "subject": "transport-req-rides",
-  "primarySubject": "H_TransportReqRides",
-  "sourceRecord": "H_TransportReqRides",
-  "backendOwner": "core",
-  "homes": [
-   "core"
-  ],
-  "surfaceKey": "transport.transport-req-rides",
-  "displayName": "Transport Req Rides",
-  "domainFamily": "Production",
-  "layerScope": "action",
-  "shellRegion": "upper-sidebar",
-  "menuGroup": "Transport",
-  "menuNodeType": "direct",
-  "route": "/transport/transport-req-rides",
-  "archetype": "production-workbench",
-  "pageWorthinessBasis": "S3-5 writable multi-act record of the Action"
- },
- "transport.transport-transacts": {
+ "transport.transacts": {
   "exceptionStatus": "default",
   "menuSubgroup": null,
   "embeddedChildren": [
@@ -1019,14 +1019,14 @@
   "homes": [
    "core"
   ],
-  "surfaceKey": "transport.transport-transacts",
-  "displayName": "Transport Transacts",
+  "surfaceKey": "transport.transacts",
+  "displayName": "Transacts",
   "domainFamily": "Production",
   "layerScope": "action",
   "shellRegion": "upper-sidebar",
   "menuGroup": "Transport",
   "menuNodeType": "direct",
-  "route": "/transport/transport-transacts",
+  "route": "/transport/transacts",
   "archetype": "production-workbench",
   "pageWorthinessBasis": "S3-5 writable multi-act record of the Action"
  }

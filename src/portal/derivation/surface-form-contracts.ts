@@ -621,8 +621,8 @@ export const surfaceFormContracts: Record<string, SurfaceFormContract> = {
       }
     ]
   },
-  "transport.transport-batches": {
-    "surfaceKey": "transport.transport-batches",
+  "transport.batches": {
+    "surfaceKey": "transport.batches",
     "primarySubject": "H_TransportBatches",
     "backend": "core",
     "fields": [
@@ -689,8 +689,8 @@ export const surfaceFormContracts: Record<string, SurfaceFormContract> = {
       }
     ]
   },
-  "transport.transport-fare-authorities": {
-    "surfaceKey": "transport.transport-fare-authorities",
+  "transport.fare-authorities": {
+    "surfaceKey": "transport.fare-authorities",
     "primarySubject": "H_TransportFareAuthorities",
     "backend": "core",
     "fields": [
@@ -769,8 +769,8 @@ export const surfaceFormContracts: Record<string, SurfaceFormContract> = {
       }
     ]
   },
-  "transport.transport-req-deliveries": {
-    "surfaceKey": "transport.transport-req-deliveries",
+  "transport.req-deliveries": {
+    "surfaceKey": "transport.req-deliveries",
     "primarySubject": "H_TransportReqDeliveries",
     "backend": "core",
     "fields": [
@@ -1022,8 +1022,8 @@ export const surfaceFormContracts: Record<string, SurfaceFormContract> = {
       }
     ]
   },
-  "transport.transport-req-rides": {
-    "surfaceKey": "transport.transport-req-rides",
+  "transport.req-rides": {
+    "surfaceKey": "transport.req-rides",
     "primarySubject": "H_TransportReqRides",
     "backend": "core",
     "fields": [
@@ -1300,8 +1300,8 @@ export const surfaceFormContracts: Record<string, SurfaceFormContract> = {
       }
     ]
   },
-  "transport.transport-transacts": {
-    "surfaceKey": "transport.transport-transacts",
+  "transport.transacts": {
+    "surfaceKey": "transport.transacts",
     "primarySubject": "H_TransportTransacts",
     "backend": "core",
     "fields": [

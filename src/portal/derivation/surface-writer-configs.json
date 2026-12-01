@@ -363,9 +363,9 @@
       "buttonId": "delete"
     }
   },
-  "transport.transport-batches": {
+  "transport.batches": {
     "new": {
-      "surfaceId": "transport.transport-batches",
+      "surfaceId": "transport.batches",
       "backend": "core",
       "method": "POST",
       "path": "/api/v5-m1/transport-batches/Set",
@@ -373,7 +373,7 @@
       "buttonId": "new"
     },
     "manage": {
-      "surfaceId": "transport.transport-batches",
+      "surfaceId": "transport.batches",
       "backend": "core",
       "method": "POST",
       "path": "/api/v5-m1/transport-batches/Set",
@@ -381,7 +381,7 @@
       "buttonId": "manage"
     },
     "delete": {
-      "surfaceId": "transport.transport-batches",
+      "surfaceId": "transport.batches",
       "backend": "core",
       "method": "POST",
       "path": "/api/v5-m1/transport-batches/Set",
@@ -389,9 +389,9 @@
       "buttonId": "delete"
     }
   },
-  "transport.transport-fare-authorities": {
+  "transport.fare-authorities": {
     "new": {
-      "surfaceId": "transport.transport-fare-authorities",
+      "surfaceId": "transport.fare-authorities",
       "backend": "core",
       "method": "POST",
       "path": "/api/v5-m1/transport-fare-authorities/Set",
@@ -399,7 +399,7 @@
       "buttonId": "new"
     },
     "manage": {
-      "surfaceId": "transport.transport-fare-authorities",
+      "surfaceId": "transport.fare-authorities",
       "backend": "core",
       "method": "POST",
       "path": "/api/v5-m1/transport-fare-authorities/Set",
@@ -407,7 +407,7 @@
       "buttonId": "manage"
     },
     "delete": {
-      "surfaceId": "transport.transport-fare-authorities",
+      "surfaceId": "transport.fare-authorities",
       "backend": "core",
       "method": "POST",
       "path": "/api/v5-m1/transport-fare-authorities/Set",
@@ -415,9 +415,9 @@
       "buttonId": "delete"
     }
   },
-  "transport.transport-req-deliveries": {
+  "transport.req-deliveries": {
     "new": {
-      "surfaceId": "transport.transport-req-deliveries",
+      "surfaceId": "transport.req-deliveries",
       "backend": "core",
       "method": "POST",
       "path": "/api/v5-m1/transport-req-deliveries/Set",
@@ -425,7 +425,7 @@
       "buttonId": "new"
     },
     "manage": {
-      "surfaceId": "transport.transport-req-deliveries",
+      "surfaceId": "transport.req-deliveries",
       "backend": "core",
       "method": "POST",
       "path": "/api/v5-m1/transport-req-deliveries/Set",
@@ -433,7 +433,7 @@
       "buttonId": "manage"
     },
     "delete": {
-      "surfaceId": "transport.transport-req-deliveries",
+      "surfaceId": "transport.req-deliveries",
       "backend": "core",
       "method": "POST",
       "path": "/api/v5-m1/transport-req-deliveries/Set",
@@ -441,9 +441,9 @@
       "buttonId": "delete"
     }
   },
-  "transport.transport-req-rides": {
+  "transport.req-rides": {
     "new": {
-      "surfaceId": "transport.transport-req-rides",
+      "surfaceId": "transport.req-rides",
       "backend": "core",
       "method": "POST",
       "path": "/api/v5-m1/transport-req-rides/Set",
@@ -451,7 +451,7 @@
       "buttonId": "new"
     },
     "manage": {
-      "surfaceId": "transport.transport-req-rides",
+      "surfaceId": "transport.req-rides",
       "backend": "core",
       "method": "POST",
       "path": "/api/v5-m1/transport-req-rides/Set",
@@ -459,7 +459,7 @@
       "buttonId": "manage"
     },
     "delete": {
-      "surfaceId": "transport.transport-req-rides",
+      "surfaceId": "transport.req-rides",
       "backend": "core",
       "method": "POST",
       "path": "/api/v5-m1/transport-req-rides/Set",
@@ -467,9 +467,9 @@
       "buttonId": "delete"
     }
   },
-  "transport.transport-transacts": {
+  "transport.transacts": {
     "new": {
-      "surfaceId": "transport.transport-transacts",
+      "surfaceId": "transport.transacts",
       "backend": "core",
       "method": "POST",
       "path": "/api/v5-m1/transport-transacts/Set",
@@ -477,7 +477,7 @@
       "buttonId": "new"
     },
     "manage": {
-      "surfaceId": "transport.transport-transacts",
+      "surfaceId": "transport.transacts",
       "backend": "core",
       "method": "POST",
       "path": "/api/v5-m1/transport-transacts/Set",
@@ -485,7 +485,7 @@
       "buttonId": "manage"
     },
     "delete": {
-      "surfaceId": "transport.transport-transacts",
+      "surfaceId": "transport.transacts",
       "backend": "core",
       "method": "POST",
       "path": "/api/v5-m1/transport-transacts/Set",

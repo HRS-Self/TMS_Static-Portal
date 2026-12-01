@@ -985,7 +985,7 @@
     "viewCode": "User.Permits.Get",
     "parentFk": "PermitIssuerId"
   },
-  "transport.transport-batches::Items": {
+  "transport.batches::Items": {
     "kind": "child",
     "junctionSubject": "transport-batch-items",
     "junctionTable": "H_TransportBatchItems",
@@ -993,7 +993,7 @@
     "viewCode": "User.TransportBatchItems.Get",
     "parentFk": "BatchId"
   },
-  "transport.transport-fare-authorities::FareBaseInclusions": {
+  "transport.fare-authorities::FareBaseInclusions": {
     "kind": "child",
     "junctionSubject": "transport-fare-base-inclusions",
     "junctionTable": "H_TransportFareBaseInclusions",
@@ -1001,7 +1001,7 @@
     "viewCode": null,
     "parentFk": "FareAuthorityId"
   },
-  "transport.transport-fare-authorities::FareCalculations": {
+  "transport.fare-authorities::FareCalculations": {
     "kind": "child",
     "junctionSubject": "transport-fare-calculations",
     "junctionTable": "H_TransportFareCalculations",
@@ -1009,7 +1009,7 @@
     "viewCode": "User.TransportFareCalculations.Get",
     "parentFk": "FareAuthorityId"
   },
-  "transport.transport-req-deliveries::Addons": {
+  "transport.req-deliveries::Addons": {
     "kind": "child",
     "junctionSubject": "transport-req-delivery-addons",
     "junctionTable": "H_TransportReqDeliveryAddons",
@@ -1017,7 +1017,7 @@
     "viewCode": "User.TransportReqDeliveryAddons.Get",
     "parentFk": "TransportReqDeliveryId"
   },
-  "transport.transport-req-deliveries::BatchItems": {
+  "transport.req-deliveries::BatchItems": {
     "kind": "child",
     "junctionSubject": "transport-batch-items",
     "junctionTable": "H_TransportBatchItems",
@@ -1025,7 +1025,7 @@
     "viewCode": "User.TransportBatchItems.Get",
     "parentFk": "TransportReqDeliveryId"
   },
-  "transport.transport-req-deliveries::CustomerMasterGoods": {
+  "transport.req-deliveries::CustomerMasterGoods": {
     "kind": "bridge",
     "relationKind": "scoped-scoped",
     "junctionSubject": "transport-req-delivery-goods",
@@ -1056,7 +1056,7 @@
     },
     "assignableListSource": "H_TransportCustomerMasterGoods"
   },
-  "transport.transport-req-rides::Addons": {
+  "transport.req-rides::Addons": {
     "kind": "child",
     "junctionSubject": "transport-req-ride-addons",
     "junctionTable": "H_TransportReqRideAddons",
@@ -1064,7 +1064,7 @@
     "viewCode": "User.TransportReqRideAddons.Get",
     "parentFk": "TransportReqRideId"
   },
-  "transport.transport-req-rides::BatchItems": {
+  "transport.req-rides::BatchItems": {
     "kind": "child",
     "junctionSubject": "transport-batch-items",
     "junctionTable": "H_TransportBatchItems",
@@ -1072,7 +1072,7 @@
     "viewCode": "User.TransportBatchItems.Get",
     "parentFk": "TransportReqRideId"
   },
-  "transport.transport-req-rides::CustomerContacts": {
+  "transport.req-rides::CustomerContacts": {
     "kind": "bridge",
     "relationKind": "scoped-scoped",
     "junctionSubject": "transport-req-ride-passengers",
@@ -1103,7 +1103,7 @@
     },
     "assignableListSource": "H_TransportCustomerContacts"
   },
-  "transport.transport-transacts::AccountTransactions": {
+  "transport.transacts::AccountTransactions": {
     "kind": "child",
     "junctionSubject": "fin.account-transactions",
     "junctionTable": "H_FIN_AccountTransactions",
@@ -1111,7 +1111,7 @@
     "viewCode": null,
     "parentFk": "TransportTransactId"
   },
-  "transport.transport-transacts::Items": {
+  "transport.transacts::Items": {
     "kind": "child",
     "junctionSubject": "transport-transact-items",
     "junctionTable": "H_TransportTransactItems",
@@ -1119,7 +1119,7 @@
     "viewCode": "User.TransportTransactItems.Get",
     "parentFk": "TransportTransactId"
   },
-  "transport.transport-transacts::ServiceTransacts": {
+  "transport.transacts::ServiceTransacts": {
     "kind": "child",
     "junctionSubject": "service-transacts",
     "junctionTable": "H_ServiceTransacts",
@@ -1127,7 +1127,7 @@
     "viewCode": null,
     "parentFk": "TransportTransactId"
   },
-  "transport.transport-transacts::Stages": {
+  "transport.transacts::Stages": {
     "kind": "child",
     "junctionSubject": "transport-transact-stages",
     "junctionTable": "H_TransportTransactStages",

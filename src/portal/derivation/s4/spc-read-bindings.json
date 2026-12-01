@@ -147,7 +147,13 @@
       "Lastname_fsx",
       "Username",
       "Email_fsx",
-      "CellPhone_fsx"
+      "CellPhone_fsx",
+      "DriverLicense",
+      "DriverLicenseExpiry",
+      "DriverLicenseStatus",
+      "PermitStatus",
+      "NextValidPermitExpiry",
+      "LicensedVehicleTypeBadges"
     ]
   },
   "definitions.hubs": {
@@ -377,7 +383,7 @@
       "RecordDeleted"
     ]
   },
-  "transport.transport-batches": {
+  "transport.batches": {
     "kind": "list",
     "backend": "core",
     "dataSourceType": "view",
@@ -401,7 +407,7 @@
       "DistributorTitle"
     ]
   },
-  "transport.transport-fare-authorities": {
+  "transport.fare-authorities": {
     "kind": "list",
     "backend": "core",
     "dataSourceType": "view",
@@ -425,7 +431,7 @@
       "HUBTitle"
     ]
   },
-  "transport.transport-req-deliveries": {
+  "transport.req-deliveries": {
     "kind": "list",
     "backend": "core",
     "dataSourceType": "view",
@@ -473,7 +479,7 @@
       "HUBTitle"
     ]
   },
-  "transport.transport-req-rides": {
+  "transport.req-rides": {
     "kind": "list",
     "backend": "core",
     "dataSourceType": "view",
@@ -525,7 +531,7 @@
       "HUBTitle"
     ]
   },
-  "transport.transport-transacts": {
+  "transport.transacts": {
     "kind": "list",
     "backend": "core",
     "dataSourceType": "view",

@@ -93,7 +93,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "gd",
-            "generation": "128e4d93239e1689a9ee2f7a4e697ac0de15603cebe431f80074256c9498335c"
+            "generation": "7f87d0466acd373bd0a3d26f0d306b79953bd330431abfa61879a8470dbdb83b"
           },
           "parentKey": "EntityId"
         },
@@ -138,7 +138,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "core",
-            "generation": "f85f2ea413cae4ab5f15d4bb39b07bf6f6eb04352090f2dbd7364ada4c81592d"
+            "generation": "603c41cb8a0cbcb4e9a796284f623ee77557f5ff7e53641d2f658e2be5df9733"
           },
           "parentKey": "EntityId"
         },
@@ -179,7 +179,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "gd",
-            "generation": "128e4d93239e1689a9ee2f7a4e697ac0de15603cebe431f80074256c9498335c"
+            "generation": "7f87d0466acd373bd0a3d26f0d306b79953bd330431abfa61879a8470dbdb83b"
           },
           "parentKey": "EntityId"
         },
@@ -240,7 +240,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "core",
-            "generation": "f85f2ea413cae4ab5f15d4bb39b07bf6f6eb04352090f2dbd7364ada4c81592d"
+            "generation": "603c41cb8a0cbcb4e9a796284f623ee77557f5ff7e53641d2f658e2be5df9733"
           },
           "parentKey": "EntityId"
         },
@@ -278,7 +278,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "core",
-            "generation": "f85f2ea413cae4ab5f15d4bb39b07bf6f6eb04352090f2dbd7364ada4c81592d"
+            "generation": "603c41cb8a0cbcb4e9a796284f623ee77557f5ff7e53641d2f658e2be5df9733"
           },
           "parentKey": "EntityId"
         },
@@ -354,7 +354,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "gd",
-            "generation": "128e4d93239e1689a9ee2f7a4e697ac0de15603cebe431f80074256c9498335c"
+            "generation": "7f87d0466acd373bd0a3d26f0d306b79953bd330431abfa61879a8470dbdb83b"
           },
           "parentKey": "RequesterEntityId"
         },
@@ -382,7 +382,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "core",
-            "generation": "f85f2ea413cae4ab5f15d4bb39b07bf6f6eb04352090f2dbd7364ada4c81592d"
+            "generation": "603c41cb8a0cbcb4e9a796284f623ee77557f5ff7e53641d2f658e2be5df9733"
           },
           "parentKey": "OwnerEntityId"
         },
@@ -431,7 +431,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "core",
-            "generation": "f85f2ea413cae4ab5f15d4bb39b07bf6f6eb04352090f2dbd7364ada4c81592d"
+            "generation": "603c41cb8a0cbcb4e9a796284f623ee77557f5ff7e53641d2f658e2be5df9733"
           },
           "parentKey": "PossibleEntityId"
         }
@@ -479,7 +479,7 @@
         "basis": "deployed, AALVA mode rule",
         "cite": {
           "source": "gd",
-          "generation": "128e4d93239e1689a9ee2f7a4e697ac0de15603cebe431f80074256c9498335c"
+          "generation": "7f87d0466acd373bd0a3d26f0d306b79953bd330431abfa61879a8470dbdb83b"
         },
         "parentKey": "EntityId"
       }
@@ -527,11 +527,11 @@
     "citations": [
       {
         "source": "core",
-        "sha256": "f85f2ea413cae4ab5f15d4bb39b07bf6f6eb04352090f2dbd7364ada4c81592d"
+        "sha256": "603c41cb8a0cbcb4e9a796284f623ee77557f5ff7e53641d2f658e2be5df9733"
       },
       {
         "source": "gd",
-        "sha256": "128e4d93239e1689a9ee2f7a4e697ac0de15603cebe431f80074256c9498335c"
+        "sha256": "7f87d0466acd373bd0a3d26f0d306b79953bd330431abfa61879a8470dbdb83b"
       },
       {
         "source": "ntf",
@@ -631,7 +631,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "core",
-            "generation": "f85f2ea413cae4ab5f15d4bb39b07bf6f6eb04352090f2dbd7364ada4c81592d"
+            "generation": "603c41cb8a0cbcb4e9a796284f623ee77557f5ff7e53641d2f658e2be5df9733"
           },
           "parentKey": "UserId"
         },
@@ -676,7 +676,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "core",
-            "generation": "f85f2ea413cae4ab5f15d4bb39b07bf6f6eb04352090f2dbd7364ada4c81592d"
+            "generation": "603c41cb8a0cbcb4e9a796284f623ee77557f5ff7e53641d2f658e2be5df9733"
           },
           "parentKey": "UserId"
         },
@@ -717,7 +717,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "core",
-            "generation": "f85f2ea413cae4ab5f15d4bb39b07bf6f6eb04352090f2dbd7364ada4c81592d"
+            "generation": "603c41cb8a0cbcb4e9a796284f623ee77557f5ff7e53641d2f658e2be5df9733"
           },
           "parentKey": "UserId"
         },
@@ -751,7 +751,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "core",
-            "generation": "f85f2ea413cae4ab5f15d4bb39b07bf6f6eb04352090f2dbd7364ada4c81592d"
+            "generation": "603c41cb8a0cbcb4e9a796284f623ee77557f5ff7e53641d2f658e2be5df9733"
           },
           "parentKey": "UserId"
         },
@@ -789,7 +789,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "core",
-            "generation": "f85f2ea413cae4ab5f15d4bb39b07bf6f6eb04352090f2dbd7364ada4c81592d"
+            "generation": "603c41cb8a0cbcb4e9a796284f623ee77557f5ff7e53641d2f658e2be5df9733"
           },
           "parentKey": "UserId"
         },
@@ -865,7 +865,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "gd",
-            "generation": "128e4d93239e1689a9ee2f7a4e697ac0de15603cebe431f80074256c9498335c"
+            "generation": "7f87d0466acd373bd0a3d26f0d306b79953bd330431abfa61879a8470dbdb83b"
           },
           "parentKey": "RequesterUserId"
         },
@@ -914,7 +914,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "core",
-            "generation": "f85f2ea413cae4ab5f15d4bb39b07bf6f6eb04352090f2dbd7364ada4c81592d"
+            "generation": "603c41cb8a0cbcb4e9a796284f623ee77557f5ff7e53641d2f658e2be5df9733"
           },
           "parentKey": "PossibleUserId"
         },
@@ -996,7 +996,7 @@
         "basis": "deployed, AALVA mode rule",
         "cite": {
           "source": "gd",
-          "generation": "128e4d93239e1689a9ee2f7a4e697ac0de15603cebe431f80074256c9498335c"
+          "generation": "7f87d0466acd373bd0a3d26f0d306b79953bd330431abfa61879a8470dbdb83b"
         },
         "parentKey": "UserId"
       }
@@ -1035,11 +1035,11 @@
     "citations": [
       {
         "source": "core",
-        "sha256": "f85f2ea413cae4ab5f15d4bb39b07bf6f6eb04352090f2dbd7364ada4c81592d"
+        "sha256": "603c41cb8a0cbcb4e9a796284f623ee77557f5ff7e53641d2f658e2be5df9733"
       },
       {
         "source": "gd",
-        "sha256": "128e4d93239e1689a9ee2f7a4e697ac0de15603cebe431f80074256c9498335c"
+        "sha256": "7f87d0466acd373bd0a3d26f0d306b79953bd330431abfa61879a8470dbdb83b"
       },
       {
         "source": "ntf",
@@ -1106,7 +1106,7 @@
     "citations": [
       {
         "source": "core",
-        "sha256": "f85f2ea413cae4ab5f15d4bb39b07bf6f6eb04352090f2dbd7364ada4c81592d"
+        "sha256": "603c41cb8a0cbcb4e9a796284f623ee77557f5ff7e53641d2f658e2be5df9733"
       }
     ]
   },
@@ -1145,7 +1145,7 @@
         "basis": "deployed, AALVA mode rule",
         "cite": {
           "source": "core",
-          "generation": "f85f2ea413cae4ab5f15d4bb39b07bf6f6eb04352090f2dbd7364ada4c81592d"
+          "generation": "603c41cb8a0cbcb4e9a796284f623ee77557f5ff7e53641d2f658e2be5df9733"
         }
       },
       "profile": {
@@ -1175,7 +1175,7 @@
         "basis": "deployed, AALVA mode rule",
         "cite": {
           "source": "core",
-          "generation": "f85f2ea413cae4ab5f15d4bb39b07bf6f6eb04352090f2dbd7364ada4c81592d"
+          "generation": "603c41cb8a0cbcb4e9a796284f623ee77557f5ff7e53641d2f658e2be5df9733"
         }
       },
       "familyTabs": [
@@ -1227,7 +1227,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "core",
-            "generation": "f85f2ea413cae4ab5f15d4bb39b07bf6f6eb04352090f2dbd7364ada4c81592d"
+            "generation": "603c41cb8a0cbcb4e9a796284f623ee77557f5ff7e53641d2f658e2be5df9733"
           },
           "parentKey": "CustomerId"
         },
@@ -1279,7 +1279,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "core",
-            "generation": "f85f2ea413cae4ab5f15d4bb39b07bf6f6eb04352090f2dbd7364ada4c81592d"
+            "generation": "603c41cb8a0cbcb4e9a796284f623ee77557f5ff7e53641d2f658e2be5df9733"
           },
           "parentKey": "CustomerId"
         },
@@ -1307,7 +1307,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "core",
-            "generation": "f85f2ea413cae4ab5f15d4bb39b07bf6f6eb04352090f2dbd7364ada4c81592d"
+            "generation": "603c41cb8a0cbcb4e9a796284f623ee77557f5ff7e53641d2f658e2be5df9733"
           },
           "parentKey": "CustomerId"
         },
@@ -1336,7 +1336,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "core",
-            "generation": "f85f2ea413cae4ab5f15d4bb39b07bf6f6eb04352090f2dbd7364ada4c81592d"
+            "generation": "603c41cb8a0cbcb4e9a796284f623ee77557f5ff7e53641d2f658e2be5df9733"
           },
           "parentKey": "CustomerId"
         }
@@ -1385,7 +1385,7 @@
     "citations": [
       {
         "source": "core",
-        "sha256": "f85f2ea413cae4ab5f15d4bb39b07bf6f6eb04352090f2dbd7364ada4c81592d"
+        "sha256": "603c41cb8a0cbcb4e9a796284f623ee77557f5ff7e53641d2f658e2be5df9733"
       }
     ]
   },
@@ -1425,7 +1425,7 @@
         "basis": "deployed, AALVA mode rule",
         "cite": {
           "source": "gd",
-          "generation": "128e4d93239e1689a9ee2f7a4e697ac0de15603cebe431f80074256c9498335c"
+          "generation": "7f87d0466acd373bd0a3d26f0d306b79953bd330431abfa61879a8470dbdb83b"
         }
       },
       "profile": {
@@ -1456,7 +1456,7 @@
         "basis": "deployed, AALVA mode rule",
         "cite": {
           "source": "gd",
-          "generation": "128e4d93239e1689a9ee2f7a4e697ac0de15603cebe431f80074256c9498335c"
+          "generation": "7f87d0466acd373bd0a3d26f0d306b79953bd330431abfa61879a8470dbdb83b"
         }
       },
       "familyTabs": [
@@ -1493,7 +1493,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "gd",
-            "generation": "128e4d93239e1689a9ee2f7a4e697ac0de15603cebe431f80074256c9498335c"
+            "generation": "7f87d0466acd373bd0a3d26f0d306b79953bd330431abfa61879a8470dbdb83b"
           },
           "parentKey": "CVOId"
         },
@@ -1539,7 +1539,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "gd",
-            "generation": "128e4d93239e1689a9ee2f7a4e697ac0de15603cebe431f80074256c9498335c"
+            "generation": "7f87d0466acd373bd0a3d26f0d306b79953bd330431abfa61879a8470dbdb83b"
           },
           "parentKey": "CVOId"
         },
@@ -1572,7 +1572,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "gd",
-            "generation": "128e4d93239e1689a9ee2f7a4e697ac0de15603cebe431f80074256c9498335c"
+            "generation": "7f87d0466acd373bd0a3d26f0d306b79953bd330431abfa61879a8470dbdb83b"
           },
           "parentKey": "CVOId"
         },
@@ -1624,7 +1624,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "core",
-            "generation": "f85f2ea413cae4ab5f15d4bb39b07bf6f6eb04352090f2dbd7364ada4c81592d"
+            "generation": "603c41cb8a0cbcb4e9a796284f623ee77557f5ff7e53641d2f658e2be5df9733"
           },
           "parentKey": "CVOId"
         },
@@ -1659,7 +1659,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "core",
-            "generation": "f85f2ea413cae4ab5f15d4bb39b07bf6f6eb04352090f2dbd7364ada4c81592d"
+            "generation": "603c41cb8a0cbcb4e9a796284f623ee77557f5ff7e53641d2f658e2be5df9733"
           },
           "parentKey": "CVOId"
         }
@@ -1707,7 +1707,7 @@
         "basis": "deployed, AALVA mode rule",
         "cite": {
           "source": "gd",
-          "generation": "128e4d93239e1689a9ee2f7a4e697ac0de15603cebe431f80074256c9498335c"
+          "generation": "7f87d0466acd373bd0a3d26f0d306b79953bd330431abfa61879a8470dbdb83b"
         },
         "parentKey": "CVOId"
       }
@@ -1750,11 +1750,11 @@
     "citations": [
       {
         "source": "core",
-        "sha256": "f85f2ea413cae4ab5f15d4bb39b07bf6f6eb04352090f2dbd7364ada4c81592d"
+        "sha256": "603c41cb8a0cbcb4e9a796284f623ee77557f5ff7e53641d2f658e2be5df9733"
       },
       {
         "source": "gd",
-        "sha256": "128e4d93239e1689a9ee2f7a4e697ac0de15603cebe431f80074256c9498335c"
+        "sha256": "7f87d0466acd373bd0a3d26f0d306b79953bd330431abfa61879a8470dbdb83b"
       }
     ]
   },
@@ -1788,7 +1788,7 @@
         "basis": "deployed, AALVA mode rule",
         "cite": {
           "source": "gd",
-          "generation": "128e4d93239e1689a9ee2f7a4e697ac0de15603cebe431f80074256c9498335c"
+          "generation": "7f87d0466acd373bd0a3d26f0d306b79953bd330431abfa61879a8470dbdb83b"
         }
       },
       "profile": {
@@ -1813,7 +1813,7 @@
         "basis": "deployed, AALVA mode rule",
         "cite": {
           "source": "gd",
-          "generation": "128e4d93239e1689a9ee2f7a4e697ac0de15603cebe431f80074256c9498335c"
+          "generation": "7f87d0466acd373bd0a3d26f0d306b79953bd330431abfa61879a8470dbdb83b"
         }
       },
       "familyTabs": [
@@ -1852,7 +1852,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "gd",
-            "generation": "128e4d93239e1689a9ee2f7a4e697ac0de15603cebe431f80074256c9498335c"
+            "generation": "7f87d0466acd373bd0a3d26f0d306b79953bd330431abfa61879a8470dbdb83b"
           },
           "parentKey": "DistributorId"
         },
@@ -1889,7 +1889,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "gd",
-            "generation": "128e4d93239e1689a9ee2f7a4e697ac0de15603cebe431f80074256c9498335c"
+            "generation": "7f87d0466acd373bd0a3d26f0d306b79953bd330431abfa61879a8470dbdb83b"
           },
           "parentKey": "DistributorId"
         },
@@ -1923,7 +1923,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "gd",
-            "generation": "128e4d93239e1689a9ee2f7a4e697ac0de15603cebe431f80074256c9498335c"
+            "generation": "7f87d0466acd373bd0a3d26f0d306b79953bd330431abfa61879a8470dbdb83b"
           },
           "parentKey": "DistributorId"
         },
@@ -1975,7 +1975,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "core",
-            "generation": "f85f2ea413cae4ab5f15d4bb39b07bf6f6eb04352090f2dbd7364ada4c81592d"
+            "generation": "603c41cb8a0cbcb4e9a796284f623ee77557f5ff7e53641d2f658e2be5df9733"
           },
           "parentKey": "DistributorId"
         },
@@ -2010,7 +2010,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "core",
-            "generation": "f85f2ea413cae4ab5f15d4bb39b07bf6f6eb04352090f2dbd7364ada4c81592d"
+            "generation": "603c41cb8a0cbcb4e9a796284f623ee77557f5ff7e53641d2f658e2be5df9733"
           },
           "parentKey": "DistributorId"
         },
@@ -2044,7 +2044,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "core",
-            "generation": "f85f2ea413cae4ab5f15d4bb39b07bf6f6eb04352090f2dbd7364ada4c81592d"
+            "generation": "603c41cb8a0cbcb4e9a796284f623ee77557f5ff7e53641d2f658e2be5df9733"
           },
           "parentKey": "DistributorId"
         }
@@ -2092,7 +2092,7 @@
         "basis": "deployed, AALVA mode rule",
         "cite": {
           "source": "gd",
-          "generation": "128e4d93239e1689a9ee2f7a4e697ac0de15603cebe431f80074256c9498335c"
+          "generation": "7f87d0466acd373bd0a3d26f0d306b79953bd330431abfa61879a8470dbdb83b"
         },
         "parentKey": "DistributorId"
       }
@@ -2136,11 +2136,11 @@
     "citations": [
       {
         "source": "core",
-        "sha256": "f85f2ea413cae4ab5f15d4bb39b07bf6f6eb04352090f2dbd7364ada4c81592d"
+        "sha256": "603c41cb8a0cbcb4e9a796284f623ee77557f5ff7e53641d2f658e2be5df9733"
       },
       {
         "source": "gd",
-        "sha256": "128e4d93239e1689a9ee2f7a4e697ac0de15603cebe431f80074256c9498335c"
+        "sha256": "7f87d0466acd373bd0a3d26f0d306b79953bd330431abfa61879a8470dbdb83b"
       }
     ]
   },
@@ -2173,12 +2173,18 @@
           "Lastname_fsx",
           "Username",
           "Email_fsx",
-          "CellPhone_fsx"
+          "CellPhone_fsx",
+          "DriverLicense",
+          "DriverLicenseExpiry",
+          "DriverLicenseStatus",
+          "PermitStatus",
+          "NextValidPermitExpiry",
+          "LicensedVehicleTypeBadges"
         ],
         "basis": "deployed, AALVA mode rule",
         "cite": {
           "source": "gd",
-          "generation": "128e4d93239e1689a9ee2f7a4e697ac0de15603cebe431f80074256c9498335c"
+          "generation": "7f87d0466acd373bd0a3d26f0d306b79953bd330431abfa61879a8470dbdb83b"
         }
       },
       "profile": {
@@ -2207,7 +2213,7 @@
         "basis": "deployed, AALVA mode rule",
         "cite": {
           "source": "gd",
-          "generation": "128e4d93239e1689a9ee2f7a4e697ac0de15603cebe431f80074256c9498335c"
+          "generation": "7f87d0466acd373bd0a3d26f0d306b79953bd330431abfa61879a8470dbdb83b"
         }
       },
       "familyTabs": [
@@ -2246,7 +2252,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "gd",
-            "generation": "128e4d93239e1689a9ee2f7a4e697ac0de15603cebe431f80074256c9498335c"
+            "generation": "7f87d0466acd373bd0a3d26f0d306b79953bd330431abfa61879a8470dbdb83b"
           },
           "parentKey": "DriverId"
         },
@@ -2279,7 +2285,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "gd",
-            "generation": "128e4d93239e1689a9ee2f7a4e697ac0de15603cebe431f80074256c9498335c"
+            "generation": "7f87d0466acd373bd0a3d26f0d306b79953bd330431abfa61879a8470dbdb83b"
           },
           "parentKey": "DriverId"
         },
@@ -2331,7 +2337,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "core",
-            "generation": "f85f2ea413cae4ab5f15d4bb39b07bf6f6eb04352090f2dbd7364ada4c81592d"
+            "generation": "603c41cb8a0cbcb4e9a796284f623ee77557f5ff7e53641d2f658e2be5df9733"
           },
           "parentKey": "DriverId"
         },
@@ -2366,7 +2372,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "core",
-            "generation": "f85f2ea413cae4ab5f15d4bb39b07bf6f6eb04352090f2dbd7364ada4c81592d"
+            "generation": "603c41cb8a0cbcb4e9a796284f623ee77557f5ff7e53641d2f658e2be5df9733"
           },
           "parentKey": "DriverId"
         },
@@ -2412,7 +2418,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "gd",
-            "generation": "128e4d93239e1689a9ee2f7a4e697ac0de15603cebe431f80074256c9498335c"
+            "generation": "7f87d0466acd373bd0a3d26f0d306b79953bd330431abfa61879a8470dbdb83b"
           },
           "parentKey": "DriverId"
         }
@@ -2460,7 +2466,7 @@
         "basis": "deployed, AALVA mode rule",
         "cite": {
           "source": "gd",
-          "generation": "128e4d93239e1689a9ee2f7a4e697ac0de15603cebe431f80074256c9498335c"
+          "generation": "7f87d0466acd373bd0a3d26f0d306b79953bd330431abfa61879a8470dbdb83b"
         },
         "parentKey": "DriverId"
       }
@@ -2503,11 +2509,11 @@
     "citations": [
       {
         "source": "core",
-        "sha256": "f85f2ea413cae4ab5f15d4bb39b07bf6f6eb04352090f2dbd7364ada4c81592d"
+        "sha256": "603c41cb8a0cbcb4e9a796284f623ee77557f5ff7e53641d2f658e2be5df9733"
       },
       {
         "source": "gd",
-        "sha256": "128e4d93239e1689a9ee2f7a4e697ac0de15603cebe431f80074256c9498335c"
+        "sha256": "7f87d0466acd373bd0a3d26f0d306b79953bd330431abfa61879a8470dbdb83b"
       }
     ]
   },
@@ -2541,7 +2547,7 @@
         "basis": "deployed, AALVA mode rule",
         "cite": {
           "source": "gd",
-          "generation": "128e4d93239e1689a9ee2f7a4e697ac0de15603cebe431f80074256c9498335c"
+          "generation": "7f87d0466acd373bd0a3d26f0d306b79953bd330431abfa61879a8470dbdb83b"
         }
       },
       "profile": {
@@ -2566,7 +2572,7 @@
         "basis": "deployed, AALVA mode rule",
         "cite": {
           "source": "gd",
-          "generation": "128e4d93239e1689a9ee2f7a4e697ac0de15603cebe431f80074256c9498335c"
+          "generation": "7f87d0466acd373bd0a3d26f0d306b79953bd330431abfa61879a8470dbdb83b"
         }
       },
       "familyTabs": [
@@ -2600,7 +2606,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "gd",
-            "generation": "128e4d93239e1689a9ee2f7a4e697ac0de15603cebe431f80074256c9498335c"
+            "generation": "7f87d0466acd373bd0a3d26f0d306b79953bd330431abfa61879a8470dbdb83b"
           },
           "parentKey": "HUBId"
         },
@@ -2652,7 +2658,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "core",
-            "generation": "f85f2ea413cae4ab5f15d4bb39b07bf6f6eb04352090f2dbd7364ada4c81592d"
+            "generation": "603c41cb8a0cbcb4e9a796284f623ee77557f5ff7e53641d2f658e2be5df9733"
           },
           "parentKey": "HUBId"
         },
@@ -2687,7 +2693,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "core",
-            "generation": "f85f2ea413cae4ab5f15d4bb39b07bf6f6eb04352090f2dbd7364ada4c81592d"
+            "generation": "603c41cb8a0cbcb4e9a796284f623ee77557f5ff7e53641d2f658e2be5df9733"
           },
           "parentKey": "HUBId"
         }
@@ -2735,7 +2741,7 @@
         "basis": "deployed, AALVA mode rule",
         "cite": {
           "source": "gd",
-          "generation": "128e4d93239e1689a9ee2f7a4e697ac0de15603cebe431f80074256c9498335c"
+          "generation": "7f87d0466acd373bd0a3d26f0d306b79953bd330431abfa61879a8470dbdb83b"
         },
         "parentKey": "HUBId"
       }
@@ -2776,11 +2782,11 @@
     "citations": [
       {
         "source": "core",
-        "sha256": "f85f2ea413cae4ab5f15d4bb39b07bf6f6eb04352090f2dbd7364ada4c81592d"
+        "sha256": "603c41cb8a0cbcb4e9a796284f623ee77557f5ff7e53641d2f658e2be5df9733"
       },
       {
         "source": "gd",
-        "sha256": "128e4d93239e1689a9ee2f7a4e697ac0de15603cebe431f80074256c9498335c"
+        "sha256": "7f87d0466acd373bd0a3d26f0d306b79953bd330431abfa61879a8470dbdb83b"
       }
     ]
   },
@@ -2823,7 +2829,7 @@
         "basis": "deployed, AALVA mode rule",
         "cite": {
           "source": "gd",
-          "generation": "128e4d93239e1689a9ee2f7a4e697ac0de15603cebe431f80074256c9498335c"
+          "generation": "7f87d0466acd373bd0a3d26f0d306b79953bd330431abfa61879a8470dbdb83b"
         }
       },
       "profile": {
@@ -2857,7 +2863,7 @@
         "basis": "deployed, AALVA mode rule",
         "cite": {
           "source": "gd",
-          "generation": "128e4d93239e1689a9ee2f7a4e697ac0de15603cebe431f80074256c9498335c"
+          "generation": "7f87d0466acd373bd0a3d26f0d306b79953bd330431abfa61879a8470dbdb83b"
         }
       },
       "familyTabs": [
@@ -2891,7 +2897,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "gd",
-            "generation": "128e4d93239e1689a9ee2f7a4e697ac0de15603cebe431f80074256c9498335c"
+            "generation": "7f87d0466acd373bd0a3d26f0d306b79953bd330431abfa61879a8470dbdb83b"
           },
           "parentKey": "RequestStatusId"
         }
@@ -2931,7 +2937,7 @@
     "citations": [
       {
         "source": "gd",
-        "sha256": "128e4d93239e1689a9ee2f7a4e697ac0de15603cebe431f80074256c9498335c"
+        "sha256": "7f87d0466acd373bd0a3d26f0d306b79953bd330431abfa61879a8470dbdb83b"
       }
     ]
   },
@@ -3053,7 +3059,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "core",
-            "generation": "f85f2ea413cae4ab5f15d4bb39b07bf6f6eb04352090f2dbd7364ada4c81592d"
+            "generation": "603c41cb8a0cbcb4e9a796284f623ee77557f5ff7e53641d2f658e2be5df9733"
           },
           "parentKey": "VehicleId"
         },
@@ -3094,7 +3100,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "gd",
-            "generation": "128e4d93239e1689a9ee2f7a4e697ac0de15603cebe431f80074256c9498335c"
+            "generation": "7f87d0466acd373bd0a3d26f0d306b79953bd330431abfa61879a8470dbdb83b"
           },
           "parentKey": "VehicleId"
         },
@@ -3133,7 +3139,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "gd",
-            "generation": "128e4d93239e1689a9ee2f7a4e697ac0de15603cebe431f80074256c9498335c"
+            "generation": "7f87d0466acd373bd0a3d26f0d306b79953bd330431abfa61879a8470dbdb83b"
           },
           "parentKey": "VehicleId"
         },
@@ -3185,7 +3191,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "core",
-            "generation": "f85f2ea413cae4ab5f15d4bb39b07bf6f6eb04352090f2dbd7364ada4c81592d"
+            "generation": "603c41cb8a0cbcb4e9a796284f623ee77557f5ff7e53641d2f658e2be5df9733"
           },
           "parentKey": "VehicleId"
         },
@@ -3220,7 +3226,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "core",
-            "generation": "f85f2ea413cae4ab5f15d4bb39b07bf6f6eb04352090f2dbd7364ada4c81592d"
+            "generation": "603c41cb8a0cbcb4e9a796284f623ee77557f5ff7e53641d2f658e2be5df9733"
           },
           "parentKey": "VehicleId"
         },
@@ -3257,7 +3263,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "gd",
-            "generation": "128e4d93239e1689a9ee2f7a4e697ac0de15603cebe431f80074256c9498335c"
+            "generation": "7f87d0466acd373bd0a3d26f0d306b79953bd330431abfa61879a8470dbdb83b"
           },
           "parentKey": "VehicleId"
         },
@@ -3287,7 +3293,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "gd",
-            "generation": "128e4d93239e1689a9ee2f7a4e697ac0de15603cebe431f80074256c9498335c"
+            "generation": "7f87d0466acd373bd0a3d26f0d306b79953bd330431abfa61879a8470dbdb83b"
           },
           "parentKey": "VehicleId"
         }
@@ -3335,7 +3341,7 @@
         "basis": "deployed, AALVA mode rule",
         "cite": {
           "source": "gd",
-          "generation": "128e4d93239e1689a9ee2f7a4e697ac0de15603cebe431f80074256c9498335c"
+          "generation": "7f87d0466acd373bd0a3d26f0d306b79953bd330431abfa61879a8470dbdb83b"
         },
         "parentKey": "VehicleId"
       }
@@ -3380,11 +3386,11 @@
     "citations": [
       {
         "source": "core",
-        "sha256": "f85f2ea413cae4ab5f15d4bb39b07bf6f6eb04352090f2dbd7364ada4c81592d"
+        "sha256": "603c41cb8a0cbcb4e9a796284f623ee77557f5ff7e53641d2f658e2be5df9733"
       },
       {
         "source": "gd",
-        "sha256": "128e4d93239e1689a9ee2f7a4e697ac0de15603cebe431f80074256c9498335c"
+        "sha256": "7f87d0466acd373bd0a3d26f0d306b79953bd330431abfa61879a8470dbdb83b"
       }
     ]
   },
@@ -3460,7 +3466,7 @@
     "citations": [
       {
         "source": "core",
-        "sha256": "f85f2ea413cae4ab5f15d4bb39b07bf6f6eb04352090f2dbd7364ada4c81592d"
+        "sha256": "603c41cb8a0cbcb4e9a796284f623ee77557f5ff7e53641d2f658e2be5df9733"
       }
     ]
   },
@@ -3549,7 +3555,7 @@
     "citations": [
       {
         "source": "core",
-        "sha256": "f85f2ea413cae4ab5f15d4bb39b07bf6f6eb04352090f2dbd7364ada4c81592d"
+        "sha256": "603c41cb8a0cbcb4e9a796284f623ee77557f5ff7e53641d2f658e2be5df9733"
       }
     ]
   },
@@ -3630,7 +3636,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "core",
-            "generation": "f85f2ea413cae4ab5f15d4bb39b07bf6f6eb04352090f2dbd7364ada4c81592d"
+            "generation": "603c41cb8a0cbcb4e9a796284f623ee77557f5ff7e53641d2f658e2be5df9733"
           },
           "parentKey": "RoleId"
         },
@@ -3661,7 +3667,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "core",
-            "generation": "f85f2ea413cae4ab5f15d4bb39b07bf6f6eb04352090f2dbd7364ada4c81592d"
+            "generation": "603c41cb8a0cbcb4e9a796284f623ee77557f5ff7e53641d2f658e2be5df9733"
           },
           "parentKey": "EntityRoleId"
         }
@@ -3702,7 +3708,7 @@
     "citations": [
       {
         "source": "core",
-        "sha256": "f85f2ea413cae4ab5f15d4bb39b07bf6f6eb04352090f2dbd7364ada4c81592d"
+        "sha256": "603c41cb8a0cbcb4e9a796284f623ee77557f5ff7e53641d2f658e2be5df9733"
       }
     ]
   },
@@ -3779,7 +3785,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "core",
-            "generation": "f85f2ea413cae4ab5f15d4bb39b07bf6f6eb04352090f2dbd7364ada4c81592d"
+            "generation": "603c41cb8a0cbcb4e9a796284f623ee77557f5ff7e53641d2f658e2be5df9733"
           },
           "parentKey": "PermissionCodeUri"
         }
@@ -3812,7 +3818,7 @@
     "citations": [
       {
         "source": "core",
-        "sha256": "f85f2ea413cae4ab5f15d4bb39b07bf6f6eb04352090f2dbd7364ada4c81592d"
+        "sha256": "603c41cb8a0cbcb4e9a796284f623ee77557f5ff7e53641d2f658e2be5df9733"
       }
     ]
   },
@@ -3848,7 +3854,7 @@
         "basis": "deployed, AALVA mode rule",
         "cite": {
           "source": "core",
-          "generation": "f85f2ea413cae4ab5f15d4bb39b07bf6f6eb04352090f2dbd7364ada4c81592d"
+          "generation": "603c41cb8a0cbcb4e9a796284f623ee77557f5ff7e53641d2f658e2be5df9733"
         }
       },
       "profile": {
@@ -3875,7 +3881,7 @@
         "basis": "deployed, AALVA mode rule",
         "cite": {
           "source": "core",
-          "generation": "f85f2ea413cae4ab5f15d4bb39b07bf6f6eb04352090f2dbd7364ada4c81592d"
+          "generation": "603c41cb8a0cbcb4e9a796284f623ee77557f5ff7e53641d2f658e2be5df9733"
         }
       },
       "familyTabs": [
@@ -3904,7 +3910,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "core",
-            "generation": "f85f2ea413cae4ab5f15d4bb39b07bf6f6eb04352090f2dbd7364ada4c81592d"
+            "generation": "603c41cb8a0cbcb4e9a796284f623ee77557f5ff7e53641d2f658e2be5df9733"
           },
           "parentKey": "ScenarioId"
         },
@@ -3944,7 +3950,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "core",
-            "generation": "f85f2ea413cae4ab5f15d4bb39b07bf6f6eb04352090f2dbd7364ada4c81592d"
+            "generation": "603c41cb8a0cbcb4e9a796284f623ee77557f5ff7e53641d2f658e2be5df9733"
           },
           "parentKey": "ScenarioId"
         },
@@ -3978,7 +3984,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "core",
-            "generation": "f85f2ea413cae4ab5f15d4bb39b07bf6f6eb04352090f2dbd7364ada4c81592d"
+            "generation": "603c41cb8a0cbcb4e9a796284f623ee77557f5ff7e53641d2f658e2be5df9733"
           },
           "parentKey": "ScenarioId"
         }
@@ -4031,7 +4037,7 @@
     "citations": [
       {
         "source": "core",
-        "sha256": "f85f2ea413cae4ab5f15d4bb39b07bf6f6eb04352090f2dbd7364ada4c81592d"
+        "sha256": "603c41cb8a0cbcb4e9a796284f623ee77557f5ff7e53641d2f658e2be5df9733"
       }
     ]
   },
@@ -4127,7 +4133,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "core",
-            "generation": "f85f2ea413cae4ab5f15d4bb39b07bf6f6eb04352090f2dbd7364ada4c81592d"
+            "generation": "603c41cb8a0cbcb4e9a796284f623ee77557f5ff7e53641d2f658e2be5df9733"
           },
           "parentKey": "ConfigBaseId"
         },
@@ -4155,7 +4161,7 @@
           "basis": "deployed, AALVA mode unscoped",
           "cite": {
             "source": "core",
-            "generation": "f85f2ea413cae4ab5f15d4bb39b07bf6f6eb04352090f2dbd7364ada4c81592d"
+            "generation": "603c41cb8a0cbcb4e9a796284f623ee77557f5ff7e53641d2f658e2be5df9733"
           },
           "parentKey": "ConfigBaseId"
         }
@@ -4196,7 +4202,7 @@
     "citations": [
       {
         "source": "core",
-        "sha256": "f85f2ea413cae4ab5f15d4bb39b07bf6f6eb04352090f2dbd7364ada4c81592d"
+        "sha256": "603c41cb8a0cbcb4e9a796284f623ee77557f5ff7e53641d2f658e2be5df9733"
       }
     ]
   },
@@ -4232,7 +4238,7 @@
         "basis": "deployed, AALVA mode rule",
         "cite": {
           "source": "core",
-          "generation": "f85f2ea413cae4ab5f15d4bb39b07bf6f6eb04352090f2dbd7364ada4c81592d"
+          "generation": "603c41cb8a0cbcb4e9a796284f623ee77557f5ff7e53641d2f658e2be5df9733"
         }
       },
       "profile": {
@@ -4259,7 +4265,7 @@
         "basis": "deployed, AALVA mode rule",
         "cite": {
           "source": "core",
-          "generation": "f85f2ea413cae4ab5f15d4bb39b07bf6f6eb04352090f2dbd7364ada4c81592d"
+          "generation": "603c41cb8a0cbcb4e9a796284f623ee77557f5ff7e53641d2f658e2be5df9733"
         }
       },
       "familyTabs": [
@@ -4297,7 +4303,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "core",
-            "generation": "f85f2ea413cae4ab5f15d4bb39b07bf6f6eb04352090f2dbd7364ada4c81592d"
+            "generation": "603c41cb8a0cbcb4e9a796284f623ee77557f5ff7e53641d2f658e2be5df9733"
           },
           "parentKey": "PaymentAccountId"
         },
@@ -4335,7 +4341,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "core",
-            "generation": "f85f2ea413cae4ab5f15d4bb39b07bf6f6eb04352090f2dbd7364ada4c81592d"
+            "generation": "603c41cb8a0cbcb4e9a796284f623ee77557f5ff7e53641d2f658e2be5df9733"
           },
           "parentKey": "PaymentAccountId"
         },
@@ -4375,7 +4381,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "core",
-            "generation": "f85f2ea413cae4ab5f15d4bb39b07bf6f6eb04352090f2dbd7364ada4c81592d"
+            "generation": "603c41cb8a0cbcb4e9a796284f623ee77557f5ff7e53641d2f658e2be5df9733"
           },
           "parentKey": "PaymentAccountId"
         },
@@ -4409,7 +4415,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "core",
-            "generation": "f85f2ea413cae4ab5f15d4bb39b07bf6f6eb04352090f2dbd7364ada4c81592d"
+            "generation": "603c41cb8a0cbcb4e9a796284f623ee77557f5ff7e53641d2f658e2be5df9733"
           },
           "parentKey": "PaymentAccountId"
         },
@@ -4443,7 +4449,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "core",
-            "generation": "f85f2ea413cae4ab5f15d4bb39b07bf6f6eb04352090f2dbd7364ada4c81592d"
+            "generation": "603c41cb8a0cbcb4e9a796284f623ee77557f5ff7e53641d2f658e2be5df9733"
           },
           "parentKey": "PaymentAccountId"
         },
@@ -4481,7 +4487,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "core",
-            "generation": "f85f2ea413cae4ab5f15d4bb39b07bf6f6eb04352090f2dbd7364ada4c81592d"
+            "generation": "603c41cb8a0cbcb4e9a796284f623ee77557f5ff7e53641d2f658e2be5df9733"
           },
           "parentKey": "PaymentAccountId"
         }
@@ -4514,7 +4520,7 @@
     "citations": [
       {
         "source": "core",
-        "sha256": "f85f2ea413cae4ab5f15d4bb39b07bf6f6eb04352090f2dbd7364ada4c81592d"
+        "sha256": "603c41cb8a0cbcb4e9a796284f623ee77557f5ff7e53641d2f658e2be5df9733"
       }
     ]
   },
@@ -4548,7 +4554,7 @@
         "basis": "deployed, AALVA mode rule",
         "cite": {
           "source": "gd",
-          "generation": "128e4d93239e1689a9ee2f7a4e697ac0de15603cebe431f80074256c9498335c"
+          "generation": "7f87d0466acd373bd0a3d26f0d306b79953bd330431abfa61879a8470dbdb83b"
         }
       },
       "profile": {
@@ -4573,7 +4579,7 @@
         "basis": "deployed, AALVA mode rule",
         "cite": {
           "source": "gd",
-          "generation": "128e4d93239e1689a9ee2f7a4e697ac0de15603cebe431f80074256c9498335c"
+          "generation": "7f87d0466acd373bd0a3d26f0d306b79953bd330431abfa61879a8470dbdb83b"
         }
       },
       "familyTabs": [
@@ -4601,7 +4607,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "gd",
-            "generation": "128e4d93239e1689a9ee2f7a4e697ac0de15603cebe431f80074256c9498335c"
+            "generation": "7f87d0466acd373bd0a3d26f0d306b79953bd330431abfa61879a8470dbdb83b"
           },
           "parentKey": "PermitIssuerId"
         }
@@ -4649,7 +4655,7 @@
         "basis": "deployed, AALVA mode rule",
         "cite": {
           "source": "gd",
-          "generation": "128e4d93239e1689a9ee2f7a4e697ac0de15603cebe431f80074256c9498335c"
+          "generation": "7f87d0466acd373bd0a3d26f0d306b79953bd330431abfa61879a8470dbdb83b"
         },
         "parentKey": "PermitIssuerId"
       }
@@ -4688,7 +4694,7 @@
     "citations": [
       {
         "source": "gd",
-        "sha256": "128e4d93239e1689a9ee2f7a4e697ac0de15603cebe431f80074256c9498335c"
+        "sha256": "7f87d0466acd373bd0a3d26f0d306b79953bd330431abfa61879a8470dbdb83b"
       }
     ]
   },
@@ -4768,12 +4774,12 @@
     "citations": [
       {
         "source": "gd",
-        "sha256": "128e4d93239e1689a9ee2f7a4e697ac0de15603cebe431f80074256c9498335c"
+        "sha256": "7f87d0466acd373bd0a3d26f0d306b79953bd330431abfa61879a8470dbdb83b"
       }
     ]
   },
-  "transport.transport-batches": {
-    "surfaceKey": "transport.transport-batches",
+  "transport.batches": {
+    "surfaceKey": "transport.batches",
     "subject": "transport-batches",
     "primarySubject": "H_TransportBatches",
     "backendOwner": "core",
@@ -4809,7 +4815,7 @@
         "basis": "deployed, AALVA mode rule",
         "cite": {
           "source": "core",
-          "generation": "f85f2ea413cae4ab5f15d4bb39b07bf6f6eb04352090f2dbd7364ada4c81592d"
+          "generation": "603c41cb8a0cbcb4e9a796284f623ee77557f5ff7e53641d2f658e2be5df9733"
         }
       },
       "profile": {
@@ -4841,7 +4847,7 @@
         "basis": "deployed, AALVA mode rule",
         "cite": {
           "source": "core",
-          "generation": "f85f2ea413cae4ab5f15d4bb39b07bf6f6eb04352090f2dbd7364ada4c81592d"
+          "generation": "603c41cb8a0cbcb4e9a796284f623ee77557f5ff7e53641d2f658e2be5df9733"
         }
       },
       "familyTabs": [
@@ -4916,12 +4922,12 @@
     "citations": [
       {
         "source": "core",
-        "sha256": "f85f2ea413cae4ab5f15d4bb39b07bf6f6eb04352090f2dbd7364ada4c81592d"
+        "sha256": "603c41cb8a0cbcb4e9a796284f623ee77557f5ff7e53641d2f658e2be5df9733"
       }
     ]
   },
-  "transport.transport-fare-authorities": {
-    "surfaceKey": "transport.transport-fare-authorities",
+  "transport.fare-authorities": {
+    "surfaceKey": "transport.fare-authorities",
     "subject": "transport-fare-authorities",
     "primarySubject": "H_TransportFareAuthorities",
     "backendOwner": "core",
@@ -4957,7 +4963,7 @@
         "basis": "deployed, AALVA mode rule",
         "cite": {
           "source": "core",
-          "generation": "f85f2ea413cae4ab5f15d4bb39b07bf6f6eb04352090f2dbd7364ada4c81592d"
+          "generation": "603c41cb8a0cbcb4e9a796284f623ee77557f5ff7e53641d2f658e2be5df9733"
         }
       },
       "profile": {
@@ -4989,7 +4995,7 @@
         "basis": "deployed, AALVA mode rule",
         "cite": {
           "source": "core",
-          "generation": "f85f2ea413cae4ab5f15d4bb39b07bf6f6eb04352090f2dbd7364ada4c81592d"
+          "generation": "603c41cb8a0cbcb4e9a796284f623ee77557f5ff7e53641d2f658e2be5df9733"
         }
       },
       "familyTabs": [
@@ -5047,7 +5053,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "core",
-            "generation": "f85f2ea413cae4ab5f15d4bb39b07bf6f6eb04352090f2dbd7364ada4c81592d"
+            "generation": "603c41cb8a0cbcb4e9a796284f623ee77557f5ff7e53641d2f658e2be5df9733"
           },
           "parentKey": "FareAuthorityId"
         }
@@ -5083,12 +5089,12 @@
     "citations": [
       {
         "source": "core",
-        "sha256": "f85f2ea413cae4ab5f15d4bb39b07bf6f6eb04352090f2dbd7364ada4c81592d"
+        "sha256": "603c41cb8a0cbcb4e9a796284f623ee77557f5ff7e53641d2f658e2be5df9733"
       }
     ]
   },
-  "transport.transport-req-deliveries": {
-    "surfaceKey": "transport.transport-req-deliveries",
+  "transport.req-deliveries": {
+    "surfaceKey": "transport.req-deliveries",
     "subject": "transport-req-deliveries",
     "primarySubject": "H_TransportReqDeliveries",
     "backendOwner": "core",
@@ -5148,7 +5154,7 @@
         "basis": "deployed, AALVA mode rule",
         "cite": {
           "source": "core",
-          "generation": "f85f2ea413cae4ab5f15d4bb39b07bf6f6eb04352090f2dbd7364ada4c81592d"
+          "generation": "603c41cb8a0cbcb4e9a796284f623ee77557f5ff7e53641d2f658e2be5df9733"
         }
       },
       "profile": {
@@ -5204,7 +5210,7 @@
         "basis": "deployed, AALVA mode rule",
         "cite": {
           "source": "core",
-          "generation": "f85f2ea413cae4ab5f15d4bb39b07bf6f6eb04352090f2dbd7364ada4c81592d"
+          "generation": "603c41cb8a0cbcb4e9a796284f623ee77557f5ff7e53641d2f658e2be5df9733"
         }
       },
       "familyTabs": [
@@ -5261,7 +5267,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "core",
-            "generation": "f85f2ea413cae4ab5f15d4bb39b07bf6f6eb04352090f2dbd7364ada4c81592d"
+            "generation": "603c41cb8a0cbcb4e9a796284f623ee77557f5ff7e53641d2f658e2be5df9733"
           },
           "parentKey": "TransportReqDeliveryId"
         },
@@ -5292,7 +5298,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "core",
-            "generation": "f85f2ea413cae4ab5f15d4bb39b07bf6f6eb04352090f2dbd7364ada4c81592d"
+            "generation": "603c41cb8a0cbcb4e9a796284f623ee77557f5ff7e53641d2f658e2be5df9733"
           },
           "parentKey": "ReqDeliveryId"
         }
@@ -5334,12 +5340,12 @@
     "citations": [
       {
         "source": "core",
-        "sha256": "f85f2ea413cae4ab5f15d4bb39b07bf6f6eb04352090f2dbd7364ada4c81592d"
+        "sha256": "603c41cb8a0cbcb4e9a796284f623ee77557f5ff7e53641d2f658e2be5df9733"
       }
     ]
   },
-  "transport.transport-req-rides": {
-    "surfaceKey": "transport.transport-req-rides",
+  "transport.req-rides": {
+    "surfaceKey": "transport.req-rides",
     "subject": "transport-req-rides",
     "primarySubject": "H_TransportReqRides",
     "backendOwner": "core",
@@ -5403,7 +5409,7 @@
         "basis": "deployed, AALVA mode rule",
         "cite": {
           "source": "core",
-          "generation": "f85f2ea413cae4ab5f15d4bb39b07bf6f6eb04352090f2dbd7364ada4c81592d"
+          "generation": "603c41cb8a0cbcb4e9a796284f623ee77557f5ff7e53641d2f658e2be5df9733"
         }
       },
       "profile": {
@@ -5463,7 +5469,7 @@
         "basis": "deployed, AALVA mode rule",
         "cite": {
           "source": "core",
-          "generation": "f85f2ea413cae4ab5f15d4bb39b07bf6f6eb04352090f2dbd7364ada4c81592d"
+          "generation": "603c41cb8a0cbcb4e9a796284f623ee77557f5ff7e53641d2f658e2be5df9733"
         }
       },
       "familyTabs": [
@@ -5520,7 +5526,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "core",
-            "generation": "f85f2ea413cae4ab5f15d4bb39b07bf6f6eb04352090f2dbd7364ada4c81592d"
+            "generation": "603c41cb8a0cbcb4e9a796284f623ee77557f5ff7e53641d2f658e2be5df9733"
           },
           "parentKey": "TransportReqRideId"
         },
@@ -5551,7 +5557,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "core",
-            "generation": "f85f2ea413cae4ab5f15d4bb39b07bf6f6eb04352090f2dbd7364ada4c81592d"
+            "generation": "603c41cb8a0cbcb4e9a796284f623ee77557f5ff7e53641d2f658e2be5df9733"
           },
           "parentKey": "ReqRideId"
         }
@@ -5599,12 +5605,12 @@
     "citations": [
       {
         "source": "core",
-        "sha256": "f85f2ea413cae4ab5f15d4bb39b07bf6f6eb04352090f2dbd7364ada4c81592d"
+        "sha256": "603c41cb8a0cbcb4e9a796284f623ee77557f5ff7e53641d2f658e2be5df9733"
       }
     ]
   },
-  "transport.transport-transacts": {
-    "surfaceKey": "transport.transport-transacts",
+  "transport.transacts": {
+    "surfaceKey": "transport.transacts",
     "subject": "transport-transacts",
     "primarySubject": "H_TransportTransacts",
     "backendOwner": "core",
@@ -5651,7 +5657,7 @@
         "basis": "deployed, AALVA mode rule",
         "cite": {
           "source": "core",
-          "generation": "f85f2ea413cae4ab5f15d4bb39b07bf6f6eb04352090f2dbd7364ada4c81592d"
+          "generation": "603c41cb8a0cbcb4e9a796284f623ee77557f5ff7e53641d2f658e2be5df9733"
         }
       },
       "profile": {
@@ -5694,7 +5700,7 @@
         "basis": "deployed, AALVA mode rule",
         "cite": {
           "source": "core",
-          "generation": "f85f2ea413cae4ab5f15d4bb39b07bf6f6eb04352090f2dbd7364ada4c81592d"
+          "generation": "603c41cb8a0cbcb4e9a796284f623ee77557f5ff7e53641d2f658e2be5df9733"
         }
       },
       "familyTabs": [
@@ -5732,7 +5738,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "core",
-            "generation": "f85f2ea413cae4ab5f15d4bb39b07bf6f6eb04352090f2dbd7364ada4c81592d"
+            "generation": "603c41cb8a0cbcb4e9a796284f623ee77557f5ff7e53641d2f658e2be5df9733"
           },
           "parentKey": "TransportTransactId"
         },
@@ -5767,7 +5773,7 @@
           "basis": "deployed, AALVA mode rule",
           "cite": {
             "source": "core",
-            "generation": "f85f2ea413cae4ab5f15d4bb39b07bf6f6eb04352090f2dbd7364ada4c81592d"
+            "generation": "603c41cb8a0cbcb4e9a796284f623ee77557f5ff7e53641d2f658e2be5df9733"
           },
           "parentKey": "TransportTransactId"
         },
@@ -5852,7 +5858,7 @@
     "citations": [
       {
         "source": "core",
-        "sha256": "f85f2ea413cae4ab5f15d4bb39b07bf6f6eb04352090f2dbd7364ada4c81592d"
+        "sha256": "603c41cb8a0cbcb4e9a796284f623ee77557f5ff7e53641d2f658e2be5df9733"
       }
     ]
   }

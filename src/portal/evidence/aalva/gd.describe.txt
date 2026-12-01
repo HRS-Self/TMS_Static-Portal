@@ -321,7 +321,7 @@ HISTORY TABLES (12)
   H_VehicleFeaturesLog → H_VehicleFeatures (VehicleFeatureId → Id)
   H_VehicleProfileLog → H_VehicleProfile (VehicleProfileId → Id)
 
-VIEWS (129)
+VIEWS (130)
   H_AAA_Synced_EntityProfile: rule
   H_AAA_Synced_UserProfile: rule
   Vi_BK_AAA_AllowedActPermissions: rule
@@ -435,6 +435,7 @@ VIEWS (129)
   Vi_SPC_PermitIssuerPermits: rule
   Vi_SPC_PermitIssuerPermitTypeIssuers: rule
   Vi_SPC_PermitIssuerProfile: rule
+  Vi_SPC_PermitLatestStatus: rule
   Vi_SPC_RequestStatusListSummary: rule
   Vi_SPC_RequestStatusPermitStatuses: rule
   Vi_SPC_RequestStatusProfile: rule

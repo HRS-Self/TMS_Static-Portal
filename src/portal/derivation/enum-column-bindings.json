@@ -9,6 +9,14 @@
     "resolution": "h-enum-table",
     "source": "H_ENUM_ActivityClasses"
   },
+  "H_Drivers.DriverLicenseStatus": {
+    "signal": "status",
+    "resolution": "values-missing"
+  },
+  "H_Drivers.PermitStatus": {
+    "signal": "status",
+    "resolution": "values-missing"
+  },
   "H_FIN_PaymentAccounts.ProviderENUM": {
     "signal": "suffix",
     "resolution": "values-missing"

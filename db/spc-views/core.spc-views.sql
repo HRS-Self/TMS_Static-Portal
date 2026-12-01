@@ -1459,7 +1459,7 @@ FROM H_FIN_StoredValueAccounts j
   LEFT JOIN H_AAA_Synced_EntityProfile h1e ON h1e.Id = h1.OwnerEntityId
   LEFT JOIN H_AAA_Synced_UserInfo h2 ON h2.Id = j.UserId;
 
--- ===== transport.transport-batches (transport-batches) =====
+-- ===== transport.batches (transport-batches) =====
 DROP VIEW IF EXISTS Vi_SPC_BatchListSummary;
 CREATE OR REPLACE VIEW Vi_SPC_BatchListSummary AS
 SELECT
@@ -1508,7 +1508,7 @@ FROM H_TransportBatches m
   LEFT JOIN H_AAA_Synced_EntityProfile h0e ON h0e.Id = h0.EntityId
 WHERE m.RecordDeleted IS NOT TRUE;
 
--- ===== transport.transport-fare-authorities (transport-fare-authorities) =====
+-- ===== transport.fare-authorities (transport-fare-authorities) =====
 DROP VIEW IF EXISTS Vi_SPC_FareAuthorityListSummary;
 CREATE OR REPLACE VIEW Vi_SPC_FareAuthorityListSummary AS
 SELECT
@@ -1586,7 +1586,7 @@ FROM H_TransportFareCalculations j
   LEFT JOIN H_ServiceBases h1 ON h1.Id = j.ServiceId
 WHERE j.RecordDeleted IS NOT TRUE;
 
--- ===== transport.transport-req-deliveries (transport-req-deliveries) =====
+-- ===== transport.req-deliveries (transport-req-deliveries) =====
 DROP VIEW IF EXISTS Vi_SPC_ReqDeliveryListSummary;
 CREATE OR REPLACE VIEW Vi_SPC_ReqDeliveryListSummary AS
 SELECT
@@ -1742,7 +1742,7 @@ FROM H_TransportReqDeliveryGoods j
   LEFT JOIN H_AAA_Synced_EntityProfile rh0e ON rh0e.Id = rh0.EntityId
 WHERE j.RecordDeleted IS NOT TRUE AND rel.RecordDeleted IS NOT TRUE;
 
--- ===== transport.transport-req-rides (transport-req-rides) =====
+-- ===== transport.req-rides (transport-req-rides) =====
 DROP VIEW IF EXISTS Vi_SPC_ReqRideListSummary;
 CREATE OR REPLACE VIEW Vi_SPC_ReqRideListSummary AS
 SELECT
@@ -1908,7 +1908,7 @@ FROM H_TransportReqRidePassengers j
   LEFT JOIN H_AAA_Synced_EntityProfile rh1e ON rh1e.Id = rh1.EntityId
 WHERE j.RecordDeleted IS NOT TRUE AND rel.RecordDeleted IS NOT TRUE;
 
--- ===== transport.transport-transacts (transport-transacts) =====
+-- ===== transport.transacts (transport-transacts) =====
 DROP VIEW IF EXISTS Vi_SPC_TransactListSummary;
 CREATE OR REPLACE VIEW Vi_SPC_TransactListSummary AS
 SELECT

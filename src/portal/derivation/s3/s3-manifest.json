@@ -10,8 +10,8 @@
   "S3-3": 1,
   "S3-6": 7,
   "S3-4": 1,
-  "manual": 3,
-  "S3-5": 5
+  "S3-5": 5,
+  "manual": 3
  },
  "byArchetype": {
   "dashboard": 1,

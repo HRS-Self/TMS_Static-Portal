@@ -2,5 +2,5 @@
 import { SurfacePage } from "@/src/portal/surface-renderers/surface-page";
 
 export default function Page() {
-  return <SurfacePage surfaceId="transport.transport-transacts" />;
+  return <SurfacePage surfaceId="transport.fare-authorities" />;
 }

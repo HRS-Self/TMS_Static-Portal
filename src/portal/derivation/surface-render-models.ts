@@ -597,7 +597,13 @@ export const surfaceRenderModels: Record<string, SurfaceRenderModel> = {
         "Lastname_fsx",
         "Username",
         "Email_fsx",
-        "CellPhone_fsx"
+        "CellPhone_fsx",
+        "DriverLicense",
+        "DriverLicenseExpiry",
+        "DriverLicenseStatus",
+        "PermitStatus",
+        "NextValidPermitExpiry",
+        "LicensedVehicleTypeBadges"
       ],
       "defaultSortKey": "Id",
       "defaultPageSize": 10,
@@ -638,6 +644,42 @@ export const surfaceRenderModels: Record<string, SurfaceRenderModel> = {
       {
         "field": "CellPhone_fsx",
         "title": "Cell Phone",
+        "type": "text",
+        "sortable": true
+      },
+      {
+        "field": "DriverLicense",
+        "title": "Driver License",
+        "type": "text",
+        "sortable": true
+      },
+      {
+        "field": "DriverLicenseExpiry",
+        "title": "Driver License Expiry",
+        "type": "date",
+        "sortable": true
+      },
+      {
+        "field": "DriverLicenseStatus",
+        "title": "Driver License Status",
+        "type": "text",
+        "sortable": true
+      },
+      {
+        "field": "PermitStatus",
+        "title": "Permit Status",
+        "type": "text",
+        "sortable": true
+      },
+      {
+        "field": "NextValidPermitExpiry",
+        "title": "Next Valid Permit Expiry",
+        "type": "date",
+        "sortable": true
+      },
+      {
+        "field": "LicensedVehicleTypeBadges",
+        "title": "Licensed Vehicle Type Badges",
         "type": "text",
         "sortable": true
       }
@@ -1602,11 +1644,11 @@ export const surfaceRenderModels: Record<string, SurfaceRenderModel> = {
       "manage": "User.PermitTypes.Update"
     }
   },
-  "transport.transport-batches": {
-    "surfaceKey": "transport.transport-batches",
+  "transport.batches": {
+    "surfaceKey": "transport.batches",
     "archetype": "production-workbench",
     "backend": "core",
-    "description": "PLACEHOLDER — description for \"transport.transport-batches\". Set it in src/portal/derivation/surface-descriptions.json and re-run the builder.",
+    "description": "PLACEHOLDER — description for \"transport.batches\". Set it in src/portal/derivation/surface-descriptions.json and re-run the builder.",
     "readModel": {
       "dataSourceType": "view",
       "dataSourceValue": "Vi_SPC_BatchListSummary",
@@ -1713,11 +1755,11 @@ export const surfaceRenderModels: Record<string, SurfaceRenderModel> = {
       "manage": "User.TransportBatches.Update"
     }
   },
-  "transport.transport-fare-authorities": {
-    "surfaceKey": "transport.transport-fare-authorities",
+  "transport.fare-authorities": {
+    "surfaceKey": "transport.fare-authorities",
     "archetype": "production-workbench",
     "backend": "core",
-    "description": "PLACEHOLDER — description for \"transport.transport-fare-authorities\". Set it in src/portal/derivation/surface-descriptions.json and re-run the builder.",
+    "description": "PLACEHOLDER — description for \"transport.fare-authorities\". Set it in src/portal/derivation/surface-descriptions.json and re-run the builder.",
     "readModel": {
       "dataSourceType": "view",
       "dataSourceValue": "Vi_SPC_FareAuthorityListSummary",
@@ -1823,11 +1865,11 @@ export const surfaceRenderModels: Record<string, SurfaceRenderModel> = {
     ],
     "capability": {}
   },
-  "transport.transport-req-deliveries": {
-    "surfaceKey": "transport.transport-req-deliveries",
+  "transport.req-deliveries": {
+    "surfaceKey": "transport.req-deliveries",
     "archetype": "production-workbench",
     "backend": "core",
-    "description": "PLACEHOLDER — description for \"transport.transport-req-deliveries\". Set it in src/portal/derivation/surface-descriptions.json and re-run the builder.",
+    "description": "PLACEHOLDER — description for \"transport.req-deliveries\". Set it in src/portal/derivation/surface-descriptions.json and re-run the builder.",
     "readModel": {
       "dataSourceType": "view",
       "dataSourceValue": "Vi_SPC_ReqDeliveryListSummary",
@@ -2057,11 +2099,11 @@ export const surfaceRenderModels: Record<string, SurfaceRenderModel> = {
       "manage": "User.TransportReqDeliveries.Update"
     }
   },
-  "transport.transport-req-rides": {
-    "surfaceKey": "transport.transport-req-rides",
+  "transport.req-rides": {
+    "surfaceKey": "transport.req-rides",
     "archetype": "production-workbench",
     "backend": "core",
-    "description": "PLACEHOLDER — description for \"transport.transport-req-rides\". Set it in src/portal/derivation/surface-descriptions.json and re-run the builder.",
+    "description": "PLACEHOLDER — description for \"transport.req-rides\". Set it in src/portal/derivation/surface-descriptions.json and re-run the builder.",
     "readModel": {
       "dataSourceType": "view",
       "dataSourceValue": "Vi_SPC_ReqRideListSummary",
@@ -2320,11 +2362,11 @@ export const surfaceRenderModels: Record<string, SurfaceRenderModel> = {
       "manage": "User.TransportReqRides.Update"
     }
   },
-  "transport.transport-transacts": {
-    "surfaceKey": "transport.transport-transacts",
+  "transport.transacts": {
+    "surfaceKey": "transport.transacts",
     "archetype": "production-workbench",
     "backend": "core",
-    "description": "PLACEHOLDER — description for \"transport.transport-transacts\". Set it in src/portal/derivation/surface-descriptions.json and re-run the builder.",
+    "description": "PLACEHOLDER — description for \"transport.transacts\". Set it in src/portal/derivation/surface-descriptions.json and re-run the builder.",
     "readModel": {
       "dataSourceType": "view",
       "dataSourceValue": "Vi_SPC_TransactListSummary",

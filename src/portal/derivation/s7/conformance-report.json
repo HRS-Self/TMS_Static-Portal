@@ -5,7 +5,7 @@
     "D": 0,
     "C": 0,
     "V": 0,
-    "O": 19,
+    "O": 17,
     "G": 6,
     "I": 0
   },
@@ -104,24 +104,6 @@
         "surfaceKey": "system.fin.payment-accounts",
         "archetype": "read-only-list",
         "note": "PLACEHOLDER: no write action in the API evidence"
-      },
-      {
-        "kind": "overlay-entry-invalid",
-        "name": "Vi_SPC_DriverListSummary",
-        "backend": "gd",
-        "problems": [
-          "no column H_Permits.IssuedDate_UTC in gd",
-          "uses the invalid helper Vi_SPC_PermitLatestStatus"
-        ]
-      },
-      {
-        "kind": "overlay-entry-invalid",
-        "name": "Vi_SPC_PermitLatestStatus",
-        "backend": "gd",
-        "problems": [
-          "no column H_PermitStatuses.ConditionEndDate_UTC in gd",
-          "no column H_PermitStatuses.ExpiryDate_UTC in gd"
-        ]
       },
       {
         "kind": "overlay-id-literal",

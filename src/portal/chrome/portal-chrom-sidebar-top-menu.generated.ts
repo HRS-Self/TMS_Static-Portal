@@ -27,33 +27,33 @@ export const generatedSidebarTopMenu: readonly PortalSidebarTopItem[] = [
     "icon": "lucide:calendar-check"
   },
   {
-    "id": "transport-batches",
-    "title": "Transport Batches",
-    "href": "/transport/transport-batches",
+    "id": "batches",
+    "title": "Batches",
+    "href": "/transport/batches",
+    "icon": "lucide:layers"
+  },
+  {
+    "id": "deliveries",
+    "title": "Deliveries",
+    "href": "/transport/req-deliveries",
+    "icon": "lucide:package"
+  },
+  {
+    "id": "fare-authorities",
+    "title": "Fare Authorities",
+    "href": "/transport/fare-authorities",
     "icon": "lucide:square"
   },
   {
-    "id": "transport-fare-authorities",
-    "title": "Transport Fare Authorities",
-    "href": "/transport/transport-fare-authorities",
-    "icon": "lucide:square"
+    "id": "rides",
+    "title": "Rides",
+    "href": "/transport/req-rides",
+    "icon": "lucide:car-front"
   },
   {
-    "id": "transport-req-deliveries",
-    "title": "Transport Req Deliveries",
-    "href": "/transport/transport-req-deliveries",
-    "icon": "lucide:square"
-  },
-  {
-    "id": "transport-req-rides",
-    "title": "Transport Req Rides",
-    "href": "/transport/transport-req-rides",
-    "icon": "lucide:square"
-  },
-  {
-    "id": "transport-transacts",
-    "title": "Transport Transacts",
-    "href": "/transport/transport-transacts",
+    "id": "transacts",
+    "title": "Transacts",
+    "href": "/transport/transacts",
     "icon": "lucide:square"
   },
   {

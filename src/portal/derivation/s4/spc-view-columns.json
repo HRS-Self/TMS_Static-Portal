@@ -651,7 +651,13 @@
     "Lastname_fsx",
     "Username",
     "Email_fsx",
-    "CellPhone_fsx"
+    "CellPhone_fsx",
+    "DriverLicense",
+    "DriverLicenseExpiry",
+    "DriverLicenseStatus",
+    "PermitStatus",
+    "NextValidPermitExpiry",
+    "LicensedVehicleTypeBadges"
   ],
   "Vi_SPC_DriverPermits": [
     "Id",

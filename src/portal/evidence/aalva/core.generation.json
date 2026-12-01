@@ -1986,10 +1986,10 @@
    ],
    "fks": [
     {
-     "name": "_AlivenessSessionQueueStatus_ibfk_2",
+     "name": "_AlivenessSessionQueueStatus_BookedOutZoneId_foreign_idx",
      "table": "_AlivenessSessionQueueStatus",
      "cols": [
-      "CurrentLocationZoneId"
+      "BookedOutZoneId"
      ],
      "ref": "H_TransportZoneBases",
      "refCols": [
@@ -2008,10 +2008,10 @@
      ]
     },
     {
-     "name": "_AlivenessSessionQueueStatus_BookedOutZoneId_foreign_idx",
+     "name": "_AlivenessSessionQueueStatus_ibfk_2",
      "table": "_AlivenessSessionQueueStatus",
      "cols": [
-      "BookedOutZoneId"
+      "CurrentLocationZoneId"
      ],
      "ref": "H_TransportZoneBases",
      "refCols": [
@@ -6343,10 +6343,10 @@
      ]
     },
     {
-     "name": "_VehicleStatusLog_ibfk_5",
+     "name": "_VehicleStatusLog_BookedOutZoneId_foreign_idx",
      "table": "_VehicleStatusLog",
      "cols": [
-      "LocationZoneId"
+      "BookedOutZoneId"
      ],
      "ref": "H_TransportZoneBases",
      "refCols": [
@@ -6365,10 +6365,10 @@
      ]
     },
     {
-     "name": "_VehicleStatusLog_BookedOutZoneId_foreign_idx",
+     "name": "_VehicleStatusLog_ibfk_5",
      "table": "_VehicleStatusLog",
      "cols": [
-      "BookedOutZoneId"
+      "LocationZoneId"
      ],
      "ref": "H_TransportZoneBases",
      "refCols": [
@@ -13041,11 +13041,11 @@
     "ScenarioId": {
      "kind": "scenario"
     },
-    "CreditedAccountId": {
+    "DebitedAccountId": {
      "kind": "parent",
      "table": "H_FIN_StoredValueAccounts"
     },
-    "DebitedAccountId": {
+    "CreditedAccountId": {
      "kind": "parent",
      "table": "H_FIN_StoredValueAccounts"
     }
@@ -13175,10 +13175,10 @@
      ]
     },
     {
-     "name": "fk_fin_acctxdet_credited",
+     "name": "fk_fin_acctxdet_debitted",
      "table": "H_FIN_AccountTransactionDetails",
      "cols": [
-      "CreditedAccountId"
+      "DebitedAccountId"
      ],
      "ref": "H_FIN_StoredValueAccounts",
      "refCols": [
@@ -13186,10 +13186,10 @@
      ]
     },
     {
-     "name": "fk_fin_acctxdet_debitted",
+     "name": "fk_fin_acctxdet_credited",
      "table": "H_FIN_AccountTransactionDetails",
      "cols": [
-      "DebitedAccountId"
+      "CreditedAccountId"
      ],
      "ref": "H_FIN_StoredValueAccounts",
      "refCols": [
@@ -23361,10 +23361,10 @@
      ]
     },
     {
-     "name": "fk_bafa29a0cfce5a9d99c4c0beaa58c32c",
+     "name": "fk_ac5a1dc9a7115957bd51026eeee71614",
      "table": "H_TransportFareByGeoFence",
      "cols": [
-      "SourceGeoFenceBaseId"
+      "DestinationGeoFenceBaseId"
      ],
      "ref": "H_TransportGeoFenceBases",
      "refCols": [
@@ -23372,10 +23372,10 @@
      ]
     },
     {
-     "name": "fk_ac5a1dc9a7115957bd51026eeee71614",
+     "name": "fk_bafa29a0cfce5a9d99c4c0beaa58c32c",
      "table": "H_TransportFareByGeoFence",
      "cols": [
-      "DestinationGeoFenceBaseId"
+      "SourceGeoFenceBaseId"
      ],
      "ref": "H_TransportGeoFenceBases",
      "refCols": [
@@ -23486,10 +23486,10 @@
      ]
     },
     {
-     "name": "fk_transportfarebyzone_sourcezoneid",
+     "name": "fk_transportfarebyzone_destinationzoneid",
      "table": "H_TransportFareByZone",
      "cols": [
-      "SourceZoneId"
+      "DestinationZoneId"
      ],
      "ref": "H_TransportZoneBases",
      "refCols": [
@@ -23497,10 +23497,10 @@
      ]
     },
     {
-     "name": "fk_transportfarebyzone_destinationzoneid",
+     "name": "fk_transportfarebyzone_sourcezoneid",
      "table": "H_TransportFareByZone",
      "cols": [
-      "DestinationZoneId"
+      "SourceZoneId"
      ],
      "ref": "H_TransportZoneBases",
      "refCols": [
@@ -24031,11 +24031,11 @@
      "act": 6,
      "table": "H_Synced_VehicleProfile"
     },
-    "FromContactLocationId": {
+    "ToContactLocationId": {
      "kind": "parent",
      "table": "H_TransportContactLocations"
     },
-    "ToContactLocationId": {
+    "FromContactLocationId": {
      "kind": "parent",
      "table": "H_TransportContactLocations"
     },
@@ -24394,10 +24394,10 @@
      ]
     },
     {
-     "name": "fk_690bce2ed3c35f1a86b026fa7de84f5d",
+     "name": "fk_ba123a4ac62054a7a5424df85ec3665e",
      "table": "H_TransportReqDeliveries",
      "cols": [
-      "FromContactLocationId"
+      "ToContactLocationId"
      ],
      "ref": "H_TransportContactLocations",
      "refCols": [
@@ -24405,10 +24405,10 @@
      ]
     },
     {
-     "name": "fk_ba123a4ac62054a7a5424df85ec3665e",
+     "name": "fk_690bce2ed3c35f1a86b026fa7de84f5d",
      "table": "H_TransportReqDeliveries",
      "cols": [
-      "ToContactLocationId"
+      "FromContactLocationId"
      ],
      "ref": "H_TransportContactLocations",
      "refCols": [
@@ -25383,11 +25383,11 @@
      "act": 6,
      "table": "H_Synced_VehicleProfile"
     },
-    "FromContactLocationId": {
+    "ToContactLocationId": {
      "kind": "parent",
      "table": "H_TransportContactLocations"
     },
-    "ToContactLocationId": {
+    "FromContactLocationId": {
      "kind": "parent",
      "table": "H_TransportContactLocations"
     },
@@ -25770,10 +25770,10 @@
      ]
     },
     {
-     "name": "fk_0bd8f97f32eb519080e7441c41828a97",
+     "name": "fk_e4690cf54d10515baac75813a611ae4f",
      "table": "H_TransportReqRides",
      "cols": [
-      "FromContactLocationId"
+      "ToContactLocationId"
      ],
      "ref": "H_TransportContactLocations",
      "refCols": [
@@ -25781,10 +25781,10 @@
      ]
     },
     {
-     "name": "fk_e4690cf54d10515baac75813a611ae4f",
+     "name": "fk_0bd8f97f32eb519080e7441c41828a97",
      "table": "H_TransportReqRides",
      "cols": [
-      "ToContactLocationId"
+      "FromContactLocationId"
      ],
      "ref": "H_TransportContactLocations",
      "refCols": [
@@ -40021,12 +40021,12 @@
     "cols": [],
     "hops": [
      {
-      "col": "CreditedAccountId",
+      "col": "DebitedAccountId",
       "to": "H_FIN_StoredValueAccounts",
       "toCol": "Id"
      },
      {
-      "col": "DebitedAccountId",
+      "col": "CreditedAccountId",
       "to": "H_FIN_StoredValueAccounts",
       "toCol": "Id"
      }
@@ -40191,12 +40191,12 @@
     "cols": [],
     "hops": [
      {
-      "col": "CreditedAccountId",
+      "col": "DebitedAccountId",
       "to": "H_FIN_StoredValueAccounts",
       "toCol": "Id"
      },
      {
-      "col": "DebitedAccountId",
+      "col": "CreditedAccountId",
       "to": "H_FIN_StoredValueAccounts",
       "toCol": "Id"
      }
@@ -42685,12 +42685,12 @@
     "cols": [],
     "hops": [
      {
-      "col": "FromContactLocationId",
+      "col": "ToContactLocationId",
       "to": "H_TransportContactLocations",
       "toCol": "Id"
      },
      {
-      "col": "ToContactLocationId",
+      "col": "FromContactLocationId",
       "to": "H_TransportContactLocations",
       "toCol": "Id"
      }
@@ -42723,12 +42723,12 @@
     "cols": [],
     "hops": [
      {
-      "col": "FromContactLocationId",
+      "col": "ToContactLocationId",
       "to": "H_TransportContactLocations",
       "toCol": "Id"
      },
      {
-      "col": "ToContactLocationId",
+      "col": "FromContactLocationId",
       "to": "H_TransportContactLocations",
       "toCol": "Id"
      }
@@ -43620,7 +43620,7 @@
     {
      "name": "RelatedDown",
      "cols": [
-      "CreditedAccountId"
+      "DebitedAccountId"
      ],
      "source": "H_FIN_StoredValueAccounts",
      "sourceCols": [
@@ -43631,7 +43631,7 @@
     {
      "name": "RelatedDown",
      "cols": [
-      "DebitedAccountId"
+      "CreditedAccountId"
      ],
      "source": "H_FIN_StoredValueAccounts",
      "sourceCols": [
@@ -44014,7 +44014,7 @@
      ],
      "source": "H_FIN_AccountTransactionDetails",
      "sourceCols": [
-      "CreditedAccountId"
+      "DebitedAccountId"
      ],
      "output": "row"
     },
@@ -44025,7 +44025,7 @@
      ],
      "source": "H_FIN_AccountTransactionDetails",
      "sourceCols": [
-      "DebitedAccountId"
+      "CreditedAccountId"
      ],
      "output": "row"
     },
@@ -45632,7 +45632,7 @@
      ],
      "source": "H_TransportReqDeliveries",
      "sourceCols": [
-      "FromContactLocationId"
+      "ToContactLocationId"
      ],
      "output": "row"
     },
@@ -45643,17 +45643,6 @@
      ],
      "source": "H_TransportReqDeliveries",
      "sourceCols": [
-      "ToContactLocationId"
-     ],
-     "output": "row"
-    },
-    {
-     "name": "RelatedUp",
-     "cols": [
-      "Id"
-     ],
-     "source": "H_TransportReqRides",
-     "sourceCols": [
       "FromContactLocationId"
      ],
      "output": "row"
@@ -45666,6 +45655,17 @@
      "source": "H_TransportReqRides",
      "sourceCols": [
       "ToContactLocationId"
+     ],
+     "output": "row"
+    },
+    {
+     "name": "RelatedUp",
+     "cols": [
+      "Id"
+     ],
+     "source": "H_TransportReqRides",
+     "sourceCols": [
+      "FromContactLocationId"
      ],
      "output": "row"
     }
@@ -46145,7 +46145,7 @@
     {
      "name": "RelatedDown",
      "cols": [
-      "FromContactLocationId"
+      "ToContactLocationId"
      ],
      "source": "H_TransportContactLocations",
      "sourceCols": [
@@ -46156,7 +46156,7 @@
     {
      "name": "RelatedDown",
      "cols": [
-      "ToContactLocationId"
+      "FromContactLocationId"
      ],
      "source": "H_TransportContactLocations",
      "sourceCols": [
@@ -46419,7 +46419,7 @@
     {
      "name": "RelatedDown",
      "cols": [
-      "FromContactLocationId"
+      "ToContactLocationId"
      ],
      "source": "H_TransportContactLocations",
      "sourceCols": [
@@ -46430,7 +46430,7 @@
     {
      "name": "RelatedDown",
      "cols": [
-      "ToContactLocationId"
+      "FromContactLocationId"
      ],
      "source": "H_TransportContactLocations",
      "sourceCols": [
@@ -46870,10 +46870,10 @@
      "Id"
     ],
     [
-     "CreditedAccountId"
+     "DebitedAccountId"
     ],
     [
-     "DebitedAccountId"
+     "CreditedAccountId"
     ]
    ],
    "H_FIN_AccountTransactions": [
@@ -47408,10 +47408,10 @@
      "VehicleId"
     ],
     [
-     "FromContactLocationId"
+     "ToContactLocationId"
     ],
     [
-     "ToContactLocationId"
+     "FromContactLocationId"
     ],
     [
      "CustomerId"
@@ -47490,10 +47490,10 @@
      "VehicleId"
     ],
     [
-     "FromContactLocationId"
+     "ToContactLocationId"
     ],
     [
-     "ToContactLocationId"
+     "FromContactLocationId"
     ],
     [
      "CustomerId"

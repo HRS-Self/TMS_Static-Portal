@@ -161,10 +161,10 @@ export const searchRegistry: Record<string, SearchSubject> = {
       }
     ]
   },
-  "transport.transport-req-deliveries": {
-    "key": "transport.transport-req-deliveries",
-    "label": "Transport Req Deliveries",
-    "route": "/transport/transport-req-deliveries",
+  "transport.req-deliveries": {
+    "key": "transport.req-deliveries",
+    "label": "Deliveries",
+    "route": "/transport/req-deliveries",
     "datasource": "Vi_SPC_ReqDeliveryListSummary",
     "fields": [
       {
@@ -199,10 +199,10 @@ export const searchRegistry: Record<string, SearchSubject> = {
       }
     ]
   },
-  "transport.transport-req-rides": {
-    "key": "transport.transport-req-rides",
-    "label": "Transport Req Rides",
-    "route": "/transport/transport-req-rides",
+  "transport.req-rides": {
+    "key": "transport.req-rides",
+    "label": "Rides",
+    "route": "/transport/req-rides",
     "datasource": "Vi_SPC_ReqRideListSummary",
     "fields": [
       {

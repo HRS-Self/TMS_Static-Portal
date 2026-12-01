@@ -18,9 +18,9 @@
   "system.fin.payment-accounts": "create",
   "system.permit-management.permit-issuers": "create",
   "system.permit-management.permit-types": "create",
-  "transport.transport-batches": "create",
-  "transport.transport-fare-authorities": "create",
-  "transport.transport-req-deliveries": "create",
-  "transport.transport-req-rides": "create",
-  "transport.transport-transacts": "create"
+  "transport.batches": "create",
+  "transport.fare-authorities": "create",
+  "transport.req-deliveries": "create",
+  "transport.req-rides": "create",
+  "transport.transacts": "create"
 }
