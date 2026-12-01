@@ -1,0 +1,173 @@
+{
+  "ruleset": "docs/stages/s7-conformance/ruleset/ui-acceptance-criteria.md",
+  "gate": "PASS",
+  "counts": {
+    "D": 0,
+    "C": 0,
+    "V": 0,
+    "O": 19,
+    "G": 6,
+    "I": 0
+  },
+  "checks": {
+    "D": [],
+    "C": [],
+    "V": [],
+    "O": [
+      {
+        "check": "read-dead",
+        "surfaceKey": "system.aaa.app-permissions",
+        "area": "AppTypePermissions",
+        "basis": "reads the authentication gate: DEAD under AALVA (no rows for any caller)"
+      },
+      {
+        "check": "read-dead",
+        "surfaceKey": "system.aaa.app-permissions",
+        "area": "list",
+        "basis": "reads the authentication gate: DEAD under AALVA (no rows for any caller)"
+      },
+      {
+        "check": "read-dead",
+        "surfaceKey": "system.aaa.app-permissions",
+        "area": "profile",
+        "basis": "reads the authentication gate: DEAD under AALVA (no rows for any caller)"
+      },
+      {
+        "check": "read-dead",
+        "surfaceKey": "system.aaa.app-types",
+        "area": "AppClients",
+        "basis": "reads the authentication gate: DEAD under AALVA (no rows for any caller)"
+      },
+      {
+        "check": "read-dead",
+        "surfaceKey": "system.aaa.app-types",
+        "area": "Permissions",
+        "basis": "reads the authentication gate: DEAD under AALVA (no rows for any caller)"
+      },
+      {
+        "check": "read-dead",
+        "surfaceKey": "system.aaa.app-types",
+        "area": "list",
+        "basis": "reads the authentication gate: DEAD under AALVA (no rows for any caller)"
+      },
+      {
+        "check": "read-dead",
+        "surfaceKey": "system.aaa.app-types",
+        "area": "profile",
+        "basis": "reads the authentication gate: DEAD under AALVA (no rows for any caller)"
+      },
+      {
+        "check": "shared-code-in-surface-zone",
+        "file": "src/server/auth/signed-session-cookie.ts",
+        "imports": "@/src/portal/surfaces/types"
+      },
+      {
+        "check": "shared-code-in-surface-zone",
+        "file": "src/server/auth/types.ts",
+        "imports": "@/src/portal/surfaces/types"
+      },
+      {
+        "check": "shared-code-in-surface-zone",
+        "file": "src/server/permissions/surface-capabilities.ts",
+        "imports": "@/src/portal/surfaces/types"
+      },
+      {
+        "check": "shared-code-in-surface-zone",
+        "file": "src/server/portal/surface-data-writer.ts",
+        "imports": "@/src/portal/surfaces/types"
+      },
+      {
+        "check": "shared-code-in-surface-zone",
+        "file": "src/server/portal/surface-list-loader.ts",
+        "imports": "@/src/portal/surfaces/types"
+      },
+      {
+        "check": "write-unmapped",
+        "surfaceKey": "system.aaa.app-permissions",
+        "archetype": "read-only-list",
+        "note": "PLACEHOLDER: no write action in the API evidence"
+      },
+      {
+        "check": "write-unmapped",
+        "surfaceKey": "system.aaa.app-types",
+        "archetype": "read-only-list",
+        "note": "PLACEHOLDER: no write action in the API evidence"
+      },
+      {
+        "check": "write-unmapped",
+        "surfaceKey": "system.aaa.permissions",
+        "archetype": "read-only-list",
+        "note": "PLACEHOLDER: no write action in the API evidence"
+      },
+      {
+        "check": "write-unmapped",
+        "surfaceKey": "system.fin.payment-accounts",
+        "archetype": "read-only-list",
+        "note": "PLACEHOLDER: no write action in the API evidence"
+      },
+      {
+        "kind": "overlay-entry-invalid",
+        "name": "Vi_SPC_DriverListSummary",
+        "backend": "gd",
+        "problems": [
+          "no column H_Permits.IssuedDate_UTC in gd",
+          "uses the invalid helper Vi_SPC_PermitLatestStatus"
+        ]
+      },
+      {
+        "kind": "overlay-entry-invalid",
+        "name": "Vi_SPC_PermitLatestStatus",
+        "backend": "gd",
+        "problems": [
+          "no column H_PermitStatuses.ConditionEndDate_UTC in gd",
+          "no column H_PermitStatuses.ExpiryDate_UTC in gd"
+        ]
+      },
+      {
+        "kind": "overlay-id-literal",
+        "name": "Vi_SPC_DriverListSummary",
+        "backend": "gd",
+        "expr": "H_Permits.PermitTypeId = 5001"
+      }
+    ],
+    "G": [
+      {
+        "relation": "definitions.cvos::Drivers",
+        "junction": "cvodrivers",
+        "assign": "/api/v5-m1/cvodrivers/Set",
+        "note": "links a personal identity through a plain Set (governance-linkage rules: request-governed)"
+      },
+      {
+        "relation": "definitions.distributors::CVOs",
+        "junction": "distributor-cvos",
+        "assign": "/api/v5-m1/distributor-cvos/Set",
+        "note": "links a personal identity through a plain Set (governance-linkage rules: request-governed)"
+      },
+      {
+        "relation": "definitions.distributors::Customers",
+        "junction": "transport-distributor-customers",
+        "assign": "/api/v5-m1/transport-distributor-customers/Set",
+        "note": "links a personal identity through a plain Set (governance-linkage rules: request-governed)"
+      },
+      {
+        "relation": "definitions.distributors::Drivers",
+        "junction": "distributor-drivers",
+        "assign": "/api/v5-m1/distributor-drivers/Set",
+        "note": "links a personal identity through a plain Set (governance-linkage rules: request-governed)"
+      },
+      {
+        "relation": "definitions.drivers::CVOs",
+        "junction": "cvodrivers",
+        "assign": "/api/v5-m1/cvodrivers/Set",
+        "note": "links a personal identity through a plain Set (governance-linkage rules: request-governed)"
+      },
+      {
+        "relation": "definitions.vehicles::Drivers",
+        "junction": "vehicle-drivers",
+        "assign": "/api/v5-m1/vehicle-drivers/Set",
+        "note": "links a personal identity through a plain Set (governance-linkage rules: request-governed)"
+      }
+    ],
+    "I": []
+  }
+}
