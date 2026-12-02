@@ -1,14 +1,14 @@
 {
-  "contracts": 31,
-  "readModels": 192,
-  "readsAligned": 192,
-  "readsOnTable": 34,
+  "contracts": 33,
+  "readModels": 200,
+  "readsAligned": 200,
+  "readsOnTable": 41,
   "readsPartial": 0,
   "readsOrdered": 0,
   "readsDead": 0,
-  "writesReal": 26,
+  "writesReal": 25,
   "writeExceptions": 1,
-  "writeGaps": 4,
-  "capabilityMapped": 26,
+  "writeGaps": 5,
+  "capabilityMapped": 27,
   "viewOrders": 0
 }

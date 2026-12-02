@@ -1,11 +1,11 @@
 {
-  "views": 158,
-  "passthrough": 34,
+  "views": 159,
+  "passthrough": 41,
   "helpers": 1,
   "authored": 1,
   "viewsByBackend": {
     "core": 80,
-    "gd": 73,
+    "gd": 74,
     "ntf": 7
   },
   "findings": [

@@ -167,7 +167,7 @@ SELECT
   h1e.Title AS DebitedAccountTitle,
   h2e.Title AS ScenarioTitle
 FROM H_FIN_AccountTransactionDetails j
-  JOIN H_FIN_StoredValueAccounts x ON x.Id = j.CreditedAccountId
+  JOIN H_FIN_StoredValueAccounts x ON x.Id = j.DebitedAccountId
   LEFT JOIN H_FIN_StoredValueAccounts h0 ON h0.Id = j.CreditedAccountId
   LEFT JOIN H_AAA_Synced_EntityProfile h0e ON h0e.Id = h0.EntityId
   LEFT JOIN H_FIN_StoredValueAccounts h1 ON h1.Id = j.DebitedAccountId
@@ -342,7 +342,7 @@ SELECT
   h1e.Title AS DebitedAccountTitle,
   h2e.Title AS ScenarioTitle
 FROM H_FIN_AccountTransactionDetails j
-  JOIN H_FIN_StoredValueAccounts x ON x.Id = j.CreditedAccountId
+  JOIN H_FIN_StoredValueAccounts x ON x.Id = j.DebitedAccountId
   LEFT JOIN H_FIN_StoredValueAccounts h0 ON h0.Id = j.CreditedAccountId
   LEFT JOIN H_AAA_Synced_EntityProfile h0e ON h0e.Id = h0.EntityId
   LEFT JOIN H_FIN_StoredValueAccounts h1 ON h1.Id = j.DebitedAccountId
@@ -372,24 +372,24 @@ FROM H_TransportContactLocations j
   LEFT JOIN H_TransportLocations h1 ON h1.Id = j.LocationId
 WHERE j.RecordDeleted IS NOT TRUE AND x.RecordDeleted IS NOT TRUE;
 
--- ===== definitions.catalog.global-configs (cfg.global-configs) =====
-DROP VIEW IF EXISTS Vi_SPC_GlobalConfigListSummary;
-CREATE OR REPLACE VIEW Vi_SPC_GlobalConfigListSummary AS
+-- ===== definitions.catalog.action-config-bases (cfg.action-config-bases) =====
+DROP VIEW IF EXISTS Vi_SPC_ActionConfigBaseGlobalConfigs;
+CREATE OR REPLACE VIEW Vi_SPC_ActionConfigBaseGlobalConfigs AS
 SELECT
-  m.Id,
-  m.ConfigBaseId,
-  m.Value,
-  m.IsOverridable,
-  m.Signature,
-  m.CreatedAt_UTC,
-  m.CreatedBy,
-  m.ModifiedAt_UTC,
-  m.ModifiedBy,
-  m.RecordDeleted,
+  j.Id,
+  j.ConfigBaseId,
+  j.Value,
+  j.IsOverridable,
+  j.Signature,
+  j.CreatedAt_UTC,
+  j.CreatedBy,
+  j.ModifiedAt_UTC,
+  j.ModifiedBy,
+  j.RecordDeleted,
   h0.Code AS ConfigBaseCode
-FROM H_CFG_GlobalConfigs m
-  LEFT JOIN H_CFG_ActionConfigBases h0 ON h0.Id = m.ConfigBaseId
-WHERE m.RecordDeleted IS NOT TRUE;
+FROM H_CFG_GlobalConfigs j
+  LEFT JOIN H_CFG_ActionConfigBases h0 ON h0.Id = j.ConfigBaseId
+WHERE j.RecordDeleted IS NOT TRUE;
 
 -- ===== definitions.catalog.transport-geo-fence-bases (transport-geo-fence-bases) =====
 DROP VIEW IF EXISTS Vi_SPC_GeoFenceBaseZoneGeofences;
@@ -1482,7 +1482,7 @@ SELECT
   h1e.Title AS DebitedAccountTitle,
   h2e.Title AS ScenarioTitle
 FROM H_FIN_AccountTransactionDetails j
-  JOIN H_FIN_StoredValueAccounts x ON x.Id = j.CreditedAccountId
+  JOIN H_FIN_StoredValueAccounts x ON x.Id = j.DebitedAccountId
   LEFT JOIN H_FIN_StoredValueAccounts h0 ON h0.Id = j.CreditedAccountId
   LEFT JOIN H_AAA_Synced_EntityProfile h0e ON h0e.Id = h0.EntityId
   LEFT JOIN H_FIN_StoredValueAccounts h1 ON h1.Id = j.DebitedAccountId

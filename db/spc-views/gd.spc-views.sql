@@ -190,6 +190,32 @@ FROM H_RequestBases j
   LEFT JOIN H_AAA_EntityProfile h2e ON h2e.Id = h2.ClientEntityId
 WHERE j.RecordDeleted IS NOT TRUE;
 
+-- ===== definitions.catalog.schedule (schedule) =====
+DROP VIEW IF EXISTS Vi_SPC_ScheduleDetail;
+CREATE OR REPLACE VIEW Vi_SPC_ScheduleDetail AS
+SELECT
+  j.Id,
+  j.ScheduleId,
+  j.Title,
+  j.Interval_month,
+  j.Interval_week,
+  j.WeekNumberOfMonth,
+  j.Interval_day,
+  j.DayOfTheWeekMask,
+  j.DayOfTheMonthMask,
+  j.StartWallClock,
+  j.EndWallClock,
+  j.RecordKey,
+  j.CreatedAt_UTC,
+  j.CreatedBy,
+  j.ModifiedAt_UTC,
+  j.ModifiedBy,
+  j.RecordDeleted,
+  h0.Title AS ScheduleTitle
+FROM H_ScheduleDetail j
+  LEFT JOIN H_Schedule h0 ON h0.Id = j.ScheduleId
+WHERE j.RecordDeleted IS NOT TRUE;
+
 -- ===== definitions.cvos (cvos) =====
 DROP VIEW IF EXISTS Vi_SPC_CVOListSummary;
 CREATE OR REPLACE VIEW Vi_SPC_CVOListSummary AS

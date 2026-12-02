@@ -1,4 +1,5 @@
 {
+  "Vi_SPC_ActionConfigBaseGlobalConfigs": "ConfigBaseId",
   "Vi_SPC_BatchItems": "BatchId",
   "Vi_SPC_BatchReqDeliveries": "BatchId",
   "Vi_SPC_BatchReqRides": "BatchId",
@@ -103,6 +104,7 @@
   "Vi_SPC_ScenarioDataMap": "ScenarioId",
   "Vi_SPC_ScenarioEntityScenarios": "ScenarioId",
   "Vi_SPC_ScenarioPaymentAccounts": "ScenarioId",
+  "Vi_SPC_ScheduleDetail": "ScheduleId",
   "Vi_SPC_ServiceRequestAddons": "ServiceRequestId",
   "Vi_SPC_ServiceTransactItemStages": "ServiceTransactId",
   "Vi_SPC_ServiceTransactItems": "ServiceTransactId",

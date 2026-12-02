@@ -5846,13 +5846,17 @@
     "RoleId",
     "ActENUM",
     "PermissionCodeUri",
-    "Title"
+    "Title",
+    "ERP__Signature",
+    "ERP__RoleId_sig",
+    "ERP__PermissionCodeUri_sig",
+    "ERP__RecordDeleted_sig"
    ],
    "unionBranches": 1,
    "ctes": 0,
    "groupBy": false,
    "plainRows": true,
-   "definition": "select `ERP`.`Id` AS `Id`,`ERP`.`RoleId` AS `RoleId`,`ER`.`ActENUM` AS `ActENUM`,`ERP`.`PermissionCodeUri` AS `PermissionCodeUri`,`P`.`Title` AS `Title` from ((`HBloxNTF_DEV01`.`H_AAA_EntityRoles` `ER` join `HBloxNTF_DEV01`.`H_AAA_EntityRolePermissions` `ERP` on((`ERP`.`RoleId` = `ER`.`Id`))) join `HBloxNTF_DEV01`.`H_AAA_Permissions` `P` on((`P`.`CodeUri` = `ERP`.`PermissionCodeUri`))) where ((`ER`.`IsDefault` = 0) and ((0 <> `ER`.`RecordDeleted`) is not true) and ((0 <> `ERP`.`RecordDeleted`) is not true) and ((0 <> `P`.`RecordDeleted`) is not true))"
+   "definition": "select `ERP`.`Id` AS `Id`,`ERP`.`RoleId` AS `RoleId`,`ER`.`ActENUM` AS `ActENUM`,`ERP`.`PermissionCodeUri` AS `PermissionCodeUri`,`P`.`Title` AS `Title`,`ERP`.`Signature` AS `ERP__Signature`,`ERP`.`RoleId` AS `ERP__RoleId_sig`,`ERP`.`PermissionCodeUri` AS `ERP__PermissionCodeUri_sig`,`ERP`.`RecordDeleted` AS `ERP__RecordDeleted_sig` from ((`HBloxNTF_DEV01`.`H_AAA_EntityRoles` `ER` join `HBloxNTF_DEV01`.`H_AAA_EntityRolePermissions` `ERP` on((`ERP`.`RoleId` = `ER`.`Id`))) join `HBloxNTF_DEV01`.`H_AAA_Permissions` `P` on((`P`.`CodeUri` = `ERP`.`PermissionCodeUri`))) where ((`ER`.`IsDefault` = 0) and ((0 <> `ER`.`RecordDeleted`) is not true) and ((0 <> `ERP`.`RecordDeleted`) is not true) and ((0 <> `P`.`RecordDeleted`) is not true))"
   },
   {
    "view": "Vi_BK_AAA_AppPermissionCheck",

@@ -21,12 +21,12 @@ export const generatedSidebarSettingsMenu: readonly PortalSidebarMenuNode[] = [
             "href": "/definitions/catalog/features"
           },
           {
-            "title": "Global Configs",
-            "href": "/definitions/catalog/global-configs"
-          },
-          {
             "title": "Notification Template Settings",
             "href": "/definitions/catalog/notification-template-settings"
+          },
+          {
+            "title": "Schedule",
+            "href": "/definitions/catalog/schedule"
           },
           {
             "title": "Service Bases",
@@ -120,6 +120,14 @@ export const generatedSidebarSettingsMenu: readonly PortalSidebarMenuNode[] = [
           {
             "title": "Scenarios",
             "href": "/system/aaa/scenarios"
+          },
+          {
+            "title": "Table Audit Configs",
+            "href": "/system/aaa/table-audit-configs"
+          },
+          {
+            "title": "Table Audits",
+            "href": "/system/aaa/table-audits"
           }
         ]
       },

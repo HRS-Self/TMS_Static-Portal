@@ -9,6 +9,10 @@
     "resolution": "h-enum-table",
     "source": "H_ENUM_ActivityClasses"
   },
+  "H_AAA_TableAudits.Action": {
+    "signal": "mysql-enum",
+    "resolution": "mysql-enum"
+  },
   "H_Drivers.DriverLicenseStatus": {
     "signal": "status",
     "resolution": "values-missing"

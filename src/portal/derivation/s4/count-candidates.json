@@ -28,6 +28,20 @@
       "approved": false
     }
   ],
+  "definitions.catalog.action-config-bases": [
+    {
+      "area": "GlobalConfigs",
+      "subject": "cfg.global-configs",
+      "approved": false
+    }
+  ],
+  "definitions.catalog.schedule": [
+    {
+      "area": "Detail",
+      "subject": "schedule-detail",
+      "approved": false
+    }
+  ],
   "definitions.catalog.transport-geo-fence-bases": [
     {
       "area": "ZoneGeofences",

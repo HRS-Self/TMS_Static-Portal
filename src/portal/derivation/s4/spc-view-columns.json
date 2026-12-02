@@ -1,4 +1,17 @@
 {
+  "Vi_SPC_ActionConfigBaseGlobalConfigs": [
+    "Id",
+    "ConfigBaseId",
+    "Value",
+    "IsOverridable",
+    "Signature",
+    "CreatedAt_UTC",
+    "CreatedBy",
+    "ModifiedAt_UTC",
+    "ModifiedBy",
+    "RecordDeleted",
+    "ConfigBaseCode"
+  ],
   "Vi_SPC_BatchListSummary": [
     "Id",
     "FMS_OId",
@@ -1528,19 +1541,6 @@
     "GeofenceBaseTitle",
     "ZoneTitle"
   ],
-  "Vi_SPC_GlobalConfigListSummary": [
-    "Id",
-    "ConfigBaseId",
-    "Value",
-    "IsOverridable",
-    "Signature",
-    "CreatedAt_UTC",
-    "CreatedBy",
-    "ModifiedAt_UTC",
-    "ModifiedBy",
-    "RecordDeleted",
-    "ConfigBaseCode"
-  ],
   "Vi_SPC_HUBActorConfigs": [
     "ActorId",
     "Id",
@@ -2526,6 +2526,26 @@
     "ModifiedBy",
     "RecordDeleted",
     "ClientEntityTitle"
+  ],
+  "Vi_SPC_ScheduleDetail": [
+    "Id",
+    "ScheduleId",
+    "Title",
+    "Interval_month",
+    "Interval_week",
+    "WeekNumberOfMonth",
+    "Interval_day",
+    "DayOfTheWeekMask",
+    "DayOfTheMonthMask",
+    "StartWallClock",
+    "EndWallClock",
+    "RecordKey",
+    "CreatedAt_UTC",
+    "CreatedBy",
+    "ModifiedAt_UTC",
+    "ModifiedBy",
+    "RecordDeleted",
+    "ScheduleTitle"
   ],
   "Vi_SPC_ServiceRequestAddons": [
     "Id",

@@ -1043,6 +1043,16 @@
     "Set"
    ]
   },
+  "recipeWrites": {
+   "gd": [
+    {
+     "endpoint": "actor-onboarding/EntitySignup",
+     "ports": [
+      "create"
+     ]
+    }
+   ]
+  },
   "references": [],
   "sources": {
    "core": {
@@ -1056,7 +1066,15 @@
     "owners": [],
     "keywords": {
      "deleted": "RecordDeleted"
-    }
+    },
+    "recipeWrites": [
+     {
+      "endpoint": "transport-req-rides/Register",
+      "ports": [
+       "create"
+      ]
+     }
+    ]
    },
    "gd": {
     "home": "master",
@@ -1102,6 +1120,14 @@
     ],
     "apiWrites": [
      "Set"
+    ],
+    "recipeWrites": [
+     {
+      "endpoint": "actor-onboarding/EntitySignup",
+      "ports": [
+       "create"
+      ]
+     }
     ]
    },
    "ntf": {
@@ -1146,6 +1172,16 @@
     "Assign-unassign",
     "Set",
     "Unassign"
+   ]
+  },
+  "recipeWrites": {
+   "gd": [
+    {
+     "endpoint": "actor-onboarding/EntitySignup",
+     "ports": [
+      "create"
+     ]
+    }
    ]
   },
   "references": [
@@ -1193,6 +1229,14 @@
      "Assign-unassign",
      "Set",
      "Unassign"
+    ],
+    "recipeWrites": [
+     {
+      "endpoint": "actor-onboarding/EntitySignup",
+      "ports": [
+       "create"
+      ]
+     }
     ]
    },
    "ntf": {
@@ -1238,6 +1282,16 @@
     "Set"
    ]
   },
+  "recipeWrites": {
+   "gd": [
+    {
+     "endpoint": "actor-onboarding/EntitySignup",
+     "ports": [
+      "create"
+     ]
+    }
+   ]
+  },
   "references": [],
   "sources": {
    "core": {
@@ -1270,6 +1324,14 @@
     },
     "apiWrites": [
      "Set"
+    ],
+    "recipeWrites": [
+     {
+      "endpoint": "actor-onboarding/EntitySignup",
+      "ports": [
+       "create"
+      ]
+     }
     ]
    },
    "ntf": {
@@ -1865,6 +1927,23 @@
     "Set"
    ]
   },
+  "recipeWrites": {
+   "gd": [
+    {
+     "endpoint": "actor-onboarding/EntitySignup",
+     "ports": [
+      "create"
+     ]
+    },
+    {
+     "endpoint": "user-invite/accept",
+     "ports": [
+      "create",
+      "undelete"
+     ]
+    }
+   ]
+  },
   "references": [
    "aaa.entity-roles",
    "aaa.user-info"
@@ -1908,6 +1987,21 @@
      "Create",
      "Delete",
      "Set"
+    ],
+    "recipeWrites": [
+     {
+      "endpoint": "actor-onboarding/EntitySignup",
+      "ports": [
+       "create"
+      ]
+     },
+     {
+      "endpoint": "user-invite/accept",
+      "ports": [
+       "create",
+       "undelete"
+      ]
+     }
     ]
    },
    "ntf": {
@@ -1956,7 +2050,22 @@
     "owners": [],
     "keywords": {
      "deleted": "RecordDeleted"
-    }
+    },
+    "recipeWrites": [
+     {
+      "endpoint": "transport-req-rides/Register",
+      "ports": [
+       "createWithGuid"
+      ]
+     },
+     {
+      "endpoint": "user-customer/Register",
+      "ports": [
+       "create",
+       "createWithGuid"
+      ]
+     }
+    ]
    },
    "gd": {
     "home": "replica",
@@ -1969,7 +2078,40 @@
     "owners": [],
     "keywords": {
      "deleted": "RecordDeleted"
-    }
+    },
+    "recipeWrites": [
+     {
+      "endpoint": "actor-onboarding/invite",
+      "ports": [
+       "create"
+      ]
+     },
+     {
+      "endpoint": "request/Cancel",
+      "ports": [
+       "softDelete"
+      ]
+     },
+     {
+      "endpoint": "request/Finalize",
+      "ports": [
+       "softDelete"
+      ]
+     },
+     {
+      "endpoint": "user-invite/accept",
+      "ports": [
+       "softDelete",
+       "updateRecordKey"
+      ]
+     },
+     {
+      "endpoint": "user-invite/create",
+      "ports": [
+       "create"
+      ]
+     }
+    ]
    },
    "ntf": {
     "home": "replica",
@@ -2000,6 +2142,54 @@
     "Set"
    ]
   },
+  "recipeWrites": {
+   "gd": [
+    {
+     "endpoint": "aaa.user-profile/Set",
+     "ports": [
+      "create",
+      "update"
+     ]
+    },
+    {
+     "endpoint": "actor-onboarding/invite",
+     "ports": [
+      "create"
+     ]
+    },
+    {
+     "endpoint": "profile-contact-update/Verify",
+     "ports": [
+      "create",
+      "update"
+     ]
+    },
+    {
+     "endpoint": "request/Cancel",
+     "ports": [
+      "softDelete"
+     ]
+    },
+    {
+     "endpoint": "request/Finalize",
+     "ports": [
+      "softDelete"
+     ]
+    },
+    {
+     "endpoint": "user-invite/accept",
+     "ports": [
+      "softDelete"
+     ]
+    },
+    {
+     "endpoint": "user-invite/create",
+     "ports": [
+      "create"
+     ]
+    }
+   ]
+  },
   "references": [
    "aaa.user-info"
   ],
@@ -2024,7 +2214,15 @@
     ],
     "keywords": {
      "deleted": "RecordDeleted"
-    }
+    },
+    "recipeWrites": [
+     {
+      "endpoint": "user-customer/Register",
+      "ports": [
+       "create"
+      ]
+     }
+    ]
    },
    "gd": {
     "home": "master",
@@ -2090,6 +2288,52 @@
     ],
     "apiWrites": [
      "Set"
+    ],
+    "recipeWrites": [
+     {
+      "endpoint": "aaa.user-profile/Set",
+      "ports": [
+       "create",
+       "update"
+      ]
+     },
+     {
+      "endpoint": "actor-onboarding/invite",
+      "ports": [
+       "create"
+      ]
+     },
+     {
+      "endpoint": "profile-contact-update/Verify",
+      "ports": [
+       "create",
+       "update"
+      ]
+     },
+     {
+      "endpoint": "request/Cancel",
+      "ports": [
+       "softDelete"
+      ]
+     },
+     {
+      "endpoint": "request/Finalize",
+      "ports": [
+       "softDelete"
+      ]
+     },
+     {
+      "endpoint": "user-invite/accept",
+      "ports": [
+       "softDelete"
+      ]
+     },
+     {
+      "endpoint": "user-invite/create",
+      "ports": [
+       "create"
+      ]
+     }
     ]
    },
    "ntf": {
@@ -2511,6 +2755,17 @@
     "Set"
    ]
   },
+  "recipeWrites": {
+   "gd": [
+    {
+     "endpoint": "schedule-update/Submit",
+     "ports": [
+      "softDelete",
+      "update"
+     ]
+    }
+   ]
+  },
   "references": [
    "cvos",
    "drivers"
@@ -2648,6 +2903,15 @@
     },
     "apiWrites": [
      "Set"
+    ],
+    "recipeWrites": [
+     {
+      "endpoint": "schedule-update/Submit",
+      "ports": [
+       "softDelete",
+       "update"
+      ]
+     }
     ]
    }
   }
@@ -2756,6 +3020,25 @@
     "Assign",
     "Set",
     "Unassign"
+   ]
+  },
+  "recipeWrites": {
+   "gd": [
+    {
+     "endpoint": "cvovehicles/Assign",
+     "ports": [
+      "create",
+      "softDelete",
+      "update"
+     ]
+    },
+    {
+     "endpoint": "cvovehicles/Unassign",
+     "ports": [
+      "softDelete",
+      "update"
+     ]
+    }
    ]
   },
   "references": [
@@ -2897,6 +3180,23 @@
      "Assign",
      "Set",
      "Unassign"
+    ],
+    "recipeWrites": [
+     {
+      "endpoint": "cvovehicles/Assign",
+      "ports": [
+       "create",
+       "softDelete",
+       "update"
+      ]
+     },
+     {
+      "endpoint": "cvovehicles/Unassign",
+      "ports": [
+       "softDelete",
+       "update"
+      ]
+     }
     ]
    }
   }
@@ -3069,6 +3369,17 @@
     "Set"
    ]
   },
+  "recipeWrites": {
+   "gd": [
+    {
+     "endpoint": "schedule-update/Submit",
+     "ports": [
+      "softDelete",
+      "update"
+     ]
+    }
+   ]
+  },
   "references": [
    "distributors",
    "drivers"
@@ -3206,6 +3517,15 @@
     },
     "apiWrites": [
      "Set"
+    ],
+    "recipeWrites": [
+     {
+      "endpoint": "schedule-update/Submit",
+      "ports": [
+       "softDelete",
+       "update"
+      ]
+     }
     ]
    }
   }
@@ -5440,6 +5760,16 @@
     "Set"
    ]
   },
+  "recipeWrites": {
+   "gd": [
+    {
+     "endpoint": "request/Submit",
+     "ports": [
+      "create"
+     ]
+    }
+   ]
+  },
   "references": [
    "aaa.entity-profile",
    "aaa.user-info",
@@ -5518,6 +5848,14 @@
     },
     "apiWrites": [
      "Set"
+    ],
+    "recipeWrites": [
+     {
+      "endpoint": "request/Submit",
+      "ports": [
+       "create"
+      ]
+     }
     ]
    }
   }
@@ -5535,6 +5873,49 @@
   "writable": {
    "gd": [
     "Set"
+   ]
+  },
+  "recipeWrites": {
+   "gd": [
+    {
+     "endpoint": "actor-onboarding/EntitySignup",
+     "ports": [
+      "create",
+      "softDelete"
+     ]
+    },
+    {
+     "endpoint": "actor-onboarding/signup",
+     "ports": [
+      "create",
+      "softDelete"
+     ]
+    },
+    {
+     "endpoint": "identity-profile/Update",
+     "ports": [
+      "softDelete"
+     ]
+    },
+    {
+     "endpoint": "request/Cancel",
+     "ports": [
+      "softDelete"
+     ]
+    },
+    {
+     "endpoint": "request/Submit",
+     "ports": [
+      "create",
+      "update"
+     ]
+    },
+    {
+     "endpoint": "vehicle-appid/Register",
+     "ports": [
+      "create"
+     ]
+    }
    ]
   },
   "references": [
@@ -5580,6 +5961,47 @@
     "governance": "permit-status",
     "apiWrites": [
      "Set"
+    ],
+    "recipeWrites": [
+     {
+      "endpoint": "actor-onboarding/EntitySignup",
+      "ports": [
+       "create",
+       "softDelete"
+      ]
+     },
+     {
+      "endpoint": "actor-onboarding/signup",
+      "ports": [
+       "create",
+       "softDelete"
+      ]
+     },
+     {
+      "endpoint": "identity-profile/Update",
+      "ports": [
+       "softDelete"
+      ]
+     },
+     {
+      "endpoint": "request/Cancel",
+      "ports": [
+       "softDelete"
+      ]
+     },
+     {
+      "endpoint": "request/Submit",
+      "ports": [
+       "create",
+       "update"
+      ]
+     },
+     {
+      "endpoint": "vehicle-appid/Register",
+      "ports": [
+       "create"
+      ]
+     }
     ]
    }
   }
@@ -5693,6 +6115,52 @@
   "writable": {
    "gd": [
     "Set"
+   ]
+  },
+  "recipeWrites": {
+   "gd": [
+    {
+     "endpoint": "actor-onboarding/EntitySignup",
+     "ports": [
+      "create",
+      "softDelete",
+      "update"
+     ]
+    },
+    {
+     "endpoint": "actor-onboarding/signup",
+     "ports": [
+      "create",
+      "softDelete",
+      "update"
+     ]
+    },
+    {
+     "endpoint": "identity-profile/Update",
+     "ports": [
+      "softDelete"
+     ]
+    },
+    {
+     "endpoint": "request/Cancel",
+     "ports": [
+      "softDelete"
+     ]
+    },
+    {
+     "endpoint": "request/Submit",
+     "ports": [
+      "create",
+      "update"
+     ]
+    },
+    {
+     "endpoint": "vehicle-appid/Register",
+     "ports": [
+      "create",
+      "update"
+     ]
+    }
    ]
   },
   "arc": {
@@ -5886,6 +6354,50 @@
     },
     "apiWrites": [
      "Set"
+    ],
+    "recipeWrites": [
+     {
+      "endpoint": "actor-onboarding/EntitySignup",
+      "ports": [
+       "create",
+       "softDelete",
+       "update"
+      ]
+     },
+     {
+      "endpoint": "actor-onboarding/signup",
+      "ports": [
+       "create",
+       "softDelete",
+       "update"
+      ]
+     },
+     {
+      "endpoint": "identity-profile/Update",
+      "ports": [
+       "softDelete"
+      ]
+     },
+     {
+      "endpoint": "request/Cancel",
+      "ports": [
+       "softDelete"
+      ]
+     },
+     {
+      "endpoint": "request/Submit",
+      "ports": [
+       "create",
+       "update"
+      ]
+     },
+     {
+      "endpoint": "vehicle-appid/Register",
+      "ports": [
+       "create",
+       "update"
+      ]
+     }
     ]
    }
   }
@@ -5903,6 +6415,90 @@
   "writable": {
    "gd": [
     "Set"
+   ]
+  },
+  "recipeWrites": {
+   "gd": [
+    {
+     "endpoint": "actor-onboarding/EntitySignup",
+     "ports": [
+      "create",
+      "update"
+     ]
+    },
+    {
+     "endpoint": "actor-onboarding/invite",
+     "ports": [
+      "create",
+      "update"
+     ]
+    },
+    {
+     "endpoint": "actor-onboarding/signup",
+     "ports": [
+      "create",
+      "update"
+     ]
+    },
+    {
+     "endpoint": "identity-profile/Update",
+     "ports": [
+      "create",
+      "update"
+     ]
+    },
+    {
+     "endpoint": "profile-contact-update/Start",
+     "ports": [
+      "create",
+      "update"
+     ]
+    },
+    {
+     "endpoint": "request/Cancel",
+     "ports": [
+      "softDelete",
+      "update"
+     ]
+    },
+    {
+     "endpoint": "request/Remind",
+     "ports": [
+      "update"
+     ]
+    },
+    {
+     "endpoint": "request/Submit",
+     "ports": [
+      "create",
+      "update"
+     ]
+    },
+    {
+     "endpoint": "schedule-update/Submit",
+     "ports": [
+      "create"
+     ]
+    },
+    {
+     "endpoint": "user-invite/accept",
+     "ports": [
+      "update"
+     ]
+    },
+    {
+     "endpoint": "user-invite/create",
+     "ports": [
+      "create",
+      "update"
+     ]
+    },
+    {
+     "endpoint": "vehicle-appid/Register",
+     "ports": [
+      "create"
+     ]
+    }
    ]
   },
   "references": [
@@ -5944,6 +6540,88 @@
     "governance": "request",
     "apiWrites": [
      "Set"
+    ],
+    "recipeWrites": [
+     {
+      "endpoint": "actor-onboarding/EntitySignup",
+      "ports": [
+       "create",
+       "update"
+      ]
+     },
+     {
+      "endpoint": "actor-onboarding/invite",
+      "ports": [
+       "create",
+       "update"
+      ]
+     },
+     {
+      "endpoint": "actor-onboarding/signup",
+      "ports": [
+       "create",
+       "update"
+      ]
+     },
+     {
+      "endpoint": "identity-profile/Update",
+      "ports": [
+       "create",
+       "update"
+      ]
+     },
+     {
+      "endpoint": "profile-contact-update/Start",
+      "ports": [
+       "create",
+       "update"
+      ]
+     },
+     {
+      "endpoint": "request/Cancel",
+      "ports": [
+       "softDelete",
+       "update"
+      ]
+     },
+     {
+      "endpoint": "request/Remind",
+      "ports": [
+       "update"
+      ]
+     },
+     {
+      "endpoint": "request/Submit",
+      "ports": [
+       "create",
+       "update"
+      ]
+     },
+     {
+      "endpoint": "schedule-update/Submit",
+      "ports": [
+       "create"
+      ]
+     },
+     {
+      "endpoint": "user-invite/accept",
+      "ports": [
+       "update"
+      ]
+     },
+     {
+      "endpoint": "user-invite/create",
+      "ports": [
+       "create",
+       "update"
+      ]
+     },
+     {
+      "endpoint": "vehicle-appid/Register",
+      "ports": [
+       "create"
+      ]
+     }
     ]
    }
   }
@@ -5961,6 +6639,78 @@
   "writable": {
    "gd": [
     "Set"
+   ]
+  },
+  "recipeWrites": {
+   "gd": [
+    {
+     "endpoint": "actor-onboarding/EntitySignup",
+     "ports": [
+      "update"
+     ]
+    },
+    {
+     "endpoint": "actor-onboarding/invite",
+     "ports": [
+      "create"
+     ]
+    },
+    {
+     "endpoint": "actor-onboarding/signup",
+     "ports": [
+      "update"
+     ]
+    },
+    {
+     "endpoint": "profile-contact-update/Start",
+     "ports": [
+      "create",
+      "update"
+     ]
+    },
+    {
+     "endpoint": "profile-contact-update/Verify",
+     "ports": [
+      "update"
+     ]
+    },
+    {
+     "endpoint": "request/Cancel",
+     "ports": [
+      "update"
+     ]
+    },
+    {
+     "endpoint": "request/Finalize",
+     "ports": [
+      "update"
+     ]
+    },
+    {
+     "endpoint": "request/Submit",
+     "ports": [
+      "create",
+      "update"
+     ]
+    },
+    {
+     "endpoint": "schedule-update/Submit",
+     "ports": [
+      "create"
+     ]
+    },
+    {
+     "endpoint": "user-invite/accept",
+     "ports": [
+      "update"
+     ]
+    },
+    {
+     "endpoint": "user-invite/create",
+     "ports": [
+      "create"
+     ]
+    }
    ]
   },
   "references": [
@@ -6025,6 +6775,76 @@
     "governance": "request-status",
     "apiWrites": [
      "Set"
+    ],
+    "recipeWrites": [
+     {
+      "endpoint": "actor-onboarding/EntitySignup",
+      "ports": [
+       "update"
+      ]
+     },
+     {
+      "endpoint": "actor-onboarding/invite",
+      "ports": [
+       "create"
+      ]
+     },
+     {
+      "endpoint": "actor-onboarding/signup",
+      "ports": [
+       "update"
+      ]
+     },
+     {
+      "endpoint": "profile-contact-update/Start",
+      "ports": [
+       "create",
+       "update"
+      ]
+     },
+     {
+      "endpoint": "profile-contact-update/Verify",
+      "ports": [
+       "update"
+      ]
+     },
+     {
+      "endpoint": "request/Cancel",
+      "ports": [
+       "update"
+      ]
+     },
+     {
+      "endpoint": "request/Finalize",
+      "ports": [
+       "update"
+      ]
+     },
+     {
+      "endpoint": "request/Submit",
+      "ports": [
+       "create",
+       "update"
+      ]
+     },
+     {
+      "endpoint": "schedule-update/Submit",
+      "ports": [
+       "create"
+      ]
+     },
+     {
+      "endpoint": "user-invite/accept",
+      "ports": [
+       "update"
+      ]
+     },
+     {
+      "endpoint": "user-invite/create",
+      "ports": [
+       "create"
+      ]
+     }
     ]
    }
   }
@@ -6068,6 +6888,16 @@
   "master": "gd",
   "lead": "gd",
   "ownership": "catalog",
+  "recipeWrites": {
+   "gd": [
+    {
+     "endpoint": "schedules/Create",
+     "ports": [
+      "create"
+     ]
+    }
+   ]
+  },
   "references": [],
   "sources": {
    "core": {
@@ -6092,7 +6922,15 @@
     "owners": [],
     "keywords": {
      "deleted": "RecordDeleted"
-    }
+    },
+    "recipeWrites": [
+     {
+      "endpoint": "schedules/Create",
+      "ports": [
+       "create"
+      ]
+     }
+    ]
    }
   }
  },
@@ -6105,6 +6943,16 @@
   "master": "gd",
   "lead": "gd",
   "ownership": "catalog",
+  "recipeWrites": {
+   "gd": [
+    {
+     "endpoint": "schedules/Create",
+     "ports": [
+      "create"
+     ]
+    }
+   ]
+  },
   "references": [
    "schedule"
   ],
@@ -6137,7 +6985,15 @@
     "keywords": {
      "deleted": "RecordDeleted",
      "schedule": "ScheduleId"
-    }
+    },
+    "recipeWrites": [
+     {
+      "endpoint": "schedules/Create",
+      "ports": [
+       "create"
+      ]
+     }
+    ]
    }
   }
  },
@@ -6188,6 +7044,18 @@
     "Set"
    ]
   },
+  "recipeWrites": {
+   "core": [
+    {
+     "endpoint": "service-points/Set",
+     "ports": [
+      "create",
+      "update",
+      "updateSid"
+     ]
+    }
+   ]
+  },
   "references": [
    "actor-services",
    "transport-geo-fence-bases"
@@ -6212,6 +7080,16 @@
     },
     "apiWrites": [
      "Set"
+    ],
+    "recipeWrites": [
+     {
+      "endpoint": "service-points/Set",
+      "ports": [
+       "create",
+       "update",
+       "updateSid"
+      ]
+     }
     ]
    }
   }
@@ -6270,6 +7148,24 @@
   "master": null,
   "lead": "core",
   "ownership": "child",
+  "recipeWrites": {
+   "core": [
+    {
+     "endpoint": "request-addons/Assign",
+     "ports": [
+      "create",
+      "undelete",
+      "update"
+     ]
+    },
+    {
+     "endpoint": "request-addons/Unassign",
+     "ports": [
+      "softDelete"
+     ]
+    }
+   ]
+  },
   "references": [
    "service-bases",
    "service-points",
@@ -6297,7 +7193,23 @@
     ],
     "keywords": {
      "deleted": "RecordDeleted"
-    }
+    },
+    "recipeWrites": [
+     {
+      "endpoint": "request-addons/Assign",
+      "ports": [
+       "create",
+       "undelete",
+       "update"
+      ]
+     },
+     {
+      "endpoint": "request-addons/Unassign",
+      "ports": [
+       "softDelete"
+      ]
+     }
+    ]
    }
   }
  },
@@ -6405,6 +7317,16 @@
   "master": null,
   "lead": "core",
   "ownership": "child",
+  "recipeWrites": {
+   "core": [
+    {
+     "endpoint": "service-request/Submit",
+     "ports": [
+      "create"
+     ]
+    }
+   ]
+  },
   "references": [
    "service-transact-items"
   ],
@@ -6422,7 +7344,15 @@
     "parents": [
      "service-transact-items"
     ],
-    "keywords": {}
+    "keywords": {},
+    "recipeWrites": [
+     {
+      "endpoint": "service-request/Submit",
+      "ports": [
+       "create"
+      ]
+     }
+    ]
    }
   }
  },
@@ -6435,6 +7365,17 @@
   "master": null,
   "lead": "core",
   "ownership": "child",
+  "recipeWrites": {
+   "core": [
+    {
+     "endpoint": "service-request/Submit",
+     "ports": [
+      "create",
+      "update"
+     ]
+    }
+   ]
+  },
   "references": [
    "service-request-addons",
    "service-transacts",
@@ -6461,7 +7402,16 @@
      "transport-req-delivery-addons",
      "transport-req-ride-addons"
     ],
-    "keywords": {}
+    "keywords": {},
+    "recipeWrites": [
+     {
+      "endpoint": "service-request/Submit",
+      "ports": [
+       "create",
+       "update"
+      ]
+     }
+    ]
    }
   }
  },
@@ -6474,6 +7424,16 @@
   "master": null,
   "lead": "core",
   "ownership": "multi-act",
+  "recipeWrites": {
+   "core": [
+    {
+     "endpoint": "service-request/Submit",
+     "ports": [
+      "create"
+     ]
+    }
+   ]
+  },
   "action": "record",
   "references": [
    "cvos",
@@ -6547,7 +7507,15 @@
     ],
     "keywords": {
      "deleted": "RecordDeleted"
-    }
+    },
+    "recipeWrites": [
+     {
+      "endpoint": "service-request/Submit",
+      "ports": [
+       "create"
+      ]
+     }
+    ]
    }
   }
  },
@@ -6563,6 +7531,16 @@
   "writable": {
    "core": [
     "Set"
+   ]
+  },
+  "recipeWrites": {
+   "core": [
+    {
+     "endpoint": "transport-req-ride-batch/Create",
+     "ports": [
+      "create"
+     ]
+    }
    ]
   },
   "references": [
@@ -6593,6 +7571,14 @@
     },
     "apiWrites": [
      "Set"
+    ],
+    "recipeWrites": [
+     {
+      "endpoint": "transport-req-ride-batch/Create",
+      "ports": [
+       "create"
+      ]
+     }
     ]
    }
   }
@@ -6611,6 +7597,29 @@
     "Finalize",
     "Set",
     "Upsert"
+   ]
+  },
+  "recipeWrites": {
+   "core": [
+    {
+     "endpoint": "transport-batches/Finalize",
+     "ports": [
+      "update"
+     ]
+    },
+    {
+     "endpoint": "transport-batches/Upsert",
+     "ports": [
+      "create",
+      "update"
+     ]
+    },
+    {
+     "endpoint": "transport-req-ride-batch/Create",
+     "ports": [
+      "create"
+     ]
+    }
    ]
   },
   "action": "container",
@@ -6645,6 +7654,27 @@
      "Finalize",
      "Set",
      "Upsert"
+    ],
+    "recipeWrites": [
+     {
+      "endpoint": "transport-batches/Finalize",
+      "ports": [
+       "update"
+      ]
+     },
+     {
+      "endpoint": "transport-batches/Upsert",
+      "ports": [
+       "create",
+       "update"
+      ]
+     },
+     {
+      "endpoint": "transport-req-ride-batch/Create",
+      "ports": [
+       "create"
+      ]
+     }
     ]
    }
   },
@@ -6679,6 +7709,26 @@
     "Set"
    ]
   },
+  "recipeWrites": {
+   "core": [
+    {
+     "endpoint": "transport-contact-locations/Assign",
+     "ports": [
+      "create",
+      "undelete",
+      "update"
+     ]
+    },
+    {
+     "endpoint": "transport-req-rides/Register",
+     "ports": [
+      "create",
+      "undelete",
+      "update"
+     ]
+    }
+   ]
+  },
   "references": [
    "transport-contact-registry",
    "transport-locations"
@@ -6704,6 +7754,24 @@
     "apiWrites": [
      "Assign",
      "Set"
+    ],
+    "recipeWrites": [
+     {
+      "endpoint": "transport-contact-locations/Assign",
+      "ports": [
+       "create",
+       "undelete",
+       "update"
+      ]
+     },
+     {
+      "endpoint": "transport-req-rides/Register",
+      "ports": [
+       "create",
+       "undelete",
+       "update"
+      ]
+     }
     ]
    }
   }
@@ -6721,6 +7789,23 @@
    "core": [
     "Register",
     "Set"
+   ]
+  },
+  "recipeWrites": {
+   "core": [
+    {
+     "endpoint": "transport-contact-registry/Register",
+     "ports": [
+      "create",
+      "softDelete"
+     ]
+    },
+    {
+     "endpoint": "transport-req-rides/Register",
+     "ports": [
+      "create"
+     ]
+    }
    ]
   },
   "references": [
@@ -6761,6 +7846,21 @@
     "apiWrites": [
      "Register",
      "Set"
+    ],
+    "recipeWrites": [
+     {
+      "endpoint": "transport-contact-registry/Register",
+      "ports": [
+       "create",
+       "softDelete"
+      ]
+     },
+     {
+      "endpoint": "transport-req-rides/Register",
+      "ports": [
+       "create"
+      ]
+     }
     ]
    }
   }
@@ -6778,6 +7878,26 @@
    "core": [
     "Assign",
     "Set"
+   ]
+  },
+  "recipeWrites": {
+   "core": [
+    {
+     "endpoint": "transport-customer-contacts/Assign",
+     "ports": [
+      "create",
+      "undelete",
+      "update"
+     ]
+    },
+    {
+     "endpoint": "transport-req-rides/Register",
+     "ports": [
+      "create",
+      "undelete",
+      "update"
+     ]
+    }
    ]
   },
   "references": [
@@ -6831,6 +7951,24 @@
     "apiWrites": [
      "Assign",
      "Set"
+    ],
+    "recipeWrites": [
+     {
+      "endpoint": "transport-customer-contacts/Assign",
+      "ports": [
+       "create",
+       "undelete",
+       "update"
+      ]
+     },
+     {
+      "endpoint": "transport-req-rides/Register",
+      "ports": [
+       "create",
+       "undelete",
+       "update"
+      ]
+     }
     ]
    }
   }
@@ -6896,6 +8034,36 @@
     "Set"
    ]
   },
+  "recipeWrites": {
+   "core": [
+    {
+     "endpoint": "service-request/Submit",
+     "ports": [
+      "create"
+     ]
+    },
+    {
+     "endpoint": "transport-customers/Create",
+     "ports": [
+      "create",
+      "undelete",
+      "update"
+     ]
+    },
+    {
+     "endpoint": "transport-req-rides/Register",
+     "ports": [
+      "create"
+     ]
+    },
+    {
+     "endpoint": "user-customer/Register",
+     "ports": [
+      "create"
+     ]
+    }
+   ]
+  },
   "references": [
    "aaa.entity-profile",
    "aaa.user-info"
@@ -6932,6 +8100,34 @@
     "apiWrites": [
      "Create",
      "Set"
+    ],
+    "recipeWrites": [
+     {
+      "endpoint": "service-request/Submit",
+      "ports": [
+       "create"
+      ]
+     },
+     {
+      "endpoint": "transport-customers/Create",
+      "ports": [
+       "create",
+       "undelete",
+       "update"
+      ]
+     },
+     {
+      "endpoint": "transport-req-rides/Register",
+      "ports": [
+       "create"
+      ]
+     },
+     {
+      "endpoint": "user-customer/Register",
+      "ports": [
+       "create"
+      ]
+     }
     ]
    }
   },
@@ -6953,6 +8149,16 @@
   "writable": {
    "core": [
     "Set"
+   ]
+  },
+  "recipeWrites": {
+   "core": [
+    {
+     "endpoint": "transport-req-rides/Register",
+     "ports": [
+      "create"
+     ]
+    }
    ]
   },
   "references": [
@@ -7012,6 +8218,14 @@
     },
     "apiWrites": [
      "Set"
+    ],
+    "recipeWrites": [
+     {
+      "endpoint": "transport-req-rides/Register",
+      "ports": [
+       "create"
+      ]
+     }
     ]
    }
   }
@@ -7256,6 +8470,16 @@
     "Set"
    ]
   },
+  "recipeWrites": {
+   "core": [
+    {
+     "endpoint": "transport-fare-zone/Resolve",
+     "ports": [
+      "create"
+     ]
+    }
+   ]
+  },
   "references": [],
   "sources": {
    "core": {
@@ -7271,6 +8495,14 @@
     },
     "apiWrites": [
      "Set"
+    ],
+    "recipeWrites": [
+     {
+      "endpoint": "transport-fare-zone/Resolve",
+      "ports": [
+       "create"
+      ]
+     }
     ]
    }
   }
@@ -7291,6 +8523,16 @@
     "Set"
    ]
   },
+  "recipeWrites": {
+   "core": [
+    {
+     "endpoint": "transport-req-rides/Register",
+     "ports": [
+      "create"
+     ]
+    }
+   ]
+  },
   "references": [],
   "sources": {
    "core": {
@@ -7308,6 +8550,14 @@
      "FindOrCreate",
      "Register",
      "Set"
+    ],
+    "recipeWrites": [
+     {
+      "endpoint": "transport-req-rides/Register",
+      "ports": [
+       "create"
+      ]
+     }
     ]
    }
   }
@@ -7324,6 +8574,16 @@
   "writable": {
    "core": [
     "Set"
+   ]
+  },
+  "recipeWrites": {
+   "core": [
+    {
+     "endpoint": "transport-batches/Finalize",
+     "ports": [
+      "update"
+     ]
+    }
    ]
   },
   "action": "record",
@@ -7454,6 +8714,14 @@
     ],
     "apiWrites": [
      "Set"
+    ],
+    "recipeWrites": [
+     {
+      "endpoint": "transport-batches/Finalize",
+      "ports": [
+       "update"
+      ]
+     }
     ]
    }
   },
@@ -7471,6 +8739,24 @@
   "writable": {
    "core": [
     "Set"
+   ]
+  },
+  "recipeWrites": {
+   "core": [
+    {
+     "endpoint": "request-addons/Assign",
+     "ports": [
+      "create",
+      "undelete",
+      "update"
+     ]
+    },
+    {
+     "endpoint": "request-addons/Unassign",
+     "ports": [
+      "softDelete"
+     ]
+    }
    ]
   },
   "references": [
@@ -7503,6 +8789,22 @@
     },
     "apiWrites": [
      "Set"
+    ],
+    "recipeWrites": [
+     {
+      "endpoint": "request-addons/Assign",
+      "ports": [
+       "create",
+       "undelete",
+       "update"
+      ]
+     },
+     {
+      "endpoint": "request-addons/Unassign",
+      "ports": [
+       "softDelete"
+      ]
+     }
     ]
    }
   }
@@ -7582,6 +8884,41 @@
     "Set"
    ]
   },
+  "recipeWrites": {
+   "core": [
+    {
+     "endpoint": "request-addons/Assign",
+     "ports": [
+      "create",
+      "undelete",
+      "update"
+     ]
+    },
+    {
+     "endpoint": "request-addons/Unassign",
+     "ports": [
+      "softDelete"
+     ]
+    },
+    {
+     "endpoint": "transport-req-ride-addons/Assign",
+     "ports": [
+      "create",
+      "undelete",
+      "update"
+     ]
+    },
+    {
+     "endpoint": "transport-req-ride-batch/Create",
+     "ports": [
+      "create",
+      "softDelete",
+      "undelete",
+      "update"
+     ]
+    }
+   ]
+  },
   "references": [
    "service-bases",
    "service-points",
@@ -7613,6 +8950,39 @@
     "apiWrites": [
      "Assign",
      "Set"
+    ],
+    "recipeWrites": [
+     {
+      "endpoint": "request-addons/Assign",
+      "ports": [
+       "create",
+       "undelete",
+       "update"
+      ]
+     },
+     {
+      "endpoint": "request-addons/Unassign",
+      "ports": [
+       "softDelete"
+      ]
+     },
+     {
+      "endpoint": "transport-req-ride-addons/Assign",
+      "ports": [
+       "create",
+       "undelete",
+       "update"
+      ]
+     },
+     {
+      "endpoint": "transport-req-ride-batch/Create",
+      "ports": [
+       "create",
+       "softDelete",
+       "undelete",
+       "update"
+      ]
+     }
     ]
    }
   }
@@ -7631,6 +9001,24 @@
     "Assign",
     "Set",
     "Unassign"
+   ]
+  },
+  "recipeWrites": {
+   "core": [
+    {
+     "endpoint": "transport-req-ride-passengers/Assign",
+     "ports": [
+      "create",
+      "undelete",
+      "update"
+     ]
+    },
+    {
+     "endpoint": "transport-req-ride-passengers/Unassign",
+     "ports": [
+      "softDelete"
+     ]
+    }
    ]
   },
   "references": [
@@ -7677,6 +9065,22 @@
      "Assign",
      "Set",
      "Unassign"
+    ],
+    "recipeWrites": [
+     {
+      "endpoint": "transport-req-ride-passengers/Assign",
+      "ports": [
+       "create",
+       "undelete",
+       "update"
+      ]
+     },
+     {
+      "endpoint": "transport-req-ride-passengers/Unassign",
+      "ports": [
+       "softDelete"
+      ]
+     }
     ]
    }
   }
@@ -7694,6 +9098,35 @@
    "core": [
     "Register",
     "Set"
+   ]
+  },
+  "recipeWrites": {
+   "core": [
+    {
+     "endpoint": "transport-batches/Finalize",
+     "ports": [
+      "update"
+     ]
+    },
+    {
+     "endpoint": "transport-req-ride-batch/Create",
+     "ports": [
+      "create",
+      "update"
+     ]
+    },
+    {
+     "endpoint": "transport-req-ride-passengers/Unassign",
+     "ports": [
+      "update"
+     ]
+    },
+    {
+     "endpoint": "transport-req-rides/Register",
+     "ports": [
+      "create"
+     ]
+    }
    ]
   },
   "action": "record",
@@ -7829,6 +9262,33 @@
     "apiWrites": [
      "Register",
      "Set"
+    ],
+    "recipeWrites": [
+     {
+      "endpoint": "transport-batches/Finalize",
+      "ports": [
+       "update"
+      ]
+     },
+     {
+      "endpoint": "transport-req-ride-batch/Create",
+      "ports": [
+       "create",
+       "update"
+      ]
+     },
+     {
+      "endpoint": "transport-req-ride-passengers/Unassign",
+      "ports": [
+       "update"
+      ]
+     },
+     {
+      "endpoint": "transport-req-rides/Register",
+      "ports": [
+       "create"
+      ]
+     }
     ]
    }
   },
@@ -8154,6 +9614,32 @@
     "Set"
    ]
   },
+  "recipeWrites": {
+   "gd": [
+    {
+     "endpoint": "cvovehicles/Assign",
+     "ports": [
+      "softDelete",
+      "update"
+     ]
+    },
+    {
+     "endpoint": "cvovehicles/Unassign",
+     "ports": [
+      "softDelete",
+      "update"
+     ]
+    },
+    {
+     "endpoint": "schedule-update/Submit",
+     "ports": [
+      "create",
+      "softDelete",
+      "update"
+     ]
+    }
+   ]
+  },
   "references": [
    "drivers",
    "vehicle-profile"
@@ -8291,6 +9777,30 @@
     },
     "apiWrites": [
      "Set"
+    ],
+    "recipeWrites": [
+     {
+      "endpoint": "cvovehicles/Assign",
+      "ports": [
+       "softDelete",
+       "update"
+      ]
+     },
+     {
+      "endpoint": "cvovehicles/Unassign",
+      "ports": [
+       "softDelete",
+       "update"
+      ]
+     },
+     {
+      "endpoint": "schedule-update/Submit",
+      "ports": [
+       "create",
+       "softDelete",
+       "update"
+      ]
+     }
     ]
    }
   }
@@ -8410,6 +9920,37 @@
     "Set"
    ]
   },
+  "recipeWrites": {
+   "gd": [
+    {
+     "endpoint": "actor-onboarding/EntitySignup",
+     "ports": [
+      "create",
+      "update"
+     ]
+    },
+    {
+     "endpoint": "actor-onboarding/signup",
+     "ports": [
+      "create",
+      "update"
+     ]
+    },
+    {
+     "endpoint": "identity-profile/Update",
+     "ports": [
+      "softDelete",
+      "update"
+     ]
+    },
+    {
+     "endpoint": "request/Submit",
+     "ports": [
+      "create"
+     ]
+    }
+   ]
+  },
   "references": [],
   "sources": {
    "core": {
@@ -8471,6 +10012,35 @@
     ],
     "apiWrites": [
      "Set"
+    ],
+    "recipeWrites": [
+     {
+      "endpoint": "actor-onboarding/EntitySignup",
+      "ports": [
+       "create",
+       "update"
+      ]
+     },
+     {
+      "endpoint": "actor-onboarding/signup",
+      "ports": [
+       "create",
+       "update"
+      ]
+     },
+     {
+      "endpoint": "identity-profile/Update",
+      "ports": [
+       "softDelete",
+       "update"
+      ]
+     },
+     {
+      "endpoint": "request/Submit",
+      "ports": [
+       "create"
+      ]
+     }
     ]
    }
   },

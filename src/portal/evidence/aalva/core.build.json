@@ -978,5 +978,829 @@
    ]
   }
  },
- "bridgeCollisionGuards": []
+ "bridgeCollisionGuards": [],
+ "recipes": [
+  {
+   "recipe": "add-on-fare-amount.get",
+   "resource": "add-on-fare-amount",
+   "action": "get",
+   "ports": {
+    "service-bases": [
+     "get"
+    ],
+    "transport-fare-calculations": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "fin-stored-value-account.create",
+   "resource": "fin-stored-value-account",
+   "action": "create",
+   "ports": {
+    "aaa.entity-profile": [
+     "get"
+    ],
+    "aaa.user-info": [
+     "get"
+    ],
+    "aaa.user-permission-check": [
+     "get"
+    ],
+    "fin.scenario-payment-accounts": [
+     "get"
+    ],
+    "fin.stored-value-accounts": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "fin-stored-value-account.freeze",
+   "resource": "fin-stored-value-account",
+   "action": "freeze",
+   "ports": {
+    "fin.stored-value-accounts": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "fin-stored-value-account.get-my-balance",
+   "resource": "fin-stored-value-account",
+   "action": "get-my-balance",
+   "ports": {
+    "fin.stored-value-accounts": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "fin-stored-value-account.refund",
+   "resource": "fin-stored-value-account",
+   "action": "refund",
+   "ports": {
+    "fin.stored-value-accounts": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "fin-stored-value-account.top-up-entity",
+   "resource": "fin-stored-value-account",
+   "action": "top-up-entity",
+   "ports": {
+    "fin.scenario-payment-accounts": [
+     "get"
+    ],
+    "fin.stored-value-accounts": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "fin-stored-value-account.top-up-mine",
+   "resource": "fin-stored-value-account",
+   "action": "top-up-mine",
+   "ports": {
+    "fin.scenario-payment-accounts": [
+     "get"
+    ],
+    "fin.stored-value-accounts": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "fin-stored-value-account.unfreeze",
+   "resource": "fin-stored-value-account",
+   "action": "unfreeze",
+   "ports": {
+    "fin.stored-value-accounts": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "req-fare-quote.calculate",
+   "resource": "req-fare-quote",
+   "action": "calculate",
+   "ports": {
+    "distributors": [
+     "get"
+    ],
+    "service-bases": [
+     "get"
+    ],
+    "transport-fare-authority-resolution": [
+     "get"
+    ],
+    "transport-fare-calculations": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "request-addons.assign",
+   "resource": "request-addons",
+   "action": "assign",
+   "ports": {
+    "actor-services": [
+     "get"
+    ],
+    "cvos": [
+     "get"
+    ],
+    "distributors": [
+     "get"
+    ],
+    "hubs": [
+     "get"
+    ],
+    "service-bases": [
+     "get"
+    ],
+    "service-points": [
+     "get"
+    ],
+    "service-request-addons": [
+     "create",
+     "get",
+     "hardGet",
+     "undelete",
+     "update"
+    ],
+    "service-requests": [
+     "get"
+    ],
+    "transport-fare-authority-resolution": [
+     "get"
+    ],
+    "transport-fare-calculations": [
+     "get"
+    ],
+    "transport-req-deliveries": [
+     "get"
+    ],
+    "transport-req-delivery-addons": [
+     "create",
+     "get",
+     "hardGet",
+     "undelete",
+     "update"
+    ],
+    "transport-req-ride-addons": [
+     "create",
+     "get",
+     "hardGet",
+     "undelete",
+     "update"
+    ],
+    "transport-req-rides": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "request-addons.unassign",
+   "resource": "request-addons",
+   "action": "unassign",
+   "ports": {
+    "service-request-addons": [
+     "hardGet",
+     "softDelete"
+    ],
+    "transport-req-delivery-addons": [
+     "hardGet",
+     "softDelete"
+    ],
+    "transport-req-ride-addons": [
+     "hardGet",
+     "softDelete"
+    ]
+   }
+  },
+  {
+   "recipe": "service-catalog.get",
+   "resource": "service-catalog",
+   "action": "get",
+   "ports": {
+    "aaa.entity-profile": [
+     "get"
+    ],
+    "cvos": [
+     "get"
+    ],
+    "distributors": [
+     "get"
+    ],
+    "hubs": [
+     "get"
+    ],
+    "service-bases": [
+     "get"
+    ],
+    "service-catalogue": [
+     "get"
+    ],
+    "transport-fare-authority-resolution": [
+     "get"
+    ],
+    "transport-fare-calculations": [
+     "get"
+    ],
+    "transport-geo-fence-bases": [
+     "get"
+    ],
+    "vehicle-profile": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "service-points.set",
+   "resource": "service-points",
+   "action": "set",
+   "ports": {
+    "aaa.entity-profile": [
+     "get"
+    ],
+    "actor-services": [
+     "get"
+    ],
+    "service-points": [
+     "create",
+     "get",
+     "update",
+     "updateSid"
+    ]
+   }
+  },
+  {
+   "recipe": "service-provider-accounts.set-credentials",
+   "resource": "service-provider-accounts",
+   "action": "set-credentials",
+   "ports": {
+    "restricted-service-provider-account-info": [
+     "create",
+     "get",
+     "update"
+    ],
+    "service-provider-accounts": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "service-request.confirm-settlement",
+   "resource": "service-request",
+   "action": "confirm-settlement",
+   "ports": {
+    "actor-services": [
+     "get"
+    ],
+    "restricted-service-provider-account-info": [
+     "get"
+    ],
+    "service-points": [
+     "get"
+    ],
+    "service-provider-accounts": [
+     "get"
+    ],
+    "service-request-addons": [
+     "get"
+    ],
+    "service-requests": [
+     "get"
+    ],
+    "service-transact-item-stages": [
+     "create",
+     "get"
+    ],
+    "service-transact-items": [
+     "get",
+     "update"
+    ],
+    "service-transacts": [
+     "get"
+    ],
+    "transport-customers": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "service-request.create",
+   "resource": "service-request",
+   "action": "create",
+   "ports": {
+    "cvos": [
+     "get"
+    ],
+    "distributors": [
+     "get"
+    ],
+    "hubs": [
+     "get"
+    ],
+    "service-requests": [
+     "create"
+    ],
+    "transport-customers": [
+     "create",
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "service-request.delivery-status",
+   "resource": "service-request",
+   "action": "delivery-status",
+   "ports": {
+    "actor-services": [
+     "get"
+    ],
+    "restricted-service-provider-account-info": [
+     "get"
+    ],
+    "service-points": [
+     "get"
+    ],
+    "service-provider-accounts": [
+     "get"
+    ],
+    "service-request-addons": [
+     "get"
+    ],
+    "service-transact-item-stages": [
+     "get"
+    ],
+    "service-transact-items": [
+     "get"
+    ],
+    "service-transacts": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "service-request.submit",
+   "resource": "service-request",
+   "action": "submit",
+   "ports": {
+    "actor-services": [
+     "get"
+    ],
+    "cvos": [
+     "get"
+    ],
+    "distributors": [
+     "get"
+    ],
+    "hubs": [
+     "get"
+    ],
+    "service-bases": [
+     "get"
+    ],
+    "service-points": [
+     "get"
+    ],
+    "service-request-addons": [
+     "get"
+    ],
+    "service-requests": [
+     "get"
+    ],
+    "service-transact-item-stages": [
+     "create"
+    ],
+    "service-transact-items": [
+     "create",
+     "get",
+     "update"
+    ],
+    "service-transacts": [
+     "create",
+     "get"
+    ],
+    "transport-customers": [
+     "create",
+     "get"
+    ],
+    "transport-fare-authority-resolution": [
+     "get"
+    ],
+    "transport-fare-calculations": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "transport-batches.finalize",
+   "resource": "transport-batches",
+   "action": "finalize",
+   "ports": {
+    "distributors": [
+     "get"
+    ],
+    "transport-batch-items-detail": [
+     "get"
+    ],
+    "transport-batches": [
+     "get",
+     "update"
+    ],
+    "transport-req-deliveries": [
+     "update"
+    ],
+    "transport-req-rides": [
+     "update"
+    ]
+   }
+  },
+  {
+   "recipe": "transport-batches.upsert",
+   "resource": "transport-batches",
+   "action": "upsert",
+   "ports": {
+    "distributors": [
+     "get"
+    ],
+    "transport-batches": [
+     "create",
+     "get",
+     "update"
+    ]
+   }
+  },
+  {
+   "recipe": "transport-contact-locations.assign",
+   "resource": "transport-contact-locations",
+   "action": "assign",
+   "ports": {
+    "transport-contact-locations": [
+     "create",
+     "get",
+     "hardGet",
+     "undelete",
+     "update"
+    ],
+    "transport-contact-registry": [
+     "get"
+    ],
+    "transport-locations": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "transport-contact-registry.register",
+   "resource": "transport-contact-registry",
+   "action": "register",
+   "ports": {
+    "aaa": [
+     "entity-profile",
+     "user-info",
+     "user-profile"
+    ],
+    "aaa.entity-profile": [
+     "get"
+    ],
+    "aaa.user-info": [
+     "get"
+    ],
+    "aaa.user-profile": [
+     "get"
+    ],
+    "transport-contact-registry": [
+     "create",
+     "get",
+     "softDelete"
+    ],
+    "transport-customers": [
+     "get"
+    ],
+    "transport-locations": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "transport-customer-contacts.assign",
+   "resource": "transport-customer-contacts",
+   "action": "assign",
+   "ports": {
+    "transport-contact-registry": [
+     "get"
+    ],
+    "transport-customer-contacts": [
+     "create",
+     "get",
+     "hardGet",
+     "undelete",
+     "update"
+    ],
+    "transport-customers": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "transport-customers.create",
+   "resource": "transport-customers",
+   "action": "create",
+   "ports": {
+    "aaa.entity-profile": [
+     "get"
+    ],
+    "aaa.user-info": [
+     "get"
+    ],
+    "transport-customers": [
+     "create",
+     "get",
+     "hardGet",
+     "undelete",
+     "update"
+    ]
+   }
+  },
+  {
+   "recipe": "transport-fare-calculate.calculation",
+   "resource": "transport-fare-calculate",
+   "action": "calculation",
+   "ports": {
+    "distributors": [
+     "get"
+    ],
+    "transport-fare-calculations": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "transport-fare-zone.resolve",
+   "resource": "transport-fare-zone",
+   "action": "resolve",
+   "ports": {
+    "aaa.entity-profile": [
+     "get"
+    ],
+    "distributors": [
+     "get"
+    ],
+    "transport-fare-authorities": [
+     "get"
+    ],
+    "transport-fare-by-geo-fence": [
+     "get"
+    ],
+    "transport-fare-by-zone": [
+     "get"
+    ],
+    "transport-fare-calculations": [
+     "get"
+    ],
+    "transport-geo-fence-bases": [
+     "create",
+     "get"
+    ],
+    "transport-zone-geofences": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "transport-locations.find-or-create",
+   "resource": "transport-locations",
+   "action": "find-or-create",
+   "ports": {
+    "transport-locations": [
+     "create",
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "transport-req-ride-addons.assign",
+   "resource": "transport-req-ride-addons",
+   "action": "assign",
+   "ports": {
+    "service-bases": [
+     "get"
+    ],
+    "transport-fare-calculations": [
+     "get"
+    ],
+    "transport-req-ride-addons": [
+     "create",
+     "get",
+     "hardGet",
+     "undelete",
+     "update"
+    ],
+    "transport-req-rides": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "transport-req-ride-base-fare.calculate",
+   "resource": "transport-req-ride-base-fare",
+   "action": "calculate",
+   "ports": {
+    "distributors": [
+     "get"
+    ],
+    "service-bases": [
+     "get"
+    ],
+    "transport-fare-authority-resolution": [
+     "get"
+    ],
+    "transport-fare-calculations": [
+     "get"
+    ],
+    "transport-req-rides": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "transport-req-ride-batch.create",
+   "resource": "transport-req-ride-batch",
+   "action": "create",
+   "ports": {
+    "cvos": [
+     "get"
+    ],
+    "distributors": [
+     "get"
+    ],
+    "service-bases": [
+     "get"
+    ],
+    "transport-batch-items": [
+     "create",
+     "get"
+    ],
+    "transport-batches": [
+     "create",
+     "get"
+    ],
+    "transport-contact-locations": [
+     "get"
+    ],
+    "transport-customers": [
+     "get"
+    ],
+    "transport-fare-authority-resolution": [
+     "get"
+    ],
+    "transport-fare-base-inclusions": [
+     "get"
+    ],
+    "transport-locations": [
+     "get"
+    ],
+    "transport-req-ride-addons": [
+     "create",
+     "get",
+     "hardGet",
+     "softDelete",
+     "undelete",
+     "update"
+    ],
+    "transport-req-rides": [
+     "create",
+     "get",
+     "update"
+    ]
+   }
+  },
+  {
+   "recipe": "transport-req-ride-batch.upsert",
+   "resource": "transport-req-ride-batch",
+   "action": "upsert",
+   "ports": {
+    "cvos": [
+     "get"
+    ],
+    "distributors": [
+     "get"
+    ],
+    "transport-customers": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "transport-req-ride-passengers.assign",
+   "resource": "transport-req-ride-passengers",
+   "action": "assign",
+   "ports": {
+    "transport-customer-contacts": [
+     "get"
+    ],
+    "transport-req-ride-passengers": [
+     "create",
+     "get",
+     "hardGet",
+     "undelete",
+     "update"
+    ],
+    "transport-req-rides": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "transport-req-ride-passengers.unassign",
+   "resource": "transport-req-ride-passengers",
+   "action": "unassign",
+   "ports": {
+    "transport-req-ride-passengers": [
+     "get",
+     "softDelete"
+    ],
+    "transport-req-rides": [
+     "get",
+     "update"
+    ]
+   }
+  },
+  {
+   "recipe": "transport-req-rides.register",
+   "resource": "transport-req-rides",
+   "action": "register",
+   "ports": {
+    "aaa.entity-profile": [
+     "create",
+     "get"
+    ],
+    "aaa.user-info": [
+     "createWithGuid",
+     "get"
+    ],
+    "distributors": [
+     "get"
+    ],
+    "transport-contact-locations": [
+     "create",
+     "get",
+     "hardGet",
+     "undelete",
+     "update"
+    ],
+    "transport-contact-registry": [
+     "create",
+     "get",
+     "hardGet"
+    ],
+    "transport-customer-contacts": [
+     "create",
+     "get",
+     "hardGet",
+     "undelete",
+     "update"
+    ],
+    "transport-customers": [
+     "create",
+     "get"
+    ],
+    "transport-distributor-customers": [
+     "create",
+     "get"
+    ],
+    "transport-locations": [
+     "create",
+     "get"
+    ],
+    "transport-req-rides": [
+     "create"
+    ]
+   }
+  },
+  {
+   "recipe": "user-customer.register",
+   "resource": "user-customer",
+   "action": "register",
+   "ports": {
+    "aaa.user-info": [
+     "create",
+     "createWithGuid",
+     "get"
+    ],
+    "aaa.user-profile": [
+     "create"
+    ],
+    "transport-customers": [
+     "create",
+     "get"
+    ]
+   }
+  }
+ ]
 }

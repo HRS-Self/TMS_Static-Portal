@@ -147,44 +147,6 @@
       }
     ]
   },
-  "definitions.catalog.global-configs": {
-    "surfaceKey": "definitions.catalog.global-configs",
-    "primarySubject": "H_CFG_GlobalConfigs",
-    "backend": "core",
-    "fields": [
-      {
-        "name": "ConfigBaseId",
-        "label": "Config Base Id",
-        "required": true,
-        "type": "select",
-        "picker": {
-          "dataSourceType": "table",
-          "source": "H_CFG_ActionConfigBases",
-          "valueKey": "Id",
-          "labelKey": "Code",
-          "mode": "lookup"
-        }
-      },
-      {
-        "name": "Value",
-        "label": "Value",
-        "required": true,
-        "type": "text"
-      },
-      {
-        "name": "IsOverridable",
-        "label": "Is Overridable",
-        "required": false,
-        "type": "boolean"
-      },
-      {
-        "name": "Signature",
-        "label": "Signature",
-        "required": false,
-        "type": "text"
-      }
-    ]
-  },
   "definitions.catalog.notification-template-settings": {
     "surfaceKey": "definitions.catalog.notification-template-settings",
     "primarySubject": "H_NotificationTemplateSettings",

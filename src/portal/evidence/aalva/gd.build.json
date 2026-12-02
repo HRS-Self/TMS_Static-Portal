@@ -625,5 +625,1144 @@
    ],
    "scheduleId": "ScheduleId"
   }
+ ],
+ "recipes": [
+  {
+   "recipe": "aaa.user-profile.get",
+   "resource": "aaa.user-profile",
+   "action": "get",
+   "ports": {
+    "aaa.user-profile": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "aaa.user-profile.set",
+   "resource": "aaa.user-profile",
+   "action": "set",
+   "ports": {
+    "aaa.user-profile": [
+     "create",
+     "get",
+     "update"
+    ]
+   }
+  },
+  {
+   "recipe": "actor-onboarding.add-permit",
+   "resource": "actor-onboarding",
+   "action": "add-permit",
+   "ports": {
+    "aaa.entity-profile": [
+     "get"
+    ],
+    "cvos": [
+     "get"
+    ],
+    "cvovehicles": [
+     "get"
+    ],
+    "distributors": [
+     "get"
+    ],
+    "drivers": [
+     "get"
+    ],
+    "hubs": [
+     "get"
+    ],
+    "permit-status-approvals": [
+     "get"
+    ],
+    "permit-status-verifications": [
+     "get"
+    ],
+    "permit-statuses": [
+     "create",
+     "get",
+     "softDelete"
+    ],
+    "permit-types": [
+     "get"
+    ],
+    "permits": [
+     "create",
+     "get",
+     "softDelete"
+    ],
+    "request-bases": [
+     "create",
+     "get",
+     "update"
+    ],
+    "request-status-check": [
+     "get"
+    ],
+    "request-statuses": [
+     "update"
+    ],
+    "vehicle-profile": [
+     "create",
+     "get",
+     "update"
+    ]
+   }
+  },
+  {
+   "recipe": "actor-onboarding.available-permits",
+   "resource": "actor-onboarding",
+   "action": "available-permits",
+   "ports": {
+    "permit-issuers-entity": [
+     "get"
+    ],
+    "permit-type-issuers": [
+     "get"
+    ],
+    "permit-types": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "actor-onboarding.entitysignup",
+   "resource": "actor-onboarding",
+   "action": "entitysignup",
+   "ports": {
+    "aaa.entity-profile": [
+     "create",
+     "get"
+    ],
+    "aaa.entity-role-permissions": [
+     "create",
+     "get"
+    ],
+    "aaa.entity-roles": [
+     "create",
+     "get"
+    ],
+    "aaa.user-entity-roles": [
+     "create",
+     "get"
+    ],
+    "cvovehicles": [
+     "get"
+    ],
+    "permit-status-approvals": [
+     "get"
+    ],
+    "permit-status-verifications": [
+     "get"
+    ],
+    "permit-statuses": [
+     "create",
+     "get",
+     "softDelete"
+    ],
+    "permit-type-issuers": [
+     "get"
+    ],
+    "permit-types": [
+     "get"
+    ],
+    "permits": [
+     "create",
+     "get",
+     "softDelete",
+     "update"
+    ],
+    "request-bases": [
+     "create",
+     "get",
+     "update"
+    ],
+    "request-status-check": [
+     "get"
+    ],
+    "request-statuses": [
+     "update"
+    ],
+    "vehicle-profile": [
+     "create",
+     "get",
+     "update"
+    ]
+   }
+  },
+  {
+   "recipe": "actor-onboarding.invite",
+   "resource": "actor-onboarding",
+   "action": "invite",
+   "ports": {
+    "aaa.entity-roles": [
+     "get"
+    ],
+    "aaa.identified-user-profile": [
+     "get"
+    ],
+    "aaa.user-entity-role-check": [
+     "get"
+    ],
+    "aaa.user-info": [
+     "create",
+     "get"
+    ],
+    "aaa.user-profile": [
+     "create",
+     "get"
+    ],
+    "request-bases": [
+     "create",
+     "update"
+    ],
+    "request-status-check": [
+     "get"
+    ],
+    "request-statuses": [
+     "create"
+    ],
+    "schedule": [
+     "get"
+    ],
+    "schedule-detail": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "actor-onboarding.pilot",
+   "resource": "actor-onboarding",
+   "action": "pilot",
+   "ports": {
+    "aaa.identified-user-profile": [
+     "get"
+    ],
+    "cvodrivers": [
+     "get"
+    ],
+    "cvos": [
+     "get"
+    ],
+    "cvovehicles": [
+     "get"
+    ],
+    "distributor-cvos": [
+     "get"
+    ],
+    "distributors": [
+     "get"
+    ],
+    "drivers": [
+     "get"
+    ],
+    "hubdistributors": [
+     "get"
+    ],
+    "hubs": [
+     "get"
+    ],
+    "permit-type-issuers": [
+     "get"
+    ],
+    "permit-types": [
+     "get"
+    ],
+    "request-status-check": [
+     "get"
+    ],
+    "vehicle-drivers": [
+     "get"
+    ],
+    "vehicle-profile": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "actor-onboarding.remove-drafted-permit",
+   "resource": "actor-onboarding",
+   "action": "remove-drafted-permit",
+   "ports": {
+    "cvovehicles": [
+     "get"
+    ],
+    "permit-status-verifications": [
+     "get"
+    ],
+    "permit-statuses": [
+     "get",
+     "softDelete"
+    ],
+    "permits": [
+     "get",
+     "softDelete"
+    ],
+    "request-bases": [
+     "update"
+    ],
+    "request-status-check": [
+     "get"
+    ],
+    "vehicle-profile": [
+     "softDelete"
+    ]
+   }
+  },
+  {
+   "recipe": "actor-onboarding.signup",
+   "resource": "actor-onboarding",
+   "action": "signup",
+   "ports": {
+    "aaa.user-profile": [
+     "get"
+    ],
+    "cvos": [
+     "get"
+    ],
+    "cvovehicles": [
+     "get"
+    ],
+    "drivers": [
+     "get"
+    ],
+    "permit-status-approvals": [
+     "get"
+    ],
+    "permit-status-verifications": [
+     "get"
+    ],
+    "permit-statuses": [
+     "create",
+     "get",
+     "softDelete"
+    ],
+    "permit-type-issuers": [
+     "get"
+    ],
+    "permit-types": [
+     "get"
+    ],
+    "permits": [
+     "create",
+     "get",
+     "softDelete",
+     "update"
+    ],
+    "request-bases": [
+     "create",
+     "get",
+     "update"
+    ],
+    "request-status-check": [
+     "get"
+    ],
+    "request-statuses": [
+     "update"
+    ],
+    "vehicle-profile": [
+     "create",
+     "get",
+     "update"
+    ]
+   }
+  },
+  {
+   "recipe": "actor-onboarding.verify-invitation",
+   "resource": "actor-onboarding",
+   "action": "verify-invitation",
+   "ports": {
+    "aaa.entity-profile": [
+     "get"
+    ],
+    "aaa.user-info": [
+     "get"
+    ],
+    "request-bases": [
+     "get"
+    ],
+    "request-status-check": [
+     "get"
+    ],
+    "schedule": [
+     "get"
+    ],
+    "schedule-detail": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "cvovehicles.assign",
+   "resource": "cvovehicles",
+   "action": "assign",
+   "ports": {
+    "aaa.entity-profile": [
+     "get"
+    ],
+    "aaa.user-info": [
+     "get"
+    ],
+    "cvodrivers": [
+     "get"
+    ],
+    "cvos": [
+     "get"
+    ],
+    "cvovehicles": [
+     "create",
+     "get",
+     "softDelete",
+     "update"
+    ],
+    "permit-status-approvals": [
+     "get"
+    ],
+    "permit-types": [
+     "get"
+    ],
+    "vehicle-drivers": [
+     "get",
+     "softDelete",
+     "update"
+    ],
+    "vehicle-profile": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "cvovehicles.unassign",
+   "resource": "cvovehicles",
+   "action": "unassign",
+   "ports": {
+    "cvodrivers": [
+     "get"
+    ],
+    "cvovehicles": [
+     "get",
+     "softDelete",
+     "update"
+    ],
+    "vehicle-drivers": [
+     "get",
+     "softDelete",
+     "update"
+    ]
+   }
+  },
+  {
+   "recipe": "identity-profile.update",
+   "resource": "identity-profile",
+   "action": "update",
+   "ports": {
+    "aaa.entity-profile": [
+     "get"
+    ],
+    "aaa.user-profile": [
+     "get"
+    ],
+    "cvos": [
+     "get"
+    ],
+    "cvovehicles": [
+     "get"
+    ],
+    "permit-status-approvals": [
+     "get"
+    ],
+    "permit-statuses": [
+     "get",
+     "softDelete"
+    ],
+    "permit-types": [
+     "get"
+    ],
+    "permits": [
+     "get",
+     "softDelete"
+    ],
+    "request-bases": [
+     "create",
+     "get",
+     "update"
+    ],
+    "request-status-check": [
+     "get"
+    ],
+    "vehicle-profile": [
+     "get",
+     "softDelete",
+     "update"
+    ]
+   }
+  },
+  {
+   "recipe": "media-retention.resolve",
+   "resource": "media-retention",
+   "action": "resolve",
+   "ports": {
+    "permit-status-verifications": [
+     "get"
+    ],
+    "permit-statuses": [
+     "get"
+    ],
+    "request-bases": [
+     "get"
+    ],
+    "request-statuses": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "profile-contact-update.start",
+   "resource": "profile-contact-update",
+   "action": "start",
+   "ports": {
+    "aaa.user-entity-role-check": [
+     "get"
+    ],
+    "aaa.user-info": [
+     "get"
+    ],
+    "request-bases": [
+     "create",
+     "get",
+     "update"
+    ],
+    "request-status-check": [
+     "get"
+    ],
+    "request-statuses": [
+     "create",
+     "update"
+    ]
+   }
+  },
+  {
+   "recipe": "profile-contact-update.verify",
+   "resource": "profile-contact-update",
+   "action": "verify",
+   "ports": {
+    "aaa.user-profile": [
+     "create",
+     "get",
+     "update"
+    ],
+    "request-bases": [
+     "get"
+    ],
+    "request-status-check": [
+     "get"
+    ],
+    "request-statuses": [
+     "update"
+    ]
+   }
+  },
+  {
+   "recipe": "request.cancel",
+   "resource": "request",
+   "action": "cancel",
+   "ports": {
+    "aaa.identified-user-profile": [
+     "get"
+    ],
+    "aaa.user-info": [
+     "softDelete"
+    ],
+    "aaa.user-profile": [
+     "get",
+     "softDelete"
+    ],
+    "permit-status-verifications": [
+     "get"
+    ],
+    "permit-statuses": [
+     "get",
+     "softDelete"
+    ],
+    "permits": [
+     "softDelete"
+    ],
+    "request-bases": [
+     "softDelete",
+     "update"
+    ],
+    "request-status-check": [
+     "get"
+    ],
+    "request-statuses": [
+     "update"
+    ]
+   }
+  },
+  {
+   "recipe": "request.finalize",
+   "resource": "request",
+   "action": "finalize",
+   "ports": {
+    "aaa.identified-user-profile": [
+     "get"
+    ],
+    "aaa.user-info": [
+     "softDelete"
+    ],
+    "aaa.user-profile": [
+     "get",
+     "softDelete"
+    ],
+    "request-bases": [
+     "get"
+    ],
+    "request-status-check": [
+     "get"
+    ],
+    "request-statuses": [
+     "update"
+    ]
+   }
+  },
+  {
+   "recipe": "request.materialize-approval",
+   "resource": "request",
+   "action": "materialize-approval",
+   "ports": {
+    "aaa.entity-profile": [
+     "get",
+     "update"
+    ],
+    "aaa.identified-user-profile": [
+     "get"
+    ],
+    "aaa.user-info": [
+     "update"
+    ],
+    "aaa.user-profile": [
+     "create",
+     "get",
+     "update"
+    ],
+    "cvodrivers": [
+     "create",
+     "get",
+     "softDelete",
+     "update"
+    ],
+    "cvos": [
+     "create",
+     "get",
+     "hardGet",
+     "undelete"
+    ],
+    "cvovehicles": [
+     "create",
+     "get",
+     "softDelete",
+     "update"
+    ],
+    "distributor-cvos": [
+     "create",
+     "get",
+     "update"
+    ],
+    "distributor-drivers": [
+     "create",
+     "get",
+     "softDelete",
+     "update"
+    ],
+    "distributors": [
+     "create",
+     "get",
+     "hardGet",
+     "undelete"
+    ],
+    "drivers": [
+     "create",
+     "get",
+     "hardGet",
+     "undelete"
+    ],
+    "hubdistributors": [
+     "create",
+     "get",
+     "update"
+    ],
+    "hubs": [
+     "create",
+     "get",
+     "hardGet",
+     "undelete"
+    ],
+    "permit-issuers": [
+     "get"
+    ],
+    "permit-status-approvals": [
+     "get"
+    ],
+    "permit-status-verifications": [
+     "create",
+     "get"
+    ],
+    "permit-statuses": [
+     "create",
+     "get"
+    ],
+    "permit-types": [
+     "get"
+    ],
+    "permits": [
+     "get",
+     "update"
+    ],
+    "request-bases": [
+     "create",
+     "get",
+     "update"
+    ],
+    "request-status-check": [
+     "get"
+    ],
+    "request-statuses": [
+     "create"
+    ],
+    "schedule": [
+     "create",
+     "get"
+    ],
+    "schedule-detail": [
+     "create"
+    ],
+    "vehicle-drivers": [
+     "create",
+     "get",
+     "softDelete",
+     "update"
+    ],
+    "vehicle-profile": [
+     "create",
+     "get",
+     "softDelete",
+     "update"
+    ]
+   }
+  },
+  {
+   "recipe": "request.provision-wallet",
+   "resource": "request",
+   "action": "provision-wallet",
+   "ports": {
+    "aaa.entity-profile": [
+     "get",
+     "update"
+    ],
+    "aaa.user-info": [
+     "get"
+    ],
+    "request-bases": [
+     "get",
+     "update"
+    ],
+    "request-status-check": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "request.readdress",
+   "resource": "request",
+   "action": "readdress",
+   "ports": {
+    "aaa.identified-user-profile": [
+     "get"
+    ],
+    "aaa.user-info": [
+     "softDelete"
+    ],
+    "aaa.user-profile": [
+     "get",
+     "softDelete"
+    ],
+    "request-status-check": [
+     "get"
+    ],
+    "request-statuses": [
+     "update"
+    ]
+   }
+  },
+  {
+   "recipe": "request.reconcile-wallets",
+   "resource": "request",
+   "action": "reconcile-wallets",
+   "ports": {
+    "request-bases": [
+     "get"
+    ],
+    "request-status-check": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "request.remind",
+   "resource": "request",
+   "action": "remind",
+   "ports": {
+    "aaa.entity-roles": [
+     "get"
+    ],
+    "aaa.identified-user-profile": [
+     "get"
+    ],
+    "aaa.user-entity-role-check": [
+     "get"
+    ],
+    "aaa.user-info": [
+     "get"
+    ],
+    "aaa.user-profile": [
+     "get"
+    ],
+    "request-bases": [
+     "get",
+     "update"
+    ],
+    "request-status-check": [
+     "get"
+    ],
+    "schedule": [
+     "get"
+    ],
+    "schedule-detail": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "request.submit",
+   "resource": "request",
+   "action": "submit",
+   "ports": {
+    "aaa.entity-profile": [
+     "get"
+    ],
+    "cvodrivers": [
+     "get"
+    ],
+    "cvos": [
+     "get"
+    ],
+    "cvovehicles": [
+     "get"
+    ],
+    "distributor-cvos": [
+     "get"
+    ],
+    "distributor-drivers": [
+     "get"
+    ],
+    "distributors": [
+     "get"
+    ],
+    "drivers": [
+     "get"
+    ],
+    "hubdistributors": [
+     "get"
+    ],
+    "hubs": [
+     "get"
+    ],
+    "permit-status-approvals": [
+     "get"
+    ],
+    "permit-status-verifications": [
+     "create"
+    ],
+    "permit-statuses": [
+     "create",
+     "get",
+     "update"
+    ],
+    "permit-types": [
+     "get"
+    ],
+    "permits": [
+     "create",
+     "get",
+     "update"
+    ],
+    "request-bases": [
+     "create",
+     "update"
+    ],
+    "request-status-check": [
+     "get"
+    ],
+    "request-statuses": [
+     "create",
+     "update"
+    ],
+    "vehicle-profile": [
+     "create",
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "schedule-update.submit",
+   "resource": "schedule-update",
+   "action": "submit",
+   "ports": {
+    "cvodrivers": [
+     "get",
+     "softDelete",
+     "update"
+    ],
+    "cvos": [
+     "get"
+    ],
+    "cvovehicles": [
+     "get"
+    ],
+    "distributor-drivers": [
+     "get",
+     "softDelete",
+     "update"
+    ],
+    "distributors": [
+     "get"
+    ],
+    "drivers": [
+     "get"
+    ],
+    "permit-status-approvals": [
+     "get"
+    ],
+    "request-bases": [
+     "create"
+    ],
+    "request-status-check": [
+     "get"
+    ],
+    "request-statuses": [
+     "create"
+    ],
+    "schedule": [
+     "get"
+    ],
+    "vehicle-drivers": [
+     "create",
+     "get",
+     "softDelete",
+     "update"
+    ]
+   }
+  },
+  {
+   "recipe": "schedules.create",
+   "resource": "schedules",
+   "action": "create",
+   "ports": {
+    "schedule": [
+     "create"
+    ],
+    "schedule-detail": [
+     "create"
+    ]
+   }
+  },
+  {
+   "recipe": "status-check.permit",
+   "resource": "status-check",
+   "action": "permit",
+   "ports": {
+    "cvos": [
+     "get"
+    ],
+    "cvovehicles": [
+     "get"
+    ],
+    "permit-status-verifications": [
+     "get"
+    ],
+    "permit-statuses": [
+     "get"
+    ],
+    "permit-types": [
+     "get"
+    ],
+    "permits": [
+     "get"
+    ],
+    "request-bases": [
+     "get"
+    ],
+    "request-status-check": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "status-check.request",
+   "resource": "status-check",
+   "action": "request",
+   "ports": {
+    "aaa.entity-profile": [
+     "get"
+    ],
+    "aaa.user-info": [
+     "get"
+    ],
+    "permit-status-verifications": [
+     "get"
+    ],
+    "permit-statuses": [
+     "get"
+    ],
+    "permits": [
+     "get"
+    ],
+    "request-status-check": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "user-invite.accept",
+   "resource": "user-invite",
+   "action": "accept",
+   "ports": {
+    "aaa.entity-roles": [
+     "get"
+    ],
+    "aaa.identified-user-profile": [
+     "get"
+    ],
+    "aaa.user-entity-roles": [
+     "create",
+     "get",
+     "hardGet",
+     "undelete"
+    ],
+    "aaa.user-info": [
+     "get",
+     "hardGet",
+     "softDelete",
+     "updateRecordKey"
+    ],
+    "aaa.user-profile": [
+     "get",
+     "softDelete"
+    ],
+    "request-bases": [
+     "get",
+     "update"
+    ],
+    "request-status-check": [
+     "get"
+    ],
+    "request-statuses": [
+     "update"
+    ]
+   }
+  },
+  {
+   "recipe": "user-invite.create",
+   "resource": "user-invite",
+   "action": "create",
+   "ports": {
+    "aaa.entity-roles": [
+     "get"
+    ],
+    "aaa.identified-user-profile": [
+     "get"
+    ],
+    "aaa.user-entity-role-check": [
+     "get"
+    ],
+    "aaa.user-info": [
+     "create",
+     "get"
+    ],
+    "aaa.user-profile": [
+     "create",
+     "get"
+    ],
+    "request-bases": [
+     "create",
+     "update"
+    ],
+    "request-status-check": [
+     "get"
+    ],
+    "request-statuses": [
+     "create"
+    ]
+   }
+  },
+  {
+   "recipe": "user-invite.verify",
+   "resource": "user-invite",
+   "action": "verify",
+   "ports": {
+    "aaa.user-info": [
+     "get"
+    ],
+    "aaa.user-profile": [
+     "get"
+    ],
+    "request-bases": [
+     "get"
+    ],
+    "request-status-check": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "vehicle-appid.register",
+   "resource": "vehicle-appid",
+   "action": "register",
+   "ports": {
+    "permit-issuers-entity": [
+     "get"
+    ],
+    "permit-status-approvals": [
+     "get"
+    ],
+    "permit-status-verifications": [
+     "get"
+    ],
+    "permit-statuses": [
+     "create",
+     "get"
+    ],
+    "permit-type-issuers": [
+     "get"
+    ],
+    "permit-types": [
+     "get"
+    ],
+    "permits": [
+     "create",
+     "get",
+     "update"
+    ],
+    "request-bases": [
+     "create"
+    ],
+    "request-status-check": [
+     "get"
+    ],
+    "vehicle-profile": [
+     "get"
+    ]
+   }
+  }
  ]
 }

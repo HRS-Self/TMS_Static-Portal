@@ -5,7 +5,7 @@
    "source": "core",
    "database": "HBloxTMSCore_DEV05",
    "buildOrigin": "ssh frtms-dev:/opt/DEV/401-HexaCore-API/app",
-   "capturedAt": "2026-12-01",
+   "capturedAt": "2026-12-02",
    "engine": {
     "commit": "bf300d86ee4b4b39135049f97f1ca46eb6b9db46",
     "dirty": false,
@@ -30,9 +30,9 @@
     "data-map row signatures are not verified offline (the host reads them through its signed model)"
    ],
    "sha256": {
-    "build": "dd2198ee8535f48c8e38115a8e49c542515b92b09b72257f2692f5794cb815f8",
-    "generation": "aa81dca634d2225483841ac64e3e30626e87dd74b5b6089e96b0c205a5e6bf1a",
-    "describe": "d3e5bdee00d47a02e4bd7d6e77f41f34850422a6a76dc259c419a2331fabda1e",
+    "build": "bb3442a4919df3d0db325c55dadc266afa2c45f251ad144357bab6454f83f01a",
+    "generation": "d66e7ced76527d6dbef960a84c8d7e0f5fe76f8c8081a6831d2e27e1a610bf4a",
+    "describe": "fd8f27efc78b5c2872073ac6c1e7ed271b8bc9bcda711590021e1add39bc9e7e",
     "enums": "f8b686509ec83e7af49b8143360157fff0232f673cf48844a3cdaf63b0f94df9"
    }
   },
@@ -40,7 +40,7 @@
    "source": "gd",
    "database": "HBloxTMSGD_DEV01",
    "buildOrigin": "ssh frtms-dev:/opt/DEV/101-HexaGD-API/app",
-   "capturedAt": "2026-12-01",
+   "capturedAt": "2026-12-02",
    "engine": {
     "commit": "bf300d86ee4b4b39135049f97f1ca46eb6b9db46",
     "dirty": false,
@@ -50,7 +50,7 @@
    "counts": {
     "models": 73,
     "tables": 74,
-    "views": 162,
+    "views": 163,
     "history": 12,
     "dataMapRows": 18,
     "scenarios": [
@@ -65,9 +65,9 @@
     "data-map row signatures are not verified offline (the host reads them through its signed model)"
    ],
    "sha256": {
-    "build": "b5997b5a87014c2b4f26f59c5461a3cb6516f94917fa8944ea8bd4a4567feef7",
-    "generation": "90c6402a63a5d72a4b36d1064e9ec051b5807080725833e7976c8903dcb2867b",
-    "describe": "f16b2e4b8c3dfabb374c7f2c1a1a22392838bfcaad096ba3a159e136a4e4e3e1",
+    "build": "33a9f3bb3224bbc3715723218486903019bf76c8c3a0d889ea58db4e540b69e2",
+    "generation": "b28abc3aa7b9bd81c3b50a00f79d4c4df8084ccaee2413069b4064444beb678c",
+    "describe": "653a7f98604a9300f732472937c249f35dd9b963a2946ab60d0b295791c58bc1",
     "enums": "3e313e826908c1166a248e6f40a7d8c11425916087fe0eaaf19f832cf50be74a"
    }
   },
@@ -75,7 +75,7 @@
    "source": "ntf",
    "database": "HBloxNTF_DEV01",
    "buildOrigin": "ssh frtms-dev:/opt/DEV/301-HexaNtf-API/app",
-   "capturedAt": "2026-12-01",
+   "capturedAt": "2026-12-02",
    "engine": {
     "commit": "bf300d86ee4b4b39135049f97f1ca46eb6b9db46",
     "dirty": false,
@@ -96,8 +96,8 @@
     "data-map row signatures are not verified offline (the host reads them through its signed model)"
    ],
    "sha256": {
-    "build": "8ed8c76a984b93a71d1ba184af775080237529963702fe57697aa460e6a7a5ff",
-    "generation": "c960967d4199bb27dd6e7f5786615489d089ca94edce2e86ea780debeab7cb1a",
+    "build": "3e7dec57055c1c23daafbeea5eab3d29128c2c0a0d0528a95822a3940dcc258c",
+    "generation": "960db717eb8adfca96b9828c495c2ac00b6edebde38024708225cec9c5452a32",
     "describe": "f764a517793acaaa5be1ef0493c3c5e7b5a228941c93d91bf603451598dba00c",
     "enums": "c86b0fc25e29d1aa495320dfd0107329c3d9d6fc9a929d868416494461892b80"
    }

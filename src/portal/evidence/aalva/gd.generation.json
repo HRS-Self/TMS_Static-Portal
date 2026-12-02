@@ -11510,13 +11510,17 @@
     "RoleId",
     "ActENUM",
     "PermissionCodeUri",
-    "Title"
+    "Title",
+    "ERP__Signature",
+    "ERP__RoleId_sig",
+    "ERP__PermissionCodeUri_sig",
+    "ERP__RecordDeleted_sig"
    ],
    "unionBranches": 1,
    "ctes": 0,
    "groupBy": false,
    "plainRows": true,
-   "definition": "select `ERP`.`Id` AS `Id`,`ERP`.`RoleId` AS `RoleId`,`ER`.`ActENUM` AS `ActENUM`,`ERP`.`PermissionCodeUri` AS `PermissionCodeUri`,`P`.`Title` AS `Title` from ((`HBloxTMSGD_DEV01`.`H_AAA_EntityRoles` `ER` join `HBloxTMSGD_DEV01`.`H_AAA_EntityRolePermissions` `ERP` on((`ERP`.`RoleId` = `ER`.`Id`))) join `HBloxTMSGD_DEV01`.`H_AAA_Permissions` `P` on((`P`.`CodeUri` = `ERP`.`PermissionCodeUri`))) where ((`ER`.`IsDefault` = 0) and ((0 <> `ER`.`RecordDeleted`) is not true) and ((0 <> `ERP`.`RecordDeleted`) is not true) and ((0 <> `P`.`RecordDeleted`) is not true))"
+   "definition": "select `ERP`.`Id` AS `Id`,`ERP`.`RoleId` AS `RoleId`,`ER`.`ActENUM` AS `ActENUM`,`ERP`.`PermissionCodeUri` AS `PermissionCodeUri`,`P`.`Title` AS `Title`,`ERP`.`Signature` AS `ERP__Signature`,`ERP`.`RoleId` AS `ERP__RoleId_sig`,`ERP`.`PermissionCodeUri` AS `ERP__PermissionCodeUri_sig`,`ERP`.`RecordDeleted` AS `ERP__RecordDeleted_sig` from ((`HBloxTMSGD_DEV01`.`H_AAA_EntityRoles` `ER` join `HBloxTMSGD_DEV01`.`H_AAA_EntityRolePermissions` `ERP` on((`ERP`.`RoleId` = `ER`.`Id`))) join `HBloxTMSGD_DEV01`.`H_AAA_Permissions` `P` on((`P`.`CodeUri` = `ERP`.`PermissionCodeUri`))) where ((`ER`.`IsDefault` = 0) and ((0 <> `ER`.`RecordDeleted`) is not true) and ((0 <> `ERP`.`RecordDeleted`) is not true) and ((0 <> `P`.`RecordDeleted`) is not true))"
   },
   {
    "view": "Vi_BK_AAA_AppPermissionCheck",
@@ -16564,6 +16568,41 @@
    "groupBy": false,
    "plainRows": true,
    "definition": "select `m`.`Id` AS `Id`,`m`.`RequestId` AS `RequestId`,`m`.`RequesteeUserId` AS `RequesteeUserId`,`m`.`RequesteeEntityId` AS `RequesteeEntityId`,`m`.`Status` AS `Status`,`m`.`StatusReason` AS `StatusReason`,`m`.`CreatedAt_UTC` AS `CreatedAt_UTC`,`m`.`CreatedBy` AS `CreatedBy`,`m`.`ModifiedAt_UTC` AS `ModifiedAt_UTC`,`m`.`ModifiedBy` AS `ModifiedBy`,`m`.`RecordDeleted` AS `RecordDeleted`,`h0e`.`Title` AS `RequestTitle`,`h1`.`Title` AS `RequesteeEntityTitle`,`h2`.`Firstname_fsx` AS `Firstname_fsx`,`h2`.`Lastname_fsx` AS `Lastname_fsx`,`h2`.`Username` AS `Username`,`h2`.`Email_fsx` AS `Email_fsx`,`h2`.`CellPhone_fsx` AS `CellPhone_fsx` from ((((`HBloxTMSGD_DEV01`.`H_RequestStatuses` `m` left join `HBloxTMSGD_DEV01`.`H_RequestBases` `h0` on((`h0`.`Id` = `m`.`RequestId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_EntityProfile` `h0e` on((`h0e`.`Id` = `h0`.`RequesterEntityId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_EntityProfile` `h1` on((`h1`.`Id` = `m`.`RequesteeEntityId`))) left join `HBloxTMSGD_DEV01`.`H_AAA_Synced_UserInfo` `h2` on((`h2`.`Id` = `m`.`RequesteeUserId`))) where ((0 <> `m`.`RecordDeleted`) is not true)"
+  },
+  {
+   "view": "Vi_SPC_ScheduleDetail",
+   "cell": "Vi_SPC_ScheduleDetail",
+   "modelled": false,
+   "mode": "unscoped",
+   "tables": [
+    "H_Schedule",
+    "H_ScheduleDetail"
+   ],
+   "columns": [
+    "Id",
+    "ScheduleId",
+    "Title",
+    "Interval_month",
+    "Interval_week",
+    "WeekNumberOfMonth",
+    "Interval_day",
+    "DayOfTheWeekMask",
+    "DayOfTheMonthMask",
+    "StartWallClock",
+    "EndWallClock",
+    "RecordKey",
+    "CreatedAt_UTC",
+    "CreatedBy",
+    "ModifiedAt_UTC",
+    "ModifiedBy",
+    "RecordDeleted",
+    "ScheduleTitle"
+   ],
+   "unionBranches": 1,
+   "ctes": 0,
+   "groupBy": false,
+   "plainRows": true,
+   "definition": "select `j`.`Id` AS `Id`,`j`.`ScheduleId` AS `ScheduleId`,`j`.`Title` AS `Title`,`j`.`Interval_month` AS `Interval_month`,`j`.`Interval_week` AS `Interval_week`,`j`.`WeekNumberOfMonth` AS `WeekNumberOfMonth`,`j`.`Interval_day` AS `Interval_day`,`j`.`DayOfTheWeekMask` AS `DayOfTheWeekMask`,`j`.`DayOfTheMonthMask` AS `DayOfTheMonthMask`,`j`.`StartWallClock` AS `StartWallClock`,`j`.`EndWallClock` AS `EndWallClock`,`j`.`RecordKey` AS `RecordKey`,`j`.`CreatedAt_UTC` AS `CreatedAt_UTC`,`j`.`CreatedBy` AS `CreatedBy`,`j`.`ModifiedAt_UTC` AS `ModifiedAt_UTC`,`j`.`ModifiedBy` AS `ModifiedBy`,`j`.`RecordDeleted` AS `RecordDeleted`,`h0`.`Title` AS `ScheduleTitle` from (`HBloxTMSGD_DEV01`.`H_ScheduleDetail` `j` left join `HBloxTMSGD_DEV01`.`H_Schedule` `h0` on((`h0`.`Id` = `j`.`ScheduleId`))) where ((0 <> `j`.`RecordDeleted`) is not true)"
   },
   {
    "view": "Vi_SPC_UserApplicationProfile",

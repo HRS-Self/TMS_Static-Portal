@@ -160,7 +160,7 @@
           "through": {
             "table": "H_FIN_StoredValueAccounts",
             "col": "Id",
-            "key": "CreditedAccountId"
+            "key": "DebitedAccountId"
           },
           "readOnly": true
         },
@@ -380,7 +380,7 @@
           "through": {
             "table": "H_FIN_StoredValueAccounts",
             "col": "Id",
-            "key": "CreditedAccountId"
+            "key": "DebitedAccountId"
           },
           "readOnly": true
         },
@@ -429,9 +429,9 @@
       "subject": "cfg.action-config-bases",
       "backend": "core",
       "table": "H_CFG_ActionConfigBases",
-      "archetype": "compact-catalog",
+      "archetype": "managed-list",
       "visibilityScope": null,
-      "viewCount": 1,
+      "viewCount": 3,
       "views": [
         {
           "view": "Vi_SPC_ActionConfigBaseListSummary",
@@ -439,6 +439,21 @@
           "subject": "cfg.action-config-bases",
           "backend": "core",
           "table": "H_CFG_ActionConfigBases"
+        },
+        {
+          "view": "Vi_SPC_ActionConfigBaseProfile",
+          "kind": "profile",
+          "subject": "cfg.action-config-bases",
+          "backend": "core",
+          "table": "H_CFG_ActionConfigBases"
+        },
+        {
+          "view": "Vi_SPC_ActionConfigBaseGlobalConfigs",
+          "kind": "tab",
+          "subject": "cfg.global-configs",
+          "backend": "core",
+          "table": "H_CFG_GlobalConfigs",
+          "parentCol": "ConfigBaseId"
         }
       ],
       "dropped": []
@@ -481,25 +496,6 @@
       ],
       "dropped": []
     },
-    "definitions.catalog.global-configs": {
-      "surfaceKey": "definitions.catalog.global-configs",
-      "subject": "cfg.global-configs",
-      "backend": "core",
-      "table": "H_CFG_GlobalConfigs",
-      "archetype": "compact-catalog",
-      "visibilityScope": null,
-      "viewCount": 1,
-      "views": [
-        {
-          "view": "Vi_SPC_GlobalConfigListSummary",
-          "kind": "list",
-          "subject": "cfg.global-configs",
-          "backend": "core",
-          "table": "H_CFG_GlobalConfigs"
-        }
-      ],
-      "dropped": []
-    },
     "definitions.catalog.notification-template-settings": {
       "surfaceKey": "definitions.catalog.notification-template-settings",
       "subject": "notification-template-settings",
@@ -515,6 +511,40 @@
           "subject": "notification-template-settings",
           "backend": "ntf",
           "table": "H_NotificationTemplateSettings"
+        }
+      ],
+      "dropped": []
+    },
+    "definitions.catalog.schedule": {
+      "surfaceKey": "definitions.catalog.schedule",
+      "subject": "schedule",
+      "backend": "gd",
+      "table": "H_Schedule",
+      "archetype": "managed-list",
+      "visibilityScope": null,
+      "viewCount": 3,
+      "views": [
+        {
+          "view": "Vi_SPC_ScheduleListSummary",
+          "kind": "list",
+          "subject": "schedule",
+          "backend": "gd",
+          "table": "H_Schedule"
+        },
+        {
+          "view": "Vi_SPC_ScheduleProfile",
+          "kind": "profile",
+          "subject": "schedule",
+          "backend": "gd",
+          "table": "H_Schedule"
+        },
+        {
+          "view": "Vi_SPC_ScheduleDetail",
+          "kind": "tab",
+          "subject": "schedule-detail",
+          "backend": "gd",
+          "table": "H_ScheduleDetail",
+          "parentCol": "ScheduleId"
         }
       ],
       "dropped": []
@@ -2129,6 +2159,58 @@
       ],
       "dropped": []
     },
+    "system.aaa.table-audit-configs": {
+      "surfaceKey": "system.aaa.table-audit-configs",
+      "subject": "aaa.table-audit-configs",
+      "backend": "core",
+      "table": "H_AAA_TableAuditConfigs",
+      "archetype": "read-only-list",
+      "visibilityScope": "system-admin",
+      "viewCount": 2,
+      "views": [
+        {
+          "view": "Vi_SPC_TableAuditConfigListSummary",
+          "kind": "list",
+          "subject": "aaa.table-audit-configs",
+          "backend": "core",
+          "table": "H_AAA_TableAuditConfigs"
+        },
+        {
+          "view": "Vi_SPC_TableAuditConfigProfile",
+          "kind": "profile",
+          "subject": "aaa.table-audit-configs",
+          "backend": "core",
+          "table": "H_AAA_TableAuditConfigs"
+        }
+      ],
+      "dropped": []
+    },
+    "system.aaa.table-audits": {
+      "surfaceKey": "system.aaa.table-audits",
+      "subject": "aaa.table-audits",
+      "backend": "core",
+      "table": "H_AAA_TableAudits",
+      "archetype": "read-only-list",
+      "visibilityScope": "system-admin",
+      "viewCount": 2,
+      "views": [
+        {
+          "view": "Vi_SPC_TableAuditListSummary",
+          "kind": "list",
+          "subject": "aaa.table-audits",
+          "backend": "core",
+          "table": "H_AAA_TableAudits"
+        },
+        {
+          "view": "Vi_SPC_TableAuditProfile",
+          "kind": "profile",
+          "subject": "aaa.table-audits",
+          "backend": "core",
+          "table": "H_AAA_TableAudits"
+        }
+      ],
+      "dropped": []
+    },
     "system.fin.payment-accounts": {
       "surfaceKey": "system.fin.payment-accounts",
       "subject": "fin.payment-accounts",
@@ -2282,7 +2364,7 @@
           "through": {
             "table": "H_FIN_StoredValueAccounts",
             "col": "Id",
-            "key": "CreditedAccountId"
+            "key": "DebitedAccountId"
           },
           "readOnly": true
         }

@@ -2,5 +2,5 @@
 import { SurfacePage } from "@/src/portal/surface-renderers/surface-page";
 
 export default function Page() {
-  return <SurfacePage surfaceId="definitions.catalog.global-configs" />;
+  return <SurfacePage surfaceId="system.aaa.table-audits" />;
 }

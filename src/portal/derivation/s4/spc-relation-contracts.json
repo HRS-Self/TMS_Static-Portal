@@ -223,6 +223,22 @@
     "readOnly": true,
     "visibilityScope": "system-admin"
   },
+  "definitions.catalog.action-config-bases::GlobalConfigs": {
+    "kind": "child",
+    "junctionSubject": "cfg.global-configs",
+    "junctionTable": "H_CFG_GlobalConfigs",
+    "backend": "core",
+    "viewCode": "User.CfgGlobalConfigs.Get",
+    "parentFk": "ConfigBaseId"
+  },
+  "definitions.catalog.schedule::Detail": {
+    "kind": "child",
+    "junctionSubject": "schedule-detail",
+    "junctionTable": "H_ScheduleDetail",
+    "backend": "gd",
+    "viewCode": null,
+    "parentFk": "ScheduleId"
+  },
   "definitions.catalog.transport-geo-fence-bases::ZoneGeofences": {
     "kind": "child",
     "junctionSubject": "transport-zone-geofences",

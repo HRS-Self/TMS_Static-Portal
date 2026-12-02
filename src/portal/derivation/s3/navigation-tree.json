@@ -93,14 +93,14 @@
      "key": "definitions.catalog.features"
     },
     {
-     "name": "Global Configs",
-     "route": "/definitions/catalog/global-configs",
-     "key": "definitions.catalog.global-configs"
-    },
-    {
      "name": "Notification Template Settings",
      "route": "/definitions/catalog/notification-template-settings",
      "key": "definitions.catalog.notification-template-settings"
+    },
+    {
+     "name": "Schedule",
+     "route": "/definitions/catalog/schedule",
+     "key": "definitions.catalog.schedule"
     },
     {
      "name": "Service Bases",
@@ -198,6 +198,16 @@
      "name": "Scenarios",
      "route": "/system/aaa/scenarios",
      "key": "system.aaa.scenarios"
+    },
+    {
+     "name": "Table Audit Configs",
+     "route": "/system/aaa/table-audit-configs",
+     "key": "system.aaa.table-audit-configs"
+    },
+    {
+     "name": "Table Audits",
+     "route": "/system/aaa/table-audits",
+     "key": "system.aaa.table-audits"
     }
    ],
    "FIN": [

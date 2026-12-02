@@ -156,8 +156,12 @@
  "definitions.catalog.action-config-bases": {
   "exceptionStatus": "default",
   "menuSubgroup": "Catalog",
-  "embeddedChildren": [],
-  "embeddedSubjects": [],
+  "embeddedChildren": [
+   "H_CFG_GlobalConfigs"
+  ],
+  "embeddedSubjects": [
+   "cfg.global-configs"
+  ],
   "order": 0,
   "origin": "derived",
   "visibilityScope": null,
@@ -177,7 +181,7 @@
   "menuGroup": "Definitions",
   "menuNodeType": "end",
   "route": "/definitions/catalog/action-config-bases",
-  "archetype": "compact-catalog",
+  "archetype": "managed-list",
   "pageWorthinessBasis": "S3-7 writable catalog anchoring its namespace"
  },
  "definitions.catalog.app-configs": {
@@ -235,33 +239,6 @@
   "archetype": "compact-catalog",
   "pageWorthinessBasis": "S3-7 writable base table"
  },
- "definitions.catalog.global-configs": {
-  "exceptionStatus": "default",
-  "menuSubgroup": "Catalog",
-  "embeddedChildren": [],
-  "embeddedSubjects": [],
-  "order": 0,
-  "origin": "derived",
-  "visibilityScope": null,
-  "subject": "cfg.global-configs",
-  "primarySubject": "H_CFG_GlobalConfigs",
-  "sourceRecord": "H_CFG_GlobalConfigs",
-  "backendOwner": "core",
-  "homes": [
-   "core",
-   "gd"
-  ],
-  "surfaceKey": "definitions.catalog.global-configs",
-  "displayName": "Global Configs",
-  "domainFamily": "Definition",
-  "layerScope": "catalog",
-  "shellRegion": "lower-sidebar",
-  "menuGroup": "Definitions",
-  "menuNodeType": "end",
-  "route": "/definitions/catalog/global-configs",
-  "archetype": "compact-catalog",
-  "pageWorthinessBasis": "S3-7 writable base table"
- },
  "definitions.catalog.notification-template-settings": {
   "exceptionStatus": "default",
   "menuSubgroup": "Catalog",
@@ -286,6 +263,37 @@
   "menuNodeType": "end",
   "route": "/definitions/catalog/notification-template-settings",
   "archetype": "compact-catalog",
+  "pageWorthinessBasis": "S3-7 writable base table"
+ },
+ "definitions.catalog.schedule": {
+  "exceptionStatus": "default",
+  "menuSubgroup": "Catalog",
+  "embeddedChildren": [
+   "H_ScheduleDetail"
+  ],
+  "embeddedSubjects": [
+   "schedule-detail"
+  ],
+  "order": 0,
+  "origin": "derived",
+  "visibilityScope": null,
+  "subject": "schedule",
+  "primarySubject": "H_Schedule",
+  "sourceRecord": "H_Schedule",
+  "backendOwner": "gd",
+  "homes": [
+   "core",
+   "gd"
+  ],
+  "surfaceKey": "definitions.catalog.schedule",
+  "displayName": "Schedule",
+  "domainFamily": "Definition",
+  "layerScope": "catalog",
+  "shellRegion": "lower-sidebar",
+  "menuGroup": "Definitions",
+  "menuNodeType": "end",
+  "route": "/definitions/catalog/schedule",
+  "archetype": "managed-list",
   "pageWorthinessBasis": "S3-7 writable base table"
  },
  "definitions.catalog.service-bases": {
@@ -925,6 +933,62 @@
   "archetype": "managed-list",
   "pageWorthinessBasis": "S3-6 namespace anchor"
  },
+ "system.aaa.table-audit-configs": {
+  "exceptionStatus": "default",
+  "menuSubgroup": "AAA",
+  "embeddedChildren": [],
+  "embeddedSubjects": [],
+  "order": 0,
+  "origin": "derived",
+  "visibilityScope": "system-admin",
+  "subject": "aaa.table-audit-configs",
+  "primarySubject": "H_AAA_TableAuditConfigs",
+  "sourceRecord": "H_AAA_TableAuditConfigs",
+  "backendOwner": "core",
+  "homes": [
+   "core",
+   "gd",
+   "ntf"
+  ],
+  "surfaceKey": "system.aaa.table-audit-configs",
+  "displayName": "Table Audit Configs",
+  "domainFamily": "System",
+  "layerScope": "namespace:aaa",
+  "shellRegion": "lower-sidebar",
+  "menuGroup": "System",
+  "menuNodeType": "end",
+  "route": "/system/aaa/table-audit-configs",
+  "archetype": "read-only-list",
+  "pageWorthinessBasis": "S3-6b plugin base table, not maintainable"
+ },
+ "system.aaa.table-audits": {
+  "exceptionStatus": "default",
+  "menuSubgroup": "AAA",
+  "embeddedChildren": [],
+  "embeddedSubjects": [],
+  "order": 0,
+  "origin": "derived",
+  "visibilityScope": "system-admin",
+  "subject": "aaa.table-audits",
+  "primarySubject": "H_AAA_TableAudits",
+  "sourceRecord": "H_AAA_TableAudits",
+  "backendOwner": "core",
+  "homes": [
+   "core",
+   "gd",
+   "ntf"
+  ],
+  "surfaceKey": "system.aaa.table-audits",
+  "displayName": "Table Audits",
+  "domainFamily": "System",
+  "layerScope": "namespace:aaa",
+  "shellRegion": "lower-sidebar",
+  "menuGroup": "System",
+  "menuNodeType": "end",
+  "route": "/system/aaa/table-audits",
+  "archetype": "read-only-list",
+  "pageWorthinessBasis": "S3-6b plugin base table, not maintainable"
+ },
  "system.fin.payment-accounts": {
   "exceptionStatus": "default",
   "menuSubgroup": "FIN",
@@ -1265,7 +1329,7 @@
   "menuNodeType": "end",
   "route": "/transport/service-transacts",
   "archetype": "production-workbench",
-  "readOnly": true,
+  "readOnly": false,
   "pageWorthinessBasis": "S3-5 Action record (APT, not the permit)",
   "embeddedDetails": [
    {

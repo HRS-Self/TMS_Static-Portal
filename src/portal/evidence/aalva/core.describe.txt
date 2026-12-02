@@ -308,10 +308,10 @@ TABLES (176)
     a read records: Id; CollectingTransactionId; AccountId
   H_FIN_AccountTransactionDetails [fin.account-transaction-details]: NAT, scoped
     keywords: scenario ScenarioId
-    columns: ScenarioId scenario; CreditedAccountId parent → H_FIN_StoredValueAccounts; DebitedAccountId parent → H_FIN_StoredValueAccounts
-    layers: CallerIdentityOnly:personal 1 (hops CreditedAccountId → H_FIN_StoredValueAccounts.Id, DebitedAccountId → H_FIN_StoredValueAccounts.Id); CallerIdentityOnly:legal 1 (hops CreditedAccountId → H_FIN_StoredValueAccounts.Id, DebitedAccountId → H_FIN_StoredValueAccounts.Id)
-    tokens in: RelatedDown CreditedAccountId ← H_FIN_StoredValueAccounts.Id (anchor); RelatedDown DebitedAccountId ← H_FIN_StoredValueAccounts.Id (anchor)
-    a read records: Id; CreditedAccountId; DebitedAccountId
+    columns: ScenarioId scenario; DebitedAccountId parent → H_FIN_StoredValueAccounts; CreditedAccountId parent → H_FIN_StoredValueAccounts
+    layers: CallerIdentityOnly:personal 1 (hops DebitedAccountId → H_FIN_StoredValueAccounts.Id, CreditedAccountId → H_FIN_StoredValueAccounts.Id); CallerIdentityOnly:legal 1 (hops DebitedAccountId → H_FIN_StoredValueAccounts.Id, CreditedAccountId → H_FIN_StoredValueAccounts.Id)
+    tokens in: RelatedDown DebitedAccountId ← H_FIN_StoredValueAccounts.Id (anchor); RelatedDown CreditedAccountId ← H_FIN_StoredValueAccounts.Id (anchor)
+    a read records: Id; DebitedAccountId; CreditedAccountId
   H_FIN_AccountTransactions [fin.account-transactions]: NAT, scoped
     keywords: scenario ScenarioId
     columns: ScenarioId scenario; ReversesTransactionId parent → H_FIN_AccountTransactions; PaymentAccountId parent → H_FIN_PaymentAccounts; AccountId parent → H_FIN_StoredValueAccounts; ServiceTransactItemId parent → H_ServiceTransactItems; TransportBatchItemId parent → H_TransportBatchItems; TransportTransactId parent → H_TransportTransacts
@@ -354,7 +354,7 @@ TABLES (176)
   H_FIN_StoredValueAccounts [fin.stored-value-accounts]: ICT, AttributeICT, scoped
     columns: EntityId EIC legal (guaranteed); UserId EIC personal (guaranteed); PaymentAccountId parent → H_FIN_PaymentAccounts
     layers: CallerIdentityOnly:personal 0 (UserId); CallerIdentityOnly:legal 0 (EntityId)
-    tokens in: RelatedDown EntityId ← H_AAA_Synced_EntityProfile.Id (anchor); RelatedDown UserId ← H_AAA_Synced_UserInfo.Id (anchor); RelatedDown PaymentAccountId ← H_FIN_PaymentAccounts.Id (anchor); RelatedUp Id ← H_FIN_AccountHoldTransactions.AccountId (row); RelatedUp Id ← H_FIN_AccountTransactionDetails.CreditedAccountId (row); RelatedUp Id ← H_FIN_AccountTransactionDetails.DebitedAccountId (row); RelatedUp Id ← H_FIN_AccountTransactions.AccountId (row)
+    tokens in: RelatedDown EntityId ← H_AAA_Synced_EntityProfile.Id (anchor); RelatedDown UserId ← H_AAA_Synced_UserInfo.Id (anchor); RelatedDown PaymentAccountId ← H_FIN_PaymentAccounts.Id (anchor); RelatedUp Id ← H_FIN_AccountHoldTransactions.AccountId (row); RelatedUp Id ← H_FIN_AccountTransactionDetails.DebitedAccountId (row); RelatedUp Id ← H_FIN_AccountTransactionDetails.CreditedAccountId (row); RelatedUp Id ← H_FIN_AccountTransactions.AccountId (row)
     a read records: Id; EntityId; UserId; PaymentAccountId
   H_RestrictedServiceProviderAccountInfo [restricted-service-provider-account-info]: NAT, scoped
     columns: ServiceProviderAccountId parent → H_ServiceProviderAccounts
@@ -538,7 +538,7 @@ TABLES (176)
     keywords: deleted RecordDeleted
     columns: ContactId parent → H_TransportContactRegistry
     layers: UnPromotedPlaymate:H_TransportCustomerContacts 1 (hops ContactId → H_TransportContactRegistry.Id); CallerIdentityOnly:personal 1 (hops ContactId → H_TransportContactRegistry.Id); CallerIdentityOnly:legal 1 (hops ContactId → H_TransportContactRegistry.Id)
-    tokens in: RelatedDown ContactId ← H_TransportContactRegistry.Id (anchor); RelatedUp Id ← H_TransportReqDeliveries.FromContactLocationId (row); RelatedUp Id ← H_TransportReqDeliveries.ToContactLocationId (row); RelatedUp Id ← H_TransportReqRides.FromContactLocationId (row); RelatedUp Id ← H_TransportReqRides.ToContactLocationId (row)
+    tokens in: RelatedDown ContactId ← H_TransportContactRegistry.Id (anchor); RelatedUp Id ← H_TransportReqDeliveries.ToContactLocationId (row); RelatedUp Id ← H_TransportReqDeliveries.FromContactLocationId (row); RelatedUp Id ← H_TransportReqRides.ToContactLocationId (row); RelatedUp Id ← H_TransportReqRides.FromContactLocationId (row)
     a read records: Id; ContactId
   H_TransportContactRegistry [transport-contact-registry]: ICT, AttributeICT, scoped
     keywords: deleted RecordDeleted
@@ -605,10 +605,10 @@ TABLES (176)
     keywords: deleted RecordDeleted
   H_TransportReqDeliveries [transport-req-deliveries]: PT, APT, scoped
     keywords: deleted RecordDeleted
-    columns: CVOId AIC act 4 → H_Synced_CVOs (guaranteed, AND group 0); DistributorId AIC act 3 → H_Synced_Distributors (guaranteed, AND group 0); DriverId AIC act 7 → H_Synced_Drivers (guaranteed, AND group 0); HUBId AIC act 2 → H_Synced_HUBs (guaranteed, AND group 0); VehicleId AIC act 6 → H_Synced_VehicleProfile (guaranteed, AND group 0); FromContactLocationId parent → H_TransportContactLocations; ToContactLocationId parent → H_TransportContactLocations; CustomerId AIC act 5 → H_TransportCustomers (guaranteed, AND group 1); BaseFareCalculationId parent → H_TransportFareCalculations
-    layers: CallerAct:2 0 (HUBId); PromotedPlaymate:2 0 (HUBId); CallerAct:3 0 (DistributorId); PromotedPlaymate:3 0 (DistributorId); CallerAct:4 0 (CVOId); PromotedPlaymate:4 0 (CVOId); CallerAct:5 0 (CustomerId); PromotedPlaymate:5 0 (CustomerId); CallerAct:6 0 (VehicleId); PromotedPlaymate:6 0 (VehicleId); CallerAct:7 0 (DriverId); PromotedPlaymate:7 0 (DriverId); UnPromotedPlaymate:H_TransportCustomerContacts 2 (hops FromContactLocationId → H_TransportContactLocations.Id, ToContactLocationId → H_TransportContactLocations.Id)
-    tokens in: RelatedDown CVOId ← H_Synced_CVOs.Id (anchor); RelatedDown DistributorId ← H_Synced_Distributors.Id (anchor); RelatedDown DriverId ← H_Synced_Drivers.Id (anchor); RelatedDown HUBId ← H_Synced_HUBs.Id (anchor); RelatedDown VehicleId ← H_Synced_VehicleProfile.Id (anchor); RelatedDown FromContactLocationId ← H_TransportContactLocations.Id (anchor); RelatedDown ToContactLocationId ← H_TransportContactLocations.Id (anchor); RelatedDown CustomerId ← H_TransportCustomers.Id (anchor); RelatedDown BaseFareCalculationId ← H_TransportFareCalculations.Id (anchor); RelatedCross Id ← H_TransportReqDeliveryGoods.ReqDeliveryId (anchor); RelatedUp Id ← H_TransportBatchItems.TransportReqDeliveryId (row); RelatedUp Id ← H_TransportReqDeliveryAddons.TransportReqDeliveryId (row)
-    a read records: Id; CVOId; DistributorId; DriverId; HUBId; VehicleId; FromContactLocationId; ToContactLocationId; CustomerId; BaseFareCalculationId
+    columns: CVOId AIC act 4 → H_Synced_CVOs (guaranteed, AND group 0); DistributorId AIC act 3 → H_Synced_Distributors (guaranteed, AND group 0); DriverId AIC act 7 → H_Synced_Drivers (guaranteed, AND group 0); HUBId AIC act 2 → H_Synced_HUBs (guaranteed, AND group 0); VehicleId AIC act 6 → H_Synced_VehicleProfile (guaranteed, AND group 0); ToContactLocationId parent → H_TransportContactLocations; FromContactLocationId parent → H_TransportContactLocations; CustomerId AIC act 5 → H_TransportCustomers (guaranteed, AND group 1); BaseFareCalculationId parent → H_TransportFareCalculations
+    layers: CallerAct:2 0 (HUBId); PromotedPlaymate:2 0 (HUBId); CallerAct:3 0 (DistributorId); PromotedPlaymate:3 0 (DistributorId); CallerAct:4 0 (CVOId); PromotedPlaymate:4 0 (CVOId); CallerAct:5 0 (CustomerId); PromotedPlaymate:5 0 (CustomerId); CallerAct:6 0 (VehicleId); PromotedPlaymate:6 0 (VehicleId); CallerAct:7 0 (DriverId); PromotedPlaymate:7 0 (DriverId); UnPromotedPlaymate:H_TransportCustomerContacts 2 (hops ToContactLocationId → H_TransportContactLocations.Id, FromContactLocationId → H_TransportContactLocations.Id)
+    tokens in: RelatedDown CVOId ← H_Synced_CVOs.Id (anchor); RelatedDown DistributorId ← H_Synced_Distributors.Id (anchor); RelatedDown DriverId ← H_Synced_Drivers.Id (anchor); RelatedDown HUBId ← H_Synced_HUBs.Id (anchor); RelatedDown VehicleId ← H_Synced_VehicleProfile.Id (anchor); RelatedDown ToContactLocationId ← H_TransportContactLocations.Id (anchor); RelatedDown FromContactLocationId ← H_TransportContactLocations.Id (anchor); RelatedDown CustomerId ← H_TransportCustomers.Id (anchor); RelatedDown BaseFareCalculationId ← H_TransportFareCalculations.Id (anchor); RelatedCross Id ← H_TransportReqDeliveryGoods.ReqDeliveryId (anchor); RelatedUp Id ← H_TransportBatchItems.TransportReqDeliveryId (row); RelatedUp Id ← H_TransportReqDeliveryAddons.TransportReqDeliveryId (row)
+    a read records: Id; CVOId; DistributorId; DriverId; HUBId; VehicleId; ToContactLocationId; FromContactLocationId; CustomerId; BaseFareCalculationId
   H_TransportReqDeliveryAddons [transport-req-delivery-addons]: NAT, scoped
     keywords: deleted RecordDeleted
     columns: ServicePointId parent → H_ServicePoints; AddonFareCalculationId parent → H_TransportFareCalculations; TransportReqDeliveryId parent → H_TransportReqDeliveries
@@ -635,10 +635,10 @@ TABLES (176)
     a read records: Id; PassengerId; ReqRideId
   H_TransportReqRides [transport-req-rides]: PT, APT, scoped
     keywords: deleted RecordDeleted
-    columns: CVOId AIC act 4 → H_Synced_CVOs (guaranteed, AND group 0); DistributorId AIC act 3 → H_Synced_Distributors (guaranteed, AND group 0); DriverId AIC act 7 → H_Synced_Drivers (guaranteed, AND group 0); HUBId AIC act 2 → H_Synced_HUBs (guaranteed, AND group 0); VehicleId AIC act 6 → H_Synced_VehicleProfile (guaranteed, AND group 0); FromContactLocationId parent → H_TransportContactLocations; ToContactLocationId parent → H_TransportContactLocations; CustomerId AIC act 5 → H_TransportCustomers (guaranteed, AND group 1); BaseFareCalculationId parent → H_TransportFareCalculations
-    layers: CallerAct:2 0 (HUBId); PromotedPlaymate:2 0 (HUBId); CallerAct:3 0 (DistributorId); PromotedPlaymate:3 0 (DistributorId); CallerAct:4 0 (CVOId); PromotedPlaymate:4 0 (CVOId); CallerAct:5 0 (CustomerId); PromotedPlaymate:5 0 (CustomerId); CallerAct:6 0 (VehicleId); PromotedPlaymate:6 0 (VehicleId); CallerAct:7 0 (DriverId); PromotedPlaymate:7 0 (DriverId); UnPromotedPlaymate:H_TransportCustomerContacts 2 (hops FromContactLocationId → H_TransportContactLocations.Id, ToContactLocationId → H_TransportContactLocations.Id)
-    tokens in: RelatedDown CVOId ← H_Synced_CVOs.Id (anchor); RelatedDown DistributorId ← H_Synced_Distributors.Id (anchor); RelatedDown DriverId ← H_Synced_Drivers.Id (anchor); RelatedDown HUBId ← H_Synced_HUBs.Id (anchor); RelatedDown VehicleId ← H_Synced_VehicleProfile.Id (anchor); RelatedDown FromContactLocationId ← H_TransportContactLocations.Id (anchor); RelatedDown ToContactLocationId ← H_TransportContactLocations.Id (anchor); RelatedDown CustomerId ← H_TransportCustomers.Id (anchor); RelatedDown BaseFareCalculationId ← H_TransportFareCalculations.Id (anchor); RelatedCross Id ← H_TransportReqRidePassengers.ReqRideId (anchor); RelatedUp Id ← H_TransportBatchItems.TransportReqRideId (row); RelatedUp Id ← H_TransportReqRideAddons.TransportReqRideId (row)
-    a read records: Id; CVOId; DistributorId; DriverId; HUBId; VehicleId; FromContactLocationId; ToContactLocationId; CustomerId; BaseFareCalculationId
+    columns: CVOId AIC act 4 → H_Synced_CVOs (guaranteed, AND group 0); DistributorId AIC act 3 → H_Synced_Distributors (guaranteed, AND group 0); DriverId AIC act 7 → H_Synced_Drivers (guaranteed, AND group 0); HUBId AIC act 2 → H_Synced_HUBs (guaranteed, AND group 0); VehicleId AIC act 6 → H_Synced_VehicleProfile (guaranteed, AND group 0); ToContactLocationId parent → H_TransportContactLocations; FromContactLocationId parent → H_TransportContactLocations; CustomerId AIC act 5 → H_TransportCustomers (guaranteed, AND group 1); BaseFareCalculationId parent → H_TransportFareCalculations
+    layers: CallerAct:2 0 (HUBId); PromotedPlaymate:2 0 (HUBId); CallerAct:3 0 (DistributorId); PromotedPlaymate:3 0 (DistributorId); CallerAct:4 0 (CVOId); PromotedPlaymate:4 0 (CVOId); CallerAct:5 0 (CustomerId); PromotedPlaymate:5 0 (CustomerId); CallerAct:6 0 (VehicleId); PromotedPlaymate:6 0 (VehicleId); CallerAct:7 0 (DriverId); PromotedPlaymate:7 0 (DriverId); UnPromotedPlaymate:H_TransportCustomerContacts 2 (hops ToContactLocationId → H_TransportContactLocations.Id, FromContactLocationId → H_TransportContactLocations.Id)
+    tokens in: RelatedDown CVOId ← H_Synced_CVOs.Id (anchor); RelatedDown DistributorId ← H_Synced_Distributors.Id (anchor); RelatedDown DriverId ← H_Synced_Drivers.Id (anchor); RelatedDown HUBId ← H_Synced_HUBs.Id (anchor); RelatedDown VehicleId ← H_Synced_VehicleProfile.Id (anchor); RelatedDown ToContactLocationId ← H_TransportContactLocations.Id (anchor); RelatedDown FromContactLocationId ← H_TransportContactLocations.Id (anchor); RelatedDown CustomerId ← H_TransportCustomers.Id (anchor); RelatedDown BaseFareCalculationId ← H_TransportFareCalculations.Id (anchor); RelatedCross Id ← H_TransportReqRidePassengers.ReqRideId (anchor); RelatedUp Id ← H_TransportBatchItems.TransportReqRideId (row); RelatedUp Id ← H_TransportReqRideAddons.TransportReqRideId (row)
+    a read records: Id; CVOId; DistributorId; DriverId; HUBId; VehicleId; ToContactLocationId; FromContactLocationId; CustomerId; BaseFareCalculationId
   H_TransportTransactItems [transport-transact-items]: NAT, scoped
     columns: TransportBatchItemId parent → H_TransportBatchItems; TransportTransactId parent → H_TransportTransacts
     layers: CallerAct:2 2 (hops TransportBatchItemId → H_TransportBatchItems.Id); PromotedPlaymate:2 2 (hops TransportBatchItemId → H_TransportBatchItems.Id); CallerAct:3 2 (hops TransportBatchItemId → H_TransportBatchItems.Id, TransportTransactId → H_TransportTransacts.Id); PromotedPlaymate:3 2 (hops TransportBatchItemId → H_TransportBatchItems.Id, TransportTransactId → H_TransportTransacts.Id); CallerAct:4 1 (hops TransportTransactId → H_TransportTransacts.Id); PromotedPlaymate:4 1 (hops TransportTransactId → H_TransportTransacts.Id); CallerAct:5 2 (hops TransportBatchItemId → H_TransportBatchItems.Id); PromotedPlaymate:5 2 (hops TransportBatchItemId → H_TransportBatchItems.Id); CallerAct:6 1 (hops TransportTransactId → H_TransportTransacts.Id); PromotedPlaymate:6 1 (hops TransportTransactId → H_TransportTransacts.Id); CallerAct:7 1 (hops TransportTransactId → H_TransportTransacts.Id); PromotedPlaymate:7 1 (hops TransportTransactId → H_TransportTransacts.Id); UnPromotedPlaymate:H_TransportCustomerContacts 4 (hops TransportBatchItemId → H_TransportBatchItems.Id)
@@ -845,6 +845,7 @@ VIEWS (249)
   Vi_DPC_TransportTrackingDetail_OLD: rule
   Vi_DPC_UserEntityRoleDetail: rule
   Vi_DPC_UserInfoSummary: rule
+  Vi_SPC_ActionConfigBaseGlobalConfigs: unscoped
   Vi_SPC_BatchListSummary: rule
   Vi_SPC_BatchProfile: rule
   Vi_SPC_BatchReqDeliveries: rule
@@ -876,7 +877,6 @@ VIEWS (249)
   Vi_SPC_FareAuthorityListSummary: rule
   Vi_SPC_FareAuthorityProfile: rule
   Vi_SPC_GeoFenceBaseZoneGeofences: unscoped
-  Vi_SPC_GlobalConfigListSummary: unscoped
   Vi_SPC_HUBActorServices: rule
   Vi_SPC_PaymentAccountAccountHoldTransactions: rule
   Vi_SPC_PaymentAccountAccountTransactionDetails: rule

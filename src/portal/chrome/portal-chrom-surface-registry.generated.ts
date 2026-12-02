@@ -36,7 +36,7 @@ export const generatedPortalSurfaces: readonly PortalSurface[] = [
     "route": "/definitions/catalog/action-config-bases",
     "title": "Action Config Bases",
     "section": "definitions",
-    "surfaceKind": "compact-catalog",
+    "surfaceKind": "managed-list",
     "implementationStatus": "contract-only",
     "backendOwner": "core",
     "readModel": "H_CFG_ActionConfigBases"
@@ -62,16 +62,6 @@ export const generatedPortalSurfaces: readonly PortalSurface[] = [
     "readModel": "H_Features"
   },
   {
-    "id": "definitions.catalog.global-configs",
-    "route": "/definitions/catalog/global-configs",
-    "title": "Global Configs",
-    "section": "definitions",
-    "surfaceKind": "compact-catalog",
-    "implementationStatus": "contract-only",
-    "backendOwner": "core",
-    "readModel": "Vi_SPC_GlobalConfigListSummary"
-  },
-  {
     "id": "definitions.catalog.notification-template-settings",
     "route": "/definitions/catalog/notification-template-settings",
     "title": "Notification Template Settings",
@@ -80,6 +70,16 @@ export const generatedPortalSurfaces: readonly PortalSurface[] = [
     "implementationStatus": "contract-only",
     "backendOwner": "notification",
     "readModel": "H_NotificationTemplateSettings"
+  },
+  {
+    "id": "definitions.catalog.schedule",
+    "route": "/definitions/catalog/schedule",
+    "title": "Schedule",
+    "section": "definitions",
+    "surfaceKind": "managed-list",
+    "implementationStatus": "contract-only",
+    "backendOwner": "gd",
+    "readModel": "H_Schedule"
   },
   {
     "id": "definitions.catalog.service-bases",
@@ -239,6 +239,26 @@ export const generatedPortalSurfaces: readonly PortalSurface[] = [
     "implementationStatus": "contract-only",
     "backendOwner": "core",
     "readModel": "Vi_SPC_ScenarioListSummary"
+  },
+  {
+    "id": "system.aaa.table-audit-configs",
+    "route": "/system/aaa/table-audit-configs",
+    "title": "Table Audit Configs",
+    "section": "system",
+    "surfaceKind": "read-only-list",
+    "implementationStatus": "contract-only",
+    "backendOwner": "core",
+    "readModel": "H_AAA_TableAuditConfigs"
+  },
+  {
+    "id": "system.aaa.table-audits",
+    "route": "/system/aaa/table-audits",
+    "title": "Table Audits",
+    "section": "system",
+    "surfaceKind": "read-only-list",
+    "implementationStatus": "contract-only",
+    "backendOwner": "core",
+    "readModel": "H_AAA_TableAudits"
   },
   {
     "id": "system.fin.payment-accounts",

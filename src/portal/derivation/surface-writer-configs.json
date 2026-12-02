@@ -103,32 +103,6 @@
       "buttonId": "delete"
     }
   },
-  "definitions.catalog.global-configs": {
-    "new": {
-      "surfaceId": "definitions.catalog.global-configs",
-      "backend": "core",
-      "method": "POST",
-      "path": "/api/v5-m1/cfg.global-configs/Set",
-      "includeEntityId": true,
-      "buttonId": "new"
-    },
-    "manage": {
-      "surfaceId": "definitions.catalog.global-configs",
-      "backend": "core",
-      "method": "POST",
-      "path": "/api/v5-m1/cfg.global-configs/Set",
-      "includeEntityId": true,
-      "buttonId": "manage"
-    },
-    "delete": {
-      "surfaceId": "definitions.catalog.global-configs",
-      "backend": "core",
-      "method": "POST",
-      "path": "/api/v5-m1/cfg.global-configs/Set",
-      "includeEntityId": true,
-      "buttonId": "delete"
-    }
-  },
   "definitions.catalog.notification-template-settings": {
     "new": {
       "surfaceId": "definitions.catalog.notification-template-settings",

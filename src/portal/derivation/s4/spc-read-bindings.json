@@ -101,25 +101,6 @@
       "RecordDeleted"
     ]
   },
-  "definitions.catalog.global-configs": {
-    "kind": "list",
-    "backend": "core",
-    "dataSourceType": "view",
-    "dataSourceValue": "Vi_SPC_GlobalConfigListSummary",
-    "columns": [
-      "Id",
-      "ConfigBaseId",
-      "Value",
-      "IsOverridable",
-      "Signature",
-      "CreatedAt_UTC",
-      "CreatedBy",
-      "ModifiedAt_UTC",
-      "ModifiedBy",
-      "RecordDeleted",
-      "ConfigBaseCode"
-    ]
-  },
   "definitions.catalog.notification-template-settings": {
     "kind": "list",
     "backend": "ntf",
@@ -131,6 +112,23 @@
       "NotificationTemplateENUM",
       "NotificationPlatformENUM",
       "Settings",
+      "CreatedAt_UTC",
+      "CreatedBy",
+      "ModifiedAt_UTC",
+      "ModifiedBy",
+      "RecordDeleted"
+    ]
+  },
+  "definitions.catalog.schedule": {
+    "kind": "list",
+    "backend": "gd",
+    "dataSourceType": "table",
+    "dataSourceValue": "H_Schedule",
+    "columns": [
+      "Id",
+      "Title",
+      "Description",
+      "RecordKey",
       "CreatedAt_UTC",
       "CreatedBy",
       "ModifiedAt_UTC",
@@ -453,6 +451,40 @@
       "ModifiedBy",
       "RecordDeleted",
       "ClientEntityTitle"
+    ]
+  },
+  "system.aaa.table-audit-configs": {
+    "kind": "list",
+    "backend": "core",
+    "dataSourceType": "table",
+    "dataSourceValue": "H_AAA_TableAuditConfigs",
+    "columns": [
+      "Id",
+      "TableName",
+      "IsActive",
+      "IsIndividualManaged",
+      "Signature",
+      "CreatedAt_UTC",
+      "CreatedBy",
+      "ModifiedAt_UTC",
+      "ModifiedBy",
+      "RecordDeleted"
+    ]
+  },
+  "system.aaa.table-audits": {
+    "kind": "list",
+    "backend": "core",
+    "dataSourceType": "table",
+    "dataSourceValue": "H_AAA_TableAudits",
+    "columns": [
+      "Id",
+      "TableName",
+      "TableRowId",
+      "Actor",
+      "Action",
+      "PreviousData",
+      "CurrentData",
+      "CreatedAt_UTC"
     ]
   },
   "system.fin.payment-accounts": {
