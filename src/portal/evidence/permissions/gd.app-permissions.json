@@ -1,0 +1,4632 @@
+[
+ {
+  "id": 1051,
+  "title": "App.vehicle-appid/Register.LegalityBypass",
+  "raw": "App.200360001.LegalityBypass",
+  "scope": "App",
+  "resource": "200360001",
+  "action": "LegalityBypass",
+  "subjectKind": "api",
+  "deleted": false
+ },
+ {
+  "id": 807,
+  "title": "App.cvovehicles/Assign.LegalityBypass",
+  "raw": "App.200450001.LegalityBypass",
+  "scope": "App",
+  "resource": "200450001",
+  "action": "LegalityBypass",
+  "subjectKind": "api",
+  "deleted": false
+ },
+ {
+  "id": 805,
+  "title": "App.request/Submit.LegalityBypass",
+  "raw": "App.200470001.LegalityBypass",
+  "scope": "App",
+  "resource": "200470001",
+  "action": "LegalityBypass",
+  "subjectKind": "api",
+  "deleted": false
+ },
+ {
+  "id": 803,
+  "title": "App.request/Finalize.LegalityBypass",
+  "raw": "App.200480001.LegalityBypass",
+  "scope": "App",
+  "resource": "200480001",
+  "action": "LegalityBypass",
+  "subjectKind": "api",
+  "deleted": false
+ },
+ {
+  "id": 809,
+  "title": "App.request/ReconcileWallets.LegalityBypass",
+  "raw": "App.200490001.LegalityBypass",
+  "scope": "App",
+  "resource": "200490001",
+  "action": "LegalityBypass",
+  "subjectKind": "api",
+  "deleted": false
+ },
+ {
+  "id": 817,
+  "title": "App.request/Cancel.LegalityBypass",
+  "raw": "App.200500001.LegalityBypass",
+  "scope": "App",
+  "resource": "200500001",
+  "action": "LegalityBypass",
+  "subjectKind": "api",
+  "deleted": false
+ },
+ {
+  "id": 811,
+  "title": "App.actor-onboarding/AddPermit.LegalityBypass",
+  "raw": "App.200510001.LegalityBypass",
+  "scope": "App",
+  "resource": "200510001",
+  "action": "LegalityBypass",
+  "subjectKind": "api",
+  "deleted": false
+ },
+ {
+  "id": 813,
+  "title": "App.actor-onboarding/EntitySignup.LegalityBypass",
+  "raw": "App.200520001.LegalityBypass",
+  "scope": "App",
+  "resource": "200520001",
+  "action": "LegalityBypass",
+  "subjectKind": "api",
+  "deleted": false
+ },
+ {
+  "id": 815,
+  "title": "App.profile-contact-update/Verify.LegalityBypass",
+  "raw": "App.200530001.LegalityBypass",
+  "scope": "App",
+  "resource": "200530001",
+  "action": "LegalityBypass",
+  "subjectKind": "api",
+  "deleted": false
+ },
+ {
+  "id": 819,
+  "title": "App.status-check/Request.LegalityBypass",
+  "raw": "App.200540001.LegalityBypass",
+  "scope": "App",
+  "resource": "200540001",
+  "action": "LegalityBypass",
+  "subjectKind": "api",
+  "deleted": false
+ },
+ {
+  "id": 825,
+  "title": "App.identity-profile/Update.LegalityBypass",
+  "raw": "App.200550001.LegalityBypass",
+  "scope": "App",
+  "resource": "200550001",
+  "action": "LegalityBypass",
+  "subjectKind": "api",
+  "deleted": false
+ },
+ {
+  "id": 823,
+  "title": "App.actor-onboarding/signup.LegalityBypass",
+  "raw": "App.200560001.LegalityBypass",
+  "scope": "App",
+  "resource": "200560001",
+  "action": "LegalityBypass",
+  "subjectKind": "api",
+  "deleted": false
+ },
+ {
+  "id": 1041,
+  "title": "App.actor-onboarding/invite.LegalityBypass",
+  "raw": "App.200580001.LegalityBypass",
+  "scope": "App",
+  "resource": "200580001",
+  "action": "LegalityBypass",
+  "subjectKind": "api",
+  "deleted": false
+ },
+ {
+  "id": 1043,
+  "title": "App.actor-onboarding/verifyInvitation.LegalityBypass",
+  "raw": "App.200600001.LegalityBypass",
+  "scope": "App",
+  "resource": "200600001",
+  "action": "LegalityBypass",
+  "subjectKind": "api",
+  "deleted": false
+ },
+ {
+  "id": 827,
+  "title": "App.status-check/Permit.LegalityBypass",
+  "raw": "App.200630001.LegalityBypass",
+  "scope": "App",
+  "resource": "200630001",
+  "action": "LegalityBypass",
+  "subjectKind": "api",
+  "deleted": false
+ },
+ {
+  "id": 1049,
+  "title": "App.user-invite/create.LegalityBypass",
+  "raw": "App.200650001.LegalityBypass",
+  "scope": "App",
+  "resource": "200650001",
+  "action": "LegalityBypass",
+  "subjectKind": "api",
+  "deleted": false
+ },
+ {
+  "id": 843,
+  "title": "App.actor-onboarding/RemoveDraftedPermit.LegalityBypass",
+  "raw": "App.200710001.LegalityBypass",
+  "scope": "App",
+  "resource": "200710001",
+  "action": "LegalityBypass",
+  "subjectKind": "api",
+  "deleted": false
+ },
+ {
+  "id": 1045,
+  "title": "App.request/Remind.LegalityBypass",
+  "raw": "App.200730001.LegalityBypass",
+  "scope": "App",
+  "resource": "200730001",
+  "action": "LegalityBypass",
+  "subjectKind": "api",
+  "deleted": false
+ },
+ {
+  "id": 1047,
+  "title": "App.schedule-update/Submit.LegalityBypass",
+  "raw": "App.200740001.LegalityBypass",
+  "scope": "App",
+  "resource": "200740001",
+  "action": "LegalityBypass",
+  "subjectKind": "api",
+  "deleted": false
+ },
+ {
+  "id": 1039,
+  "title": "App.AaaActorPlaymates.Get",
+  "raw": "App.AaaActorPlaymates.Get",
+  "scope": "App",
+  "resource": "AaaActorPlaymates",
+  "action": "Get",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 829,
+  "title": "App.AaaActs.Create",
+  "raw": "App.AaaActs.Create",
+  "scope": "App",
+  "resource": "AaaActs",
+  "action": "Create",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 833,
+  "title": "App.AaaActs.Get",
+  "raw": "App.AaaActs.Get",
+  "scope": "App",
+  "resource": "AaaActs",
+  "action": "Get",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 839,
+  "title": "App.AaaActs.LegalityBypass",
+  "raw": "App.AaaActs.LegalityBypass",
+  "scope": "App",
+  "resource": "AaaActs",
+  "action": "LegalityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 837,
+  "title": "App.AaaActs.Set",
+  "raw": "App.AaaActs.Set",
+  "scope": "App",
+  "resource": "AaaActs",
+  "action": "Set",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 867,
+  "title": "App.AaaActs.SoftDelete",
+  "raw": "App.AaaActs.SoftDelete",
+  "scope": "App",
+  "resource": "AaaActs",
+  "action": "SoftDelete",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 869,
+  "title": "App.AaaActs.Undelete",
+  "raw": "App.AaaActs.Undelete",
+  "scope": "App",
+  "resource": "AaaActs",
+  "action": "Undelete",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 835,
+  "title": "App.AaaActs.Update",
+  "raw": "App.AaaActs.Update",
+  "scope": "App",
+  "resource": "AaaActs",
+  "action": "Update",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 841,
+  "title": "App.AaaActs.ValidityBypass",
+  "raw": "App.AaaActs.ValidityBypass",
+  "scope": "App",
+  "resource": "AaaActs",
+  "action": "ValidityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 9,
+  "title": "App.AaaAllowedActPermissions.Get",
+  "raw": "App.AaaAllowedActPermissions.Get",
+  "scope": "App",
+  "resource": "AaaAllowedActPermissions",
+  "action": "Get",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 497,
+  "title": "App.AaaAllowedActPermissions.LegalityBypass",
+  "raw": "App.AaaAllowedActPermissions.LegalityBypass",
+  "scope": "App",
+  "resource": "AaaAllowedActPermissions",
+  "action": "LegalityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 499,
+  "title": "App.AaaAllowedActPermissions.ValidityBypass",
+  "raw": "App.AaaAllowedActPermissions.ValidityBypass",
+  "scope": "App",
+  "resource": "AaaAllowedActPermissions",
+  "action": "ValidityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 11,
+  "title": "App.AaaAppClients.Create",
+  "raw": "App.AaaAppClients.Create",
+  "scope": "App",
+  "resource": "AaaAppClients",
+  "action": "Create",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 15,
+  "title": "App.AaaAppClients.Get",
+  "raw": "App.AaaAppClients.Get",
+  "scope": "App",
+  "resource": "AaaAppClients",
+  "action": "Get",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 501,
+  "title": "App.AaaAppClients.LegalityBypass",
+  "raw": "App.AaaAppClients.LegalityBypass",
+  "scope": "App",
+  "resource": "AaaAppClients",
+  "action": "LegalityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 871,
+  "title": "App.AaaAppClients.SoftDelete",
+  "raw": "App.AaaAppClients.SoftDelete",
+  "scope": "App",
+  "resource": "AaaAppClients",
+  "action": "SoftDelete",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 873,
+  "title": "App.AaaAppClients.Undelete",
+  "raw": "App.AaaAppClients.Undelete",
+  "scope": "App",
+  "resource": "AaaAppClients",
+  "action": "Undelete",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 17,
+  "title": "App.AaaAppClients.Update",
+  "raw": "App.AaaAppClients.Update",
+  "scope": "App",
+  "resource": "AaaAppClients",
+  "action": "Update",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 503,
+  "title": "App.AaaAppClients.ValidityBypass",
+  "raw": "App.AaaAppClients.ValidityBypass",
+  "scope": "App",
+  "resource": "AaaAppClients",
+  "action": "ValidityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 19,
+  "title": "App.AaaAppPermissionCheck.Get",
+  "raw": "App.AaaAppPermissionCheck.Get",
+  "scope": "App",
+  "resource": "AaaAppPermissionCheck",
+  "action": "Get",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 505,
+  "title": "App.AaaAppPermissionCheck.LegalityBypass",
+  "raw": "App.AaaAppPermissionCheck.LegalityBypass",
+  "scope": "App",
+  "resource": "AaaAppPermissionCheck",
+  "action": "LegalityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 507,
+  "title": "App.AaaAppPermissionCheck.ValidityBypass",
+  "raw": "App.AaaAppPermissionCheck.ValidityBypass",
+  "scope": "App",
+  "resource": "AaaAppPermissionCheck",
+  "action": "ValidityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 21,
+  "title": "App.AaaAppPermissions.Create",
+  "raw": "App.AaaAppPermissions.Create",
+  "scope": "App",
+  "resource": "AaaAppPermissions",
+  "action": "Create",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 25,
+  "title": "App.AaaAppPermissions.Get",
+  "raw": "App.AaaAppPermissions.Get",
+  "scope": "App",
+  "resource": "AaaAppPermissions",
+  "action": "Get",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 1117,
+  "title": "App.AaaAppPermissions.HardDelete",
+  "raw": "App.AaaAppPermissions.HardDelete",
+  "scope": "App",
+  "resource": "AaaAppPermissions",
+  "action": "HardDelete",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 509,
+  "title": "App.AaaAppPermissions.LegalityBypass",
+  "raw": "App.AaaAppPermissions.LegalityBypass",
+  "scope": "App",
+  "resource": "AaaAppPermissions",
+  "action": "LegalityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 875,
+  "title": "App.AaaAppPermissions.SoftDelete",
+  "raw": "App.AaaAppPermissions.SoftDelete",
+  "scope": "App",
+  "resource": "AaaAppPermissions",
+  "action": "SoftDelete",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 877,
+  "title": "App.AaaAppPermissions.Undelete",
+  "raw": "App.AaaAppPermissions.Undelete",
+  "scope": "App",
+  "resource": "AaaAppPermissions",
+  "action": "Undelete",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 27,
+  "title": "App.AaaAppPermissions.Update",
+  "raw": "App.AaaAppPermissions.Update",
+  "scope": "App",
+  "resource": "AaaAppPermissions",
+  "action": "Update",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 511,
+  "title": "App.AaaAppPermissions.ValidityBypass",
+  "raw": "App.AaaAppPermissions.ValidityBypass",
+  "scope": "App",
+  "resource": "AaaAppPermissions",
+  "action": "ValidityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 29,
+  "title": "App.AaaAppTypePermissions.Create",
+  "raw": "App.AaaAppTypePermissions.Create",
+  "scope": "App",
+  "resource": "AaaAppTypePermissions",
+  "action": "Create",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 33,
+  "title": "App.AaaAppTypePermissions.Get",
+  "raw": "App.AaaAppTypePermissions.Get",
+  "scope": "App",
+  "resource": "AaaAppTypePermissions",
+  "action": "Get",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 1119,
+  "title": "App.AaaAppTypePermissions.HardDelete",
+  "raw": "App.AaaAppTypePermissions.HardDelete",
+  "scope": "App",
+  "resource": "AaaAppTypePermissions",
+  "action": "HardDelete",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 513,
+  "title": "App.AaaAppTypePermissions.LegalityBypass",
+  "raw": "App.AaaAppTypePermissions.LegalityBypass",
+  "scope": "App",
+  "resource": "AaaAppTypePermissions",
+  "action": "LegalityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 879,
+  "title": "App.AaaAppTypePermissions.SoftDelete",
+  "raw": "App.AaaAppTypePermissions.SoftDelete",
+  "scope": "App",
+  "resource": "AaaAppTypePermissions",
+  "action": "SoftDelete",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 881,
+  "title": "App.AaaAppTypePermissions.Undelete",
+  "raw": "App.AaaAppTypePermissions.Undelete",
+  "scope": "App",
+  "resource": "AaaAppTypePermissions",
+  "action": "Undelete",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 35,
+  "title": "App.AaaAppTypePermissions.Update",
+  "raw": "App.AaaAppTypePermissions.Update",
+  "scope": "App",
+  "resource": "AaaAppTypePermissions",
+  "action": "Update",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 515,
+  "title": "App.AaaAppTypePermissions.ValidityBypass",
+  "raw": "App.AaaAppTypePermissions.ValidityBypass",
+  "scope": "App",
+  "resource": "AaaAppTypePermissions",
+  "action": "ValidityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 37,
+  "title": "App.AaaAppTypes.Create",
+  "raw": "App.AaaAppTypes.Create",
+  "scope": "App",
+  "resource": "AaaAppTypes",
+  "action": "Create",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 41,
+  "title": "App.AaaAppTypes.Get",
+  "raw": "App.AaaAppTypes.Get",
+  "scope": "App",
+  "resource": "AaaAppTypes",
+  "action": "Get",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 517,
+  "title": "App.AaaAppTypes.LegalityBypass",
+  "raw": "App.AaaAppTypes.LegalityBypass",
+  "scope": "App",
+  "resource": "AaaAppTypes",
+  "action": "LegalityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 883,
+  "title": "App.AaaAppTypes.SoftDelete",
+  "raw": "App.AaaAppTypes.SoftDelete",
+  "scope": "App",
+  "resource": "AaaAppTypes",
+  "action": "SoftDelete",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 885,
+  "title": "App.AaaAppTypes.Undelete",
+  "raw": "App.AaaAppTypes.Undelete",
+  "scope": "App",
+  "resource": "AaaAppTypes",
+  "action": "Undelete",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 43,
+  "title": "App.AaaAppTypes.Update",
+  "raw": "App.AaaAppTypes.Update",
+  "scope": "App",
+  "resource": "AaaAppTypes",
+  "action": "Update",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 519,
+  "title": "App.AaaAppTypes.ValidityBypass",
+  "raw": "App.AaaAppTypes.ValidityBypass",
+  "scope": "App",
+  "resource": "AaaAppTypes",
+  "action": "ValidityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 45,
+  "title": "App.AaaEntityProfile.Create",
+  "raw": "App.AaaEntityProfile.Create",
+  "scope": "App",
+  "resource": "AaaEntityProfile",
+  "action": "Create",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 49,
+  "title": "App.AaaEntityProfile.Get",
+  "raw": "App.AaaEntityProfile.Get",
+  "scope": "App",
+  "resource": "AaaEntityProfile",
+  "action": "Get",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 521,
+  "title": "App.AaaEntityProfile.LegalityBypass",
+  "raw": "App.AaaEntityProfile.LegalityBypass",
+  "scope": "App",
+  "resource": "AaaEntityProfile",
+  "action": "LegalityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 887,
+  "title": "App.AaaEntityProfile.SoftDelete",
+  "raw": "App.AaaEntityProfile.SoftDelete",
+  "scope": "App",
+  "resource": "AaaEntityProfile",
+  "action": "SoftDelete",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 889,
+  "title": "App.AaaEntityProfile.Undelete",
+  "raw": "App.AaaEntityProfile.Undelete",
+  "scope": "App",
+  "resource": "AaaEntityProfile",
+  "action": "Undelete",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 51,
+  "title": "App.AaaEntityProfile.Update",
+  "raw": "App.AaaEntityProfile.Update",
+  "scope": "App",
+  "resource": "AaaEntityProfile",
+  "action": "Update",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 523,
+  "title": "App.AaaEntityProfile.ValidityBypass",
+  "raw": "App.AaaEntityProfile.ValidityBypass",
+  "scope": "App",
+  "resource": "AaaEntityProfile",
+  "action": "ValidityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 53,
+  "title": "App.AaaEntityRolePermissions.Create",
+  "raw": "App.AaaEntityRolePermissions.Create",
+  "scope": "App",
+  "resource": "AaaEntityRolePermissions",
+  "action": "Create",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 57,
+  "title": "App.AaaEntityRolePermissions.Get",
+  "raw": "App.AaaEntityRolePermissions.Get",
+  "scope": "App",
+  "resource": "AaaEntityRolePermissions",
+  "action": "Get",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 1121,
+  "title": "App.AaaEntityRolePermissions.HardDelete",
+  "raw": "App.AaaEntityRolePermissions.HardDelete",
+  "scope": "App",
+  "resource": "AaaEntityRolePermissions",
+  "action": "HardDelete",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 525,
+  "title": "App.AaaEntityRolePermissions.LegalityBypass",
+  "raw": "App.AaaEntityRolePermissions.LegalityBypass",
+  "scope": "App",
+  "resource": "AaaEntityRolePermissions",
+  "action": "LegalityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 891,
+  "title": "App.AaaEntityRolePermissions.SoftDelete",
+  "raw": "App.AaaEntityRolePermissions.SoftDelete",
+  "scope": "App",
+  "resource": "AaaEntityRolePermissions",
+  "action": "SoftDelete",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 893,
+  "title": "App.AaaEntityRolePermissions.Undelete",
+  "raw": "App.AaaEntityRolePermissions.Undelete",
+  "scope": "App",
+  "resource": "AaaEntityRolePermissions",
+  "action": "Undelete",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 59,
+  "title": "App.AaaEntityRolePermissions.Update",
+  "raw": "App.AaaEntityRolePermissions.Update",
+  "scope": "App",
+  "resource": "AaaEntityRolePermissions",
+  "action": "Update",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 527,
+  "title": "App.AaaEntityRolePermissions.ValidityBypass",
+  "raw": "App.AaaEntityRolePermissions.ValidityBypass",
+  "scope": "App",
+  "resource": "AaaEntityRolePermissions",
+  "action": "ValidityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 61,
+  "title": "App.AaaEntityRoles.Create",
+  "raw": "App.AaaEntityRoles.Create",
+  "scope": "App",
+  "resource": "AaaEntityRoles",
+  "action": "Create",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 65,
+  "title": "App.AaaEntityRoles.Get",
+  "raw": "App.AaaEntityRoles.Get",
+  "scope": "App",
+  "resource": "AaaEntityRoles",
+  "action": "Get",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 529,
+  "title": "App.AaaEntityRoles.LegalityBypass",
+  "raw": "App.AaaEntityRoles.LegalityBypass",
+  "scope": "App",
+  "resource": "AaaEntityRoles",
+  "action": "LegalityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 895,
+  "title": "App.AaaEntityRoles.SoftDelete",
+  "raw": "App.AaaEntityRoles.SoftDelete",
+  "scope": "App",
+  "resource": "AaaEntityRoles",
+  "action": "SoftDelete",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 897,
+  "title": "App.AaaEntityRoles.Undelete",
+  "raw": "App.AaaEntityRoles.Undelete",
+  "scope": "App",
+  "resource": "AaaEntityRoles",
+  "action": "Undelete",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 67,
+  "title": "App.AaaEntityRoles.Update",
+  "raw": "App.AaaEntityRoles.Update",
+  "scope": "App",
+  "resource": "AaaEntityRoles",
+  "action": "Update",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 531,
+  "title": "App.AaaEntityRoles.ValidityBypass",
+  "raw": "App.AaaEntityRoles.ValidityBypass",
+  "scope": "App",
+  "resource": "AaaEntityRoles",
+  "action": "ValidityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 69,
+  "title": "App.AaaEntityScenarios.Create",
+  "raw": "App.AaaEntityScenarios.Create",
+  "scope": "App",
+  "resource": "AaaEntityScenarios",
+  "action": "Create",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 73,
+  "title": "App.AaaEntityScenarios.Get",
+  "raw": "App.AaaEntityScenarios.Get",
+  "scope": "App",
+  "resource": "AaaEntityScenarios",
+  "action": "Get",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 533,
+  "title": "App.AaaEntityScenarios.LegalityBypass",
+  "raw": "App.AaaEntityScenarios.LegalityBypass",
+  "scope": "App",
+  "resource": "AaaEntityScenarios",
+  "action": "LegalityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 899,
+  "title": "App.AaaEntityScenarios.SoftDelete",
+  "raw": "App.AaaEntityScenarios.SoftDelete",
+  "scope": "App",
+  "resource": "AaaEntityScenarios",
+  "action": "SoftDelete",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 495,
+  "title": "App.AaaEntityScenarios.Subscribe",
+  "raw": "App.AaaEntityScenarios.Subscribe",
+  "scope": "App",
+  "resource": "AaaEntityScenarios",
+  "action": "Subscribe",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 901,
+  "title": "App.AaaEntityScenarios.Undelete",
+  "raw": "App.AaaEntityScenarios.Undelete",
+  "scope": "App",
+  "resource": "AaaEntityScenarios",
+  "action": "Undelete",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 75,
+  "title": "App.AaaEntityScenarios.Update",
+  "raw": "App.AaaEntityScenarios.Update",
+  "scope": "App",
+  "resource": "AaaEntityScenarios",
+  "action": "Update",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 535,
+  "title": "App.AaaEntityScenarios.ValidityBypass",
+  "raw": "App.AaaEntityScenarios.ValidityBypass",
+  "scope": "App",
+  "resource": "AaaEntityScenarios",
+  "action": "ValidityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 1053,
+  "title": "App.AaaIdentifiedUserProfile.Get",
+  "raw": "App.AaaIdentifiedUserProfile.Get",
+  "scope": "App",
+  "resource": "AaaIdentifiedUserProfile",
+  "action": "Get",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 1055,
+  "title": "App.AaaIdentifiedUserProfile.LegalityBypass",
+  "raw": "App.AaaIdentifiedUserProfile.LegalityBypass",
+  "scope": "App",
+  "resource": "AaaIdentifiedUserProfile",
+  "action": "LegalityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 1057,
+  "title": "App.AaaIdentifiedUserProfile.ValidityBypass",
+  "raw": "App.AaaIdentifiedUserProfile.ValidityBypass",
+  "scope": "App",
+  "resource": "AaaIdentifiedUserProfile",
+  "action": "ValidityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 77,
+  "title": "App.AaaPermissions.Create",
+  "raw": "App.AaaPermissions.Create",
+  "scope": "App",
+  "resource": "AaaPermissions",
+  "action": "Create",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 81,
+  "title": "App.AaaPermissions.Get",
+  "raw": "App.AaaPermissions.Get",
+  "scope": "App",
+  "resource": "AaaPermissions",
+  "action": "Get",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 1123,
+  "title": "App.AaaPermissions.HardDelete",
+  "raw": "App.AaaPermissions.HardDelete",
+  "scope": "App",
+  "resource": "AaaPermissions",
+  "action": "HardDelete",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 537,
+  "title": "App.AaaPermissions.LegalityBypass",
+  "raw": "App.AaaPermissions.LegalityBypass",
+  "scope": "App",
+  "resource": "AaaPermissions",
+  "action": "LegalityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 903,
+  "title": "App.AaaPermissions.SoftDelete",
+  "raw": "App.AaaPermissions.SoftDelete",
+  "scope": "App",
+  "resource": "AaaPermissions",
+  "action": "SoftDelete",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 905,
+  "title": "App.AaaPermissions.Undelete",
+  "raw": "App.AaaPermissions.Undelete",
+  "scope": "App",
+  "resource": "AaaPermissions",
+  "action": "Undelete",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 83,
+  "title": "App.AaaPermissions.Update",
+  "raw": "App.AaaPermissions.Update",
+  "scope": "App",
+  "resource": "AaaPermissions",
+  "action": "Update",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 539,
+  "title": "App.AaaPermissions.ValidityBypass",
+  "raw": "App.AaaPermissions.ValidityBypass",
+  "scope": "App",
+  "resource": "AaaPermissions",
+  "action": "ValidityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 435,
+  "title": "App.AaaRestrictedUserInfo.Create",
+  "raw": "App.AaaRestrictedUserInfo.Create",
+  "scope": "App",
+  "resource": "AaaRestrictedUserInfo",
+  "action": "Create",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 85,
+  "title": "App.AaaRestrictedUserInfo.Get",
+  "raw": "App.AaaRestrictedUserInfo.Get",
+  "scope": "App",
+  "resource": "AaaRestrictedUserInfo",
+  "action": "Get",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 541,
+  "title": "App.AaaRestrictedUserInfo.LegalityBypass",
+  "raw": "App.AaaRestrictedUserInfo.LegalityBypass",
+  "scope": "App",
+  "resource": "AaaRestrictedUserInfo",
+  "action": "LegalityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 765,
+  "title": "App.AaaRestrictedUserInfo.Update",
+  "raw": "App.AaaRestrictedUserInfo.Update",
+  "scope": "App",
+  "resource": "AaaRestrictedUserInfo",
+  "action": "Update",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 543,
+  "title": "App.AaaRestrictedUserInfo.ValidityBypass",
+  "raw": "App.AaaRestrictedUserInfo.ValidityBypass",
+  "scope": "App",
+  "resource": "AaaRestrictedUserInfo",
+  "action": "ValidityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 87,
+  "title": "App.AaaScenarioDataMap.Create",
+  "raw": "App.AaaScenarioDataMap.Create",
+  "scope": "App",
+  "resource": "AaaScenarioDataMap",
+  "action": "Create",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 91,
+  "title": "App.AaaScenarioDataMap.Get",
+  "raw": "App.AaaScenarioDataMap.Get",
+  "scope": "App",
+  "resource": "AaaScenarioDataMap",
+  "action": "Get",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 545,
+  "title": "App.AaaScenarioDataMap.LegalityBypass",
+  "raw": "App.AaaScenarioDataMap.LegalityBypass",
+  "scope": "App",
+  "resource": "AaaScenarioDataMap",
+  "action": "LegalityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 907,
+  "title": "App.AaaScenarioDataMap.SoftDelete",
+  "raw": "App.AaaScenarioDataMap.SoftDelete",
+  "scope": "App",
+  "resource": "AaaScenarioDataMap",
+  "action": "SoftDelete",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 909,
+  "title": "App.AaaScenarioDataMap.Undelete",
+  "raw": "App.AaaScenarioDataMap.Undelete",
+  "scope": "App",
+  "resource": "AaaScenarioDataMap",
+  "action": "Undelete",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 93,
+  "title": "App.AaaScenarioDataMap.Update",
+  "raw": "App.AaaScenarioDataMap.Update",
+  "scope": "App",
+  "resource": "AaaScenarioDataMap",
+  "action": "Update",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 547,
+  "title": "App.AaaScenarioDataMap.ValidityBypass",
+  "raw": "App.AaaScenarioDataMap.ValidityBypass",
+  "scope": "App",
+  "resource": "AaaScenarioDataMap",
+  "action": "ValidityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 95,
+  "title": "App.AaaScenarioDetails.Get",
+  "raw": "App.AaaScenarioDetails.Get",
+  "scope": "App",
+  "resource": "AaaScenarioDetails",
+  "action": "Get",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 549,
+  "title": "App.AaaScenarioDetails.LegalityBypass",
+  "raw": "App.AaaScenarioDetails.LegalityBypass",
+  "scope": "App",
+  "resource": "AaaScenarioDetails",
+  "action": "LegalityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 551,
+  "title": "App.AaaScenarioDetails.ValidityBypass",
+  "raw": "App.AaaScenarioDetails.ValidityBypass",
+  "scope": "App",
+  "resource": "AaaScenarioDetails",
+  "action": "ValidityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 97,
+  "title": "App.AaaScenarios.Create",
+  "raw": "App.AaaScenarios.Create",
+  "scope": "App",
+  "resource": "AaaScenarios",
+  "action": "Create",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 491,
+  "title": "App.AaaScenarios.CreateFull",
+  "raw": "App.AaaScenarios.CreateFull",
+  "scope": "App",
+  "resource": "AaaScenarios",
+  "action": "CreateFull",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 101,
+  "title": "App.AaaScenarios.Get",
+  "raw": "App.AaaScenarios.Get",
+  "scope": "App",
+  "resource": "AaaScenarios",
+  "action": "Get",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 553,
+  "title": "App.AaaScenarios.LegalityBypass",
+  "raw": "App.AaaScenarios.LegalityBypass",
+  "scope": "App",
+  "resource": "AaaScenarios",
+  "action": "LegalityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 493,
+  "title": "App.AaaScenarios.Onboard",
+  "raw": "App.AaaScenarios.Onboard",
+  "scope": "App",
+  "resource": "AaaScenarios",
+  "action": "Onboard",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 911,
+  "title": "App.AaaScenarios.SoftDelete",
+  "raw": "App.AaaScenarios.SoftDelete",
+  "scope": "App",
+  "resource": "AaaScenarios",
+  "action": "SoftDelete",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 913,
+  "title": "App.AaaScenarios.Undelete",
+  "raw": "App.AaaScenarios.Undelete",
+  "scope": "App",
+  "resource": "AaaScenarios",
+  "action": "Undelete",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 103,
+  "title": "App.AaaScenarios.Update",
+  "raw": "App.AaaScenarios.Update",
+  "scope": "App",
+  "resource": "AaaScenarios",
+  "action": "Update",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 555,
+  "title": "App.AaaScenarios.ValidityBypass",
+  "raw": "App.AaaScenarios.ValidityBypass",
+  "scope": "App",
+  "resource": "AaaScenarios",
+  "action": "ValidityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 105,
+  "title": "App.AaaTableAuditConfigs.Create",
+  "raw": "App.AaaTableAuditConfigs.Create",
+  "scope": "App",
+  "resource": "AaaTableAuditConfigs",
+  "action": "Create",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 109,
+  "title": "App.AaaTableAuditConfigs.Get",
+  "raw": "App.AaaTableAuditConfigs.Get",
+  "scope": "App",
+  "resource": "AaaTableAuditConfigs",
+  "action": "Get",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 557,
+  "title": "App.AaaTableAuditConfigs.LegalityBypass",
+  "raw": "App.AaaTableAuditConfigs.LegalityBypass",
+  "scope": "App",
+  "resource": "AaaTableAuditConfigs",
+  "action": "LegalityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 915,
+  "title": "App.AaaTableAuditConfigs.SoftDelete",
+  "raw": "App.AaaTableAuditConfigs.SoftDelete",
+  "scope": "App",
+  "resource": "AaaTableAuditConfigs",
+  "action": "SoftDelete",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 917,
+  "title": "App.AaaTableAuditConfigs.Undelete",
+  "raw": "App.AaaTableAuditConfigs.Undelete",
+  "scope": "App",
+  "resource": "AaaTableAuditConfigs",
+  "action": "Undelete",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 111,
+  "title": "App.AaaTableAuditConfigs.Update",
+  "raw": "App.AaaTableAuditConfigs.Update",
+  "scope": "App",
+  "resource": "AaaTableAuditConfigs",
+  "action": "Update",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 559,
+  "title": "App.AaaTableAuditConfigs.ValidityBypass",
+  "raw": "App.AaaTableAuditConfigs.ValidityBypass",
+  "scope": "App",
+  "resource": "AaaTableAuditConfigs",
+  "action": "ValidityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 113,
+  "title": "App.AaaTableAudits.Create",
+  "raw": "App.AaaTableAudits.Create",
+  "scope": "App",
+  "resource": "AaaTableAudits",
+  "action": "Create",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 117,
+  "title": "App.AaaTableAudits.Get",
+  "raw": "App.AaaTableAudits.Get",
+  "scope": "App",
+  "resource": "AaaTableAudits",
+  "action": "Get",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 561,
+  "title": "App.AaaTableAudits.LegalityBypass",
+  "raw": "App.AaaTableAudits.LegalityBypass",
+  "scope": "App",
+  "resource": "AaaTableAudits",
+  "action": "LegalityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 119,
+  "title": "App.AaaTableAudits.Update",
+  "raw": "App.AaaTableAudits.Update",
+  "scope": "App",
+  "resource": "AaaTableAudits",
+  "action": "Update",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 563,
+  "title": "App.AaaTableAudits.ValidityBypass",
+  "raw": "App.AaaTableAudits.ValidityBypass",
+  "scope": "App",
+  "resource": "AaaTableAudits",
+  "action": "ValidityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 437,
+  "title": "App.AaaUserAppSettings.Create",
+  "raw": "App.AaaUserAppSettings.Create",
+  "scope": "App",
+  "resource": "AaaUserAppSettings",
+  "action": "Create",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 441,
+  "title": "App.AaaUserAppSettings.Get",
+  "raw": "App.AaaUserAppSettings.Get",
+  "scope": "App",
+  "resource": "AaaUserAppSettings",
+  "action": "Get",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 565,
+  "title": "App.AaaUserAppSettings.LegalityBypass",
+  "raw": "App.AaaUserAppSettings.LegalityBypass",
+  "scope": "App",
+  "resource": "AaaUserAppSettings",
+  "action": "LegalityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 919,
+  "title": "App.AaaUserAppSettings.SoftDelete",
+  "raw": "App.AaaUserAppSettings.SoftDelete",
+  "scope": "App",
+  "resource": "AaaUserAppSettings",
+  "action": "SoftDelete",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 921,
+  "title": "App.AaaUserAppSettings.Undelete",
+  "raw": "App.AaaUserAppSettings.Undelete",
+  "scope": "App",
+  "resource": "AaaUserAppSettings",
+  "action": "Undelete",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 443,
+  "title": "App.AaaUserAppSettings.Update",
+  "raw": "App.AaaUserAppSettings.Update",
+  "scope": "App",
+  "resource": "AaaUserAppSettings",
+  "action": "Update",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 567,
+  "title": "App.AaaUserAppSettings.ValidityBypass",
+  "raw": "App.AaaUserAppSettings.ValidityBypass",
+  "scope": "App",
+  "resource": "AaaUserAppSettings",
+  "action": "ValidityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 121,
+  "title": "App.AaaUserEntityProfileCheck.Get",
+  "raw": "App.AaaUserEntityProfileCheck.Get",
+  "scope": "App",
+  "resource": "AaaUserEntityProfileCheck",
+  "action": "Get",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 569,
+  "title": "App.AaaUserEntityProfileCheck.LegalityBypass",
+  "raw": "App.AaaUserEntityProfileCheck.LegalityBypass",
+  "scope": "App",
+  "resource": "AaaUserEntityProfileCheck",
+  "action": "LegalityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 571,
+  "title": "App.AaaUserEntityProfileCheck.ValidityBypass",
+  "raw": "App.AaaUserEntityProfileCheck.ValidityBypass",
+  "scope": "App",
+  "resource": "AaaUserEntityProfileCheck",
+  "action": "ValidityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 123,
+  "title": "App.AaaUserEntityRoleCheck.Get",
+  "raw": "App.AaaUserEntityRoleCheck.Get",
+  "scope": "App",
+  "resource": "AaaUserEntityRoleCheck",
+  "action": "Get",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 573,
+  "title": "App.AaaUserEntityRoleCheck.LegalityBypass",
+  "raw": "App.AaaUserEntityRoleCheck.LegalityBypass",
+  "scope": "App",
+  "resource": "AaaUserEntityRoleCheck",
+  "action": "LegalityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 575,
+  "title": "App.AaaUserEntityRoleCheck.ValidityBypass",
+  "raw": "App.AaaUserEntityRoleCheck.ValidityBypass",
+  "scope": "App",
+  "resource": "AaaUserEntityRoleCheck",
+  "action": "ValidityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 125,
+  "title": "App.AaaUserEntityRoles.Create",
+  "raw": "App.AaaUserEntityRoles.Create",
+  "scope": "App",
+  "resource": "AaaUserEntityRoles",
+  "action": "Create",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 129,
+  "title": "App.AaaUserEntityRoles.Get",
+  "raw": "App.AaaUserEntityRoles.Get",
+  "scope": "App",
+  "resource": "AaaUserEntityRoles",
+  "action": "Get",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 577,
+  "title": "App.AaaUserEntityRoles.LegalityBypass",
+  "raw": "App.AaaUserEntityRoles.LegalityBypass",
+  "scope": "App",
+  "resource": "AaaUserEntityRoles",
+  "action": "LegalityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 923,
+  "title": "App.AaaUserEntityRoles.SoftDelete",
+  "raw": "App.AaaUserEntityRoles.SoftDelete",
+  "scope": "App",
+  "resource": "AaaUserEntityRoles",
+  "action": "SoftDelete",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 925,
+  "title": "App.AaaUserEntityRoles.Undelete",
+  "raw": "App.AaaUserEntityRoles.Undelete",
+  "scope": "App",
+  "resource": "AaaUserEntityRoles",
+  "action": "Undelete",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 131,
+  "title": "App.AaaUserEntityRoles.Update",
+  "raw": "App.AaaUserEntityRoles.Update",
+  "scope": "App",
+  "resource": "AaaUserEntityRoles",
+  "action": "Update",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 579,
+  "title": "App.AaaUserEntityRoles.ValidityBypass",
+  "raw": "App.AaaUserEntityRoles.ValidityBypass",
+  "scope": "App",
+  "resource": "AaaUserEntityRoles",
+  "action": "ValidityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 3,
+  "title": "App.AaaUserInfo.Create",
+  "raw": "App.AaaUserInfo.Create",
+  "scope": "App",
+  "resource": "AaaUserInfo",
+  "action": "Create",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 133,
+  "title": "App.AaaUserInfo.Get",
+  "raw": "App.AaaUserInfo.Get",
+  "scope": "App",
+  "resource": "AaaUserInfo",
+  "action": "Get",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 581,
+  "title": "App.AaaUserInfo.LegalityBypass",
+  "raw": "App.AaaUserInfo.LegalityBypass",
+  "scope": "App",
+  "resource": "AaaUserInfo",
+  "action": "LegalityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 431,
+  "title": "App.AaaUserInfo.OverrideGUId",
+  "raw": "App.AaaUserInfo.OverrideGUId",
+  "scope": "App",
+  "resource": "AaaUserInfo",
+  "action": "OverrideGUId",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 927,
+  "title": "App.AaaUserInfo.SoftDelete",
+  "raw": "App.AaaUserInfo.SoftDelete",
+  "scope": "App",
+  "resource": "AaaUserInfo",
+  "action": "SoftDelete",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 929,
+  "title": "App.AaaUserInfo.Undelete",
+  "raw": "App.AaaUserInfo.Undelete",
+  "scope": "App",
+  "resource": "AaaUserInfo",
+  "action": "Undelete",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 5,
+  "title": "App.AaaUserInfo.Update",
+  "raw": "App.AaaUserInfo.Update",
+  "scope": "App",
+  "resource": "AaaUserInfo",
+  "action": "Update",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 583,
+  "title": "App.AaaUserInfo.ValidityBypass",
+  "raw": "App.AaaUserInfo.ValidityBypass",
+  "scope": "App",
+  "resource": "AaaUserInfo",
+  "action": "ValidityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 135,
+  "title": "App.AaaUserPermissionCheck.Get",
+  "raw": "App.AaaUserPermissionCheck.Get",
+  "scope": "App",
+  "resource": "AaaUserPermissionCheck",
+  "action": "Get",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 585,
+  "title": "App.AaaUserPermissionCheck.LegalityBypass",
+  "raw": "App.AaaUserPermissionCheck.LegalityBypass",
+  "scope": "App",
+  "resource": "AaaUserPermissionCheck",
+  "action": "LegalityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 587,
+  "title": "App.AaaUserPermissionCheck.ValidityBypass",
+  "raw": "App.AaaUserPermissionCheck.ValidityBypass",
+  "scope": "App",
+  "resource": "AaaUserPermissionCheck",
+  "action": "ValidityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 137,
+  "title": "App.AaaUserProfile.Create",
+  "raw": "App.AaaUserProfile.Create",
+  "scope": "App",
+  "resource": "AaaUserProfile",
+  "action": "Create",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 141,
+  "title": "App.AaaUserProfile.Get",
+  "raw": "App.AaaUserProfile.Get",
+  "scope": "App",
+  "resource": "AaaUserProfile",
+  "action": "Get",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 589,
+  "title": "App.AaaUserProfile.LegalityBypass",
+  "raw": "App.AaaUserProfile.LegalityBypass",
+  "scope": "App",
+  "resource": "AaaUserProfile",
+  "action": "LegalityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 931,
+  "title": "App.AaaUserProfile.SoftDelete",
+  "raw": "App.AaaUserProfile.SoftDelete",
+  "scope": "App",
+  "resource": "AaaUserProfile",
+  "action": "SoftDelete",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 933,
+  "title": "App.AaaUserProfile.Undelete",
+  "raw": "App.AaaUserProfile.Undelete",
+  "scope": "App",
+  "resource": "AaaUserProfile",
+  "action": "Undelete",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 143,
+  "title": "App.AaaUserProfile.Update",
+  "raw": "App.AaaUserProfile.Update",
+  "scope": "App",
+  "resource": "AaaUserProfile",
+  "action": "Update",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 591,
+  "title": "App.AaaUserProfile.ValidityBypass",
+  "raw": "App.AaaUserProfile.ValidityBypass",
+  "scope": "App",
+  "resource": "AaaUserProfile",
+  "action": "ValidityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 145,
+  "title": "App.AppConfigs.Create",
+  "raw": "App.AppConfigs.Create",
+  "scope": "App",
+  "resource": "AppConfigs",
+  "action": "Create",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 149,
+  "title": "App.AppConfigs.Get",
+  "raw": "App.AppConfigs.Get",
+  "scope": "App",
+  "resource": "AppConfigs",
+  "action": "Get",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 593,
+  "title": "App.AppConfigs.LegalityBypass",
+  "raw": "App.AppConfigs.LegalityBypass",
+  "scope": "App",
+  "resource": "AppConfigs",
+  "action": "LegalityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 935,
+  "title": "App.AppConfigs.SoftDelete",
+  "raw": "App.AppConfigs.SoftDelete",
+  "scope": "App",
+  "resource": "AppConfigs",
+  "action": "SoftDelete",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 937,
+  "title": "App.AppConfigs.Undelete",
+  "raw": "App.AppConfigs.Undelete",
+  "scope": "App",
+  "resource": "AppConfigs",
+  "action": "Undelete",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 151,
+  "title": "App.AppConfigs.Update",
+  "raw": "App.AppConfigs.Update",
+  "scope": "App",
+  "resource": "AppConfigs",
+  "action": "Update",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 595,
+  "title": "App.AppConfigs.ValidityBypass",
+  "raw": "App.AppConfigs.ValidityBypass",
+  "scope": "App",
+  "resource": "AppConfigs",
+  "action": "ValidityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 153,
+  "title": "App.CfgActionConfigBases.Create",
+  "raw": "App.CfgActionConfigBases.Create",
+  "scope": "App",
+  "resource": "CfgActionConfigBases",
+  "action": "Create",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 157,
+  "title": "App.CfgActionConfigBases.Get",
+  "raw": "App.CfgActionConfigBases.Get",
+  "scope": "App",
+  "resource": "CfgActionConfigBases",
+  "action": "Get",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 597,
+  "title": "App.CfgActionConfigBases.LegalityBypass",
+  "raw": "App.CfgActionConfigBases.LegalityBypass",
+  "scope": "App",
+  "resource": "CfgActionConfigBases",
+  "action": "LegalityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 939,
+  "title": "App.CfgActionConfigBases.SoftDelete",
+  "raw": "App.CfgActionConfigBases.SoftDelete",
+  "scope": "App",
+  "resource": "CfgActionConfigBases",
+  "action": "SoftDelete",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 941,
+  "title": "App.CfgActionConfigBases.Undelete",
+  "raw": "App.CfgActionConfigBases.Undelete",
+  "scope": "App",
+  "resource": "CfgActionConfigBases",
+  "action": "Undelete",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 159,
+  "title": "App.CfgActionConfigBases.Update",
+  "raw": "App.CfgActionConfigBases.Update",
+  "scope": "App",
+  "resource": "CfgActionConfigBases",
+  "action": "Update",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 599,
+  "title": "App.CfgActionConfigBases.ValidityBypass",
+  "raw": "App.CfgActionConfigBases.ValidityBypass",
+  "scope": "App",
+  "resource": "CfgActionConfigBases",
+  "action": "ValidityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 445,
+  "title": "App.CfgActorConfigs.Create",
+  "raw": "App.CfgActorConfigs.Create",
+  "scope": "App",
+  "resource": "CfgActorConfigs",
+  "action": "Create",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 449,
+  "title": "App.CfgActorConfigs.Get",
+  "raw": "App.CfgActorConfigs.Get",
+  "scope": "App",
+  "resource": "CfgActorConfigs",
+  "action": "Get",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 601,
+  "title": "App.CfgActorConfigs.LegalityBypass",
+  "raw": "App.CfgActorConfigs.LegalityBypass",
+  "scope": "App",
+  "resource": "CfgActorConfigs",
+  "action": "LegalityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 943,
+  "title": "App.CfgActorConfigs.SoftDelete",
+  "raw": "App.CfgActorConfigs.SoftDelete",
+  "scope": "App",
+  "resource": "CfgActorConfigs",
+  "action": "SoftDelete",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 945,
+  "title": "App.CfgActorConfigs.Undelete",
+  "raw": "App.CfgActorConfigs.Undelete",
+  "scope": "App",
+  "resource": "CfgActorConfigs",
+  "action": "Undelete",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 451,
+  "title": "App.CfgActorConfigs.Update",
+  "raw": "App.CfgActorConfigs.Update",
+  "scope": "App",
+  "resource": "CfgActorConfigs",
+  "action": "Update",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 603,
+  "title": "App.CfgActorConfigs.ValidityBypass",
+  "raw": "App.CfgActorConfigs.ValidityBypass",
+  "scope": "App",
+  "resource": "CfgActorConfigs",
+  "action": "ValidityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 793,
+  "title": "App.CfgActorConfigsShared.Get",
+  "raw": "App.CfgActorConfigsShared.Get",
+  "scope": "App",
+  "resource": "CfgActorConfigsShared",
+  "action": "Get",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 799,
+  "title": "App.CfgActorConfigsShared.LegalityBypass",
+  "raw": "App.CfgActorConfigsShared.LegalityBypass",
+  "scope": "App",
+  "resource": "CfgActorConfigsShared",
+  "action": "LegalityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 801,
+  "title": "App.CfgActorConfigsShared.ValidityBypass",
+  "raw": "App.CfgActorConfigsShared.ValidityBypass",
+  "scope": "App",
+  "resource": "CfgActorConfigsShared",
+  "action": "ValidityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 1125,
+  "title": "App.CfgConfigs.Resolve",
+  "raw": "App.CfgConfigs.Resolve",
+  "scope": "App",
+  "resource": "CfgConfigs",
+  "action": "Resolve",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 169,
+  "title": "App.CfgGlobalConfigs.Create",
+  "raw": "App.CfgGlobalConfigs.Create",
+  "scope": "App",
+  "resource": "CfgGlobalConfigs",
+  "action": "Create",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 173,
+  "title": "App.CfgGlobalConfigs.Get",
+  "raw": "App.CfgGlobalConfigs.Get",
+  "scope": "App",
+  "resource": "CfgGlobalConfigs",
+  "action": "Get",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 605,
+  "title": "App.CfgGlobalConfigs.LegalityBypass",
+  "raw": "App.CfgGlobalConfigs.LegalityBypass",
+  "scope": "App",
+  "resource": "CfgGlobalConfigs",
+  "action": "LegalityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 947,
+  "title": "App.CfgGlobalConfigs.SoftDelete",
+  "raw": "App.CfgGlobalConfigs.SoftDelete",
+  "scope": "App",
+  "resource": "CfgGlobalConfigs",
+  "action": "SoftDelete",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 949,
+  "title": "App.CfgGlobalConfigs.Undelete",
+  "raw": "App.CfgGlobalConfigs.Undelete",
+  "scope": "App",
+  "resource": "CfgGlobalConfigs",
+  "action": "Undelete",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 175,
+  "title": "App.CfgGlobalConfigs.Update",
+  "raw": "App.CfgGlobalConfigs.Update",
+  "scope": "App",
+  "resource": "CfgGlobalConfigs",
+  "action": "Update",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 607,
+  "title": "App.CfgGlobalConfigs.ValidityBypass",
+  "raw": "App.CfgGlobalConfigs.ValidityBypass",
+  "scope": "App",
+  "resource": "CfgGlobalConfigs",
+  "action": "ValidityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 1187,
+  "title": "App.Components.Get",
+  "raw": "App.Components.Get",
+  "scope": "App",
+  "resource": "Components",
+  "action": "Get",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 177,
+  "title": "App.Cvodrivers.Create",
+  "raw": "App.Cvodrivers.Create",
+  "scope": "App",
+  "resource": "Cvodrivers",
+  "action": "Create",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 181,
+  "title": "App.Cvodrivers.Get",
+  "raw": "App.Cvodrivers.Get",
+  "scope": "App",
+  "resource": "Cvodrivers",
+  "action": "Get",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 609,
+  "title": "App.Cvodrivers.LegalityBypass",
+  "raw": "App.Cvodrivers.LegalityBypass",
+  "scope": "App",
+  "resource": "Cvodrivers",
+  "action": "LegalityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 951,
+  "title": "App.Cvodrivers.SoftDelete",
+  "raw": "App.Cvodrivers.SoftDelete",
+  "scope": "App",
+  "resource": "Cvodrivers",
+  "action": "SoftDelete",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 953,
+  "title": "App.Cvodrivers.Undelete",
+  "raw": "App.Cvodrivers.Undelete",
+  "scope": "App",
+  "resource": "Cvodrivers",
+  "action": "Undelete",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 183,
+  "title": "App.Cvodrivers.Update",
+  "raw": "App.Cvodrivers.Update",
+  "scope": "App",
+  "resource": "Cvodrivers",
+  "action": "Update",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 611,
+  "title": "App.Cvodrivers.ValidityBypass",
+  "raw": "App.Cvodrivers.ValidityBypass",
+  "scope": "App",
+  "resource": "Cvodrivers",
+  "action": "ValidityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 185,
+  "title": "App.Cvos.Create",
+  "raw": "App.Cvos.Create",
+  "scope": "App",
+  "resource": "Cvos",
+  "action": "Create",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 189,
+  "title": "App.Cvos.Get",
+  "raw": "App.Cvos.Get",
+  "scope": "App",
+  "resource": "Cvos",
+  "action": "Get",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 613,
+  "title": "App.Cvos.LegalityBypass",
+  "raw": "App.Cvos.LegalityBypass",
+  "scope": "App",
+  "resource": "Cvos",
+  "action": "LegalityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 955,
+  "title": "App.Cvos.SoftDelete",
+  "raw": "App.Cvos.SoftDelete",
+  "scope": "App",
+  "resource": "Cvos",
+  "action": "SoftDelete",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 957,
+  "title": "App.Cvos.Undelete",
+  "raw": "App.Cvos.Undelete",
+  "scope": "App",
+  "resource": "Cvos",
+  "action": "Undelete",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 191,
+  "title": "App.Cvos.Update",
+  "raw": "App.Cvos.Update",
+  "scope": "App",
+  "resource": "Cvos",
+  "action": "Update",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 615,
+  "title": "App.Cvos.ValidityBypass",
+  "raw": "App.Cvos.ValidityBypass",
+  "scope": "App",
+  "resource": "Cvos",
+  "action": "ValidityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 201,
+  "title": "App.Cvovehicles.Create",
+  "raw": "App.Cvovehicles.Create",
+  "scope": "App",
+  "resource": "Cvovehicles",
+  "action": "Create",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 205,
+  "title": "App.Cvovehicles.Get",
+  "raw": "App.Cvovehicles.Get",
+  "scope": "App",
+  "resource": "Cvovehicles",
+  "action": "Get",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 617,
+  "title": "App.Cvovehicles.LegalityBypass",
+  "raw": "App.Cvovehicles.LegalityBypass",
+  "scope": "App",
+  "resource": "Cvovehicles",
+  "action": "LegalityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 959,
+  "title": "App.Cvovehicles.SoftDelete",
+  "raw": "App.Cvovehicles.SoftDelete",
+  "scope": "App",
+  "resource": "Cvovehicles",
+  "action": "SoftDelete",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 961,
+  "title": "App.Cvovehicles.Undelete",
+  "raw": "App.Cvovehicles.Undelete",
+  "scope": "App",
+  "resource": "Cvovehicles",
+  "action": "Undelete",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 207,
+  "title": "App.Cvovehicles.Update",
+  "raw": "App.Cvovehicles.Update",
+  "scope": "App",
+  "resource": "Cvovehicles",
+  "action": "Update",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 619,
+  "title": "App.Cvovehicles.ValidityBypass",
+  "raw": "App.Cvovehicles.ValidityBypass",
+  "scope": "App",
+  "resource": "Cvovehicles",
+  "action": "ValidityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 1189,
+  "title": "App.DataGateway.Get",
+  "raw": "App.DataGateway.Get",
+  "scope": "App",
+  "resource": "DataGateway",
+  "action": "Get",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 209,
+  "title": "App.DistributorCvos.Create",
+  "raw": "App.DistributorCvos.Create",
+  "scope": "App",
+  "resource": "DistributorCvos",
+  "action": "Create",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 213,
+  "title": "App.DistributorCvos.Get",
+  "raw": "App.DistributorCvos.Get",
+  "scope": "App",
+  "resource": "DistributorCvos",
+  "action": "Get",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 621,
+  "title": "App.DistributorCvos.LegalityBypass",
+  "raw": "App.DistributorCvos.LegalityBypass",
+  "scope": "App",
+  "resource": "DistributorCvos",
+  "action": "LegalityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 963,
+  "title": "App.DistributorCvos.SoftDelete",
+  "raw": "App.DistributorCvos.SoftDelete",
+  "scope": "App",
+  "resource": "DistributorCvos",
+  "action": "SoftDelete",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 965,
+  "title": "App.DistributorCvos.Undelete",
+  "raw": "App.DistributorCvos.Undelete",
+  "scope": "App",
+  "resource": "DistributorCvos",
+  "action": "Undelete",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 215,
+  "title": "App.DistributorCvos.Update",
+  "raw": "App.DistributorCvos.Update",
+  "scope": "App",
+  "resource": "DistributorCvos",
+  "action": "Update",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 623,
+  "title": "App.DistributorCvos.ValidityBypass",
+  "raw": "App.DistributorCvos.ValidityBypass",
+  "scope": "App",
+  "resource": "DistributorCvos",
+  "action": "ValidityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 217,
+  "title": "App.DistributorDrivers.Create",
+  "raw": "App.DistributorDrivers.Create",
+  "scope": "App",
+  "resource": "DistributorDrivers",
+  "action": "Create",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 221,
+  "title": "App.DistributorDrivers.Get",
+  "raw": "App.DistributorDrivers.Get",
+  "scope": "App",
+  "resource": "DistributorDrivers",
+  "action": "Get",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 625,
+  "title": "App.DistributorDrivers.LegalityBypass",
+  "raw": "App.DistributorDrivers.LegalityBypass",
+  "scope": "App",
+  "resource": "DistributorDrivers",
+  "action": "LegalityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 967,
+  "title": "App.DistributorDrivers.SoftDelete",
+  "raw": "App.DistributorDrivers.SoftDelete",
+  "scope": "App",
+  "resource": "DistributorDrivers",
+  "action": "SoftDelete",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 969,
+  "title": "App.DistributorDrivers.Undelete",
+  "raw": "App.DistributorDrivers.Undelete",
+  "scope": "App",
+  "resource": "DistributorDrivers",
+  "action": "Undelete",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 223,
+  "title": "App.DistributorDrivers.Update",
+  "raw": "App.DistributorDrivers.Update",
+  "scope": "App",
+  "resource": "DistributorDrivers",
+  "action": "Update",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 627,
+  "title": "App.DistributorDrivers.ValidityBypass",
+  "raw": "App.DistributorDrivers.ValidityBypass",
+  "scope": "App",
+  "resource": "DistributorDrivers",
+  "action": "ValidityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 225,
+  "title": "App.Distributors.Create",
+  "raw": "App.Distributors.Create",
+  "scope": "App",
+  "resource": "Distributors",
+  "action": "Create",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 229,
+  "title": "App.Distributors.Get",
+  "raw": "App.Distributors.Get",
+  "scope": "App",
+  "resource": "Distributors",
+  "action": "Get",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 629,
+  "title": "App.Distributors.LegalityBypass",
+  "raw": "App.Distributors.LegalityBypass",
+  "scope": "App",
+  "resource": "Distributors",
+  "action": "LegalityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 971,
+  "title": "App.Distributors.SoftDelete",
+  "raw": "App.Distributors.SoftDelete",
+  "scope": "App",
+  "resource": "Distributors",
+  "action": "SoftDelete",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 973,
+  "title": "App.Distributors.Undelete",
+  "raw": "App.Distributors.Undelete",
+  "scope": "App",
+  "resource": "Distributors",
+  "action": "Undelete",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 231,
+  "title": "App.Distributors.Update",
+  "raw": "App.Distributors.Update",
+  "scope": "App",
+  "resource": "Distributors",
+  "action": "Update",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 631,
+  "title": "App.Distributors.ValidityBypass",
+  "raw": "App.Distributors.ValidityBypass",
+  "scope": "App",
+  "resource": "Distributors",
+  "action": "ValidityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 1129,
+  "title": "App.DpActorComponents.Create",
+  "raw": "App.DpActorComponents.Create",
+  "scope": "App",
+  "resource": "DpActorComponents",
+  "action": "Create",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 1127,
+  "title": "App.DpActorComponents.Get",
+  "raw": "App.DpActorComponents.Get",
+  "scope": "App",
+  "resource": "DpActorComponents",
+  "action": "Get",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 1137,
+  "title": "App.DpActorComponents.LegalityBypass",
+  "raw": "App.DpActorComponents.LegalityBypass",
+  "scope": "App",
+  "resource": "DpActorComponents",
+  "action": "LegalityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 1133,
+  "title": "App.DpActorComponents.SoftDelete",
+  "raw": "App.DpActorComponents.SoftDelete",
+  "scope": "App",
+  "resource": "DpActorComponents",
+  "action": "SoftDelete",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 1135,
+  "title": "App.DpActorComponents.Undelete",
+  "raw": "App.DpActorComponents.Undelete",
+  "scope": "App",
+  "resource": "DpActorComponents",
+  "action": "Undelete",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 1131,
+  "title": "App.DpActorComponents.Update",
+  "raw": "App.DpActorComponents.Update",
+  "scope": "App",
+  "resource": "DpActorComponents",
+  "action": "Update",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 1139,
+  "title": "App.DpActorComponents.ValidityBypass",
+  "raw": "App.DpActorComponents.ValidityBypass",
+  "scope": "App",
+  "resource": "DpActorComponents",
+  "action": "ValidityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 1143,
+  "title": "App.DpComponentBases.Create",
+  "raw": "App.DpComponentBases.Create",
+  "scope": "App",
+  "resource": "DpComponentBases",
+  "action": "Create",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 1141,
+  "title": "App.DpComponentBases.Get",
+  "raw": "App.DpComponentBases.Get",
+  "scope": "App",
+  "resource": "DpComponentBases",
+  "action": "Get",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 1145,
+  "title": "App.DpComponentBases.LegalityBypass",
+  "raw": "App.DpComponentBases.LegalityBypass",
+  "scope": "App",
+  "resource": "DpComponentBases",
+  "action": "LegalityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 1147,
+  "title": "App.DpComponentBases.ValidityBypass",
+  "raw": "App.DpComponentBases.ValidityBypass",
+  "scope": "App",
+  "resource": "DpComponentBases",
+  "action": "ValidityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 1151,
+  "title": "App.DpComponentChildren.Create",
+  "raw": "App.DpComponentChildren.Create",
+  "scope": "App",
+  "resource": "DpComponentChildren",
+  "action": "Create",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 1149,
+  "title": "App.DpComponentChildren.Get",
+  "raw": "App.DpComponentChildren.Get",
+  "scope": "App",
+  "resource": "DpComponentChildren",
+  "action": "Get",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 1159,
+  "title": "App.DpComponentChildren.HardDelete",
+  "raw": "App.DpComponentChildren.HardDelete",
+  "scope": "App",
+  "resource": "DpComponentChildren",
+  "action": "HardDelete",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 1161,
+  "title": "App.DpComponentChildren.LegalityBypass",
+  "raw": "App.DpComponentChildren.LegalityBypass",
+  "scope": "App",
+  "resource": "DpComponentChildren",
+  "action": "LegalityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 1155,
+  "title": "App.DpComponentChildren.SoftDelete",
+  "raw": "App.DpComponentChildren.SoftDelete",
+  "scope": "App",
+  "resource": "DpComponentChildren",
+  "action": "SoftDelete",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 1157,
+  "title": "App.DpComponentChildren.Undelete",
+  "raw": "App.DpComponentChildren.Undelete",
+  "scope": "App",
+  "resource": "DpComponentChildren",
+  "action": "Undelete",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 1153,
+  "title": "App.DpComponentChildren.Update",
+  "raw": "App.DpComponentChildren.Update",
+  "scope": "App",
+  "resource": "DpComponentChildren",
+  "action": "Update",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 1163,
+  "title": "App.DpComponentChildren.ValidityBypass",
+  "raw": "App.DpComponentChildren.ValidityBypass",
+  "scope": "App",
+  "resource": "DpComponentChildren",
+  "action": "ValidityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 1167,
+  "title": "App.DpComponents.Create",
+  "raw": "App.DpComponents.Create",
+  "scope": "App",
+  "resource": "DpComponents",
+  "action": "Create",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 1185,
+  "title": "App.DpComponents.Delete",
+  "raw": "App.DpComponents.Delete",
+  "scope": "App",
+  "resource": "DpComponents",
+  "action": "Delete",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 1165,
+  "title": "App.DpComponents.Get",
+  "raw": "App.DpComponents.Get",
+  "scope": "App",
+  "resource": "DpComponents",
+  "action": "Get",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 1175,
+  "title": "App.DpComponents.LegalityBypass",
+  "raw": "App.DpComponents.LegalityBypass",
+  "scope": "App",
+  "resource": "DpComponents",
+  "action": "LegalityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 1171,
+  "title": "App.DpComponents.SoftDelete",
+  "raw": "App.DpComponents.SoftDelete",
+  "scope": "App",
+  "resource": "DpComponents",
+  "action": "SoftDelete",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 1173,
+  "title": "App.DpComponents.Undelete",
+  "raw": "App.DpComponents.Undelete",
+  "scope": "App",
+  "resource": "DpComponents",
+  "action": "Undelete",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 1169,
+  "title": "App.DpComponents.Update",
+  "raw": "App.DpComponents.Update",
+  "scope": "App",
+  "resource": "DpComponents",
+  "action": "Update",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 1177,
+  "title": "App.DpComponents.ValidityBypass",
+  "raw": "App.DpComponents.ValidityBypass",
+  "scope": "App",
+  "resource": "DpComponents",
+  "action": "ValidityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 233,
+  "title": "App.DriverPermitVehicleTypes.Create",
+  "raw": "App.DriverPermitVehicleTypes.Create",
+  "scope": "App",
+  "resource": "DriverPermitVehicleTypes",
+  "action": "Create",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 237,
+  "title": "App.DriverPermitVehicleTypes.Get",
+  "raw": "App.DriverPermitVehicleTypes.Get",
+  "scope": "App",
+  "resource": "DriverPermitVehicleTypes",
+  "action": "Get",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 633,
+  "title": "App.DriverPermitVehicleTypes.LegalityBypass",
+  "raw": "App.DriverPermitVehicleTypes.LegalityBypass",
+  "scope": "App",
+  "resource": "DriverPermitVehicleTypes",
+  "action": "LegalityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 975,
+  "title": "App.DriverPermitVehicleTypes.SoftDelete",
+  "raw": "App.DriverPermitVehicleTypes.SoftDelete",
+  "scope": "App",
+  "resource": "DriverPermitVehicleTypes",
+  "action": "SoftDelete",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 977,
+  "title": "App.DriverPermitVehicleTypes.Undelete",
+  "raw": "App.DriverPermitVehicleTypes.Undelete",
+  "scope": "App",
+  "resource": "DriverPermitVehicleTypes",
+  "action": "Undelete",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 239,
+  "title": "App.DriverPermitVehicleTypes.Update",
+  "raw": "App.DriverPermitVehicleTypes.Update",
+  "scope": "App",
+  "resource": "DriverPermitVehicleTypes",
+  "action": "Update",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 635,
+  "title": "App.DriverPermitVehicleTypes.ValidityBypass",
+  "raw": "App.DriverPermitVehicleTypes.ValidityBypass",
+  "scope": "App",
+  "resource": "DriverPermitVehicleTypes",
+  "action": "ValidityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 241,
+  "title": "App.Drivers.Create",
+  "raw": "App.Drivers.Create",
+  "scope": "App",
+  "resource": "Drivers",
+  "action": "Create",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 245,
+  "title": "App.Drivers.Get",
+  "raw": "App.Drivers.Get",
+  "scope": "App",
+  "resource": "Drivers",
+  "action": "Get",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 637,
+  "title": "App.Drivers.LegalityBypass",
+  "raw": "App.Drivers.LegalityBypass",
+  "scope": "App",
+  "resource": "Drivers",
+  "action": "LegalityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 979,
+  "title": "App.Drivers.SoftDelete",
+  "raw": "App.Drivers.SoftDelete",
+  "scope": "App",
+  "resource": "Drivers",
+  "action": "SoftDelete",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 981,
+  "title": "App.Drivers.Undelete",
+  "raw": "App.Drivers.Undelete",
+  "scope": "App",
+  "resource": "Drivers",
+  "action": "Undelete",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 247,
+  "title": "App.Drivers.Update",
+  "raw": "App.Drivers.Update",
+  "scope": "App",
+  "resource": "Drivers",
+  "action": "Update",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 639,
+  "title": "App.Drivers.ValidityBypass",
+  "raw": "App.Drivers.ValidityBypass",
+  "scope": "App",
+  "resource": "Drivers",
+  "action": "ValidityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 1191,
+  "title": "App.DynamicPages.Get",
+  "raw": "App.DynamicPages.Get",
+  "scope": "App",
+  "resource": "DynamicPages",
+  "action": "Get",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 249,
+  "title": "App.EnumActivityClasses.Get",
+  "raw": "App.EnumActivityClasses.Get",
+  "scope": "App",
+  "resource": "EnumActivityClasses",
+  "action": "Get",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 641,
+  "title": "App.EnumActivityClasses.LegalityBypass",
+  "raw": "App.EnumActivityClasses.LegalityBypass",
+  "scope": "App",
+  "resource": "EnumActivityClasses",
+  "action": "LegalityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 643,
+  "title": "App.EnumActivityClasses.ValidityBypass",
+  "raw": "App.EnumActivityClasses.ValidityBypass",
+  "scope": "App",
+  "resource": "EnumActivityClasses",
+  "action": "ValidityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 251,
+  "title": "App.EnumActors.Get",
+  "raw": "App.EnumActors.Get",
+  "scope": "App",
+  "resource": "EnumActors",
+  "action": "Get",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 645,
+  "title": "App.EnumActors.LegalityBypass",
+  "raw": "App.EnumActors.LegalityBypass",
+  "scope": "App",
+  "resource": "EnumActors",
+  "action": "LegalityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 647,
+  "title": "App.EnumActors.ValidityBypass",
+  "raw": "App.EnumActors.ValidityBypass",
+  "scope": "App",
+  "resource": "EnumActors",
+  "action": "ValidityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 253,
+  "title": "App.EnumActorsSorts.Get",
+  "raw": "App.EnumActorsSorts.Get",
+  "scope": "App",
+  "resource": "EnumActorsSorts",
+  "action": "Get",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 649,
+  "title": "App.EnumActorsSorts.LegalityBypass",
+  "raw": "App.EnumActorsSorts.LegalityBypass",
+  "scope": "App",
+  "resource": "EnumActorsSorts",
+  "action": "LegalityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 651,
+  "title": "App.EnumActorsSorts.ValidityBypass",
+  "raw": "App.EnumActorsSorts.ValidityBypass",
+  "scope": "App",
+  "resource": "EnumActorsSorts",
+  "action": "ValidityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 845,
+  "title": "App.EnumBridgeDownModes.Get",
+  "raw": "App.EnumBridgeDownModes.Get",
+  "scope": "App",
+  "resource": "EnumBridgeDownModes",
+  "action": "Get",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 847,
+  "title": "App.EnumBridgeDownModes.LegalityBypass",
+  "raw": "App.EnumBridgeDownModes.LegalityBypass",
+  "scope": "App",
+  "resource": "EnumBridgeDownModes",
+  "action": "LegalityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 849,
+  "title": "App.EnumBridgeDownModes.ValidityBypass",
+  "raw": "App.EnumBridgeDownModes.ValidityBypass",
+  "scope": "App",
+  "resource": "EnumBridgeDownModes",
+  "action": "ValidityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 1179,
+  "title": "App.EnumDataSourceTypes.Get",
+  "raw": "App.EnumDataSourceTypes.Get",
+  "scope": "App",
+  "resource": "EnumDataSourceTypes",
+  "action": "Get",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 1181,
+  "title": "App.EnumDataSourceTypes.LegalityBypass",
+  "raw": "App.EnumDataSourceTypes.LegalityBypass",
+  "scope": "App",
+  "resource": "EnumDataSourceTypes",
+  "action": "LegalityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 1183,
+  "title": "App.EnumDataSourceTypes.ValidityBypass",
+  "raw": "App.EnumDataSourceTypes.ValidityBypass",
+  "scope": "App",
+  "resource": "EnumDataSourceTypes",
+  "action": "ValidityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 453,
+  "title": "App.EnumParticipationCategories.Get",
+  "raw": "App.EnumParticipationCategories.Get",
+  "scope": "App",
+  "resource": "EnumParticipationCategories",
+  "action": "Get",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 653,
+  "title": "App.EnumParticipationCategories.LegalityBypass",
+  "raw": "App.EnumParticipationCategories.LegalityBypass",
+  "scope": "App",
+  "resource": "EnumParticipationCategories",
+  "action": "LegalityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 655,
+  "title": "App.EnumParticipationCategories.ValidityBypass",
+  "raw": "App.EnumParticipationCategories.ValidityBypass",
+  "scope": "App",
+  "resource": "EnumParticipationCategories",
+  "action": "ValidityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 455,
+  "title": "App.EnumPermitConditions.Get",
+  "raw": "App.EnumPermitConditions.Get",
+  "scope": "App",
+  "resource": "EnumPermitConditions",
+  "action": "Get",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 657,
+  "title": "App.EnumPermitConditions.LegalityBypass",
+  "raw": "App.EnumPermitConditions.LegalityBypass",
+  "scope": "App",
+  "resource": "EnumPermitConditions",
+  "action": "LegalityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 659,
+  "title": "App.EnumPermitConditions.ValidityBypass",
+  "raw": "App.EnumPermitConditions.ValidityBypass",
+  "scope": "App",
+  "resource": "EnumPermitConditions",
+  "action": "ValidityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 255,
+  "title": "App.EnumRequestStatuses.Get",
+  "raw": "App.EnumRequestStatuses.Get",
+  "scope": "App",
+  "resource": "EnumRequestStatuses",
+  "action": "Get",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 661,
+  "title": "App.EnumRequestStatuses.LegalityBypass",
+  "raw": "App.EnumRequestStatuses.LegalityBypass",
+  "scope": "App",
+  "resource": "EnumRequestStatuses",
+  "action": "LegalityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 663,
+  "title": "App.EnumRequestStatuses.ValidityBypass",
+  "raw": "App.EnumRequestStatuses.ValidityBypass",
+  "scope": "App",
+  "resource": "EnumRequestStatuses",
+  "action": "ValidityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 257,
+  "title": "App.EnumRequestTypes.Get",
+  "raw": "App.EnumRequestTypes.Get",
+  "scope": "App",
+  "resource": "EnumRequestTypes",
+  "action": "Get",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 665,
+  "title": "App.EnumRequestTypes.LegalityBypass",
+  "raw": "App.EnumRequestTypes.LegalityBypass",
+  "scope": "App",
+  "resource": "EnumRequestTypes",
+  "action": "LegalityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 667,
+  "title": "App.EnumRequestTypes.ValidityBypass",
+  "raw": "App.EnumRequestTypes.ValidityBypass",
+  "scope": "App",
+  "resource": "EnumRequestTypes",
+  "action": "ValidityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 457,
+  "title": "App.EnumScenarioDataMapCheckingTypes.Get",
+  "raw": "App.EnumScenarioDataMapCheckingTypes.Get",
+  "scope": "App",
+  "resource": "EnumScenarioDataMapCheckingTypes",
+  "action": "Get",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 669,
+  "title": "App.EnumScenarioDataMapCheckingTypes.LegalityBypass",
+  "raw": "App.EnumScenarioDataMapCheckingTypes.LegalityBypass",
+  "scope": "App",
+  "resource": "EnumScenarioDataMapCheckingTypes",
+  "action": "LegalityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 671,
+  "title": "App.EnumScenarioDataMapCheckingTypes.ValidityBypass",
+  "raw": "App.EnumScenarioDataMapCheckingTypes.ValidityBypass",
+  "scope": "App",
+  "resource": "EnumScenarioDataMapCheckingTypes",
+  "action": "ValidityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 259,
+  "title": "App.EnumServiceCategories.Get",
+  "raw": "App.EnumServiceCategories.Get",
+  "scope": "App",
+  "resource": "EnumServiceCategories",
+  "action": "Get",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 673,
+  "title": "App.EnumServiceCategories.LegalityBypass",
+  "raw": "App.EnumServiceCategories.LegalityBypass",
+  "scope": "App",
+  "resource": "EnumServiceCategories",
+  "action": "LegalityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 675,
+  "title": "App.EnumServiceCategories.ValidityBypass",
+  "raw": "App.EnumServiceCategories.ValidityBypass",
+  "scope": "App",
+  "resource": "EnumServiceCategories",
+  "action": "ValidityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 261,
+  "title": "App.EnumServiceClasses.Get",
+  "raw": "App.EnumServiceClasses.Get",
+  "scope": "App",
+  "resource": "EnumServiceClasses",
+  "action": "Get",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 677,
+  "title": "App.EnumServiceClasses.LegalityBypass",
+  "raw": "App.EnumServiceClasses.LegalityBypass",
+  "scope": "App",
+  "resource": "EnumServiceClasses",
+  "action": "LegalityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 679,
+  "title": "App.EnumServiceClasses.ValidityBypass",
+  "raw": "App.EnumServiceClasses.ValidityBypass",
+  "scope": "App",
+  "resource": "EnumServiceClasses",
+  "action": "ValidityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 459,
+  "title": "App.EnumTransportCategories.Get",
+  "raw": "App.EnumTransportCategories.Get",
+  "scope": "App",
+  "resource": "EnumTransportCategories",
+  "action": "Get",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 681,
+  "title": "App.EnumTransportCategories.LegalityBypass",
+  "raw": "App.EnumTransportCategories.LegalityBypass",
+  "scope": "App",
+  "resource": "EnumTransportCategories",
+  "action": "LegalityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 683,
+  "title": "App.EnumTransportCategories.ValidityBypass",
+  "raw": "App.EnumTransportCategories.ValidityBypass",
+  "scope": "App",
+  "resource": "EnumTransportCategories",
+  "action": "ValidityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 263,
+  "title": "App.EnumVehicleTypes.Get",
+  "raw": "App.EnumVehicleTypes.Get",
+  "scope": "App",
+  "resource": "EnumVehicleTypes",
+  "action": "Get",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 685,
+  "title": "App.EnumVehicleTypes.LegalityBypass",
+  "raw": "App.EnumVehicleTypes.LegalityBypass",
+  "scope": "App",
+  "resource": "EnumVehicleTypes",
+  "action": "LegalityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 687,
+  "title": "App.EnumVehicleTypes.ValidityBypass",
+  "raw": "App.EnumVehicleTypes.ValidityBypass",
+  "scope": "App",
+  "resource": "EnumVehicleTypes",
+  "action": "ValidityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 461,
+  "title": "App.EnumWalletProvisionState.Get",
+  "raw": "App.EnumWalletProvisionState.Get",
+  "scope": "App",
+  "resource": "EnumWalletProvisionState",
+  "action": "Get",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 689,
+  "title": "App.EnumWalletProvisionState.LegalityBypass",
+  "raw": "App.EnumWalletProvisionState.LegalityBypass",
+  "scope": "App",
+  "resource": "EnumWalletProvisionState",
+  "action": "LegalityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 691,
+  "title": "App.EnumWalletProvisionState.ValidityBypass",
+  "raw": "App.EnumWalletProvisionState.ValidityBypass",
+  "scope": "App",
+  "resource": "EnumWalletProvisionState",
+  "action": "ValidityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 265,
+  "title": "App.Features.Create",
+  "raw": "App.Features.Create",
+  "scope": "App",
+  "resource": "Features",
+  "action": "Create",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 269,
+  "title": "App.Features.Get",
+  "raw": "App.Features.Get",
+  "scope": "App",
+  "resource": "Features",
+  "action": "Get",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 697,
+  "title": "App.Features.LegalityBypass",
+  "raw": "App.Features.LegalityBypass",
+  "scope": "App",
+  "resource": "Features",
+  "action": "LegalityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 983,
+  "title": "App.Features.SoftDelete",
+  "raw": "App.Features.SoftDelete",
+  "scope": "App",
+  "resource": "Features",
+  "action": "SoftDelete",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 985,
+  "title": "App.Features.Undelete",
+  "raw": "App.Features.Undelete",
+  "scope": "App",
+  "resource": "Features",
+  "action": "Undelete",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 271,
+  "title": "App.Features.Update",
+  "raw": "App.Features.Update",
+  "scope": "App",
+  "resource": "Features",
+  "action": "Update",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 699,
+  "title": "App.Features.ValidityBypass",
+  "raw": "App.Features.ValidityBypass",
+  "scope": "App",
+  "resource": "Features",
+  "action": "ValidityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 1,
+  "title": "App.GetDecrypted",
+  "raw": "App.GetDecrypted",
+  "scope": "App",
+  "resource": "GetDecrypted",
+  "action": null,
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 273,
+  "title": "App.Hubdistributors.Create",
+  "raw": "App.Hubdistributors.Create",
+  "scope": "App",
+  "resource": "Hubdistributors",
+  "action": "Create",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 277,
+  "title": "App.Hubdistributors.Get",
+  "raw": "App.Hubdistributors.Get",
+  "scope": "App",
+  "resource": "Hubdistributors",
+  "action": "Get",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 701,
+  "title": "App.Hubdistributors.LegalityBypass",
+  "raw": "App.Hubdistributors.LegalityBypass",
+  "scope": "App",
+  "resource": "Hubdistributors",
+  "action": "LegalityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 987,
+  "title": "App.Hubdistributors.SoftDelete",
+  "raw": "App.Hubdistributors.SoftDelete",
+  "scope": "App",
+  "resource": "Hubdistributors",
+  "action": "SoftDelete",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 989,
+  "title": "App.Hubdistributors.Undelete",
+  "raw": "App.Hubdistributors.Undelete",
+  "scope": "App",
+  "resource": "Hubdistributors",
+  "action": "Undelete",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 279,
+  "title": "App.Hubdistributors.Update",
+  "raw": "App.Hubdistributors.Update",
+  "scope": "App",
+  "resource": "Hubdistributors",
+  "action": "Update",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 703,
+  "title": "App.Hubdistributors.ValidityBypass",
+  "raw": "App.Hubdistributors.ValidityBypass",
+  "scope": "App",
+  "resource": "Hubdistributors",
+  "action": "ValidityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 281,
+  "title": "App.Hubs.Create",
+  "raw": "App.Hubs.Create",
+  "scope": "App",
+  "resource": "Hubs",
+  "action": "Create",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 285,
+  "title": "App.Hubs.Get",
+  "raw": "App.Hubs.Get",
+  "scope": "App",
+  "resource": "Hubs",
+  "action": "Get",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 705,
+  "title": "App.Hubs.LegalityBypass",
+  "raw": "App.Hubs.LegalityBypass",
+  "scope": "App",
+  "resource": "Hubs",
+  "action": "LegalityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 991,
+  "title": "App.Hubs.SoftDelete",
+  "raw": "App.Hubs.SoftDelete",
+  "scope": "App",
+  "resource": "Hubs",
+  "action": "SoftDelete",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 993,
+  "title": "App.Hubs.Undelete",
+  "raw": "App.Hubs.Undelete",
+  "scope": "App",
+  "resource": "Hubs",
+  "action": "Undelete",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 287,
+  "title": "App.Hubs.Update",
+  "raw": "App.Hubs.Update",
+  "scope": "App",
+  "resource": "Hubs",
+  "action": "Update",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 707,
+  "title": "App.Hubs.ValidityBypass",
+  "raw": "App.Hubs.ValidityBypass",
+  "scope": "App",
+  "resource": "Hubs",
+  "action": "ValidityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 1193,
+  "title": "App.KeyResolver.Get",
+  "raw": "App.KeyResolver.Get",
+  "scope": "App",
+  "resource": "KeyResolver",
+  "action": "Get",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 297,
+  "title": "App.PermitIssuers.Create",
+  "raw": "App.PermitIssuers.Create",
+  "scope": "App",
+  "resource": "PermitIssuers",
+  "action": "Create",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 301,
+  "title": "App.PermitIssuers.Get",
+  "raw": "App.PermitIssuers.Get",
+  "scope": "App",
+  "resource": "PermitIssuers",
+  "action": "Get",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 709,
+  "title": "App.PermitIssuers.LegalityBypass",
+  "raw": "App.PermitIssuers.LegalityBypass",
+  "scope": "App",
+  "resource": "PermitIssuers",
+  "action": "LegalityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 995,
+  "title": "App.PermitIssuers.SoftDelete",
+  "raw": "App.PermitIssuers.SoftDelete",
+  "scope": "App",
+  "resource": "PermitIssuers",
+  "action": "SoftDelete",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 997,
+  "title": "App.PermitIssuers.Undelete",
+  "raw": "App.PermitIssuers.Undelete",
+  "scope": "App",
+  "resource": "PermitIssuers",
+  "action": "Undelete",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 303,
+  "title": "App.PermitIssuers.Update",
+  "raw": "App.PermitIssuers.Update",
+  "scope": "App",
+  "resource": "PermitIssuers",
+  "action": "Update",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 711,
+  "title": "App.PermitIssuers.ValidityBypass",
+  "raw": "App.PermitIssuers.ValidityBypass",
+  "scope": "App",
+  "resource": "PermitIssuers",
+  "action": "ValidityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 433,
+  "title": "App.PermitIssuersEntity.Get",
+  "raw": "App.PermitIssuersEntity.Get",
+  "scope": "App",
+  "resource": "PermitIssuersEntity",
+  "action": "Get",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 713,
+  "title": "App.PermitIssuersEntity.LegalityBypass",
+  "raw": "App.PermitIssuersEntity.LegalityBypass",
+  "scope": "App",
+  "resource": "PermitIssuersEntity",
+  "action": "LegalityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 715,
+  "title": "App.PermitIssuersEntity.ValidityBypass",
+  "raw": "App.PermitIssuersEntity.ValidityBypass",
+  "scope": "App",
+  "resource": "PermitIssuersEntity",
+  "action": "ValidityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 339,
+  "title": "App.Permits.Create",
+  "raw": "App.Permits.Create",
+  "scope": "App",
+  "resource": "Permits",
+  "action": "Create",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 343,
+  "title": "App.Permits.Get",
+  "raw": "App.Permits.Get",
+  "scope": "App",
+  "resource": "Permits",
+  "action": "Get",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 737,
+  "title": "App.Permits.LegalityBypass",
+  "raw": "App.Permits.LegalityBypass",
+  "scope": "App",
+  "resource": "Permits",
+  "action": "LegalityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 1015,
+  "title": "App.Permits.SoftDelete",
+  "raw": "App.Permits.SoftDelete",
+  "scope": "App",
+  "resource": "Permits",
+  "action": "SoftDelete",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 1017,
+  "title": "App.Permits.Undelete",
+  "raw": "App.Permits.Undelete",
+  "scope": "App",
+  "resource": "Permits",
+  "action": "Undelete",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 345,
+  "title": "App.Permits.Update",
+  "raw": "App.Permits.Update",
+  "scope": "App",
+  "resource": "Permits",
+  "action": "Update",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 739,
+  "title": "App.Permits.ValidityBypass",
+  "raw": "App.Permits.ValidityBypass",
+  "scope": "App",
+  "resource": "Permits",
+  "action": "ValidityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 767,
+  "title": "App.PermitStatusApprovals.Get",
+  "raw": "App.PermitStatusApprovals.Get",
+  "scope": "App",
+  "resource": "PermitStatusApprovals",
+  "action": "Get",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 769,
+  "title": "App.PermitStatusApprovals.LegalityBypass",
+  "raw": "App.PermitStatusApprovals.LegalityBypass",
+  "scope": "App",
+  "resource": "PermitStatusApprovals",
+  "action": "LegalityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 771,
+  "title": "App.PermitStatusApprovals.ValidityBypass",
+  "raw": "App.PermitStatusApprovals.ValidityBypass",
+  "scope": "App",
+  "resource": "PermitStatusApprovals",
+  "action": "ValidityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 305,
+  "title": "App.PermitStatusCheck.Get",
+  "raw": "App.PermitStatusCheck.Get",
+  "scope": "App",
+  "resource": "PermitStatusCheck",
+  "action": "Get",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 717,
+  "title": "App.PermitStatusCheck.LegalityBypass",
+  "raw": "App.PermitStatusCheck.LegalityBypass",
+  "scope": "App",
+  "resource": "PermitStatusCheck",
+  "action": "LegalityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 719,
+  "title": "App.PermitStatusCheck.ValidityBypass",
+  "raw": "App.PermitStatusCheck.ValidityBypass",
+  "scope": "App",
+  "resource": "PermitStatusCheck",
+  "action": "ValidityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 315,
+  "title": "App.PermitStatuses.Create",
+  "raw": "App.PermitStatuses.Create",
+  "scope": "App",
+  "resource": "PermitStatuses",
+  "action": "Create",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 319,
+  "title": "App.PermitStatuses.Get",
+  "raw": "App.PermitStatuses.Get",
+  "scope": "App",
+  "resource": "PermitStatuses",
+  "action": "Get",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 725,
+  "title": "App.PermitStatuses.LegalityBypass",
+  "raw": "App.PermitStatuses.LegalityBypass",
+  "scope": "App",
+  "resource": "PermitStatuses",
+  "action": "LegalityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 1003,
+  "title": "App.PermitStatuses.SoftDelete",
+  "raw": "App.PermitStatuses.SoftDelete",
+  "scope": "App",
+  "resource": "PermitStatuses",
+  "action": "SoftDelete",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 1005,
+  "title": "App.PermitStatuses.Undelete",
+  "raw": "App.PermitStatuses.Undelete",
+  "scope": "App",
+  "resource": "PermitStatuses",
+  "action": "Undelete",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 321,
+  "title": "App.PermitStatuses.Update",
+  "raw": "App.PermitStatuses.Update",
+  "scope": "App",
+  "resource": "PermitStatuses",
+  "action": "Update",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 727,
+  "title": "App.PermitStatuses.ValidityBypass",
+  "raw": "App.PermitStatuses.ValidityBypass",
+  "scope": "App",
+  "resource": "PermitStatuses",
+  "action": "ValidityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 307,
+  "title": "App.PermitStatusVerifications.Create",
+  "raw": "App.PermitStatusVerifications.Create",
+  "scope": "App",
+  "resource": "PermitStatusVerifications",
+  "action": "Create",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 311,
+  "title": "App.PermitStatusVerifications.Get",
+  "raw": "App.PermitStatusVerifications.Get",
+  "scope": "App",
+  "resource": "PermitStatusVerifications",
+  "action": "Get",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 721,
+  "title": "App.PermitStatusVerifications.LegalityBypass",
+  "raw": "App.PermitStatusVerifications.LegalityBypass",
+  "scope": "App",
+  "resource": "PermitStatusVerifications",
+  "action": "LegalityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 999,
+  "title": "App.PermitStatusVerifications.SoftDelete",
+  "raw": "App.PermitStatusVerifications.SoftDelete",
+  "scope": "App",
+  "resource": "PermitStatusVerifications",
+  "action": "SoftDelete",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 1001,
+  "title": "App.PermitStatusVerifications.Undelete",
+  "raw": "App.PermitStatusVerifications.Undelete",
+  "scope": "App",
+  "resource": "PermitStatusVerifications",
+  "action": "Undelete",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 313,
+  "title": "App.PermitStatusVerifications.Update",
+  "raw": "App.PermitStatusVerifications.Update",
+  "scope": "App",
+  "resource": "PermitStatusVerifications",
+  "action": "Update",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 723,
+  "title": "App.PermitStatusVerifications.ValidityBypass",
+  "raw": "App.PermitStatusVerifications.ValidityBypass",
+  "scope": "App",
+  "resource": "PermitStatusVerifications",
+  "action": "ValidityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 323,
+  "title": "App.PermitTypeIssuers.Create",
+  "raw": "App.PermitTypeIssuers.Create",
+  "scope": "App",
+  "resource": "PermitTypeIssuers",
+  "action": "Create",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 327,
+  "title": "App.PermitTypeIssuers.Get",
+  "raw": "App.PermitTypeIssuers.Get",
+  "scope": "App",
+  "resource": "PermitTypeIssuers",
+  "action": "Get",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 729,
+  "title": "App.PermitTypeIssuers.LegalityBypass",
+  "raw": "App.PermitTypeIssuers.LegalityBypass",
+  "scope": "App",
+  "resource": "PermitTypeIssuers",
+  "action": "LegalityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 1007,
+  "title": "App.PermitTypeIssuers.SoftDelete",
+  "raw": "App.PermitTypeIssuers.SoftDelete",
+  "scope": "App",
+  "resource": "PermitTypeIssuers",
+  "action": "SoftDelete",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 1009,
+  "title": "App.PermitTypeIssuers.Undelete",
+  "raw": "App.PermitTypeIssuers.Undelete",
+  "scope": "App",
+  "resource": "PermitTypeIssuers",
+  "action": "Undelete",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 329,
+  "title": "App.PermitTypeIssuers.Update",
+  "raw": "App.PermitTypeIssuers.Update",
+  "scope": "App",
+  "resource": "PermitTypeIssuers",
+  "action": "Update",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 731,
+  "title": "App.PermitTypeIssuers.ValidityBypass",
+  "raw": "App.PermitTypeIssuers.ValidityBypass",
+  "scope": "App",
+  "resource": "PermitTypeIssuers",
+  "action": "ValidityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 331,
+  "title": "App.PermitTypes.Create",
+  "raw": "App.PermitTypes.Create",
+  "scope": "App",
+  "resource": "PermitTypes",
+  "action": "Create",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 335,
+  "title": "App.PermitTypes.Get",
+  "raw": "App.PermitTypes.Get",
+  "scope": "App",
+  "resource": "PermitTypes",
+  "action": "Get",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 733,
+  "title": "App.PermitTypes.LegalityBypass",
+  "raw": "App.PermitTypes.LegalityBypass",
+  "scope": "App",
+  "resource": "PermitTypes",
+  "action": "LegalityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 1011,
+  "title": "App.PermitTypes.SoftDelete",
+  "raw": "App.PermitTypes.SoftDelete",
+  "scope": "App",
+  "resource": "PermitTypes",
+  "action": "SoftDelete",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 1013,
+  "title": "App.PermitTypes.Undelete",
+  "raw": "App.PermitTypes.Undelete",
+  "scope": "App",
+  "resource": "PermitTypes",
+  "action": "Undelete",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 337,
+  "title": "App.PermitTypes.Update",
+  "raw": "App.PermitTypes.Update",
+  "scope": "App",
+  "resource": "PermitTypes",
+  "action": "Update",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 735,
+  "title": "App.PermitTypes.ValidityBypass",
+  "raw": "App.PermitTypes.ValidityBypass",
+  "scope": "App",
+  "resource": "PermitTypes",
+  "action": "ValidityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 347,
+  "title": "App.RequestBases.Create",
+  "raw": "App.RequestBases.Create",
+  "scope": "App",
+  "resource": "RequestBases",
+  "action": "Create",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 351,
+  "title": "App.RequestBases.Get",
+  "raw": "App.RequestBases.Get",
+  "scope": "App",
+  "resource": "RequestBases",
+  "action": "Get",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 741,
+  "title": "App.RequestBases.LegalityBypass",
+  "raw": "App.RequestBases.LegalityBypass",
+  "scope": "App",
+  "resource": "RequestBases",
+  "action": "LegalityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 1019,
+  "title": "App.RequestBases.SoftDelete",
+  "raw": "App.RequestBases.SoftDelete",
+  "scope": "App",
+  "resource": "RequestBases",
+  "action": "SoftDelete",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 1021,
+  "title": "App.RequestBases.Undelete",
+  "raw": "App.RequestBases.Undelete",
+  "scope": "App",
+  "resource": "RequestBases",
+  "action": "Undelete",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 353,
+  "title": "App.RequestBases.Update",
+  "raw": "App.RequestBases.Update",
+  "scope": "App",
+  "resource": "RequestBases",
+  "action": "Update",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 743,
+  "title": "App.RequestBases.ValidityBypass",
+  "raw": "App.RequestBases.ValidityBypass",
+  "scope": "App",
+  "resource": "RequestBases",
+  "action": "ValidityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 355,
+  "title": "App.RequestStatusCheck.Get",
+  "raw": "App.RequestStatusCheck.Get",
+  "scope": "App",
+  "resource": "RequestStatusCheck",
+  "action": "Get",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 745,
+  "title": "App.RequestStatusCheck.LegalityBypass",
+  "raw": "App.RequestStatusCheck.LegalityBypass",
+  "scope": "App",
+  "resource": "RequestStatusCheck",
+  "action": "LegalityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 747,
+  "title": "App.RequestStatusCheck.ValidityBypass",
+  "raw": "App.RequestStatusCheck.ValidityBypass",
+  "scope": "App",
+  "resource": "RequestStatusCheck",
+  "action": "ValidityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 357,
+  "title": "App.RequestStatuses.Create",
+  "raw": "App.RequestStatuses.Create",
+  "scope": "App",
+  "resource": "RequestStatuses",
+  "action": "Create",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 361,
+  "title": "App.RequestStatuses.Get",
+  "raw": "App.RequestStatuses.Get",
+  "scope": "App",
+  "resource": "RequestStatuses",
+  "action": "Get",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 749,
+  "title": "App.RequestStatuses.LegalityBypass",
+  "raw": "App.RequestStatuses.LegalityBypass",
+  "scope": "App",
+  "resource": "RequestStatuses",
+  "action": "LegalityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 1023,
+  "title": "App.RequestStatuses.SoftDelete",
+  "raw": "App.RequestStatuses.SoftDelete",
+  "scope": "App",
+  "resource": "RequestStatuses",
+  "action": "SoftDelete",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 1025,
+  "title": "App.RequestStatuses.Undelete",
+  "raw": "App.RequestStatuses.Undelete",
+  "scope": "App",
+  "resource": "RequestStatuses",
+  "action": "Undelete",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 363,
+  "title": "App.RequestStatuses.Update",
+  "raw": "App.RequestStatuses.Update",
+  "scope": "App",
+  "resource": "RequestStatuses",
+  "action": "Update",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 751,
+  "title": "App.RequestStatuses.ValidityBypass",
+  "raw": "App.RequestStatuses.ValidityBypass",
+  "scope": "App",
+  "resource": "RequestStatuses",
+  "action": "ValidityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 851,
+  "title": "App.Schedule.Create",
+  "raw": "App.Schedule.Create",
+  "scope": "App",
+  "resource": "Schedule",
+  "action": "Create",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 853,
+  "title": "App.Schedule.Get",
+  "raw": "App.Schedule.Get",
+  "scope": "App",
+  "resource": "Schedule",
+  "action": "Get",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 859,
+  "title": "App.Schedule.LegalityBypass",
+  "raw": "App.Schedule.LegalityBypass",
+  "scope": "App",
+  "resource": "Schedule",
+  "action": "LegalityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 861,
+  "title": "App.Schedule.ValidityBypass",
+  "raw": "App.Schedule.ValidityBypass",
+  "scope": "App",
+  "resource": "Schedule",
+  "action": "ValidityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 855,
+  "title": "App.ScheduleDetail.Create",
+  "raw": "App.ScheduleDetail.Create",
+  "scope": "App",
+  "resource": "ScheduleDetail",
+  "action": "Create",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 857,
+  "title": "App.ScheduleDetail.Get",
+  "raw": "App.ScheduleDetail.Get",
+  "scope": "App",
+  "resource": "ScheduleDetail",
+  "action": "Get",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 863,
+  "title": "App.ScheduleDetail.LegalityBypass",
+  "raw": "App.ScheduleDetail.LegalityBypass",
+  "scope": "App",
+  "resource": "ScheduleDetail",
+  "action": "LegalityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 865,
+  "title": "App.ScheduleDetail.ValidityBypass",
+  "raw": "App.ScheduleDetail.ValidityBypass",
+  "scope": "App",
+  "resource": "ScheduleDetail",
+  "action": "ValidityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 821,
+  "title": "App.SyncChanges.Read",
+  "raw": "App.SyncChanges.Read",
+  "scope": "App",
+  "resource": "SyncChanges",
+  "action": "Read",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 373,
+  "title": "App.VehicleDrivers.Create",
+  "raw": "App.VehicleDrivers.Create",
+  "scope": "App",
+  "resource": "VehicleDrivers",
+  "action": "Create",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 377,
+  "title": "App.VehicleDrivers.Get",
+  "raw": "App.VehicleDrivers.Get",
+  "scope": "App",
+  "resource": "VehicleDrivers",
+  "action": "Get",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 753,
+  "title": "App.VehicleDrivers.LegalityBypass",
+  "raw": "App.VehicleDrivers.LegalityBypass",
+  "scope": "App",
+  "resource": "VehicleDrivers",
+  "action": "LegalityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 1027,
+  "title": "App.VehicleDrivers.SoftDelete",
+  "raw": "App.VehicleDrivers.SoftDelete",
+  "scope": "App",
+  "resource": "VehicleDrivers",
+  "action": "SoftDelete",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 1029,
+  "title": "App.VehicleDrivers.Undelete",
+  "raw": "App.VehicleDrivers.Undelete",
+  "scope": "App",
+  "resource": "VehicleDrivers",
+  "action": "Undelete",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 379,
+  "title": "App.VehicleDrivers.Update",
+  "raw": "App.VehicleDrivers.Update",
+  "scope": "App",
+  "resource": "VehicleDrivers",
+  "action": "Update",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 755,
+  "title": "App.VehicleDrivers.ValidityBypass",
+  "raw": "App.VehicleDrivers.ValidityBypass",
+  "scope": "App",
+  "resource": "VehicleDrivers",
+  "action": "ValidityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 381,
+  "title": "App.VehicleFeatures.Create",
+  "raw": "App.VehicleFeatures.Create",
+  "scope": "App",
+  "resource": "VehicleFeatures",
+  "action": "Create",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 385,
+  "title": "App.VehicleFeatures.Get",
+  "raw": "App.VehicleFeatures.Get",
+  "scope": "App",
+  "resource": "VehicleFeatures",
+  "action": "Get",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 757,
+  "title": "App.VehicleFeatures.LegalityBypass",
+  "raw": "App.VehicleFeatures.LegalityBypass",
+  "scope": "App",
+  "resource": "VehicleFeatures",
+  "action": "LegalityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 1031,
+  "title": "App.VehicleFeatures.SoftDelete",
+  "raw": "App.VehicleFeatures.SoftDelete",
+  "scope": "App",
+  "resource": "VehicleFeatures",
+  "action": "SoftDelete",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 1033,
+  "title": "App.VehicleFeatures.Undelete",
+  "raw": "App.VehicleFeatures.Undelete",
+  "scope": "App",
+  "resource": "VehicleFeatures",
+  "action": "Undelete",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 387,
+  "title": "App.VehicleFeatures.Update",
+  "raw": "App.VehicleFeatures.Update",
+  "scope": "App",
+  "resource": "VehicleFeatures",
+  "action": "Update",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 759,
+  "title": "App.VehicleFeatures.ValidityBypass",
+  "raw": "App.VehicleFeatures.ValidityBypass",
+  "scope": "App",
+  "resource": "VehicleFeatures",
+  "action": "ValidityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 389,
+  "title": "App.VehicleProfile.Create",
+  "raw": "App.VehicleProfile.Create",
+  "scope": "App",
+  "resource": "VehicleProfile",
+  "action": "Create",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 393,
+  "title": "App.VehicleProfile.Get",
+  "raw": "App.VehicleProfile.Get",
+  "scope": "App",
+  "resource": "VehicleProfile",
+  "action": "Get",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 761,
+  "title": "App.VehicleProfile.LegalityBypass",
+  "raw": "App.VehicleProfile.LegalityBypass",
+  "scope": "App",
+  "resource": "VehicleProfile",
+  "action": "LegalityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 1035,
+  "title": "App.VehicleProfile.SoftDelete",
+  "raw": "App.VehicleProfile.SoftDelete",
+  "scope": "App",
+  "resource": "VehicleProfile",
+  "action": "SoftDelete",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 1037,
+  "title": "App.VehicleProfile.Undelete",
+  "raw": "App.VehicleProfile.Undelete",
+  "scope": "App",
+  "resource": "VehicleProfile",
+  "action": "Undelete",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 395,
+  "title": "App.VehicleProfile.Update",
+  "raw": "App.VehicleProfile.Update",
+  "scope": "App",
+  "resource": "VehicleProfile",
+  "action": "Update",
+  "subjectKind": "cell",
+  "deleted": false
+ },
+ {
+  "id": 763,
+  "title": "App.VehicleProfile.ValidityBypass",
+  "raw": "App.VehicleProfile.ValidityBypass",
+  "scope": "App",
+  "resource": "VehicleProfile",
+  "action": "ValidityBypass",
+  "subjectKind": "cell",
+  "deleted": false
+ }
+]

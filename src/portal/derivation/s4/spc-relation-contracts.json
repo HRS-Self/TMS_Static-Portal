@@ -4,7 +4,7 @@
     "junctionSubject": "fin.account-transaction-details",
     "junctionTable": "H_FIN_AccountTransactionDetails",
     "backend": "core",
-    "viewCode": null,
+    "viewCode": "User.FinAccountTransactionDetails.Get",
     "parentFk": "EntityId",
     "readOnly": true,
     "through": "H_FIN_StoredValueAccounts"
@@ -49,7 +49,7 @@
     "junctionSubject": "notification-retry-log",
     "junctionTable": "H_NotificationRetryLog",
     "backend": "ntf",
-    "viewCode": null,
+    "viewCode": "User.NotificationRetryLog.Get",
     "parentFk": "EntityId",
     "readOnly": true,
     "through": "H_NotificationQueue"
@@ -67,7 +67,7 @@
     "junctionSubject": "fin.provider-customers",
     "junctionTable": "H_FIN_ProviderCustomers",
     "backend": "core",
-    "viewCode": null,
+    "viewCode": "User.FinProviderCustomers.Get",
     "parentFk": "EntityId"
   },
   "definitions.access.entities::RequestBases": {
@@ -91,7 +91,7 @@
     "junctionSubject": "service-provider-accounts",
     "junctionTable": "H_ServiceProviderAccounts",
     "backend": "core",
-    "viewCode": null,
+    "viewCode": "User.ServiceProviderAccounts.Get",
     "parentFk": "OwnerEntityId"
   },
   "definitions.access.entities::StoredValueAccounts": {
@@ -99,7 +99,7 @@
     "junctionSubject": "fin.stored-value-accounts",
     "junctionTable": "H_FIN_StoredValueAccounts",
     "backend": "core",
-    "viewCode": null,
+    "viewCode": "User.FinStoredValueAccounts.Get",
     "parentFk": "EntityId"
   },
   "definitions.access.entities::StoredValueAccountsAudit": {
@@ -116,7 +116,7 @@
     "junctionSubject": "fin.account-transaction-details",
     "junctionTable": "H_FIN_AccountTransactionDetails",
     "backend": "core",
-    "viewCode": null,
+    "viewCode": "User.FinAccountTransactionDetails.Get",
     "parentFk": "UserId",
     "readOnly": true,
     "through": "H_FIN_StoredValueAccounts"
@@ -126,7 +126,7 @@
     "junctionSubject": "aaa.user-app-settings",
     "junctionTable": "H_AAA_UserAppSettings",
     "backend": "gd",
-    "viewCode": null,
+    "viewCode": "User.AaaUserAppSettings.Get",
     "parentFk": "UserId"
   },
   "definitions.access.users::ApplicationProfile": {
@@ -177,7 +177,7 @@
     "junctionSubject": "notification-retry-log",
     "junctionTable": "H_NotificationRetryLog",
     "backend": "ntf",
-    "viewCode": null,
+    "viewCode": "User.NotificationRetryLog.Get",
     "parentFk": "UserId",
     "readOnly": true,
     "through": "H_NotificationQueue"
@@ -195,7 +195,7 @@
     "junctionSubject": "fin.provider-customers",
     "junctionTable": "H_FIN_ProviderCustomers",
     "backend": "core",
-    "viewCode": null,
+    "viewCode": "User.FinProviderCustomers.Get",
     "parentFk": "UserId"
   },
   "definitions.access.users::RequestBases": {
@@ -211,7 +211,7 @@
     "junctionSubject": "fin.stored-value-accounts",
     "junctionTable": "H_FIN_StoredValueAccounts",
     "backend": "core",
-    "viewCode": null,
+    "viewCode": "User.FinStoredValueAccounts.Get",
     "parentFk": "UserId"
   },
   "definitions.access.users::StoredValueAccountsAudit": {
@@ -236,7 +236,7 @@
     "junctionSubject": "schedule-detail",
     "junctionTable": "H_ScheduleDetail",
     "backend": "gd",
-    "viewCode": null,
+    "viewCode": "User.ScheduleDetail.Get",
     "parentFk": "ScheduleId"
   },
   "definitions.catalog.transport-geo-fence-bases::ZoneGeofences": {
@@ -244,7 +244,7 @@
     "junctionSubject": "transport-zone-geofences",
     "junctionTable": "H_TransportZoneGeofences",
     "backend": "core",
-    "viewCode": null,
+    "viewCode": "User.TransportZoneGeofences.Get",
     "parentFk": "GeofenceBaseId"
   },
   "definitions.catalog.transport-zone-bases::ZoneGeofences": {
@@ -252,7 +252,7 @@
     "junctionSubject": "transport-zone-geofences",
     "junctionTable": "H_TransportZoneGeofences",
     "backend": "core",
-    "viewCode": null,
+    "viewCode": "User.TransportZoneGeofences.Get",
     "parentFk": "ZoneId"
   },
   "definitions.customers::ActorConfigs": {
@@ -269,7 +269,7 @@
     "junctionSubject": "actor-services",
     "junctionTable": "H_ActorServices",
     "backend": "core",
-    "viewCode": null,
+    "viewCode": "User.ActorServices.Get",
     "parentFk": "ActorId",
     "capture": "actor-arc"
   },
@@ -362,7 +362,7 @@
     "junctionSubject": "cfg.actor-configs",
     "junctionTable": "H_CFG_ActorConfigs",
     "backend": "gd",
-    "viewCode": null,
+    "viewCode": "User.CfgActorConfigs.Get",
     "parentFk": "ActorId",
     "capture": "actor-arc"
   },
@@ -371,7 +371,7 @@
     "junctionSubject": "actor-services",
     "junctionTable": "H_ActorServices",
     "backend": "core",
-    "viewCode": null,
+    "viewCode": "User.ActorServices.Get",
     "parentFk": "ActorId",
     "capture": "actor-arc"
   },
@@ -486,7 +486,7 @@
     "junctionSubject": "cfg.actor-configs",
     "junctionTable": "H_CFG_ActorConfigs",
     "backend": "gd",
-    "viewCode": null,
+    "viewCode": "User.CfgActorConfigs.Get",
     "parentFk": "ActorId",
     "readOnly": true,
     "capture": "actor-arc"
@@ -563,7 +563,7 @@
     "junctionSubject": "cfg.actor-configs",
     "junctionTable": "H_CFG_ActorConfigs",
     "backend": "gd",
-    "viewCode": null,
+    "viewCode": "User.CfgActorConfigs.Get",
     "parentFk": "ActorId",
     "capture": "actor-arc"
   },
@@ -572,7 +572,7 @@
     "junctionSubject": "actor-services",
     "junctionTable": "H_ActorServices",
     "backend": "core",
-    "viewCode": null,
+    "viewCode": "User.ActorServices.Get",
     "parentFk": "ActorId",
     "capture": "actor-arc"
   },
@@ -774,7 +774,7 @@
     "junctionSubject": "cfg.actor-configs",
     "junctionTable": "H_CFG_ActorConfigs",
     "backend": "gd",
-    "viewCode": null,
+    "viewCode": "User.CfgActorConfigs.Get",
     "parentFk": "ActorId",
     "readOnly": true,
     "capture": "actor-arc"
@@ -802,7 +802,7 @@
     "junctionSubject": "cfg.actor-configs",
     "junctionTable": "H_CFG_ActorConfigs",
     "backend": "gd",
-    "viewCode": null,
+    "viewCode": "User.CfgActorConfigs.Get",
     "parentFk": "ActorId",
     "capture": "actor-arc"
   },
@@ -811,7 +811,7 @@
     "junctionSubject": "actor-services",
     "junctionTable": "H_ActorServices",
     "backend": "core",
-    "viewCode": null,
+    "viewCode": "User.ActorServices.Get",
     "parentFk": "ActorId",
     "capture": "actor-arc"
   },
@@ -992,7 +992,7 @@
     "junctionSubject": "cfg.actor-configs",
     "junctionTable": "H_CFG_ActorConfigs",
     "backend": "gd",
-    "viewCode": null,
+    "viewCode": "User.CfgActorConfigs.Get",
     "parentFk": "ActorId",
     "capture": "actor-arc"
   },
@@ -1001,7 +1001,7 @@
     "junctionSubject": "actor-services",
     "junctionTable": "H_ActorServices",
     "backend": "core",
-    "viewCode": null,
+    "viewCode": "User.ActorServices.Get",
     "parentFk": "ActorId",
     "capture": "actor-arc"
   },
@@ -1126,7 +1126,7 @@
     "junctionSubject": "transport-fare-base-inclusions",
     "junctionTable": "H_TransportFareBaseInclusions",
     "backend": "core",
-    "viewCode": null,
+    "viewCode": "User.TransportFareBaseInclusions.Get",
     "parentFk": "FareAuthorityId"
   },
   "definitions.transport-setup.fare-authorities::FareByGeoFence": {
@@ -1162,7 +1162,7 @@
     "junctionSubject": "cfg.actor-configs",
     "junctionTable": "H_CFG_ActorConfigs",
     "backend": "gd",
-    "viewCode": null,
+    "viewCode": "User.CfgActorConfigs.Get",
     "parentFk": "VehicleId"
   },
   "definitions.vehicles::ActorServices": {
@@ -1170,7 +1170,7 @@
     "junctionSubject": "actor-services",
     "junctionTable": "H_ActorServices",
     "backend": "core",
-    "viewCode": null,
+    "viewCode": "User.ActorServices.Get",
     "parentFk": "VehicleId"
   },
   "definitions.vehicles::Audit": {
@@ -1329,7 +1329,7 @@
     "junctionSubject": "service-points",
     "junctionTable": "H_ServicePoints",
     "backend": "core",
-    "viewCode": null,
+    "viewCode": "User.ServicePoints.Get",
     "parentFk": "VehicleId",
     "readOnly": true,
     "through": "H_ActorServices"
@@ -1380,7 +1380,7 @@
     "junctionSubject": "fin.scenario-payment-accounts",
     "junctionTable": "H_FIN_ScenarioPaymentAccounts",
     "backend": "core",
-    "viewCode": null,
+    "viewCode": "User.FinScenarioPaymentAccounts.Get",
     "parentFk": "ScenarioId",
     "relatedSubject": "fin.payment-accounts",
     "relatedTable": "H_FIN_PaymentAccounts",
@@ -1404,7 +1404,7 @@
     "junctionSubject": "fin.account-hold-transactions",
     "junctionTable": "H_FIN_AccountHoldTransactions",
     "backend": "core",
-    "viewCode": null,
+    "viewCode": "User.FinAccountHoldTransactions.Get",
     "parentFk": "PaymentAccountId",
     "readOnly": true,
     "through": "H_FIN_AccountTransactions"
@@ -1414,7 +1414,7 @@
     "junctionSubject": "fin.account-transaction-details",
     "junctionTable": "H_FIN_AccountTransactionDetails",
     "backend": "core",
-    "viewCode": null,
+    "viewCode": "User.FinAccountTransactionDetails.Get",
     "parentFk": "PaymentAccountId",
     "readOnly": true,
     "through": "H_FIN_StoredValueAccounts"
@@ -1424,7 +1424,7 @@
     "junctionSubject": "fin.account-transactions",
     "junctionTable": "H_FIN_AccountTransactions",
     "backend": "core",
-    "viewCode": null,
+    "viewCode": "User.FinAccountTransactions.Get",
     "parentFk": "PaymentAccountId"
   },
   "system.fin.payment-accounts::Audit": {
@@ -1441,7 +1441,7 @@
     "junctionSubject": "fin.guest-transaction-details",
     "junctionTable": "H_FIN_GuestTransactionDetails",
     "backend": "core",
-    "viewCode": null,
+    "viewCode": "User.FinGuestTransactionDetails.Get",
     "parentFk": "PaymentAccountId"
   },
   "system.fin.payment-accounts::GuestTransactions": {
@@ -1449,7 +1449,7 @@
     "junctionSubject": "fin.guest-transactions",
     "junctionTable": "H_FIN_GuestTransactions",
     "backend": "core",
-    "viewCode": null,
+    "viewCode": "User.FinGuestTransactions.Get",
     "parentFk": "PaymentAccountId"
   },
   "system.fin.payment-accounts::ProviderCustomers": {
@@ -1457,7 +1457,7 @@
     "junctionSubject": "fin.provider-customers",
     "junctionTable": "H_FIN_ProviderCustomers",
     "backend": "core",
-    "viewCode": null,
+    "viewCode": "User.FinProviderCustomers.Get",
     "parentFk": "PaymentAccountId"
   },
   "system.fin.payment-accounts::Scenarios": {
@@ -1466,7 +1466,7 @@
     "junctionSubject": "fin.scenario-payment-accounts",
     "junctionTable": "H_FIN_ScenarioPaymentAccounts",
     "backend": "core",
-    "viewCode": null,
+    "viewCode": "User.FinScenarioPaymentAccounts.Get",
     "parentFk": "PaymentAccountId",
     "relatedSubject": "aaa.scenarios",
     "relatedTable": "H_AAA_Scenarios",
@@ -1490,7 +1490,7 @@
     "junctionSubject": "fin.stored-value-accounts",
     "junctionTable": "H_FIN_StoredValueAccounts",
     "backend": "core",
-    "viewCode": null,
+    "viewCode": "User.FinStoredValueAccounts.Get",
     "parentFk": "PaymentAccountId"
   },
   "system.fin.payment-accounts::StoredValueAccountsAudit": {
@@ -1507,7 +1507,7 @@
     "junctionSubject": "cfg.actor-configs",
     "junctionTable": "H_CFG_ActorConfigs",
     "backend": "gd",
-    "viewCode": null,
+    "viewCode": "User.CfgActorConfigs.Get",
     "parentFk": "ActorId",
     "capture": "actor-arc"
   },
@@ -1516,7 +1516,7 @@
     "junctionSubject": "actor-services",
     "junctionTable": "H_ActorServices",
     "backend": "core",
-    "viewCode": null,
+    "viewCode": "User.ActorServices.Get",
     "parentFk": "ActorId",
     "capture": "actor-arc"
   },
@@ -1729,7 +1729,7 @@
     "junctionSubject": "service-request-addons",
     "junctionTable": "H_ServiceRequestAddons",
     "backend": "core",
-    "viewCode": null,
+    "viewCode": "User.ServiceRequestAddons.Get",
     "parentFk": "ServiceRequestId"
   },
   "transport.service-transacts::ItemStages": {
@@ -1737,7 +1737,7 @@
     "junctionSubject": "service-transact-item-stages",
     "junctionTable": "H_ServiceTransactItemStages",
     "backend": "core",
-    "viewCode": null,
+    "viewCode": "User.ServiceTransactItemStages.Get",
     "parentFk": "ServiceTransactId",
     "readOnly": true,
     "through": "H_ServiceTransactItems"
@@ -1747,7 +1747,7 @@
     "junctionSubject": "service-transact-items",
     "junctionTable": "H_ServiceTransactItems",
     "backend": "core",
-    "viewCode": null,
+    "viewCode": "User.ServiceTransactItems.Get",
     "parentFk": "ServiceTransactId"
   },
   "transport.transacts::AccountTransactions": {
@@ -1755,7 +1755,7 @@
     "junctionSubject": "fin.account-transactions",
     "junctionTable": "H_FIN_AccountTransactions",
     "backend": "core",
-    "viewCode": null,
+    "viewCode": "User.FinAccountTransactions.Get",
     "parentFk": "TransportTransactId"
   },
   "transport.transacts::ItemStages": {

@@ -31,5 +31,14 @@ export const apiManifest: ApiSourceManifest[] = [
     "capturedAt": "2026-06-23",
     "endpointCount": 55,
     "status": "ok"
+  },
+  {
+    "source": "media",
+    "baseUrl": "https://mediapidev.fidaride.com/",
+    "client": "413-11",
+    "sha256": "d6eb4df30df1c756b8e3e976117a616e64a671e712e0c886cb2cd023b8bcecf2",
+    "capturedAt": "2026-06-23",
+    "endpointCount": 38,
+    "status": "ok"
   }
 ];

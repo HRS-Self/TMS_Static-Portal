@@ -1,0 +1,6900 @@
+{
+ "source": "gd",
+ "origin": "ssh frtms-dev:/opt/DEV/101-HexaGD-API/app",
+ "cellPorts": {
+  "aaa.acts": {
+   "create": {
+    "user": [
+     "User.AaaActs.Create"
+    ],
+    "app": [
+     "App.AaaActs.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.AaaActs.Get"
+    ],
+    "app": [
+     "App.AaaActs.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.AaaActs.Get"
+    ],
+    "app": [
+     "App.AaaActs.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.AaaActs.SoftDelete"
+    ],
+    "app": [
+     "App.AaaActs.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.AaaActs.Undelete"
+    ],
+    "app": [
+     "App.AaaActs.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.AaaActs.Update"
+    ],
+    "app": [
+     "App.AaaActs.Update"
+    ]
+   }
+  },
+  "aaa.allowed-act-permissions": {
+   "get": {
+    "user": [
+     "User.AaaAllowedActPermissions.Get"
+    ],
+    "app": [
+     "App.AaaAllowedActPermissions.Get"
+    ]
+   }
+  },
+  "aaa.app-clients": {
+   "create": {
+    "user": [
+     "User.AaaAppClients.Create"
+    ],
+    "app": [
+     "App.AaaAppClients.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.AaaAppClients.Get"
+    ],
+    "app": [
+     "App.AaaAppClients.Get"
+    ]
+   },
+   "guardGet": {
+    "user": [],
+    "app": []
+   },
+   "hardGet": {
+    "user": [
+     "User.AaaAppClients.Get"
+    ],
+    "app": [
+     "App.AaaAppClients.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.AaaAppClients.SoftDelete"
+    ],
+    "app": [
+     "App.AaaAppClients.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.AaaAppClients.Undelete"
+    ],
+    "app": [
+     "App.AaaAppClients.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.AaaAppClients.Update"
+    ],
+    "app": [
+     "App.AaaAppClients.Update"
+    ]
+   }
+  },
+  "aaa.app-permission-check": {
+   "get": {
+    "user": [
+     "User.AaaAppPermissionCheck.Get"
+    ],
+    "app": [
+     "App.AaaAppPermissionCheck.Get"
+    ]
+   },
+   "guardGet": {
+    "user": [],
+    "app": []
+   }
+  },
+  "aaa.app-permissions": {
+   "create": {
+    "user": [
+     "User.AaaAppPermissions.Create"
+    ],
+    "app": [
+     "App.AaaAppPermissions.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.AaaAppPermissions.Get"
+    ],
+    "app": [
+     "App.AaaAppPermissions.Get"
+    ]
+   },
+   "hardDelete": {
+    "user": [
+     "User.AaaAppPermissions.HardDelete"
+    ],
+    "app": [
+     "App.AaaAppPermissions.HardDelete"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.AaaAppPermissions.Get"
+    ],
+    "app": [
+     "App.AaaAppPermissions.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.AaaAppPermissions.SoftDelete"
+    ],
+    "app": [
+     "App.AaaAppPermissions.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.AaaAppPermissions.Undelete"
+    ],
+    "app": [
+     "App.AaaAppPermissions.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.AaaAppPermissions.Update"
+    ],
+    "app": [
+     "App.AaaAppPermissions.Update"
+    ]
+   }
+  },
+  "aaa.app-type-permissions": {
+   "create": {
+    "user": [
+     "User.AaaAppTypePermissions.Create"
+    ],
+    "app": [
+     "App.AaaAppTypePermissions.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.AaaAppTypePermissions.Get"
+    ],
+    "app": [
+     "App.AaaAppTypePermissions.Get"
+    ]
+   },
+   "hardDelete": {
+    "user": [
+     "User.AaaAppTypePermissions.HardDelete"
+    ],
+    "app": [
+     "App.AaaAppTypePermissions.HardDelete"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.AaaAppTypePermissions.Get"
+    ],
+    "app": [
+     "App.AaaAppTypePermissions.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.AaaAppTypePermissions.SoftDelete"
+    ],
+    "app": [
+     "App.AaaAppTypePermissions.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.AaaAppTypePermissions.Undelete"
+    ],
+    "app": [
+     "App.AaaAppTypePermissions.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.AaaAppTypePermissions.Update"
+    ],
+    "app": [
+     "App.AaaAppTypePermissions.Update"
+    ]
+   }
+  },
+  "aaa.app-types": {
+   "create": {
+    "user": [
+     "User.AaaAppTypes.Create"
+    ],
+    "app": [
+     "App.AaaAppTypes.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.AaaAppTypes.Get"
+    ],
+    "app": [
+     "App.AaaAppTypes.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.AaaAppTypes.Get"
+    ],
+    "app": [
+     "App.AaaAppTypes.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.AaaAppTypes.SoftDelete"
+    ],
+    "app": [
+     "App.AaaAppTypes.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.AaaAppTypes.Undelete"
+    ],
+    "app": [
+     "App.AaaAppTypes.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.AaaAppTypes.Update"
+    ],
+    "app": [
+     "App.AaaAppTypes.Update"
+    ]
+   }
+  },
+  "aaa.entity-profile": {
+   "create": {
+    "user": [
+     "User.AaaEntityProfile.Create"
+    ],
+    "app": [
+     "App.AaaEntityProfile.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.AaaEntityProfile.Get"
+    ],
+    "app": [
+     "App.AaaEntityProfile.Get"
+    ]
+   },
+   "guardGet": {
+    "user": [],
+    "app": []
+   },
+   "hardGet": {
+    "user": [
+     "User.AaaEntityProfile.Get"
+    ],
+    "app": [
+     "App.AaaEntityProfile.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.AaaEntityProfile.SoftDelete"
+    ],
+    "app": [
+     "App.AaaEntityProfile.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.AaaEntityProfile.Undelete"
+    ],
+    "app": [
+     "App.AaaEntityProfile.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.AaaEntityProfile.Update"
+    ],
+    "app": [
+     "App.AaaEntityProfile.Update"
+    ]
+   }
+  },
+  "aaa.entity-role-permissions": {
+   "create": {
+    "user": [
+     "User.AaaEntityRolePermissions.Create"
+    ],
+    "app": [
+     "App.AaaEntityRolePermissions.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.AaaEntityRolePermissions.Get"
+    ],
+    "app": [
+     "App.AaaEntityRolePermissions.Get"
+    ]
+   },
+   "hardDelete": {
+    "user": [
+     "User.AaaEntityRolePermissions.HardDelete"
+    ],
+    "app": [
+     "App.AaaEntityRolePermissions.HardDelete"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.AaaEntityRolePermissions.Get"
+    ],
+    "app": [
+     "App.AaaEntityRolePermissions.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.AaaEntityRolePermissions.SoftDelete"
+    ],
+    "app": [
+     "App.AaaEntityRolePermissions.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.AaaEntityRolePermissions.Undelete"
+    ],
+    "app": [
+     "App.AaaEntityRolePermissions.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.AaaEntityRolePermissions.Update"
+    ],
+    "app": [
+     "App.AaaEntityRolePermissions.Update"
+    ]
+   }
+  },
+  "aaa.entity-roles": {
+   "create": {
+    "user": [
+     "User.AaaEntityRoles.Create"
+    ],
+    "app": [
+     "App.AaaEntityRoles.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.AaaEntityRoles.Get"
+    ],
+    "app": [
+     "App.AaaEntityRoles.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.AaaEntityRoles.Get"
+    ],
+    "app": [
+     "App.AaaEntityRoles.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.AaaEntityRoles.SoftDelete"
+    ],
+    "app": [
+     "App.AaaEntityRoles.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.AaaEntityRoles.Undelete"
+    ],
+    "app": [
+     "App.AaaEntityRoles.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.AaaEntityRoles.Update"
+    ],
+    "app": [
+     "App.AaaEntityRoles.Update"
+    ]
+   }
+  },
+  "aaa.entity-scenarios": {
+   "create": {
+    "user": [
+     "User.AaaEntityScenarios.Create"
+    ],
+    "app": [
+     "App.AaaEntityScenarios.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.AaaEntityScenarios.Get"
+    ],
+    "app": [
+     "App.AaaEntityScenarios.Get"
+    ]
+   },
+   "guardGet": {
+    "user": [],
+    "app": []
+   },
+   "hardGet": {
+    "user": [
+     "User.AaaEntityScenarios.Get"
+    ],
+    "app": [
+     "App.AaaEntityScenarios.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.AaaEntityScenarios.SoftDelete"
+    ],
+    "app": [
+     "App.AaaEntityScenarios.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.AaaEntityScenarios.Undelete"
+    ],
+    "app": [
+     "App.AaaEntityScenarios.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.AaaEntityScenarios.Update"
+    ],
+    "app": [
+     "App.AaaEntityScenarios.Update"
+    ]
+   }
+  },
+  "aaa.identified-user-profile": {
+   "get": {
+    "user": [
+     "User.AaaIdentifiedUserProfile.Get"
+    ],
+    "app": [
+     "App.AaaIdentifiedUserProfile.Get"
+    ]
+   }
+  },
+  "aaa.permissions": {
+   "create": {
+    "user": [
+     "User.AaaPermissions.Create"
+    ],
+    "app": [
+     "App.AaaPermissions.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.AaaPermissions.Get"
+    ],
+    "app": [
+     "App.AaaPermissions.Get"
+    ]
+   },
+   "hardDelete": {
+    "user": [
+     "User.AaaPermissions.HardDelete"
+    ],
+    "app": [
+     "App.AaaPermissions.HardDelete"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.AaaPermissions.Get"
+    ],
+    "app": [
+     "App.AaaPermissions.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.AaaPermissions.SoftDelete"
+    ],
+    "app": [
+     "App.AaaPermissions.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.AaaPermissions.Undelete"
+    ],
+    "app": [
+     "App.AaaPermissions.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.AaaPermissions.Update"
+    ],
+    "app": [
+     "App.AaaPermissions.Update"
+    ]
+   }
+  },
+  "aaa.restricted-user-info": {
+   "create": {
+    "user": [
+     "User.AaaRestrictedUserInfo.Create"
+    ],
+    "app": [
+     "App.AaaRestrictedUserInfo.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.AaaRestrictedUserInfo.Get"
+    ],
+    "app": [
+     "App.AaaRestrictedUserInfo.Get"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.AaaRestrictedUserInfo.Update"
+    ],
+    "app": [
+     "App.AaaRestrictedUserInfo.Update"
+    ]
+   }
+  },
+  "aaa.scenario-data-map": {
+   "create": {
+    "user": [
+     "User.AaaScenarioDataMap.Create"
+    ],
+    "app": [
+     "App.AaaScenarioDataMap.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.AaaScenarioDataMap.Get"
+    ],
+    "app": [
+     "App.AaaScenarioDataMap.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.AaaScenarioDataMap.Get"
+    ],
+    "app": [
+     "App.AaaScenarioDataMap.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.AaaScenarioDataMap.SoftDelete"
+    ],
+    "app": [
+     "App.AaaScenarioDataMap.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.AaaScenarioDataMap.Undelete"
+    ],
+    "app": [
+     "App.AaaScenarioDataMap.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.AaaScenarioDataMap.Update"
+    ],
+    "app": [
+     "App.AaaScenarioDataMap.Update"
+    ]
+   }
+  },
+  "aaa.scenario-details": {
+   "get": {
+    "user": [
+     "User.AaaScenarioDetails.Get"
+    ],
+    "app": [
+     "App.AaaScenarioDetails.Get"
+    ]
+   },
+   "guardGet": {
+    "user": [],
+    "app": []
+   }
+  },
+  "aaa.scenarios": {
+   "create": {
+    "user": [
+     "User.AaaScenarios.Create"
+    ],
+    "app": [
+     "App.AaaScenarios.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.AaaScenarios.Get"
+    ],
+    "app": [
+     "App.AaaScenarios.Get"
+    ]
+   },
+   "guardGet": {
+    "user": [],
+    "app": []
+   },
+   "hardGet": {
+    "user": [
+     "User.AaaScenarios.Get"
+    ],
+    "app": [
+     "App.AaaScenarios.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.AaaScenarios.SoftDelete"
+    ],
+    "app": [
+     "App.AaaScenarios.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.AaaScenarios.Undelete"
+    ],
+    "app": [
+     "App.AaaScenarios.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.AaaScenarios.Update"
+    ],
+    "app": [
+     "App.AaaScenarios.Update"
+    ]
+   }
+  },
+  "aaa.table-audit-configs": {
+   "create": {
+    "user": [
+     "User.AaaTableAuditConfigs.Create"
+    ],
+    "app": [
+     "App.AaaTableAuditConfigs.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.AaaTableAuditConfigs.Get"
+    ],
+    "app": [
+     "App.AaaTableAuditConfigs.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.AaaTableAuditConfigs.Get"
+    ],
+    "app": [
+     "App.AaaTableAuditConfigs.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.AaaTableAuditConfigs.SoftDelete"
+    ],
+    "app": [
+     "App.AaaTableAuditConfigs.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.AaaTableAuditConfigs.Undelete"
+    ],
+    "app": [
+     "App.AaaTableAuditConfigs.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.AaaTableAuditConfigs.Update"
+    ],
+    "app": [
+     "App.AaaTableAuditConfigs.Update"
+    ]
+   }
+  },
+  "aaa.table-audits": {
+   "create": {
+    "user": [
+     "User.AaaTableAudits.Create"
+    ],
+    "app": [
+     "App.AaaTableAudits.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.AaaTableAudits.Get"
+    ],
+    "app": [
+     "App.AaaTableAudits.Get"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.AaaTableAudits.Update"
+    ],
+    "app": [
+     "App.AaaTableAudits.Update"
+    ]
+   }
+  },
+  "aaa.user-app-settings": {
+   "create": {
+    "user": [
+     "User.AaaUserAppSettings.Create"
+    ],
+    "app": [
+     "App.AaaUserAppSettings.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.AaaUserAppSettings.Get"
+    ],
+    "app": [
+     "App.AaaUserAppSettings.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.AaaUserAppSettings.Get"
+    ],
+    "app": [
+     "App.AaaUserAppSettings.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.AaaUserAppSettings.SoftDelete"
+    ],
+    "app": [
+     "App.AaaUserAppSettings.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.AaaUserAppSettings.Undelete"
+    ],
+    "app": [
+     "App.AaaUserAppSettings.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.AaaUserAppSettings.Update"
+    ],
+    "app": [
+     "App.AaaUserAppSettings.Update"
+    ]
+   }
+  },
+  "aaa.user-entity-profile-check": {
+   "get": {
+    "user": [
+     "User.AaaUserEntityProfileCheck.Get"
+    ],
+    "app": [
+     "App.AaaUserEntityProfileCheck.Get"
+    ]
+   }
+  },
+  "aaa.user-entity-role-check": {
+   "get": {
+    "user": [
+     "User.AaaUserEntityRoleCheck.Get"
+    ],
+    "app": [
+     "App.AaaUserEntityRoleCheck.Get"
+    ]
+   },
+   "guardGet": {
+    "user": [],
+    "app": []
+   }
+  },
+  "aaa.user-entity-roles": {
+   "create": {
+    "user": [
+     "User.AaaUserEntityRoles.Create"
+    ],
+    "app": [
+     "App.AaaUserEntityRoles.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.AaaUserEntityRoles.Get"
+    ],
+    "app": [
+     "App.AaaUserEntityRoles.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.AaaUserEntityRoles.Get"
+    ],
+    "app": [
+     "App.AaaUserEntityRoles.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.AaaUserEntityRoles.SoftDelete"
+    ],
+    "app": [
+     "App.AaaUserEntityRoles.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.AaaUserEntityRoles.Undelete"
+    ],
+    "app": [
+     "App.AaaUserEntityRoles.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.AaaUserEntityRoles.Update"
+    ],
+    "app": [
+     "App.AaaUserEntityRoles.Update"
+    ]
+   }
+  },
+  "aaa.user-info": {
+   "create": {
+    "user": [
+     "User.AaaUserInfo.Create"
+    ],
+    "app": [
+     "App.AaaUserInfo.Create"
+    ]
+   },
+   "createWithGuid": {
+    "user": [
+     "User.AaaUserInfo.Create"
+    ],
+    "app": [
+     "App.AaaUserInfo.Create",
+     "App.AaaUserInfo.OverrideGUId"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.AaaUserInfo.Get"
+    ],
+    "app": [
+     "App.AaaUserInfo.Get"
+    ]
+   },
+   "guardGet": {
+    "user": [],
+    "app": []
+   },
+   "hardGet": {
+    "user": [
+     "User.AaaUserInfo.Get"
+    ],
+    "app": [
+     "App.AaaUserInfo.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.AaaUserInfo.SoftDelete"
+    ],
+    "app": [
+     "App.AaaUserInfo.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.AaaUserInfo.Undelete"
+    ],
+    "app": [
+     "App.AaaUserInfo.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.AaaUserInfo.Update"
+    ],
+    "app": [
+     "App.AaaUserInfo.Update"
+    ]
+   },
+   "updateRecordKey": {
+    "user": [
+     "User.AaaUserInfo.Update"
+    ],
+    "app": [
+     "App.AaaUserInfo.Update",
+     "App.AaaUserInfo.OverrideGUId"
+    ]
+   }
+  },
+  "aaa.user-permission-check": {
+   "get": {
+    "user": [
+     "User.AaaUserPermissionCheck.Get"
+    ],
+    "app": [
+     "App.AaaUserPermissionCheck.Get"
+    ]
+   },
+   "guardGet": {
+    "user": [],
+    "app": []
+   }
+  },
+  "aaa.user-profile": {
+   "create": {
+    "user": [
+     "User.AaaUserProfile.Create"
+    ],
+    "app": [
+     "App.AaaUserProfile.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.AaaUserProfile.Get"
+    ],
+    "app": [
+     "App.AaaUserProfile.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.AaaUserProfile.Get"
+    ],
+    "app": [
+     "App.AaaUserProfile.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.AaaUserProfile.SoftDelete"
+    ],
+    "app": [
+     "App.AaaUserProfile.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.AaaUserProfile.Undelete"
+    ],
+    "app": [
+     "App.AaaUserProfile.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.AaaUserProfile.Update"
+    ],
+    "app": [
+     "App.AaaUserProfile.Update"
+    ]
+   }
+  },
+  "app-configs": {
+   "create": {
+    "user": [
+     "User.AppConfigs.Create"
+    ],
+    "app": [
+     "App.AppConfigs.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.AppConfigs.Get"
+    ],
+    "app": [
+     "App.AppConfigs.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.AppConfigs.Get"
+    ],
+    "app": [
+     "App.AppConfigs.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.AppConfigs.SoftDelete"
+    ],
+    "app": [
+     "App.AppConfigs.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.AppConfigs.Undelete"
+    ],
+    "app": [
+     "App.AppConfigs.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.AppConfigs.Update"
+    ],
+    "app": [
+     "App.AppConfigs.Update"
+    ]
+   }
+  },
+  "cfg.action-config-bases": {
+   "create": {
+    "user": [
+     "User.CfgActionConfigBases.Create"
+    ],
+    "app": [
+     "App.CfgActionConfigBases.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.CfgActionConfigBases.Get"
+    ],
+    "app": [
+     "App.CfgActionConfigBases.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.CfgActionConfigBases.Get"
+    ],
+    "app": [
+     "App.CfgActionConfigBases.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.CfgActionConfigBases.SoftDelete"
+    ],
+    "app": [
+     "App.CfgActionConfigBases.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.CfgActionConfigBases.Undelete"
+    ],
+    "app": [
+     "App.CfgActionConfigBases.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.CfgActionConfigBases.Update"
+    ],
+    "app": [
+     "App.CfgActionConfigBases.Update"
+    ]
+   }
+  },
+  "cfg.actor-configs-shared": {
+   "get": {
+    "user": [
+     "User.CfgActorConfigsShared.Get"
+    ],
+    "app": [
+     "App.CfgActorConfigsShared.Get"
+    ]
+   }
+  },
+  "cfg.actor-configs": {
+   "create": {
+    "user": [
+     "User.CfgActorConfigs.Create"
+    ],
+    "app": [
+     "App.CfgActorConfigs.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.CfgActorConfigs.Get"
+    ],
+    "app": [
+     "App.CfgActorConfigs.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.CfgActorConfigs.Get"
+    ],
+    "app": [
+     "App.CfgActorConfigs.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.CfgActorConfigs.SoftDelete"
+    ],
+    "app": [
+     "App.CfgActorConfigs.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.CfgActorConfigs.Undelete"
+    ],
+    "app": [
+     "App.CfgActorConfigs.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.CfgActorConfigs.Update"
+    ],
+    "app": [
+     "App.CfgActorConfigs.Update"
+    ]
+   }
+  },
+  "cfg.global-configs": {
+   "create": {
+    "user": [
+     "User.CfgGlobalConfigs.Create"
+    ],
+    "app": [
+     "App.CfgGlobalConfigs.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.CfgGlobalConfigs.Get"
+    ],
+    "app": [
+     "App.CfgGlobalConfigs.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.CfgGlobalConfigs.Get"
+    ],
+    "app": [
+     "App.CfgGlobalConfigs.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.CfgGlobalConfigs.SoftDelete"
+    ],
+    "app": [
+     "App.CfgGlobalConfigs.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.CfgGlobalConfigs.Undelete"
+    ],
+    "app": [
+     "App.CfgGlobalConfigs.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.CfgGlobalConfigs.Update"
+    ],
+    "app": [
+     "App.CfgGlobalConfigs.Update"
+    ]
+   }
+  },
+  "cvodrivers": {
+   "create": {
+    "user": [
+     "User.Cvodrivers.Create"
+    ],
+    "app": [
+     "App.Cvodrivers.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.Cvodrivers.Get"
+    ],
+    "app": [
+     "App.Cvodrivers.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.Cvodrivers.Get"
+    ],
+    "app": [
+     "App.Cvodrivers.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.Cvodrivers.SoftDelete"
+    ],
+    "app": [
+     "App.Cvodrivers.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.Cvodrivers.Undelete"
+    ],
+    "app": [
+     "App.Cvodrivers.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.Cvodrivers.Update"
+    ],
+    "app": [
+     "App.Cvodrivers.Update"
+    ]
+   }
+  },
+  "cvos": {
+   "create": {
+    "user": [
+     "User.Cvos.Create"
+    ],
+    "app": [
+     "App.Cvos.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.Cvos.Get"
+    ],
+    "app": [
+     "App.Cvos.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.Cvos.Get"
+    ],
+    "app": [
+     "App.Cvos.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.Cvos.SoftDelete"
+    ],
+    "app": [
+     "App.Cvos.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.Cvos.Undelete"
+    ],
+    "app": [
+     "App.Cvos.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.Cvos.Update"
+    ],
+    "app": [
+     "App.Cvos.Update"
+    ]
+   }
+  },
+  "cvovehicles": {
+   "create": {
+    "user": [
+     "User.Cvovehicles.Create"
+    ],
+    "app": [
+     "App.Cvovehicles.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.Cvovehicles.Get"
+    ],
+    "app": [
+     "App.Cvovehicles.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.Cvovehicles.Get"
+    ],
+    "app": [
+     "App.Cvovehicles.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.Cvovehicles.SoftDelete"
+    ],
+    "app": [
+     "App.Cvovehicles.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.Cvovehicles.Undelete"
+    ],
+    "app": [
+     "App.Cvovehicles.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.Cvovehicles.Update"
+    ],
+    "app": [
+     "App.Cvovehicles.Update"
+    ]
+   }
+  },
+  "distributor-cvos": {
+   "create": {
+    "user": [
+     "User.DistributorCvos.Create"
+    ],
+    "app": [
+     "App.DistributorCvos.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.DistributorCvos.Get"
+    ],
+    "app": [
+     "App.DistributorCvos.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.DistributorCvos.Get"
+    ],
+    "app": [
+     "App.DistributorCvos.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.DistributorCvos.SoftDelete"
+    ],
+    "app": [
+     "App.DistributorCvos.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.DistributorCvos.Undelete"
+    ],
+    "app": [
+     "App.DistributorCvos.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.DistributorCvos.Update"
+    ],
+    "app": [
+     "App.DistributorCvos.Update"
+    ]
+   }
+  },
+  "distributor-drivers": {
+   "create": {
+    "user": [
+     "User.DistributorDrivers.Create"
+    ],
+    "app": [
+     "App.DistributorDrivers.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.DistributorDrivers.Get"
+    ],
+    "app": [
+     "App.DistributorDrivers.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.DistributorDrivers.Get"
+    ],
+    "app": [
+     "App.DistributorDrivers.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.DistributorDrivers.SoftDelete"
+    ],
+    "app": [
+     "App.DistributorDrivers.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.DistributorDrivers.Undelete"
+    ],
+    "app": [
+     "App.DistributorDrivers.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.DistributorDrivers.Update"
+    ],
+    "app": [
+     "App.DistributorDrivers.Update"
+    ]
+   }
+  },
+  "distributors": {
+   "create": {
+    "user": [
+     "User.Distributors.Create"
+    ],
+    "app": [
+     "App.Distributors.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.Distributors.Get"
+    ],
+    "app": [
+     "App.Distributors.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.Distributors.Get"
+    ],
+    "app": [
+     "App.Distributors.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.Distributors.SoftDelete"
+    ],
+    "app": [
+     "App.Distributors.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.Distributors.Undelete"
+    ],
+    "app": [
+     "App.Distributors.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.Distributors.Update"
+    ],
+    "app": [
+     "App.Distributors.Update"
+    ]
+   }
+  },
+  "driver-permit-vehicle-types": {
+   "create": {
+    "user": [
+     "User.DriverPermitVehicleTypes.Create"
+    ],
+    "app": [
+     "App.DriverPermitVehicleTypes.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.DriverPermitVehicleTypes.Get"
+    ],
+    "app": [
+     "App.DriverPermitVehicleTypes.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.DriverPermitVehicleTypes.Get"
+    ],
+    "app": [
+     "App.DriverPermitVehicleTypes.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.DriverPermitVehicleTypes.SoftDelete"
+    ],
+    "app": [
+     "App.DriverPermitVehicleTypes.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.DriverPermitVehicleTypes.Undelete"
+    ],
+    "app": [
+     "App.DriverPermitVehicleTypes.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.DriverPermitVehicleTypes.Update"
+    ],
+    "app": [
+     "App.DriverPermitVehicleTypes.Update"
+    ]
+   }
+  },
+  "drivers": {
+   "create": {
+    "user": [
+     "User.Drivers.Create"
+    ],
+    "app": [
+     "App.Drivers.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.Drivers.Get"
+    ],
+    "app": [
+     "App.Drivers.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.Drivers.Get"
+    ],
+    "app": [
+     "App.Drivers.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.Drivers.SoftDelete"
+    ],
+    "app": [
+     "App.Drivers.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.Drivers.Undelete"
+    ],
+    "app": [
+     "App.Drivers.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.Drivers.Update"
+    ],
+    "app": [
+     "App.Drivers.Update"
+    ]
+   }
+  },
+  "enum.activity-classes": {
+   "get": {
+    "user": [
+     "User.EnumActivityClasses.Get"
+    ],
+    "app": [
+     "App.EnumActivityClasses.Get"
+    ]
+   }
+  },
+  "enum.actors-sorts": {
+   "get": {
+    "user": [
+     "User.EnumActorsSorts.Get"
+    ],
+    "app": [
+     "App.EnumActorsSorts.Get"
+    ]
+   }
+  },
+  "enum.actors": {
+   "get": {
+    "user": [
+     "User.EnumActors.Get"
+    ],
+    "app": [
+     "App.EnumActors.Get"
+    ]
+   }
+  },
+  "enum.bridge-down-modes": {
+   "get": {
+    "user": [
+     "User.EnumBridgeDownModes.Get"
+    ],
+    "app": [
+     "App.EnumBridgeDownModes.Get"
+    ]
+   }
+  },
+  "enum.participation-categories": {
+   "get": {
+    "user": [
+     "User.EnumParticipationCategories.Get"
+    ],
+    "app": [
+     "App.EnumParticipationCategories.Get"
+    ]
+   }
+  },
+  "enum.permit-conditions": {
+   "get": {
+    "user": [
+     "User.EnumPermitConditions.Get"
+    ],
+    "app": [
+     "App.EnumPermitConditions.Get"
+    ]
+   }
+  },
+  "enum.request-statuses": {
+   "get": {
+    "user": [
+     "User.EnumRequestStatuses.Get"
+    ],
+    "app": [
+     "App.EnumRequestStatuses.Get"
+    ]
+   }
+  },
+  "enum.request-types": {
+   "get": {
+    "user": [
+     "User.EnumRequestTypes.Get"
+    ],
+    "app": [
+     "App.EnumRequestTypes.Get"
+    ]
+   }
+  },
+  "enum.scenario-data-map-checking-types": {
+   "get": {
+    "user": [
+     "User.EnumScenarioDataMapCheckingTypes.Get"
+    ],
+    "app": [
+     "App.EnumScenarioDataMapCheckingTypes.Get"
+    ]
+   }
+  },
+  "enum.service-categories": {
+   "get": {
+    "user": [
+     "User.EnumServiceCategories.Get"
+    ],
+    "app": [
+     "App.EnumServiceCategories.Get"
+    ]
+   }
+  },
+  "enum.service-classes": {
+   "get": {
+    "user": [
+     "User.EnumServiceClasses.Get"
+    ],
+    "app": [
+     "App.EnumServiceClasses.Get"
+    ]
+   }
+  },
+  "enum.transport-categories": {
+   "get": {
+    "user": [
+     "User.EnumTransportCategories.Get"
+    ],
+    "app": [
+     "App.EnumTransportCategories.Get"
+    ]
+   }
+  },
+  "enum.vehicle-types": {
+   "get": {
+    "user": [
+     "User.EnumVehicleTypes.Get"
+    ],
+    "app": [
+     "App.EnumVehicleTypes.Get"
+    ]
+   }
+  },
+  "enum.wallet-provision-state": {
+   "get": {
+    "user": [
+     "User.EnumWalletProvisionState.Get"
+    ],
+    "app": [
+     "App.EnumWalletProvisionState.Get"
+    ]
+   }
+  },
+  "features": {
+   "create": {
+    "user": [
+     "User.Features.Create"
+    ],
+    "app": [
+     "App.Features.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.Features.Get"
+    ],
+    "app": [
+     "App.Features.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.Features.Get"
+    ],
+    "app": [
+     "App.Features.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.Features.SoftDelete"
+    ],
+    "app": [
+     "App.Features.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.Features.Undelete"
+    ],
+    "app": [
+     "App.Features.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.Features.Update"
+    ],
+    "app": [
+     "App.Features.Update"
+    ]
+   }
+  },
+  "hubdistributors": {
+   "create": {
+    "user": [
+     "User.Hubdistributors.Create"
+    ],
+    "app": [
+     "App.Hubdistributors.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.Hubdistributors.Get"
+    ],
+    "app": [
+     "App.Hubdistributors.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.Hubdistributors.Get"
+    ],
+    "app": [
+     "App.Hubdistributors.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.Hubdistributors.SoftDelete"
+    ],
+    "app": [
+     "App.Hubdistributors.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.Hubdistributors.Undelete"
+    ],
+    "app": [
+     "App.Hubdistributors.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.Hubdistributors.Update"
+    ],
+    "app": [
+     "App.Hubdistributors.Update"
+    ]
+   }
+  },
+  "hubs": {
+   "create": {
+    "user": [
+     "User.Hubs.Create"
+    ],
+    "app": [
+     "App.Hubs.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.Hubs.Get"
+    ],
+    "app": [
+     "App.Hubs.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.Hubs.Get"
+    ],
+    "app": [
+     "App.Hubs.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.Hubs.SoftDelete"
+    ],
+    "app": [
+     "App.Hubs.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.Hubs.Undelete"
+    ],
+    "app": [
+     "App.Hubs.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.Hubs.Update"
+    ],
+    "app": [
+     "App.Hubs.Update"
+    ]
+   }
+  },
+  "permit-issuers-entity": {
+   "get": {
+    "user": [
+     "User.PermitIssuersEntity.Get"
+    ],
+    "app": [
+     "App.PermitIssuersEntity.Get"
+    ]
+   }
+  },
+  "permit-issuers": {
+   "create": {
+    "user": [
+     "User.PermitIssuers.Create"
+    ],
+    "app": [
+     "App.PermitIssuers.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.PermitIssuers.Get"
+    ],
+    "app": [
+     "App.PermitIssuers.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.PermitIssuers.Get"
+    ],
+    "app": [
+     "App.PermitIssuers.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.PermitIssuers.SoftDelete"
+    ],
+    "app": [
+     "App.PermitIssuers.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.PermitIssuers.Undelete"
+    ],
+    "app": [
+     "App.PermitIssuers.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.PermitIssuers.Update"
+    ],
+    "app": [
+     "App.PermitIssuers.Update"
+    ]
+   }
+  },
+  "permit-status-approvals": {
+   "get": {
+    "user": [
+     "User.PermitStatusApprovals.Get"
+    ],
+    "app": [
+     "App.PermitStatusApprovals.Get"
+    ]
+   }
+  },
+  "permit-status-check": {
+   "get": {
+    "user": [
+     "User.PermitStatusCheck.Get"
+    ],
+    "app": [
+     "App.PermitStatusCheck.Get"
+    ]
+   }
+  },
+  "permit-status-verifications": {
+   "create": {
+    "user": [
+     "User.PermitStatusVerifications.Create"
+    ],
+    "app": [
+     "App.PermitStatusVerifications.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.PermitStatusVerifications.Get"
+    ],
+    "app": [
+     "App.PermitStatusVerifications.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.PermitStatusVerifications.Get"
+    ],
+    "app": [
+     "App.PermitStatusVerifications.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.PermitStatusVerifications.SoftDelete"
+    ],
+    "app": [
+     "App.PermitStatusVerifications.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.PermitStatusVerifications.Undelete"
+    ],
+    "app": [
+     "App.PermitStatusVerifications.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.PermitStatusVerifications.Update"
+    ],
+    "app": [
+     "App.PermitStatusVerifications.Update"
+    ]
+   }
+  },
+  "permit-statuses": {
+   "create": {
+    "user": [
+     "User.PermitStatuses.Create"
+    ],
+    "app": [
+     "App.PermitStatuses.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.PermitStatuses.Get"
+    ],
+    "app": [
+     "App.PermitStatuses.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.PermitStatuses.Get"
+    ],
+    "app": [
+     "App.PermitStatuses.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.PermitStatuses.SoftDelete"
+    ],
+    "app": [
+     "App.PermitStatuses.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.PermitStatuses.Undelete"
+    ],
+    "app": [
+     "App.PermitStatuses.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.PermitStatuses.Update"
+    ],
+    "app": [
+     "App.PermitStatuses.Update"
+    ]
+   }
+  },
+  "permit-type-issuers": {
+   "create": {
+    "user": [
+     "User.PermitTypeIssuers.Create"
+    ],
+    "app": [
+     "App.PermitTypeIssuers.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.PermitTypeIssuers.Get"
+    ],
+    "app": [
+     "App.PermitTypeIssuers.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.PermitTypeIssuers.Get"
+    ],
+    "app": [
+     "App.PermitTypeIssuers.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.PermitTypeIssuers.SoftDelete"
+    ],
+    "app": [
+     "App.PermitTypeIssuers.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.PermitTypeIssuers.Undelete"
+    ],
+    "app": [
+     "App.PermitTypeIssuers.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.PermitTypeIssuers.Update"
+    ],
+    "app": [
+     "App.PermitTypeIssuers.Update"
+    ]
+   }
+  },
+  "permit-types": {
+   "create": {
+    "user": [
+     "User.PermitTypes.Create"
+    ],
+    "app": [
+     "App.PermitTypes.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.PermitTypes.Get"
+    ],
+    "app": [
+     "App.PermitTypes.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.PermitTypes.Get"
+    ],
+    "app": [
+     "App.PermitTypes.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.PermitTypes.SoftDelete"
+    ],
+    "app": [
+     "App.PermitTypes.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.PermitTypes.Undelete"
+    ],
+    "app": [
+     "App.PermitTypes.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.PermitTypes.Update"
+    ],
+    "app": [
+     "App.PermitTypes.Update"
+    ]
+   }
+  },
+  "permits": {
+   "create": {
+    "user": [
+     "User.Permits.Create"
+    ],
+    "app": [
+     "App.Permits.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.Permits.Get"
+    ],
+    "app": [
+     "App.Permits.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.Permits.Get"
+    ],
+    "app": [
+     "App.Permits.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.Permits.SoftDelete"
+    ],
+    "app": [
+     "App.Permits.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.Permits.Undelete"
+    ],
+    "app": [
+     "App.Permits.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.Permits.Update"
+    ],
+    "app": [
+     "App.Permits.Update"
+    ]
+   }
+  },
+  "request-bases": {
+   "create": {
+    "user": [
+     "User.RequestBases.Create"
+    ],
+    "app": [
+     "App.RequestBases.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.RequestBases.Get"
+    ],
+    "app": [
+     "App.RequestBases.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.RequestBases.Get"
+    ],
+    "app": [
+     "App.RequestBases.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.RequestBases.SoftDelete"
+    ],
+    "app": [
+     "App.RequestBases.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.RequestBases.Undelete"
+    ],
+    "app": [
+     "App.RequestBases.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.RequestBases.Update"
+    ],
+    "app": [
+     "App.RequestBases.Update"
+    ]
+   }
+  },
+  "request-status-check": {
+   "get": {
+    "user": [
+     "User.RequestStatusCheck.Get"
+    ],
+    "app": [
+     "App.RequestStatusCheck.Get"
+    ]
+   }
+  },
+  "request-statuses": {
+   "create": {
+    "user": [
+     "User.RequestStatuses.Create"
+    ],
+    "app": [
+     "App.RequestStatuses.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.RequestStatuses.Get"
+    ],
+    "app": [
+     "App.RequestStatuses.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.RequestStatuses.Get"
+    ],
+    "app": [
+     "App.RequestStatuses.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.RequestStatuses.SoftDelete"
+    ],
+    "app": [
+     "App.RequestStatuses.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.RequestStatuses.Undelete"
+    ],
+    "app": [
+     "App.RequestStatuses.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.RequestStatuses.Update"
+    ],
+    "app": [
+     "App.RequestStatuses.Update"
+    ]
+   }
+  },
+  "schedule-detail": {
+   "create": {
+    "user": [
+     "User.ScheduleDetail.Create"
+    ],
+    "app": [
+     "App.ScheduleDetail.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.ScheduleDetail.Get"
+    ],
+    "app": [
+     "App.ScheduleDetail.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.ScheduleDetail.Get"
+    ],
+    "app": [
+     "App.ScheduleDetail.Get"
+    ]
+   }
+  },
+  "schedule": {
+   "create": {
+    "user": [
+     "User.Schedule.Create"
+    ],
+    "app": [
+     "App.Schedule.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.Schedule.Get"
+    ],
+    "app": [
+     "App.Schedule.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.Schedule.Get"
+    ],
+    "app": [
+     "App.Schedule.Get"
+    ]
+   }
+  },
+  "vehicle-drivers": {
+   "create": {
+    "user": [
+     "User.VehicleDrivers.Create"
+    ],
+    "app": [
+     "App.VehicleDrivers.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.VehicleDrivers.Get"
+    ],
+    "app": [
+     "App.VehicleDrivers.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.VehicleDrivers.Get"
+    ],
+    "app": [
+     "App.VehicleDrivers.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.VehicleDrivers.SoftDelete"
+    ],
+    "app": [
+     "App.VehicleDrivers.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.VehicleDrivers.Undelete"
+    ],
+    "app": [
+     "App.VehicleDrivers.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.VehicleDrivers.Update"
+    ],
+    "app": [
+     "App.VehicleDrivers.Update"
+    ]
+   }
+  },
+  "vehicle-features": {
+   "create": {
+    "user": [
+     "User.VehicleFeatures.Create"
+    ],
+    "app": [
+     "App.VehicleFeatures.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.VehicleFeatures.Get"
+    ],
+    "app": [
+     "App.VehicleFeatures.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.VehicleFeatures.Get"
+    ],
+    "app": [
+     "App.VehicleFeatures.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.VehicleFeatures.SoftDelete"
+    ],
+    "app": [
+     "App.VehicleFeatures.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.VehicleFeatures.Undelete"
+    ],
+    "app": [
+     "App.VehicleFeatures.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.VehicleFeatures.Update"
+    ],
+    "app": [
+     "App.VehicleFeatures.Update"
+    ]
+   }
+  },
+  "vehicle-profile": {
+   "create": {
+    "user": [
+     "User.VehicleProfile.Create"
+    ],
+    "app": [
+     "App.VehicleProfile.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.VehicleProfile.Get"
+    ],
+    "app": [
+     "App.VehicleProfile.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.VehicleProfile.Get"
+    ],
+    "app": [
+     "App.VehicleProfile.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.VehicleProfile.SoftDelete"
+    ],
+    "app": [
+     "App.VehicleProfile.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.VehicleProfile.Undelete"
+    ],
+    "app": [
+     "App.VehicleProfile.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.VehicleProfile.Update"
+    ],
+    "app": [
+     "App.VehicleProfile.Update"
+    ]
+   }
+  }
+ },
+ "endpoints": [
+  {
+   "endpoint": "aaa.actor.playmates/Get",
+   "kind": "recipe",
+   "recipe": "aaa.actor.playmates.get",
+   "channel": "basic",
+   "checkUser": [
+    false
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "aaa.acts/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "aaa.acts/Set",
+   "kind": "recipe",
+   "recipe": "aaa.acts.set",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "aaa.allowed-act-permissions/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "aaa.app-type-permissions/Assign",
+   "kind": "recipe",
+   "recipe": "aaa.app-type-permissions.assign",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "aaa.app-type-permissions/Set",
+   "kind": "recipe",
+   "recipe": "aaa.app-type-permissions.set",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "aaa.app-type-permissions/Unassign",
+   "kind": "recipe",
+   "recipe": "aaa.app-type-permissions.unassign",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "aaa.entity-profile/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "aaa.entity-profile/Set",
+   "kind": "recipe",
+   "recipe": "aaa.entity-profile.set",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "aaa.entity-role-permissions/Assign",
+   "kind": "recipe",
+   "recipe": "aaa.entity-role-permissions.assign",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "aaa.entity-role-permissions/Assign-unassign",
+   "kind": "recipe",
+   "recipe": "aaa.entity-role-permissions.assign-unassign",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "aaa.entity-role-permissions/Set",
+   "kind": "recipe",
+   "recipe": "aaa.entity-role-permissions.set",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "aaa.entity-role-permissions/Unassign",
+   "kind": "recipe",
+   "recipe": "aaa.entity-role-permissions.unassign",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "aaa.entity-roles/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "aaa.entity-roles/Set",
+   "kind": "recipe",
+   "recipe": "aaa.entity-roles.set",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "aaa.entity-scenarios/assign",
+   "kind": "recipe",
+   "recipe": "aaa.entity-scenarios.assign",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "aaa.entity-scenarios/subscribe",
+   "kind": "recipe",
+   "recipe": "aaa.entity-scenarios.subscribe",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "aaa.identified-user-profile/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "aaa.scenarios/create-full",
+   "kind": "recipe",
+   "recipe": "aaa.scenarios.create-full",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "aaa.scenarios/onboard",
+   "kind": "recipe",
+   "recipe": "aaa.scenarios.onboard",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "aaa.scenarios/Set",
+   "kind": "recipe",
+   "recipe": "aaa.scenarios.set",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "aaa.user-app-settings/Get",
+   "kind": "recipe",
+   "recipe": "aaa.user-app-settings.get",
+   "channel": "basic",
+   "checkUser": [
+    false
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "aaa.user-app-settings/Set",
+   "kind": "recipe",
+   "recipe": "aaa.user-app-settings.set",
+   "channel": "basic",
+   "checkUser": [
+    false
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "aaa.user-entity-profile-check/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    false
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "aaa.user-entity-roles/Create",
+   "kind": "recipe",
+   "recipe": "aaa.user-entity-roles.create",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "aaa.user-entity-roles/Delete",
+   "kind": "recipe",
+   "recipe": "aaa.user-entity-roles.delete",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "aaa.user-entity-roles/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "aaa.user-entity-roles/Set",
+   "kind": "recipe",
+   "recipe": "aaa.user-entity-roles.set",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "aaa.user-info/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "aaa.user-info/Set",
+   "kind": "recipe",
+   "recipe": "aaa.user-info.set",
+   "channel": "basic",
+   "checkUser": [
+    false
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "aaa.user-profile/Get",
+   "kind": "recipe",
+   "recipe": "aaa.user-profile.get",
+   "channel": "basic",
+   "checkUser": [
+    false
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "aaa.user-profile/Set",
+   "kind": "recipe",
+   "recipe": "aaa.user-profile.set",
+   "channel": "basic",
+   "checkUser": [
+    false
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "actor-onboarding/AddPermit",
+   "kind": "recipe",
+   "recipe": "actor-onboarding.add-permit",
+   "channel": "basic",
+   "checkUser": [
+    false
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "actor-onboarding/AvailablePermits",
+   "kind": "recipe",
+   "recipe": "actor-onboarding.available-permits",
+   "channel": "basic",
+   "checkUser": [
+    false
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "actor-onboarding/EntitySignup",
+   "kind": "recipe",
+   "recipe": "actor-onboarding.entitysignup",
+   "channel": "basic",
+   "checkUser": [
+    false
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "actor-onboarding/invite",
+   "kind": "recipe",
+   "recipe": "actor-onboarding.invite",
+   "channel": "basic",
+   "checkUser": [
+    false
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "actor-onboarding/pilot",
+   "kind": "recipe",
+   "recipe": "actor-onboarding.pilot",
+   "channel": "basic",
+   "checkUser": [
+    false
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "actor-onboarding/RemoveDraftedPermit",
+   "kind": "recipe",
+   "recipe": "actor-onboarding.remove-drafted-permit",
+   "channel": "basic",
+   "checkUser": [
+    false
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "actor-onboarding/signup",
+   "kind": "recipe",
+   "recipe": "actor-onboarding.signup",
+   "channel": "basic",
+   "checkUser": [
+    false
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "actor-onboarding/verifyInvitation",
+   "kind": "recipe",
+   "recipe": "actor-onboarding.verify-invitation",
+   "channel": "basic",
+   "checkUser": [
+    false
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "app-configs/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "app-configs/Set",
+   "kind": "recipe",
+   "recipe": "app-configs.set",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "cfg.action-config-bases/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "cfg.action-config-bases/Set",
+   "kind": "recipe",
+   "recipe": "cfg.action-config-bases.set",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "cfg.actor-configs/Set",
+   "kind": "recipe",
+   "recipe": "cfg.actor-configs.set",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "cfg.configs/Resolve",
+   "kind": "recipe",
+   "recipe": "cfg.configs.resolve",
+   "channel": "basic",
+   "checkUser": [
+    false
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "cfg.global-configs/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "cfg.global-configs/Set",
+   "kind": "recipe",
+   "recipe": "cfg.global-configs.set",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "cvodrivers/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "cvodrivers/Set",
+   "kind": "recipe",
+   "recipe": "cvodrivers.set",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "cvos/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "cvos/Set",
+   "kind": "recipe",
+   "recipe": "cvos.set",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "cvovehicles/Assign",
+   "kind": "recipe",
+   "recipe": "cvovehicles.assign",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "cvovehicles/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "cvovehicles/Set",
+   "kind": "recipe",
+   "recipe": "cvovehicles.set",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "cvovehicles/Unassign",
+   "kind": "recipe",
+   "recipe": "cvovehicles.unassign",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "distributor-cvos/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "distributor-cvos/Set",
+   "kind": "recipe",
+   "recipe": "distributor-cvos.set",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "distributor-drivers/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "distributor-drivers/Set",
+   "kind": "recipe",
+   "recipe": "distributor-drivers.set",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "distributors/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "distributors/Set",
+   "kind": "recipe",
+   "recipe": "distributors.set",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "driver-permit-vehicle-types/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "driver-permit-vehicle-types/Set",
+   "kind": "recipe",
+   "recipe": "driver-permit-vehicle-types.set",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "drivers/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "drivers/Set",
+   "kind": "recipe",
+   "recipe": "drivers.set",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "enum.activity-classes/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "enum.actors-sorts/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "enum.actors/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "enum.bridge-down-modes/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "enum.participation-categories/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "enum.permit-conditions/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "enum.request-statuses/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "enum.request-types/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "enum.scenario-data-map-checking-types/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "enum.service-categories/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "enum.service-classes/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "enum.transport-categories/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "enum.vehicle-types/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "enum.wallet-provision-state/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "features/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "features/Set",
+   "kind": "recipe",
+   "recipe": "features.set",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "hubdistributors/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "hubdistributors/Set",
+   "kind": "recipe",
+   "recipe": "hubdistributors.set",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "hubs/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "hubs/Set",
+   "kind": "recipe",
+   "recipe": "hubs.set",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "identity-profile/Update",
+   "kind": "recipe",
+   "recipe": "identity-profile.update",
+   "channel": "basic",
+   "checkUser": [
+    false
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "info/Get",
+   "kind": "recipe",
+   "recipe": "api-info.get",
+   "channel": "basic",
+   "checkUser": [
+    false
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "media-retention/Resolve",
+   "kind": "recipe",
+   "recipe": "media-retention.resolve",
+   "channel": "basic",
+   "checkUser": [
+    false
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "permit-issuers-entity/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    false
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "permit-issuers/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "permit-issuers/Set",
+   "kind": "recipe",
+   "recipe": "permit-issuers.set",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "permit-status-verifications/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "permit-status-verifications/Set",
+   "kind": "recipe",
+   "recipe": "permit-status-verifications.set",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "permit-statuses/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    false
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "permit-statuses/Set",
+   "kind": "recipe",
+   "recipe": "permit-statuses.set",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "permit-type-issuers/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "permit-type-issuers/Set",
+   "kind": "recipe",
+   "recipe": "permit-type-issuers.set",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "permit-types/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "permit-types/Set",
+   "kind": "recipe",
+   "recipe": "permit-types.set",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "permits/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "permits/Set",
+   "kind": "recipe",
+   "recipe": "permits.set",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "profile-contact-update/Start",
+   "kind": "recipe",
+   "recipe": "profile-contact-update.start",
+   "channel": "basic",
+   "checkUser": [
+    false
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "profile-contact-update/Verify",
+   "kind": "recipe",
+   "recipe": "profile-contact-update.verify",
+   "channel": "basic",
+   "checkUser": [
+    false
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "request-bases/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "request-bases/Set",
+   "kind": "recipe",
+   "recipe": "request-bases.set",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "request-statuses/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    false
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "request-statuses/Set",
+   "kind": "recipe",
+   "recipe": "request-statuses.set",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "request/Cancel",
+   "kind": "recipe",
+   "recipe": "request.cancel",
+   "channel": "basic",
+   "checkUser": [
+    false
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "request/Finalize",
+   "kind": "recipe",
+   "recipe": "request.finalize",
+   "channel": "basic",
+   "checkUser": [
+    false
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "request/ReconcileWallets",
+   "kind": "recipe",
+   "recipe": "request.reconcile-wallets",
+   "channel": "basic",
+   "checkUser": [
+    false
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "request/Remind",
+   "kind": "recipe",
+   "recipe": "request.remind",
+   "channel": "basic",
+   "checkUser": [
+    false
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "request/Submit",
+   "kind": "recipe",
+   "recipe": "request.submit",
+   "channel": "basic",
+   "checkUser": [
+    false
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "schedule-detail/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "schedule-update/Submit",
+   "kind": "recipe",
+   "recipe": "schedule-update.submit",
+   "channel": "basic",
+   "checkUser": [
+    false
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "schedule/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "schedules/Create",
+   "kind": "recipe",
+   "recipe": "schedules.create",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "status-check/ActingPortfolio",
+   "kind": "recipe",
+   "recipe": "status-check.acting-portfolio",
+   "channel": "basic",
+   "checkUser": [
+    false
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "status-check/Permit",
+   "kind": "recipe",
+   "recipe": "status-check.permit",
+   "channel": "basic",
+   "checkUser": [
+    false
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "status-check/Request",
+   "kind": "recipe",
+   "recipe": "status-check.request",
+   "channel": "basic",
+   "checkUser": [
+    false
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "sync-server/GetModifiedRecordCount",
+   "kind": "recipe",
+   "recipe": "sync-server.get-modified-record-count",
+   "channel": "basic",
+   "checkUser": [
+    false
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "sync-server/GetModifiedRecordDetail",
+   "kind": "recipe",
+   "recipe": "sync-server.get-modified-record-detail",
+   "channel": "basic",
+   "checkUser": [
+    false
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "sync-server/GetMostRecentModificationDate",
+   "kind": "recipe",
+   "recipe": "sync-server.get-most-recent-modification-date",
+   "channel": "basic",
+   "checkUser": [
+    false
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "user-invite/accept",
+   "kind": "recipe",
+   "recipe": "user-invite.accept",
+   "channel": "basic",
+   "checkUser": [
+    false
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "user-invite/create",
+   "kind": "recipe",
+   "recipe": "user-invite.create",
+   "channel": "basic",
+   "checkUser": [
+    false
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "user-invite/verify",
+   "kind": "recipe",
+   "recipe": "user-invite.verify",
+   "channel": "basic",
+   "checkUser": [
+    false
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "vehicle-appid/Register",
+   "kind": "recipe",
+   "recipe": "vehicle-appid.register",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "vehicle-drivers/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "vehicle-drivers/Set",
+   "kind": "recipe",
+   "recipe": "vehicle-drivers.set",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "vehicle-features/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "vehicle-features/Set",
+   "kind": "recipe",
+   "recipe": "vehicle-features.set",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "vehicle-profile/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "vehicle-profile/Set",
+   "kind": "recipe",
+   "recipe": "vehicle-profile.set",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  }
+ ],
+ "recipes": [
+  {
+   "recipe": "aaa.actor.playmates.get",
+   "endpoint": "aaa.actor.playmates/Get",
+   "apiId": "299170001",
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {}
+  },
+  {
+   "recipe": "aaa.acts.set",
+   "endpoint": "aaa.acts/Set",
+   "apiId": "299130001",
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {
+    "aaa.acts": [
+     "create",
+     "get",
+     "softDelete",
+     "update"
+    ],
+    "enum.actors": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "aaa.app-type-permissions.assign",
+   "endpoint": "aaa.app-type-permissions/Assign",
+   "apiId": "299180001",
+   "userPermissions": [
+    "User.AaaAppTypePermissions.Get",
+    "User.AaaAppTypePermissions.Create"
+   ],
+   "appPermissions": [
+    "App.AaaAppTypePermissions.Get",
+    "App.AaaAppTypePermissions.Create"
+   ],
+   "ports": {
+    "aaa.app-permissions": [
+     "get"
+    ],
+    "aaa.app-type-permissions": [
+     "create",
+     "get",
+     "softDelete"
+    ],
+    "aaa.app-types": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "aaa.app-type-permissions.set",
+   "endpoint": "aaa.app-type-permissions/Set",
+   "apiId": null,
+   "userPermissions": [
+    "User.AaaAppTypePermissions.Get",
+    "User.AaaAppTypePermissions.Update",
+    "User.AaaAppTypePermissions.Create"
+   ],
+   "appPermissions": [
+    "App.AaaAppTypePermissions.Get",
+    "App.AaaAppTypePermissions.Update",
+    "App.AaaAppTypePermissions.Create"
+   ],
+   "ports": {
+    "aaa.app-type-permissions": [
+     "create",
+     "get",
+     "update"
+    ]
+   }
+  },
+  {
+   "recipe": "aaa.app-type-permissions.unassign",
+   "endpoint": "aaa.app-type-permissions/Unassign",
+   "apiId": "299190001",
+   "userPermissions": [
+    "User.AaaAppTypePermissions.Get",
+    "User.AaaAppTypePermissions.SoftDelete"
+   ],
+   "appPermissions": [
+    "App.AaaAppTypePermissions.Get",
+    "App.AaaAppTypePermissions.SoftDelete"
+   ],
+   "ports": {
+    "aaa.app-permissions": [
+     "get"
+    ],
+    "aaa.app-type-permissions": [
+     "get",
+     "softDelete"
+    ],
+    "aaa.app-types": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "aaa.entity-profile.set",
+   "endpoint": "aaa.entity-profile/Set",
+   "apiId": null,
+   "userPermissions": [
+    "User.AaaEntityProfile.Get",
+    "User.AaaEntityProfile.Update",
+    "User.AaaEntityProfile.Create"
+   ],
+   "appPermissions": [
+    "App.AaaEntityProfile.Get",
+    "App.AaaEntityProfile.Update",
+    "App.AaaEntityProfile.Create"
+   ],
+   "ports": {
+    "aaa.entity-profile": [
+     "create",
+     "get",
+     "update"
+    ]
+   }
+  },
+  {
+   "recipe": "aaa.entity-role-permissions.assign",
+   "endpoint": "aaa.entity-role-permissions/Assign",
+   "apiId": "299020001",
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {
+    "aaa.entity-role-permissions": [
+     "create",
+     "hardGet",
+     "undelete",
+     "update"
+    ],
+    "aaa.entity-roles": [
+     "get"
+    ],
+    "aaa.permissions": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "aaa.entity-role-permissions.assign-unassign",
+   "endpoint": "aaa.entity-role-permissions/Assign-unassign",
+   "apiId": "299080001",
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {
+    "aaa.entity-role-permissions": [
+     "create",
+     "get",
+     "hardGet",
+     "softDelete",
+     "undelete",
+     "update"
+    ],
+    "aaa.entity-roles": [
+     "get"
+    ],
+    "aaa.permissions": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "aaa.entity-role-permissions.set",
+   "endpoint": "aaa.entity-role-permissions/Set",
+   "apiId": null,
+   "userPermissions": [
+    "User.AaaEntityRolePermissions.Get",
+    "User.AaaEntityRolePermissions.Update",
+    "User.AaaEntityRolePermissions.Create"
+   ],
+   "appPermissions": [
+    "App.AaaEntityRolePermissions.Get",
+    "App.AaaEntityRolePermissions.Update",
+    "App.AaaEntityRolePermissions.Create"
+   ],
+   "ports": {
+    "aaa.entity-role-permissions": [
+     "create",
+     "get",
+     "update"
+    ]
+   }
+  },
+  {
+   "recipe": "aaa.entity-role-permissions.unassign",
+   "endpoint": "aaa.entity-role-permissions/Unassign",
+   "apiId": "299030001",
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {
+    "aaa.entity-role-permissions": [
+     "get",
+     "softDelete"
+    ],
+    "aaa.permissions": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "aaa.entity-roles.create-defaults",
+   "endpoint": null,
+   "apiId": null,
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {
+    "aaa.entity-roles": [
+     "create",
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "aaa.entity-roles.set",
+   "endpoint": "aaa.entity-roles/Set",
+   "apiId": "299090001",
+   "userPermissions": [
+    "User.AaaEntityRoles.Get",
+    "User.AaaEntityRoles.Update",
+    "User.AaaEntityRoles.Create"
+   ],
+   "appPermissions": [
+    "App.AaaEntityRoles.Get",
+    "App.AaaEntityRoles.Update",
+    "App.AaaEntityRoles.Create"
+   ],
+   "ports": {
+    "aaa.entity-roles": [
+     "create",
+     "get",
+     "update"
+    ],
+    "aaa.user-entity-roles": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "aaa.entity-scenarios.assign",
+   "endpoint": "aaa.entity-scenarios/Assign",
+   "apiId": "299060001",
+   "userPermissions": [
+    "User.AaaEntityScenarios.Get",
+    "User.AaaEntityScenarios.Create"
+   ],
+   "appPermissions": [
+    "App.AaaEntityScenarios.Get",
+    "App.AaaEntityScenarios.Create"
+   ],
+   "ports": {
+    "aaa.entity-profile": [
+     "get"
+    ],
+    "aaa.entity-scenarios": [
+     "create",
+     "hardGet",
+     "undelete",
+     "update"
+    ],
+    "aaa.scenarios": [
+     "get"
+    ],
+    "enum.actors": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "aaa.entity-scenarios.subscribe",
+   "endpoint": "aaa.entity-scenarios/Subscribe",
+   "apiId": "299120001",
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {
+    "aaa.entity-profile": [
+     "get"
+    ],
+    "aaa.entity-scenarios": [
+     "create",
+     "hardGet",
+     "undelete",
+     "update"
+    ],
+    "aaa.scenarios": [
+     "get"
+    ],
+    "enum.actors": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "aaa.scenarios.create-full",
+   "endpoint": "aaa.scenarios/Create-full",
+   "apiId": "299100001",
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {
+    "aaa.entity-profile": [
+     "get"
+    ],
+    "aaa.entity-scenarios": [
+     "create",
+     "get"
+    ],
+    "aaa.scenario-data-map": [
+     "create",
+     "get",
+     "update"
+    ],
+    "aaa.scenarios": [
+     "create",
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "aaa.scenarios.onboard",
+   "endpoint": "aaa.scenarios/Onboard",
+   "apiId": "299110001",
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {
+    "aaa.entity-profile": [
+     "get"
+    ],
+    "aaa.entity-scenarios": [
+     "create",
+     "hardGet",
+     "undelete",
+     "update"
+    ],
+    "aaa.scenario-data-map": [
+     "create",
+     "get"
+    ],
+    "aaa.scenarios": [
+     "create",
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "aaa.scenarios.set",
+   "endpoint": "aaa.scenarios/Set",
+   "apiId": "299050001",
+   "userPermissions": [
+    "User.AaaScenarios.Get",
+    "User.AaaScenarios.Update",
+    "User.AaaScenarios.Create"
+   ],
+   "appPermissions": [
+    "App.AaaScenarios.Get",
+    "App.AaaScenarios.Update",
+    "App.AaaScenarios.Create"
+   ],
+   "ports": {
+    "aaa.entity-profile": [
+     "get"
+    ],
+    "aaa.entity-scenarios": [
+     "get"
+    ],
+    "aaa.scenarios": [
+     "create",
+     "get",
+     "softDelete",
+     "update"
+    ],
+    "enum.activity-classes": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "aaa.user-app-settings.get",
+   "endpoint": "aaa.user-app-settings/Get",
+   "apiId": "299150001",
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {
+    "aaa.user-app-settings": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "aaa.user-app-settings.set",
+   "endpoint": "aaa.user-app-settings/Set",
+   "apiId": "299160001",
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {
+    "aaa.user-app-settings": [
+     "create",
+     "get",
+     "update"
+    ]
+   }
+  },
+  {
+   "recipe": "aaa.user-entity-roles.create",
+   "endpoint": "aaa.user-entity-roles/Create",
+   "apiId": "299010001",
+   "userPermissions": [
+    "User.AaaUserEntityRoles.Get",
+    "User.AaaUserEntityRoles.Create"
+   ],
+   "appPermissions": [
+    "App.AaaUserEntityRoles.Get",
+    "App.AaaUserEntityRoles.Create"
+   ],
+   "ports": {
+    "aaa.entity-roles": [
+     "get"
+    ],
+    "aaa.user-entity-roles": [
+     "create",
+     "hardGet",
+     "undelete",
+     "update"
+    ],
+    "aaa.user-info": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "aaa.user-entity-roles.delete",
+   "endpoint": "aaa.user-entity-roles/Delete",
+   "apiId": "299040001",
+   "userPermissions": [
+    "User.AaaUserEntityRoles.Get",
+    "User.AaaUserEntityRoles.SoftDelete"
+   ],
+   "appPermissions": [
+    "App.AaaUserEntityRoles.Get",
+    "App.AaaUserEntityRoles.SoftDelete"
+   ],
+   "ports": {
+    "aaa.user-entity-roles": [
+     "delete",
+     "get",
+     "softDelete"
+    ]
+   }
+  },
+  {
+   "recipe": "aaa.user-entity-roles.set",
+   "endpoint": "aaa.user-entity-roles/Set",
+   "apiId": null,
+   "userPermissions": [
+    "User.AaaUserEntityRoles.Get",
+    "User.AaaUserEntityRoles.Create"
+   ],
+   "appPermissions": [
+    "App.AaaUserEntityRoles.Get",
+    "App.AaaUserEntityRoles.Create"
+   ],
+   "ports": {
+    "aaa.entity-roles": [
+     "get"
+    ],
+    "aaa.user-entity-roles": [
+     "create",
+     "hardGet",
+     "undelete",
+     "update"
+    ],
+    "aaa.user-info": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "aaa.user-info.set",
+   "endpoint": "aaa.user-info/Set",
+   "apiId": null,
+   "userPermissions": null,
+   "appPermissions": [
+    "App.AaaUserInfo.Create",
+    "App.AaaUserInfo.Update"
+   ],
+   "ports": {
+    "aaa.restricted-user-info": [
+     "create",
+     "get",
+     "update"
+    ],
+    "aaa.user-info": [
+     "createWithGuid",
+     "get",
+     "hardGet",
+     "undelete",
+     "update"
+    ]
+   }
+  },
+  {
+   "recipe": "aaa.user-profile.get",
+   "endpoint": "aaa.user-profile/Get",
+   "apiId": "200420001",
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {
+    "aaa.user-profile": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "aaa.user-profile.set",
+   "endpoint": "aaa.user-profile/Set",
+   "apiId": "200430001",
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {
+    "aaa.user-profile": [
+     "create",
+     "get",
+     "update"
+    ]
+   }
+  },
+  {
+   "recipe": "actor-onboarding.add-permit",
+   "endpoint": "actor-onboarding/AddPermit",
+   "apiId": "200510001",
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {
+    "aaa.entity-profile": [
+     "get"
+    ],
+    "cvos": [
+     "get"
+    ],
+    "cvovehicles": [
+     "get"
+    ],
+    "distributors": [
+     "get"
+    ],
+    "drivers": [
+     "get"
+    ],
+    "hubs": [
+     "get"
+    ],
+    "permit-status-approvals": [
+     "get"
+    ],
+    "permit-status-verifications": [
+     "get"
+    ],
+    "permit-statuses": [
+     "create",
+     "get",
+     "softDelete"
+    ],
+    "permit-types": [
+     "get"
+    ],
+    "permits": [
+     "create",
+     "get",
+     "softDelete"
+    ],
+    "request-bases": [
+     "create",
+     "get",
+     "update"
+    ],
+    "request-status-check": [
+     "get"
+    ],
+    "request-statuses": [
+     "update"
+    ],
+    "vehicle-profile": [
+     "create",
+     "get",
+     "update"
+    ]
+   }
+  },
+  {
+   "recipe": "actor-onboarding.available-permits",
+   "endpoint": "actor-onboarding/AvailablePermits",
+   "apiId": "200570001",
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {
+    "permit-issuers-entity": [
+     "get"
+    ],
+    "permit-type-issuers": [
+     "get"
+    ],
+    "permit-types": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "actor-onboarding.entitysignup",
+   "endpoint": "actor-onboarding/EntitySignup",
+   "apiId": "200520001",
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {
+    "aaa.entity-profile": [
+     "create",
+     "get"
+    ],
+    "aaa.entity-role-permissions": [
+     "create",
+     "get"
+    ],
+    "aaa.entity-roles": [
+     "create",
+     "get"
+    ],
+    "aaa.user-entity-roles": [
+     "create",
+     "get"
+    ],
+    "cvovehicles": [
+     "get"
+    ],
+    "permit-status-approvals": [
+     "get"
+    ],
+    "permit-status-verifications": [
+     "get"
+    ],
+    "permit-statuses": [
+     "create",
+     "get",
+     "softDelete"
+    ],
+    "permit-type-issuers": [
+     "get"
+    ],
+    "permit-types": [
+     "get"
+    ],
+    "permits": [
+     "create",
+     "get",
+     "softDelete",
+     "update"
+    ],
+    "request-bases": [
+     "create",
+     "get",
+     "update"
+    ],
+    "request-status-check": [
+     "get"
+    ],
+    "request-statuses": [
+     "update"
+    ],
+    "vehicle-profile": [
+     "create",
+     "get",
+     "update"
+    ]
+   }
+  },
+  {
+   "recipe": "actor-onboarding.invite",
+   "endpoint": "actor-onboarding/invite",
+   "apiId": "200580001",
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {
+    "aaa.entity-roles": [
+     "get"
+    ],
+    "aaa.identified-user-profile": [
+     "get"
+    ],
+    "aaa.user-entity-role-check": [
+     "get"
+    ],
+    "aaa.user-info": [
+     "create",
+     "get"
+    ],
+    "aaa.user-profile": [
+     "create",
+     "get"
+    ],
+    "request-bases": [
+     "create",
+     "update"
+    ],
+    "request-status-check": [
+     "get"
+    ],
+    "request-statuses": [
+     "create"
+    ],
+    "schedule": [
+     "get"
+    ],
+    "schedule-detail": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "actor-onboarding.pilot",
+   "endpoint": "actor-onboarding/pilot",
+   "apiId": "200590001",
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {
+    "aaa.identified-user-profile": [
+     "get"
+    ],
+    "cvodrivers": [
+     "get"
+    ],
+    "cvos": [
+     "get"
+    ],
+    "cvovehicles": [
+     "get"
+    ],
+    "distributor-cvos": [
+     "get"
+    ],
+    "distributors": [
+     "get"
+    ],
+    "drivers": [
+     "get"
+    ],
+    "hubdistributors": [
+     "get"
+    ],
+    "hubs": [
+     "get"
+    ],
+    "permit-type-issuers": [
+     "get"
+    ],
+    "permit-types": [
+     "get"
+    ],
+    "request-status-check": [
+     "get"
+    ],
+    "vehicle-drivers": [
+     "get"
+    ],
+    "vehicle-profile": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "actor-onboarding.remove-drafted-permit",
+   "endpoint": "actor-onboarding/RemoveDraftedPermit",
+   "apiId": "200710001",
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {
+    "cvovehicles": [
+     "get"
+    ],
+    "permit-status-verifications": [
+     "get"
+    ],
+    "permit-statuses": [
+     "get",
+     "softDelete"
+    ],
+    "permits": [
+     "get",
+     "softDelete"
+    ],
+    "request-bases": [
+     "update"
+    ],
+    "request-status-check": [
+     "get"
+    ],
+    "vehicle-profile": [
+     "softDelete"
+    ]
+   }
+  },
+  {
+   "recipe": "actor-onboarding.signup",
+   "endpoint": "actor-onboarding/signup",
+   "apiId": "200560001",
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {
+    "aaa.user-profile": [
+     "get"
+    ],
+    "cvos": [
+     "get"
+    ],
+    "cvovehicles": [
+     "get"
+    ],
+    "drivers": [
+     "get"
+    ],
+    "permit-status-approvals": [
+     "get"
+    ],
+    "permit-status-verifications": [
+     "get"
+    ],
+    "permit-statuses": [
+     "create",
+     "get",
+     "softDelete"
+    ],
+    "permit-type-issuers": [
+     "get"
+    ],
+    "permit-types": [
+     "get"
+    ],
+    "permits": [
+     "create",
+     "get",
+     "softDelete",
+     "update"
+    ],
+    "request-bases": [
+     "create",
+     "get",
+     "update"
+    ],
+    "request-status-check": [
+     "get"
+    ],
+    "request-statuses": [
+     "update"
+    ],
+    "vehicle-profile": [
+     "create",
+     "get",
+     "update"
+    ]
+   }
+  },
+  {
+   "recipe": "actor-onboarding.verify-invitation",
+   "endpoint": "actor-onboarding/verifyInvitation",
+   "apiId": "200600001",
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {
+    "aaa.entity-profile": [
+     "get"
+    ],
+    "aaa.user-info": [
+     "get"
+    ],
+    "request-bases": [
+     "get"
+    ],
+    "request-status-check": [
+     "get"
+    ],
+    "schedule": [
+     "get"
+    ],
+    "schedule-detail": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "app-configs.set",
+   "endpoint": "app-configs/Set",
+   "apiId": null,
+   "userPermissions": [
+    "User.AppConfigs.Get",
+    "User.AppConfigs.Update",
+    "User.AppConfigs.Create"
+   ],
+   "appPermissions": [
+    "App.AppConfigs.Get",
+    "App.AppConfigs.Update",
+    "App.AppConfigs.Create"
+   ],
+   "ports": {
+    "app-configs": [
+     "create",
+     "get",
+     "update"
+    ]
+   }
+  },
+  {
+   "recipe": "cfg.action-config-bases.set",
+   "endpoint": "cfg.action-config-bases/Set",
+   "apiId": null,
+   "userPermissions": [
+    "User.CfgActionConfigBases.Get",
+    "User.CfgActionConfigBases.Update",
+    "User.CfgActionConfigBases.Create"
+   ],
+   "appPermissions": [
+    "App.CfgActionConfigBases.Get",
+    "App.CfgActionConfigBases.Update",
+    "App.CfgActionConfigBases.Create"
+   ],
+   "ports": {
+    "cfg.action-config-bases": [
+     "create",
+     "get",
+     "update"
+    ]
+   }
+  },
+  {
+   "recipe": "cfg.actor-configs.set",
+   "endpoint": "cfg.actor-configs/Set",
+   "apiId": "297020001",
+   "userPermissions": [
+    "User.CfgActorConfigs.Get",
+    "User.CfgActorConfigs.Update",
+    "User.CfgActorConfigs.Create"
+   ],
+   "appPermissions": [
+    "App.CfgActorConfigs.Get",
+    "App.CfgActorConfigs.Update",
+    "App.CfgActorConfigs.Create"
+   ],
+   "ports": {
+    "cfg.action-config-bases": [
+     "get"
+    ],
+    "cfg.actor-configs": [
+     "create",
+     "get",
+     "softDelete",
+     "update"
+    ]
+   }
+  },
+  {
+   "recipe": "cfg.configs.resolve",
+   "endpoint": "cfg.configs/Resolve",
+   "apiId": "297030011",
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {}
+  },
+  {
+   "recipe": "cfg.global-configs.set",
+   "endpoint": "cfg.global-configs/Set",
+   "apiId": "297010001",
+   "userPermissions": [
+    "User.CfgGlobalConfigs.Get",
+    "User.CfgGlobalConfigs.Update",
+    "User.CfgGlobalConfigs.Create"
+   ],
+   "appPermissions": [
+    "App.CfgGlobalConfigs.Get",
+    "App.CfgGlobalConfigs.Update",
+    "App.CfgGlobalConfigs.Create"
+   ],
+   "ports": {
+    "cfg.action-config-bases": [
+     "get"
+    ],
+    "cfg.global-configs": [
+     "create",
+     "get",
+     "softDelete",
+     "update"
+    ]
+   }
+  },
+  {
+   "recipe": "cvodrivers.set",
+   "endpoint": "cvodrivers/Set",
+   "apiId": null,
+   "userPermissions": [
+    "User.Cvodrivers.Get",
+    "User.Cvodrivers.Update",
+    "User.Cvodrivers.Create"
+   ],
+   "appPermissions": [
+    "App.Cvodrivers.Get",
+    "App.Cvodrivers.Update",
+    "App.Cvodrivers.Create"
+   ],
+   "ports": {
+    "cvodrivers": [
+     "create",
+     "get",
+     "update"
+    ],
+    "schedule-detail": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "cvos.set",
+   "endpoint": "cvos/Set",
+   "apiId": null,
+   "userPermissions": [
+    "User.Cvos.Get",
+    "User.Cvos.Update",
+    "User.Cvos.Create"
+   ],
+   "appPermissions": [
+    "App.Cvos.Get",
+    "App.Cvos.Update",
+    "App.Cvos.Create"
+   ],
+   "ports": {
+    "cvos": [
+     "create",
+     "get",
+     "update"
+    ]
+   }
+  },
+  {
+   "recipe": "cvovehicles.assign",
+   "endpoint": "cvovehicles/Assign",
+   "apiId": "200450001",
+   "userPermissions": [
+    "User.Cvovehicles.Get",
+    "User.Cvovehicles.Create",
+    "User.Cvovehicles.Update"
+   ],
+   "appPermissions": [
+    "App.Cvovehicles.Get",
+    "App.Cvovehicles.Create",
+    "App.Cvovehicles.Update"
+   ],
+   "ports": {
+    "aaa.entity-profile": [
+     "get"
+    ],
+    "aaa.user-info": [
+     "get"
+    ],
+    "cvodrivers": [
+     "get"
+    ],
+    "cvos": [
+     "get"
+    ],
+    "cvovehicles": [
+     "create",
+     "get",
+     "softDelete",
+     "update"
+    ],
+    "permit-status-approvals": [
+     "get"
+    ],
+    "permit-types": [
+     "get"
+    ],
+    "vehicle-drivers": [
+     "get",
+     "softDelete",
+     "update"
+    ],
+    "vehicle-profile": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "cvovehicles.set",
+   "endpoint": "cvovehicles/Set",
+   "apiId": null,
+   "userPermissions": [
+    "User.Cvovehicles.Get",
+    "User.Cvovehicles.Update",
+    "User.Cvovehicles.Create"
+   ],
+   "appPermissions": [
+    "App.Cvovehicles.Get",
+    "App.Cvovehicles.Update",
+    "App.Cvovehicles.Create"
+   ],
+   "ports": {
+    "cvovehicles": [
+     "create",
+     "get",
+     "update"
+    ],
+    "schedule-detail": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "cvovehicles.unassign",
+   "endpoint": "cvovehicles/Unassign",
+   "apiId": "200460001",
+   "userPermissions": [
+    "User.Cvovehicles.Get",
+    "User.Cvovehicles.Update"
+   ],
+   "appPermissions": [
+    "App.Cvovehicles.Get",
+    "App.Cvovehicles.Update"
+   ],
+   "ports": {
+    "cvodrivers": [
+     "get"
+    ],
+    "cvovehicles": [
+     "get",
+     "softDelete",
+     "update"
+    ],
+    "vehicle-drivers": [
+     "get",
+     "softDelete",
+     "update"
+    ]
+   }
+  },
+  {
+   "recipe": "distributor-cvos.set",
+   "endpoint": "distributor-cvos/Set",
+   "apiId": null,
+   "userPermissions": [
+    "User.DistributorCvos.Get",
+    "User.DistributorCvos.Update",
+    "User.DistributorCvos.Create"
+   ],
+   "appPermissions": [
+    "App.DistributorCvos.Get",
+    "App.DistributorCvos.Update",
+    "App.DistributorCvos.Create"
+   ],
+   "ports": {
+    "distributor-cvos": [
+     "create",
+     "get",
+     "update"
+    ],
+    "schedule-detail": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "distributor-drivers.set",
+   "endpoint": "distributor-drivers/Set",
+   "apiId": null,
+   "userPermissions": [
+    "User.DistributorDrivers.Get",
+    "User.DistributorDrivers.Update",
+    "User.DistributorDrivers.Create"
+   ],
+   "appPermissions": [
+    "App.DistributorDrivers.Get",
+    "App.DistributorDrivers.Update",
+    "App.DistributorDrivers.Create"
+   ],
+   "ports": {
+    "distributor-drivers": [
+     "create",
+     "get",
+     "update"
+    ],
+    "schedule-detail": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "distributors.set",
+   "endpoint": "distributors/Set",
+   "apiId": null,
+   "userPermissions": [
+    "User.Distributors.Get",
+    "User.Distributors.Update",
+    "User.Distributors.Create"
+   ],
+   "appPermissions": [
+    "App.Distributors.Get",
+    "App.Distributors.Update",
+    "App.Distributors.Create"
+   ],
+   "ports": {
+    "distributors": [
+     "create",
+     "get",
+     "update"
+    ]
+   }
+  },
+  {
+   "recipe": "driver-permit-vehicle-types.set",
+   "endpoint": "driver-permit-vehicle-types/Set",
+   "apiId": null,
+   "userPermissions": [
+    "User.DriverPermitVehicleTypes.Get",
+    "User.DriverPermitVehicleTypes.Update",
+    "User.DriverPermitVehicleTypes.Create"
+   ],
+   "appPermissions": [
+    "App.DriverPermitVehicleTypes.Get",
+    "App.DriverPermitVehicleTypes.Update",
+    "App.DriverPermitVehicleTypes.Create"
+   ],
+   "ports": {
+    "driver-permit-vehicle-types": [
+     "create",
+     "get",
+     "update"
+    ]
+   }
+  },
+  {
+   "recipe": "drivers.set",
+   "endpoint": "drivers/Set",
+   "apiId": null,
+   "userPermissions": [
+    "User.Drivers.Get",
+    "User.Drivers.Update",
+    "User.Drivers.Create"
+   ],
+   "appPermissions": [
+    "App.Drivers.Get",
+    "App.Drivers.Update",
+    "App.Drivers.Create"
+   ],
+   "ports": {
+    "drivers": [
+     "create",
+     "get",
+     "update"
+    ]
+   }
+  },
+  {
+   "recipe": "features.set",
+   "endpoint": "features/Set",
+   "apiId": null,
+   "userPermissions": [
+    "User.Features.Get",
+    "User.Features.Update",
+    "User.Features.Create"
+   ],
+   "appPermissions": [
+    "App.Features.Get",
+    "App.Features.Update",
+    "App.Features.Create"
+   ],
+   "ports": {
+    "features": [
+     "create",
+     "get",
+     "update"
+    ]
+   }
+  },
+  {
+   "recipe": "hubdistributors.set",
+   "endpoint": "hubdistributors/Set",
+   "apiId": null,
+   "userPermissions": [
+    "User.Hubdistributors.Get",
+    "User.Hubdistributors.Update",
+    "User.Hubdistributors.Create"
+   ],
+   "appPermissions": [
+    "App.Hubdistributors.Get",
+    "App.Hubdistributors.Update",
+    "App.Hubdistributors.Create"
+   ],
+   "ports": {
+    "hubdistributors": [
+     "create",
+     "get",
+     "update"
+    ],
+    "schedule-detail": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "hubs.set",
+   "endpoint": "hubs/Set",
+   "apiId": null,
+   "userPermissions": [
+    "User.Hubs.Get",
+    "User.Hubs.Update",
+    "User.Hubs.Create"
+   ],
+   "appPermissions": [
+    "App.Hubs.Get",
+    "App.Hubs.Update",
+    "App.Hubs.Create"
+   ],
+   "ports": {
+    "hubs": [
+     "create",
+     "get",
+     "update"
+    ]
+   }
+  },
+  {
+   "recipe": "identity-profile.update",
+   "endpoint": "identity-profile/Update",
+   "apiId": "200550001",
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {
+    "aaa.entity-profile": [
+     "get"
+    ],
+    "aaa.user-profile": [
+     "get"
+    ],
+    "cvos": [
+     "get"
+    ],
+    "cvovehicles": [
+     "get"
+    ],
+    "permit-status-approvals": [
+     "get"
+    ],
+    "permit-statuses": [
+     "get",
+     "softDelete"
+    ],
+    "permit-types": [
+     "get"
+    ],
+    "permits": [
+     "get",
+     "softDelete"
+    ],
+    "request-bases": [
+     "create",
+     "get",
+     "update"
+    ],
+    "request-status-check": [
+     "get"
+    ],
+    "vehicle-profile": [
+     "get",
+     "softDelete",
+     "update"
+    ]
+   }
+  },
+  {
+   "recipe": "media-retention.resolve",
+   "endpoint": "media-retention/Resolve",
+   "apiId": "200610001",
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {
+    "permit-status-verifications": [
+     "get"
+    ],
+    "permit-statuses": [
+     "get"
+    ],
+    "request-bases": [
+     "get"
+    ],
+    "request-statuses": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "permit-issuers.set",
+   "endpoint": "permit-issuers/Set",
+   "apiId": null,
+   "userPermissions": [
+    "User.PermitIssuers.Get",
+    "User.PermitIssuers.Update",
+    "User.PermitIssuers.Create"
+   ],
+   "appPermissions": [
+    "App.PermitIssuers.Get",
+    "App.PermitIssuers.Update",
+    "App.PermitIssuers.Create"
+   ],
+   "ports": {
+    "permit-issuers": [
+     "create",
+     "get",
+     "update"
+    ]
+   }
+  },
+  {
+   "recipe": "permit-status-verifications.set",
+   "endpoint": "permit-status-verifications/Set",
+   "apiId": null,
+   "userPermissions": [
+    "User.PermitStatusVerifications.Get",
+    "User.PermitStatusVerifications.Update",
+    "User.PermitStatusVerifications.Create"
+   ],
+   "appPermissions": [
+    "App.PermitStatusVerifications.Get",
+    "App.PermitStatusVerifications.Update",
+    "App.PermitStatusVerifications.Create"
+   ],
+   "ports": {
+    "permit-status-verifications": [
+     "create",
+     "get",
+     "update"
+    ]
+   }
+  },
+  {
+   "recipe": "permit-statuses.set",
+   "endpoint": "permit-statuses/Set",
+   "apiId": null,
+   "userPermissions": [
+    "User.PermitStatuses.Get",
+    "User.PermitStatuses.Update",
+    "User.PermitStatuses.Create"
+   ],
+   "appPermissions": [
+    "App.PermitStatuses.Get",
+    "App.PermitStatuses.Update",
+    "App.PermitStatuses.Create"
+   ],
+   "ports": {
+    "permit-statuses": [
+     "create",
+     "get",
+     "update"
+    ]
+   }
+  },
+  {
+   "recipe": "permit-type-issuers.set",
+   "endpoint": "permit-type-issuers/Set",
+   "apiId": null,
+   "userPermissions": [
+    "User.PermitTypeIssuers.Get",
+    "User.PermitTypeIssuers.Update",
+    "User.PermitTypeIssuers.Create"
+   ],
+   "appPermissions": [
+    "App.PermitTypeIssuers.Get",
+    "App.PermitTypeIssuers.Update",
+    "App.PermitTypeIssuers.Create"
+   ],
+   "ports": {
+    "permit-type-issuers": [
+     "create",
+     "get",
+     "update"
+    ]
+   }
+  },
+  {
+   "recipe": "permit-types.set",
+   "endpoint": "permit-types/Set",
+   "apiId": null,
+   "userPermissions": [
+    "User.PermitTypes.Get",
+    "User.PermitTypes.Update",
+    "User.PermitTypes.Create"
+   ],
+   "appPermissions": [
+    "App.PermitTypes.Get",
+    "App.PermitTypes.Update",
+    "App.PermitTypes.Create"
+   ],
+   "ports": {
+    "permit-types": [
+     "create",
+     "get",
+     "update"
+    ]
+   }
+  },
+  {
+   "recipe": "permits.set",
+   "endpoint": "permits/Set",
+   "apiId": null,
+   "userPermissions": [
+    "User.Permits.Get",
+    "User.Permits.Update",
+    "User.Permits.Create"
+   ],
+   "appPermissions": [
+    "App.Permits.Get",
+    "App.Permits.Update",
+    "App.Permits.Create"
+   ],
+   "ports": {
+    "permits": [
+     "create",
+     "get",
+     "update"
+    ]
+   }
+  },
+  {
+   "recipe": "profile-contact-update.start",
+   "endpoint": "profile-contact-update/Start",
+   "apiId": "200620001",
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {
+    "aaa.user-entity-role-check": [
+     "get"
+    ],
+    "aaa.user-info": [
+     "get"
+    ],
+    "request-bases": [
+     "create",
+     "get",
+     "update"
+    ],
+    "request-status-check": [
+     "get"
+    ],
+    "request-statuses": [
+     "create",
+     "update"
+    ]
+   }
+  },
+  {
+   "recipe": "profile-contact-update.verify",
+   "endpoint": "profile-contact-update/Verify",
+   "apiId": "200530001",
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {
+    "aaa.user-profile": [
+     "create",
+     "get",
+     "update"
+    ],
+    "request-bases": [
+     "get"
+    ],
+    "request-status-check": [
+     "get"
+    ],
+    "request-statuses": [
+     "update"
+    ]
+   }
+  },
+  {
+   "recipe": "request-bases.set",
+   "endpoint": "request-bases/Set",
+   "apiId": null,
+   "userPermissions": [
+    "User.RequestBases.Get",
+    "User.RequestBases.Update",
+    "User.RequestBases.Create"
+   ],
+   "appPermissions": [
+    "App.RequestBases.Get",
+    "App.RequestBases.Update",
+    "App.RequestBases.Create"
+   ],
+   "ports": {
+    "request-bases": [
+     "create",
+     "get",
+     "update"
+    ]
+   }
+  },
+  {
+   "recipe": "request-statuses.set",
+   "endpoint": "request-statuses/Set",
+   "apiId": null,
+   "userPermissions": [
+    "User.RequestStatuses.Get",
+    "User.RequestStatuses.Update",
+    "User.RequestStatuses.Create"
+   ],
+   "appPermissions": [
+    "App.RequestStatuses.Get",
+    "App.RequestStatuses.Update",
+    "App.RequestStatuses.Create"
+   ],
+   "ports": {
+    "request-status-check": [
+     "get"
+    ],
+    "request-statuses": [
+     "create",
+     "softDelete",
+     "undelete",
+     "update"
+    ]
+   }
+  },
+  {
+   "recipe": "request.cancel",
+   "endpoint": "request/Cancel",
+   "apiId": "200500001",
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {
+    "aaa.identified-user-profile": [
+     "get"
+    ],
+    "aaa.user-info": [
+     "softDelete"
+    ],
+    "aaa.user-profile": [
+     "get",
+     "softDelete"
+    ],
+    "permit-status-verifications": [
+     "get"
+    ],
+    "permit-statuses": [
+     "get",
+     "softDelete"
+    ],
+    "permits": [
+     "softDelete"
+    ],
+    "request-bases": [
+     "softDelete",
+     "update"
+    ],
+    "request-status-check": [
+     "get"
+    ],
+    "request-statuses": [
+     "update"
+    ]
+   }
+  },
+  {
+   "recipe": "request.finalize",
+   "endpoint": "request/Finalize",
+   "apiId": "200480001",
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {
+    "aaa.identified-user-profile": [
+     "get"
+    ],
+    "aaa.user-info": [
+     "softDelete"
+    ],
+    "aaa.user-profile": [
+     "get",
+     "softDelete"
+    ],
+    "request-bases": [
+     "get"
+    ],
+    "request-status-check": [
+     "get"
+    ],
+    "request-statuses": [
+     "update"
+    ]
+   }
+  },
+  {
+   "recipe": "request.materialize-approval",
+   "endpoint": null,
+   "apiId": null,
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {
+    "aaa.entity-profile": [
+     "get",
+     "update"
+    ],
+    "aaa.identified-user-profile": [
+     "get"
+    ],
+    "aaa.user-info": [
+     "update"
+    ],
+    "aaa.user-profile": [
+     "create",
+     "get",
+     "update"
+    ],
+    "cvodrivers": [
+     "create",
+     "get",
+     "softDelete",
+     "update"
+    ],
+    "cvos": [
+     "create",
+     "get",
+     "hardGet",
+     "undelete"
+    ],
+    "cvovehicles": [
+     "create",
+     "get",
+     "softDelete",
+     "update"
+    ],
+    "distributor-cvos": [
+     "create",
+     "get",
+     "update"
+    ],
+    "distributor-drivers": [
+     "create",
+     "get",
+     "softDelete",
+     "update"
+    ],
+    "distributors": [
+     "create",
+     "get",
+     "hardGet",
+     "undelete"
+    ],
+    "drivers": [
+     "create",
+     "get",
+     "hardGet",
+     "undelete"
+    ],
+    "hubdistributors": [
+     "create",
+     "get",
+     "update"
+    ],
+    "hubs": [
+     "create",
+     "get",
+     "hardGet",
+     "undelete"
+    ],
+    "permit-issuers": [
+     "get"
+    ],
+    "permit-status-approvals": [
+     "get"
+    ],
+    "permit-status-verifications": [
+     "create",
+     "get"
+    ],
+    "permit-statuses": [
+     "create",
+     "get"
+    ],
+    "permit-types": [
+     "get"
+    ],
+    "permits": [
+     "get",
+     "update"
+    ],
+    "request-bases": [
+     "create",
+     "get",
+     "update"
+    ],
+    "request-status-check": [
+     "get"
+    ],
+    "request-statuses": [
+     "create"
+    ],
+    "schedule": [
+     "create",
+     "get"
+    ],
+    "schedule-detail": [
+     "create"
+    ],
+    "vehicle-drivers": [
+     "create",
+     "get",
+     "softDelete",
+     "update"
+    ],
+    "vehicle-profile": [
+     "create",
+     "get",
+     "softDelete",
+     "update"
+    ]
+   }
+  },
+  {
+   "recipe": "request.provision-wallet",
+   "endpoint": null,
+   "apiId": null,
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {
+    "aaa.entity-profile": [
+     "get",
+     "update"
+    ],
+    "aaa.user-info": [
+     "get"
+    ],
+    "request-bases": [
+     "get",
+     "update"
+    ],
+    "request-status-check": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "request.readdress",
+   "endpoint": null,
+   "apiId": null,
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {
+    "aaa.identified-user-profile": [
+     "get"
+    ],
+    "aaa.user-info": [
+     "softDelete"
+    ],
+    "aaa.user-profile": [
+     "get",
+     "softDelete"
+    ],
+    "request-status-check": [
+     "get"
+    ],
+    "request-statuses": [
+     "update"
+    ]
+   }
+  },
+  {
+   "recipe": "request.reconcile-wallets",
+   "endpoint": "request/ReconcileWallets",
+   "apiId": "200490001",
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {
+    "request-bases": [
+     "get"
+    ],
+    "request-status-check": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "request.remind",
+   "endpoint": "request/Remind",
+   "apiId": "200730001",
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {
+    "aaa.entity-roles": [
+     "get"
+    ],
+    "aaa.identified-user-profile": [
+     "get"
+    ],
+    "aaa.user-entity-role-check": [
+     "get"
+    ],
+    "aaa.user-info": [
+     "get"
+    ],
+    "aaa.user-profile": [
+     "get"
+    ],
+    "request-bases": [
+     "get",
+     "update"
+    ],
+    "request-status-check": [
+     "get"
+    ],
+    "schedule": [
+     "get"
+    ],
+    "schedule-detail": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "request.submit",
+   "endpoint": "request/Submit",
+   "apiId": "200470001",
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {
+    "aaa.entity-profile": [
+     "get"
+    ],
+    "cvodrivers": [
+     "get"
+    ],
+    "cvos": [
+     "get"
+    ],
+    "cvovehicles": [
+     "get"
+    ],
+    "distributor-cvos": [
+     "get"
+    ],
+    "distributor-drivers": [
+     "get"
+    ],
+    "distributors": [
+     "get"
+    ],
+    "drivers": [
+     "get"
+    ],
+    "hubdistributors": [
+     "get"
+    ],
+    "hubs": [
+     "get"
+    ],
+    "permit-status-approvals": [
+     "get"
+    ],
+    "permit-status-verifications": [
+     "create"
+    ],
+    "permit-statuses": [
+     "create",
+     "get",
+     "update"
+    ],
+    "permit-types": [
+     "get"
+    ],
+    "permits": [
+     "create",
+     "get",
+     "update"
+    ],
+    "request-bases": [
+     "create",
+     "update"
+    ],
+    "request-status-check": [
+     "get"
+    ],
+    "request-statuses": [
+     "create",
+     "update"
+    ],
+    "vehicle-profile": [
+     "create",
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "schedule-update.submit",
+   "endpoint": "schedule-update/Submit",
+   "apiId": "200740001",
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {
+    "cvodrivers": [
+     "get",
+     "softDelete",
+     "update"
+    ],
+    "cvos": [
+     "get"
+    ],
+    "cvovehicles": [
+     "get"
+    ],
+    "distributor-drivers": [
+     "get",
+     "softDelete",
+     "update"
+    ],
+    "distributors": [
+     "get"
+    ],
+    "drivers": [
+     "get"
+    ],
+    "permit-status-approvals": [
+     "get"
+    ],
+    "request-bases": [
+     "create"
+    ],
+    "request-status-check": [
+     "get"
+    ],
+    "request-statuses": [
+     "create"
+    ],
+    "schedule": [
+     "get"
+    ],
+    "vehicle-drivers": [
+     "create",
+     "get",
+     "softDelete",
+     "update"
+    ]
+   }
+  },
+  {
+   "recipe": "schedules.create",
+   "endpoint": "schedules/Create",
+   "apiId": "200720001",
+   "userPermissions": [
+    "User.Schedule.Create",
+    "User.ScheduleDetail.Create"
+   ],
+   "appPermissions": [
+    "App.Schedule.Create",
+    "App.ScheduleDetail.Create"
+   ],
+   "ports": {
+    "schedule": [
+     "create"
+    ],
+    "schedule-detail": [
+     "create"
+    ]
+   }
+  },
+  {
+   "recipe": "status-check.acting-portfolio",
+   "endpoint": "status-check/ActingPortfolio",
+   "apiId": "200640001",
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {}
+  },
+  {
+   "recipe": "status-check.permit",
+   "endpoint": "status-check/Permit",
+   "apiId": "200630001",
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {
+    "cvos": [
+     "get"
+    ],
+    "cvovehicles": [
+     "get"
+    ],
+    "permit-status-verifications": [
+     "get"
+    ],
+    "permit-statuses": [
+     "get"
+    ],
+    "permit-types": [
+     "get"
+    ],
+    "permits": [
+     "get"
+    ],
+    "request-bases": [
+     "get"
+    ],
+    "request-status-check": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "status-check.request",
+   "endpoint": "status-check/Request",
+   "apiId": "200540001",
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {
+    "aaa.entity-profile": [
+     "get"
+    ],
+    "aaa.user-info": [
+     "get"
+    ],
+    "permit-status-verifications": [
+     "get"
+    ],
+    "permit-statuses": [
+     "get"
+    ],
+    "permits": [
+     "get"
+    ],
+    "request-status-check": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "sync-server.get-modified-record-count",
+   "endpoint": "sync-server/GetModifiedRecordCount",
+   "apiId": "200690001",
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {}
+  },
+  {
+   "recipe": "sync-server.get-modified-record-detail",
+   "endpoint": "sync-server/GetModifiedRecordDetail",
+   "apiId": "200680001",
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {}
+  },
+  {
+   "recipe": "sync-server.get-most-recent-modification-date",
+   "endpoint": "sync-server/GetMostRecentModificationDate",
+   "apiId": "200700001",
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {}
+  },
+  {
+   "recipe": "user-invite.accept",
+   "endpoint": "user-invite/accept",
+   "apiId": "200670001",
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {
+    "aaa.entity-roles": [
+     "get"
+    ],
+    "aaa.identified-user-profile": [
+     "get"
+    ],
+    "aaa.user-entity-roles": [
+     "create",
+     "get",
+     "hardGet",
+     "undelete"
+    ],
+    "aaa.user-info": [
+     "get",
+     "hardGet",
+     "softDelete",
+     "updateRecordKey"
+    ],
+    "aaa.user-profile": [
+     "get",
+     "softDelete"
+    ],
+    "request-bases": [
+     "get",
+     "update"
+    ],
+    "request-status-check": [
+     "get"
+    ],
+    "request-statuses": [
+     "update"
+    ]
+   }
+  },
+  {
+   "recipe": "user-invite.create",
+   "endpoint": "user-invite/create",
+   "apiId": "200650001",
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {
+    "aaa.entity-roles": [
+     "get"
+    ],
+    "aaa.identified-user-profile": [
+     "get"
+    ],
+    "aaa.user-entity-role-check": [
+     "get"
+    ],
+    "aaa.user-info": [
+     "create",
+     "get"
+    ],
+    "aaa.user-profile": [
+     "create",
+     "get"
+    ],
+    "request-bases": [
+     "create",
+     "update"
+    ],
+    "request-status-check": [
+     "get"
+    ],
+    "request-statuses": [
+     "create"
+    ]
+   }
+  },
+  {
+   "recipe": "user-invite.verify",
+   "endpoint": "user-invite/verify",
+   "apiId": "200660001",
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {
+    "aaa.user-info": [
+     "get"
+    ],
+    "aaa.user-profile": [
+     "get"
+    ],
+    "request-bases": [
+     "get"
+    ],
+    "request-status-check": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "vehicle-appid.register",
+   "endpoint": "vehicle-appid/Register",
+   "apiId": "200360001",
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {
+    "permit-issuers-entity": [
+     "get"
+    ],
+    "permit-status-approvals": [
+     "get"
+    ],
+    "permit-status-verifications": [
+     "get"
+    ],
+    "permit-statuses": [
+     "create",
+     "get"
+    ],
+    "permit-type-issuers": [
+     "get"
+    ],
+    "permit-types": [
+     "get"
+    ],
+    "permits": [
+     "create",
+     "get",
+     "update"
+    ],
+    "request-bases": [
+     "create"
+    ],
+    "request-status-check": [
+     "get"
+    ],
+    "vehicle-profile": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "vehicle-drivers.set",
+   "endpoint": "vehicle-drivers/Set",
+   "apiId": null,
+   "userPermissions": [
+    "User.VehicleDrivers.Get",
+    "User.VehicleDrivers.Update",
+    "User.VehicleDrivers.Create"
+   ],
+   "appPermissions": [
+    "App.VehicleDrivers.Get",
+    "App.VehicleDrivers.Update",
+    "App.VehicleDrivers.Create"
+   ],
+   "ports": {
+    "schedule-detail": [
+     "get"
+    ],
+    "vehicle-drivers": [
+     "create",
+     "get",
+     "update"
+    ]
+   }
+  },
+  {
+   "recipe": "vehicle-features.set",
+   "endpoint": "vehicle-features/Set",
+   "apiId": null,
+   "userPermissions": [
+    "User.VehicleFeatures.Get",
+    "User.VehicleFeatures.Update",
+    "User.VehicleFeatures.Create"
+   ],
+   "appPermissions": [
+    "App.VehicleFeatures.Get",
+    "App.VehicleFeatures.Update",
+    "App.VehicleFeatures.Create"
+   ],
+   "ports": {
+    "schedule-detail": [
+     "get"
+    ],
+    "vehicle-features": [
+     "create",
+     "get",
+     "update"
+    ]
+   }
+  },
+  {
+   "recipe": "vehicle-profile.set",
+   "endpoint": "vehicle-profile/Set",
+   "apiId": null,
+   "userPermissions": [
+    "User.VehicleProfile.Get",
+    "User.VehicleProfile.Update",
+    "User.VehicleProfile.Create"
+   ],
+   "appPermissions": [
+    "App.VehicleProfile.Get",
+    "App.VehicleProfile.Update",
+    "App.VehicleProfile.Create"
+   ],
+   "ports": {
+    "vehicle-profile": [
+     "create",
+     "get",
+     "update"
+    ]
+   }
+  }
+ ],
+ "legalityBypass": [
+  {
+   "recipe": "actor-onboarding.add-permit",
+   "cells": [
+    "Cvovehicles",
+    "PermitStatusApprovals",
+    "PermitStatusVerifications",
+    "PermitStatuses",
+    "Permits",
+    "RequestBases",
+    "RequestStatusCheck",
+    "VehicleProfile"
+   ],
+   "apiId": "200510001",
+   "title": "actor-onboarding/AddPermit"
+  },
+  {
+   "recipe": "actor-onboarding.entitysignup",
+   "cells": [
+    "AaaEntityProfile",
+    "Cvovehicles",
+    "PermitStatusApprovals",
+    "PermitStatusVerifications",
+    "PermitStatuses",
+    "Permits",
+    "RequestBases",
+    "RequestStatusCheck",
+    "VehicleProfile"
+   ],
+   "apiId": "200520001",
+   "title": "actor-onboarding/EntitySignup"
+  },
+  {
+   "recipe": "actor-onboarding.invite",
+   "cells": [
+    "AaaIdentifiedUserProfile",
+    "AaaUserInfo",
+    "AaaUserProfile",
+    "RequestStatusCheck"
+   ],
+   "apiId": "200580001",
+   "title": "actor-onboarding/invite"
+  },
+  {
+   "recipe": "actor-onboarding.remove-drafted-permit",
+   "cells": [
+    "Cvovehicles",
+    "PermitStatusVerifications",
+    "PermitStatuses",
+    "Permits",
+    "RequestBases",
+    "RequestStatusCheck",
+    "VehicleProfile"
+   ],
+   "apiId": "200710001",
+   "title": "actor-onboarding/RemoveDraftedPermit"
+  },
+  {
+   "recipe": "actor-onboarding.signup",
+   "cells": [
+    "Cvovehicles",
+    "PermitStatusApprovals",
+    "PermitStatusVerifications",
+    "PermitStatuses",
+    "Permits",
+    "RequestBases",
+    "RequestStatusCheck",
+    "VehicleProfile"
+   ],
+   "apiId": "200560001",
+   "title": "actor-onboarding/signup"
+  },
+  {
+   "recipe": "actor-onboarding.verify-invitation",
+   "cells": [
+    "RequestBases",
+    "RequestStatusCheck",
+    "Schedule",
+    "ScheduleDetail"
+   ],
+   "apiId": "200600001",
+   "title": "actor-onboarding/verifyInvitation"
+  },
+  {
+   "recipe": "cvovehicles.assign",
+   "cells": [
+    "AaaEntityProfile",
+    "AaaUserInfo",
+    "Cvodrivers",
+    "Cvos",
+    "Cvovehicles",
+    "PermitStatusApprovals",
+    "PermitTypes",
+    "VehicleDrivers",
+    "VehicleProfile"
+   ],
+   "apiId": "200450001",
+   "title": "cvovehicles/Assign"
+  },
+  {
+   "recipe": "identity-profile.update",
+   "cells": [
+    "AaaEntityProfile",
+    "Cvovehicles",
+    "PermitStatuses",
+    "Permits",
+    "RequestBases",
+    "RequestStatusCheck",
+    "VehicleProfile"
+   ],
+   "apiId": "200550001",
+   "title": "identity-profile/Update"
+  },
+  {
+   "recipe": "profile-contact-update.verify",
+   "cells": [
+    "RequestBases",
+    "RequestStatusCheck"
+   ],
+   "apiId": "200530001",
+   "title": "profile-contact-update/Verify"
+  },
+  {
+   "recipe": "request.cancel",
+   "cells": [
+    "AaaIdentifiedUserProfile",
+    "AaaUserInfo",
+    "AaaUserProfile",
+    "PermitStatusVerifications",
+    "PermitStatuses",
+    "Permits",
+    "RequestBases",
+    "RequestStatusCheck",
+    "RequestStatuses"
+   ],
+   "apiId": "200500001",
+   "title": "request/Cancel"
+  },
+  {
+   "recipe": "request.finalize",
+   "cells": [
+    "AaaEntityProfile",
+    "AaaEntityRolePermissions",
+    "AaaEntityRoles",
+    "AaaEntityScenarios",
+    "AaaIdentifiedUserProfile",
+    "AaaUserEntityRoles",
+    "AaaUserInfo",
+    "AaaUserProfile",
+    "CfgActorConfigs",
+    "Cvodrivers",
+    "Cvos",
+    "Cvovehicles",
+    "DistributorCvos",
+    "DistributorDrivers",
+    "Distributors",
+    "Drivers",
+    "Hubdistributors",
+    "Hubs",
+    "PermitIssuers",
+    "PermitStatusApprovals",
+    "PermitStatusVerifications",
+    "PermitStatuses",
+    "Permits",
+    "RequestBases",
+    "RequestStatusCheck",
+    "RequestStatuses",
+    "Schedule",
+    "ScheduleDetail",
+    "VehicleDrivers",
+    "VehicleProfile"
+   ],
+   "apiId": "200480001",
+   "title": "request/Finalize"
+  },
+  {
+   "recipe": "request.reconcile-wallets",
+   "cells": [
+    "RequestBases",
+    "RequestStatusCheck"
+   ],
+   "apiId": "200490001",
+   "title": "request/ReconcileWallets"
+  },
+  {
+   "recipe": "request.remind",
+   "cells": [
+    "AaaIdentifiedUserProfile",
+    "AaaUserInfo",
+    "AaaUserProfile",
+    "RequestBases",
+    "RequestStatusCheck"
+   ],
+   "apiId": "200730001",
+   "title": "request/Remind"
+  },
+  {
+   "recipe": "request.submit",
+   "cells": [
+    "AaaEntityProfile",
+    "AaaEntityRolePermissions",
+    "AaaEntityRoles",
+    "AaaEntityScenarios",
+    "AaaUserEntityRoles",
+    "AaaUserInfo",
+    "AaaUserProfile",
+    "CfgActorConfigs",
+    "Cvodrivers",
+    "Cvos",
+    "Cvovehicles",
+    "DistributorCvos",
+    "DistributorDrivers",
+    "Distributors",
+    "Drivers",
+    "Hubdistributors",
+    "Hubs",
+    "PermitIssuers",
+    "PermitStatusApprovals",
+    "PermitStatusVerifications",
+    "PermitStatuses",
+    "Permits",
+    "RequestBases",
+    "RequestStatusCheck",
+    "RequestStatuses",
+    "VehicleDrivers",
+    "VehicleProfile"
+   ],
+   "apiId": "200470001",
+   "title": "request/Submit"
+  },
+  {
+   "recipe": "schedule-update.submit",
+   "cells": [
+    "Cvodrivers",
+    "Cvos",
+    "Cvovehicles",
+    "DistributorDrivers",
+    "Distributors",
+    "Drivers",
+    "RequestBases",
+    "RequestStatusCheck",
+    "RequestStatuses",
+    "Schedule",
+    "ScheduleDetail",
+    "VehicleDrivers"
+   ],
+   "apiId": "200740001",
+   "title": "schedule-update/Submit"
+  },
+  {
+   "recipe": "status-check.permit",
+   "cells": [
+    "Cvos",
+    "Cvovehicles",
+    "PermitStatusVerifications",
+    "PermitStatuses",
+    "PermitTypes",
+    "Permits",
+    "RequestBases",
+    "RequestStatusCheck"
+   ],
+   "apiId": "200630001",
+   "title": "status-check/Permit"
+  },
+  {
+   "recipe": "status-check.request",
+   "cells": [
+    "AaaEntityProfile",
+    "AaaUserInfo",
+    "PermitStatusVerifications",
+    "PermitStatuses",
+    "Permits",
+    "RequestStatusCheck"
+   ],
+   "apiId": "200540001",
+   "title": "status-check/Request"
+  },
+  {
+   "recipe": "user-invite.create",
+   "cells": [
+    "AaaIdentifiedUserProfile",
+    "AaaUserInfo",
+    "AaaUserProfile",
+    "RequestStatusCheck"
+   ],
+   "apiId": "200650001",
+   "title": "user-invite/create"
+  },
+  {
+   "recipe": "vehicle-appid.register",
+   "cells": [
+    "AaaEntityProfile",
+    "AaaEntityRolePermissions",
+    "AaaEntityRoles",
+    "AaaEntityScenarios",
+    "AaaUserEntityRoles",
+    "AaaUserInfo",
+    "AaaUserProfile",
+    "CfgActorConfigs",
+    "Cvodrivers",
+    "Cvos",
+    "Cvovehicles",
+    "DistributorCvos",
+    "DistributorDrivers",
+    "Distributors",
+    "Drivers",
+    "Hubdistributors",
+    "Hubs",
+    "PermitIssuers",
+    "PermitIssuersEntity",
+    "PermitStatusApprovals",
+    "PermitStatusVerifications",
+    "PermitStatuses",
+    "PermitTypeIssuers",
+    "PermitTypes",
+    "Permits",
+    "RequestBases",
+    "RequestStatusCheck",
+    "RequestStatuses",
+    "VehicleDrivers",
+    "VehicleProfile"
+   ],
+   "apiId": "200360001",
+   "title": "vehicle-appid/Register"
+  }
+ ]
+}

@@ -1,23 +1,113 @@
-[
+{
+ "stage": "s1-permissions",
+ "sources": [
   {
-    "source": "gd",
-    "sourceFile": "GD-permissions.txt",
-    "sha256": "2c4170f2bef97d37b5ec050b02fbf1a645e92a86afd7ab4095561235e42515c8",
-    "capturedAt": "2026-06-23",
-    "permissionCount": 212
+   "source": "core",
+   "database": "HBloxTMSCore_DEV05",
+   "tables": [
+    "H_AAA_Permissions",
+    "H_AAA_AppPermissions"
+   ],
+   "buildOrigin": "ssh frtms-dev:/opt/DEV/401-HexaCore-API/app",
+   "capturedAt": "2026-12-03",
+   "counts": {
+    "user": 725,
+    "userLive": 725,
+    "userByApiNumber": 18,
+    "app": 725,
+    "appLive": 725,
+    "cells": 139,
+    "endpoints": 221,
+    "recipes": 110,
+    "recipesWithOwnCodes": 50,
+    "legalityBypass": 18
+   },
+   "sha256": {
+    "permissions": "e5bfa1f291b785a32d8d40295cf7b47abaa808394725d0d39f03f1954e0d0466",
+    "appPermissions": "6be90f781c4648ed28f70ae41c510eaaeb803e435d5460952622a3226fc337bf",
+    "declarations": "0a980150a7c4942e9bca76166022353200f752df9ad5bb7486bd9b12e3e689c8"
+   }
   },
   {
-    "source": "ntf",
-    "sourceFile": "Notification-permissions.txt",
-    "sha256": "add32a470c4d35547bf46454512000f02668e3ec3c2dba4af2ecdf990f7ef1dd",
-    "capturedAt": "2026-06-23",
-    "permissionCount": 114
+   "source": "gd",
+   "database": "HBloxTMSGD_DEV01",
+   "tables": [
+    "H_AAA_Permissions",
+    "H_AAA_AppPermissions"
+   ],
+   "buildOrigin": "ssh frtms-dev:/opt/DEV/101-HexaGD-API/app",
+   "capturedAt": "2026-12-03",
+   "counts": {
+    "user": 457,
+    "userLive": 457,
+    "userByApiNumber": 19,
+    "app": 463,
+    "appLive": 463,
+    "cells": 73,
+    "endpoints": 133,
+    "recipes": 86,
+    "recipesWithOwnCodes": 40,
+    "legalityBypass": 19
+   },
+   "sha256": {
+    "permissions": "f1f50ee4328df5098d586e6869f7264063fc65e8c4ff28579f8c45b135b57ec7",
+    "appPermissions": "b96531cd1e62931cec33fa0c6c0809ae61955932ae87ee0d3a48e9f9c7ca048f",
+    "declarations": "3b700f9a82204f3022426d94dde8279a337011e3806dbeea7047434459bdb0ea"
+   }
   },
   {
-    "source": "core",
-    "sourceFile": "core-permissions.txt",
-    "sha256": "15a5bea3326d463a16ff0a256034bcc90377c7e4d665528a8a56a9af7e61d4bc",
-    "capturedAt": "2026-06-23",
-    "permissionCount": 291
+   "source": "ntf",
+   "database": "HBloxNTF_DEV01",
+   "tables": [
+    "H_AAA_Permissions",
+    "H_AAA_AppPermissions"
+   ],
+   "buildOrigin": "ssh frtms-dev:/opt/DEV/301-HexaNtf-API/app",
+   "capturedAt": "2026-12-03",
+   "counts": {
+    "user": 260,
+    "userLive": 260,
+    "userByApiNumber": 0,
+    "app": 265,
+    "appLive": 265,
+    "cells": 43,
+    "endpoints": 53,
+    "recipes": 27,
+    "recipesWithOwnCodes": 13,
+    "legalityBypass": 0
+   },
+   "sha256": {
+    "permissions": "684ab1a1d090f495fb27301d79623edce014cd19ec20ed77bb8e2ae0ff7da653",
+    "appPermissions": "296d86696f61c52e714e093783f69801dd23e69df219c442c21b6750db628487",
+    "declarations": "2bd63a2d5f6fde4d75c4fcaaaf2dca8d247c9c34d4b22e8b74f27d0e19e2cafa"
+   }
+  },
+  {
+   "source": "media",
+   "database": "HBloxMedia_DEV01",
+   "tables": [
+    "H_AAA_Permissions",
+    "H_AAA_AppPermissions"
+   ],
+   "buildOrigin": "ssh frtms-dev:/opt/DEV/102-GDef-MediaMng/app",
+   "capturedAt": "2026-12-03",
+   "counts": {
+    "user": 225,
+    "userLive": 225,
+    "userByApiNumber": 0,
+    "app": 229,
+    "appLive": 229,
+    "cells": 40,
+    "endpoints": 41,
+    "recipes": 27,
+    "recipesWithOwnCodes": 10,
+    "legalityBypass": 0
+   },
+   "sha256": {
+    "permissions": "196b662b6162d8069e9947b7664781096791a562ec5a6f95102dadf61b859947",
+    "appPermissions": "0eb19d93be84d5482f18098193f4225b1ee935a9b2b05feb6f97b08e78bcfb16",
+    "declarations": "93b7d6e50454d776311cf8a3eabd07d3299d45aecc9311a1ce4703c1d450a1d0"
+   }
   }
-]
+ ]
+}

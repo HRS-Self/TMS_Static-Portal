@@ -59,6 +59,12 @@
     "capturedAt": "2026-06-23",
     "status": "ok",
     "sha256": "96cb58cd3780b3e6182c448cf827c07e95b842fc729b5be3396fc3eb26379c27"
+   },
+   {
+    "source": "media",
+    "capturedAt": "2026-06-23",
+    "status": "ok",
+    "sha256": "d6eb4df30df1c756b8e3e976117a616e64a671e712e0c886cb2cd023b8bcecf2"
    }
   ]
  },

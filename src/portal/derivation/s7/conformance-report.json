@@ -1,13 +1,15 @@
 {
   "ruleset": "docs/stages/s7-conformance/ruleset/ui-acceptance-criteria.md",
-  "gate": "PASS",
+  "gate": "FAIL",
   "counts": {
     "D": 0,
     "C": 0,
     "V": 0,
     "O": 11,
     "G": 0,
-    "I": 0
+    "I": 0,
+    "A": 36,
+    "P": 30
   },
   "checks": {
     "D": [],
@@ -77,6 +79,586 @@
       }
     ],
     "G": [],
-    "I": []
+    "I": [],
+    "A": [
+      {
+        "check": "id-changed",
+        "backend": "core",
+        "route": "service-points/Set",
+        "ledger": "401101120501",
+        "now": "401200870001"
+      },
+      {
+        "check": "per-api-number-differs",
+        "route": "aaa.acts/Get",
+        "kind": "plugin",
+        "ids": {
+          "gd": "101100590101",
+          "core": "401101150101",
+          "ntf": "301100290101",
+          "media": "102100270101"
+        }
+      },
+      {
+        "check": "per-api-number-differs",
+        "route": "aaa.app-type-permissions/Set",
+        "kind": "plugin",
+        "ids": {
+          "gd": "101100360501",
+          "core": "401100040501",
+          "ntf": "301100110501",
+          "media": "102100040501"
+        }
+      },
+      {
+        "check": "per-api-number-differs",
+        "route": "aaa.entity-profile/Get",
+        "kind": "plugin",
+        "ids": {
+          "gd": "101100020101",
+          "core": "401100050101",
+          "ntf": "301100120101",
+          "media": "102100050101"
+        }
+      },
+      {
+        "check": "per-api-number-differs",
+        "route": "aaa.entity-role-permissions/Set",
+        "kind": "plugin",
+        "ids": {
+          "gd": "101100400501",
+          "core": "401100100501",
+          "ntf": "301100170501",
+          "media": "102100100501"
+        }
+      },
+      {
+        "check": "per-api-number-differs",
+        "route": "aaa.entity-roles/Get",
+        "kind": "plugin",
+        "ids": {
+          "gd": "101100390101",
+          "core": "401100090101",
+          "ntf": "301100150101",
+          "media": "102100090101"
+        }
+      },
+      {
+        "check": "per-api-number-differs",
+        "route": "aaa.user-entity-roles/Get",
+        "kind": "plugin",
+        "ids": {
+          "gd": "101100450101",
+          "core": "401100150101",
+          "ntf": "301100210101",
+          "media": "102100160101"
+        }
+      },
+      {
+        "check": "per-api-number-differs",
+        "route": "aaa.user-entity-roles/Set",
+        "kind": "plugin",
+        "ids": {
+          "gd": "101100450501",
+          "core": "401100150501",
+          "ntf": "301100210501",
+          "media": "102100160501"
+        }
+      },
+      {
+        "check": "per-api-number-differs",
+        "route": "aaa.user-info/Get",
+        "kind": "plugin",
+        "ids": {
+          "gd": "101100040101",
+          "core": "401100140101",
+          "ntf": "301100020101",
+          "media": "102100140101"
+        }
+      },
+      {
+        "check": "per-api-number-differs",
+        "route": "aaa.user-profile/Get",
+        "kind": "plugin",
+        "ids": {
+          "gd": "101200420001",
+          "media": "102100170101"
+        }
+      },
+      {
+        "check": "per-api-number-differs",
+        "route": "app-configs/Get",
+        "kind": "shared",
+        "ids": {
+          "gd": "101100010101",
+          "core": "401100170101",
+          "ntf": "301100280101"
+        }
+      },
+      {
+        "check": "per-api-number-differs",
+        "route": "app-configs/Set",
+        "kind": "shared",
+        "ids": {
+          "gd": "101100010501",
+          "core": "401100170501",
+          "ntf": "301100280501"
+        }
+      },
+      {
+        "check": "per-api-number-differs",
+        "route": "cfg.action-config-bases/Get",
+        "kind": "plugin",
+        "ids": {
+          "gd": "101100480101",
+          "core": "401100180101"
+        }
+      },
+      {
+        "check": "per-api-number-differs",
+        "route": "cfg.action-config-bases/Set",
+        "kind": "plugin",
+        "ids": {
+          "gd": "101100480501",
+          "core": "401100180501"
+        }
+      },
+      {
+        "check": "per-api-number-differs",
+        "route": "cfg.global-configs/Get",
+        "kind": "plugin",
+        "ids": {
+          "gd": "101100500101",
+          "core": "401100210101"
+        }
+      },
+      {
+        "check": "per-api-number-differs",
+        "route": "cvodrivers/Get",
+        "kind": "shared",
+        "ids": {
+          "gd": "101100060101",
+          "core": "401100240101"
+        }
+      },
+      {
+        "check": "per-api-number-differs",
+        "route": "cvos/Get",
+        "kind": "shared",
+        "ids": {
+          "gd": "101100030101",
+          "core": "401100220101"
+        }
+      },
+      {
+        "check": "per-api-number-differs",
+        "route": "cvovehicles/Get",
+        "kind": "shared",
+        "ids": {
+          "gd": "101100100101",
+          "core": "401100270101"
+        }
+      },
+      {
+        "check": "per-api-number-differs",
+        "route": "distributor-cvos/Get",
+        "kind": "shared",
+        "ids": {
+          "gd": "101100120101",
+          "core": "401100290101"
+        }
+      },
+      {
+        "check": "per-api-number-differs",
+        "route": "distributor-drivers/Get",
+        "kind": "shared",
+        "ids": {
+          "gd": "101100130101",
+          "core": "401100300101"
+        }
+      },
+      {
+        "check": "per-api-number-differs",
+        "route": "distributors/Get",
+        "kind": "shared",
+        "ids": {
+          "gd": "101100110101",
+          "core": "401100280101"
+        }
+      },
+      {
+        "check": "per-api-number-differs",
+        "route": "driver-permit-vehicle-types/Get",
+        "kind": "shared",
+        "ids": {
+          "gd": "101100200101",
+          "core": "401100340101"
+        }
+      },
+      {
+        "check": "per-api-number-differs",
+        "route": "drivers/Get",
+        "kind": "shared",
+        "ids": {
+          "gd": "101100050101",
+          "core": "401100230101"
+        }
+      },
+      {
+        "check": "per-api-number-differs",
+        "route": "features/Get",
+        "kind": "shared",
+        "ids": {
+          "gd": "101100210101",
+          "core": "401100350101"
+        }
+      },
+      {
+        "check": "per-api-number-differs",
+        "route": "hubdistributors/Get",
+        "kind": "shared",
+        "ids": {
+          "gd": "101100220101",
+          "core": "401100470101"
+        }
+      },
+      {
+        "check": "per-api-number-differs",
+        "route": "hubs/Get",
+        "kind": "shared",
+        "ids": {
+          "gd": "101100140101",
+          "core": "401100310101"
+        }
+      },
+      {
+        "check": "per-api-number-differs",
+        "route": "permit-issuers/Get",
+        "kind": "shared",
+        "ids": {
+          "gd": "101100180101",
+          "core": "401100320101"
+        }
+      },
+      {
+        "check": "per-api-number-differs",
+        "route": "permit-status-verifications/Get",
+        "kind": "shared",
+        "ids": {
+          "gd": "101100270101",
+          "core": "401100500101"
+        }
+      },
+      {
+        "check": "per-api-number-differs",
+        "route": "permit-statuses/Get",
+        "kind": "shared",
+        "ids": {
+          "gd": "101100240101",
+          "core": "401100490101"
+        }
+      },
+      {
+        "check": "per-api-number-differs",
+        "route": "permit-types/Get",
+        "kind": "shared",
+        "ids": {
+          "gd": "101100170101",
+          "core": "401100760101"
+        }
+      },
+      {
+        "check": "per-api-number-differs",
+        "route": "permits/Get",
+        "kind": "shared",
+        "ids": {
+          "gd": "101100190101",
+          "core": "401100330101"
+        }
+      },
+      {
+        "check": "per-api-number-differs",
+        "route": "schedule-detail/Get",
+        "kind": "shared",
+        "ids": {
+          "gd": "101100610101",
+          "core": "401101170101"
+        }
+      },
+      {
+        "check": "per-api-number-differs",
+        "route": "schedule/Get",
+        "kind": "shared",
+        "ids": {
+          "gd": "101100600101",
+          "core": "401101160101"
+        }
+      },
+      {
+        "check": "per-api-number-differs",
+        "route": "vehicle-drivers/Get",
+        "kind": "shared",
+        "ids": {
+          "gd": "101100300101",
+          "core": "401100730101"
+        }
+      },
+      {
+        "check": "per-api-number-differs",
+        "route": "vehicle-features/Get",
+        "kind": "shared",
+        "ids": {
+          "gd": "101100310101",
+          "core": "401100740101"
+        }
+      },
+      {
+        "check": "per-api-number-differs",
+        "route": "vehicle-profile/Get",
+        "kind": "shared",
+        "ids": {
+          "gd": "101100090101",
+          "core": "401100190101"
+        }
+      }
+    ],
+    "P": [
+      {
+        "check": "element-without-code",
+        "surfaceKey": "dashboard",
+        "element": "page",
+        "name": "dashboard",
+        "reason": "no S4 contract (scaffold surface)"
+      },
+      {
+        "check": "element-without-code",
+        "surfaceKey": "definitions.access.entities",
+        "element": "action",
+        "name": "EntitySignup",
+        "backend": "gd",
+        "reason": "endpoint user check off (checkUserPermissions: false)"
+      },
+      {
+        "check": "element-without-code",
+        "surfaceKey": "definitions.catalog.transport-locations",
+        "element": "action",
+        "name": "Register",
+        "backend": "core",
+        "reason": "endpoint user check off (checkUserPermissions: false)"
+      },
+      {
+        "check": "element-without-code",
+        "surfaceKey": "definitions.catalog.transport-locations",
+        "element": "action",
+        "name": "Register",
+        "backend": "core",
+        "reason": "recipe declares no user code and calls no cell port with one"
+      },
+      {
+        "check": "element-without-code",
+        "surfaceKey": "definitions.customers",
+        "element": "action",
+        "name": "Register",
+        "backend": "core",
+        "reason": "endpoint user check off (checkUserPermissions: false)"
+      },
+      {
+        "check": "element-without-code",
+        "surfaceKey": "definitions.customers",
+        "element": "action",
+        "name": "Submit",
+        "backend": "core",
+        "reason": "endpoint user check off (checkUserPermissions: false)"
+      },
+      {
+        "check": "element-without-code",
+        "surfaceKey": "definitions.customers",
+        "element": "header",
+        "name": "Invite",
+        "backend": "core",
+        "reason": "no controller declaration in the deployed build"
+      },
+      {
+        "check": "element-without-code",
+        "surfaceKey": "definitions.cvos",
+        "element": "header",
+        "name": "Invite",
+        "backend": "gd",
+        "reason": "endpoint user check off (checkUserPermissions: false)"
+      },
+      {
+        "check": "element-without-code",
+        "surfaceKey": "definitions.drivers",
+        "element": "header",
+        "name": "Invite",
+        "backend": "gd",
+        "reason": "endpoint user check off (checkUserPermissions: false)"
+      },
+      {
+        "check": "element-without-code",
+        "surfaceKey": "definitions.requests",
+        "element": "action",
+        "name": "Cancel",
+        "backend": "gd",
+        "reason": "endpoint user check off (checkUserPermissions: false)"
+      },
+      {
+        "check": "element-without-code",
+        "surfaceKey": "definitions.requests",
+        "element": "action",
+        "name": "EntitySignup",
+        "backend": "gd",
+        "reason": "endpoint user check off (checkUserPermissions: false)"
+      },
+      {
+        "check": "element-without-code",
+        "surfaceKey": "definitions.requests",
+        "element": "action",
+        "name": "Finalize",
+        "backend": "gd",
+        "reason": "endpoint user check off (checkUserPermissions: false)"
+      },
+      {
+        "check": "element-without-code",
+        "surfaceKey": "definitions.requests",
+        "element": "action",
+        "name": "Start",
+        "backend": "gd",
+        "reason": "endpoint user check off (checkUserPermissions: false)"
+      },
+      {
+        "check": "element-without-code",
+        "surfaceKey": "definitions.requests",
+        "element": "action",
+        "name": "Submit",
+        "backend": "gd",
+        "reason": "endpoint user check off (checkUserPermissions: false)"
+      },
+      {
+        "check": "element-without-code",
+        "surfaceKey": "definitions.requests",
+        "element": "action",
+        "name": "Submit",
+        "backend": "gd",
+        "reason": "endpoint user check off (checkUserPermissions: false)"
+      },
+      {
+        "check": "element-without-code",
+        "surfaceKey": "definitions.requests",
+        "element": "action",
+        "name": "Verify",
+        "backend": "gd",
+        "reason": "endpoint user check off (checkUserPermissions: false)"
+      },
+      {
+        "check": "element-without-code",
+        "surfaceKey": "definitions.requests",
+        "element": "action",
+        "name": "accept",
+        "backend": "gd",
+        "reason": "endpoint user check off (checkUserPermissions: false)"
+      },
+      {
+        "check": "element-without-code",
+        "surfaceKey": "definitions.requests",
+        "element": "action",
+        "name": "create",
+        "backend": "gd",
+        "reason": "endpoint user check off (checkUserPermissions: false)"
+      },
+      {
+        "check": "element-without-code",
+        "surfaceKey": "definitions.requests",
+        "element": "action",
+        "name": "invite",
+        "backend": "gd",
+        "reason": "endpoint user check off (checkUserPermissions: false)"
+      },
+      {
+        "check": "element-without-code",
+        "surfaceKey": "definitions.requests",
+        "element": "action",
+        "name": "signup",
+        "backend": "gd",
+        "reason": "endpoint user check off (checkUserPermissions: false)"
+      },
+      {
+        "check": "element-without-code",
+        "surfaceKey": "definitions.requests",
+        "element": "header",
+        "name": "Invite",
+        "backend": "gd",
+        "reason": "endpoint user check off (checkUserPermissions: false)"
+      },
+      {
+        "check": "element-without-code",
+        "surfaceKey": "definitions.vehicles",
+        "element": "action",
+        "name": "EntitySignup",
+        "backend": "gd",
+        "reason": "endpoint user check off (checkUserPermissions: false)"
+      },
+      {
+        "check": "element-without-code",
+        "surfaceKey": "definitions.vehicles",
+        "element": "action",
+        "name": "Submit",
+        "backend": "gd",
+        "reason": "endpoint user check off (checkUserPermissions: false)"
+      },
+      {
+        "check": "element-without-code",
+        "surfaceKey": "definitions.vehicles",
+        "element": "action",
+        "name": "Update",
+        "backend": "gd",
+        "reason": "endpoint user check off (checkUserPermissions: false)"
+      },
+      {
+        "check": "element-without-code",
+        "surfaceKey": "definitions.vehicles",
+        "element": "action",
+        "name": "signup",
+        "backend": "gd",
+        "reason": "endpoint user check off (checkUserPermissions: false)"
+      },
+      {
+        "check": "element-without-code",
+        "surfaceKey": "reports",
+        "element": "page",
+        "name": "reports",
+        "reason": "no S4 contract (scaffold surface)"
+      },
+      {
+        "check": "element-without-code",
+        "surfaceKey": "transport.mapview",
+        "element": "page",
+        "name": "transport.mapview",
+        "reason": "no S4 contract (manual surface)"
+      },
+      {
+        "check": "element-without-code",
+        "surfaceKey": "transport.req-rides",
+        "element": "action",
+        "name": "Register",
+        "backend": "core",
+        "reason": "endpoint user check off (checkUserPermissions: false)"
+      },
+      {
+        "check": "element-without-code",
+        "surfaceKey": "transport.service-transacts",
+        "element": "action",
+        "name": "Submit",
+        "backend": "core",
+        "reason": "endpoint user check off (checkUserPermissions: false)"
+      },
+      {
+        "check": "element-without-code",
+        "surfaceKey": "transport.tracking",
+        "element": "page",
+        "name": "transport.tracking",
+        "reason": "no S4 contract (manual surface)"
+      }
+    ]
   }
 }

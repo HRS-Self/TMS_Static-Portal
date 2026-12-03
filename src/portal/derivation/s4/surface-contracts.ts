@@ -568,8 +568,8 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
     },
     "capability": {
       "create": "User.AaaEntityProfile.Create",
-      "delete": "User.AaaEntityProfile.Delete",
       "view": "User.AaaEntityProfile.Get",
+      "delete": "User.AaaEntityProfile.SoftDelete",
       "manage": "User.AaaEntityProfile.Update"
     },
     "citations": [
@@ -1179,8 +1179,10 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
       ]
     },
     "capability": {
+      "create": "User.AaaUserInfo.Create",
       "view": "User.AaaUserInfo.Get",
-      "invite": "User.AaaUserInfo.Invite"
+      "delete": "User.AaaUserInfo.SoftDelete",
+      "manage": "User.AaaUserInfo.Update"
     },
     "citations": [
       {
@@ -1309,8 +1311,8 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
     },
     "capability": {
       "create": "User.CfgActionConfigBases.Create",
-      "delete": "User.CfgActionConfigBases.Delete",
       "view": "User.CfgActionConfigBases.Get",
+      "delete": "User.CfgActionConfigBases.SoftDelete",
       "manage": "User.CfgActionConfigBases.Update"
     },
     "citations": [
@@ -1376,8 +1378,8 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
     },
     "capability": {
       "create": "User.AppConfigs.Create",
-      "delete": "User.AppConfigs.Delete",
       "view": "User.AppConfigs.Get",
+      "delete": "User.AppConfigs.SoftDelete",
       "manage": "User.AppConfigs.Update"
     },
     "citations": [
@@ -1442,8 +1444,8 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
     },
     "capability": {
       "create": "User.Features.Create",
-      "delete": "User.Features.Delete",
       "view": "User.Features.Get",
+      "delete": "User.Features.SoftDelete",
       "manage": "User.Features.Update"
     },
     "citations": [
@@ -1510,8 +1512,8 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
     },
     "capability": {
       "create": "User.NotificationTemplateSettings.Create",
-      "delete": "User.NotificationTemplateSettings.Delete",
       "view": "User.NotificationTemplateSettings.Get",
+      "delete": "User.NotificationTemplateSettings.SoftDelete",
       "manage": "User.NotificationTemplateSettings.Update"
     },
     "citations": [
@@ -1633,7 +1635,10 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
         "View"
       ]
     },
-    "capability": {},
+    "capability": {
+      "create": "User.Schedule.Create",
+      "view": "User.Schedule.Get"
+    },
     "citations": [
       {
         "source": "gd",
@@ -1698,7 +1703,9 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
     },
     "capability": {
       "create": "User.ServiceBases.Create",
-      "view": "User.ServiceBases.Get"
+      "view": "User.ServiceBases.Get",
+      "delete": "User.ServiceBases.SoftDelete",
+      "manage": "User.ServiceBases.Update"
     },
     "citations": [
       {
@@ -1822,8 +1829,8 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
     },
     "capability": {
       "create": "User.TransportGeoFenceBases.Create",
-      "delete": "User.TransportGeoFenceBases.Delete",
       "view": "User.TransportGeoFenceBases.Get",
+      "delete": "User.TransportGeoFenceBases.SoftDelete",
       "manage": "User.TransportGeoFenceBases.Update"
     },
     "citations": [
@@ -1912,8 +1919,8 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
     },
     "capability": {
       "create": "User.TransportLocations.Create",
-      "delete": "User.TransportLocations.Delete",
       "view": "User.TransportLocations.Get",
+      "delete": "User.TransportLocations.SoftDelete",
       "manage": "User.TransportLocations.Update"
     },
     "citations": [
@@ -2030,7 +2037,12 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
         "Delete"
       ]
     },
-    "capability": {},
+    "capability": {
+      "create": "User.TransportZoneBases.Create",
+      "view": "User.TransportZoneBases.Get",
+      "delete": "User.TransportZoneBases.SoftDelete",
+      "manage": "User.TransportZoneBases.Update"
+    },
     "citations": [
       {
         "source": "core",
@@ -2358,8 +2370,8 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
     },
     "capability": {
       "create": "User.TransportCustomers.Create",
-      "delete": "User.TransportCustomers.Delete",
       "view": "User.TransportCustomers.Get",
+      "delete": "User.TransportCustomers.SoftDelete",
       "manage": "User.TransportCustomers.Update"
     },
     "citations": [
@@ -2936,8 +2948,8 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
     },
     "capability": {
       "create": "User.Cvos.Create",
-      "delete": "User.Cvos.Delete",
       "view": "User.Cvos.Get",
+      "delete": "User.Cvos.SoftDelete",
       "manage": "User.Cvos.Update"
     },
     "citations": [
@@ -3536,8 +3548,8 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
     },
     "capability": {
       "create": "User.Distributors.Create",
-      "delete": "User.Distributors.Delete",
       "view": "User.Distributors.Get",
+      "delete": "User.Distributors.SoftDelete",
       "manage": "User.Distributors.Update"
     },
     "citations": [
@@ -4078,8 +4090,8 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
     },
     "capability": {
       "create": "User.Drivers.Create",
-      "delete": "User.Drivers.Delete",
       "view": "User.Drivers.Get",
+      "delete": "User.Drivers.SoftDelete",
       "manage": "User.Drivers.Update"
     },
     "citations": [
@@ -4451,8 +4463,8 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
     },
     "capability": {
       "create": "User.Hubs.Create",
-      "delete": "User.Hubs.Delete",
       "view": "User.Hubs.Get",
+      "delete": "User.Hubs.SoftDelete",
       "manage": "User.Hubs.Update"
     },
     "citations": [
@@ -4691,8 +4703,8 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
     },
     "capability": {
       "create": "User.RequestStatuses.Create",
-      "delete": "User.RequestStatuses.Delete",
       "view": "User.RequestStatuses.Get",
+      "delete": "User.RequestStatuses.SoftDelete",
       "manage": "User.RequestStatuses.Update"
     },
     "citations": [
@@ -4915,7 +4927,11 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
         "Delete"
       ]
     },
-    "capability": {},
+    "capability": {
+      "create": "User.TransportFareAuthorities.Create",
+      "view": "User.TransportFareAuthorities.Get",
+      "manage": "User.TransportFareAuthorities.Update"
+    },
     "citations": [
       {
         "source": "core",
@@ -5539,8 +5555,8 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
     },
     "capability": {
       "create": "User.VehicleProfile.Create",
-      "delete": "User.VehicleProfile.Delete",
       "view": "User.VehicleProfile.Get",
+      "delete": "User.VehicleProfile.SoftDelete",
       "manage": "User.VehicleProfile.Update"
     },
     "citations": [
@@ -5696,8 +5712,8 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
     },
     "capability": {
       "create": "User.AaaEntityRoles.Create",
-      "delete": "User.AaaEntityRoles.Delete",
       "view": "User.AaaEntityRoles.Get",
+      "delete": "User.AaaEntityRoles.SoftDelete",
       "manage": "User.AaaEntityRoles.Update"
     },
     "citations": [
@@ -5806,8 +5822,8 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
     },
     "capability": {
       "create": "User.AaaPermissions.Create",
-      "delete": "User.AaaPermissions.Delete",
       "view": "User.AaaPermissions.Get",
+      "delete": "User.AaaPermissions.SoftDelete",
       "manage": "User.AaaPermissions.Update"
     },
     "citations": [
@@ -6025,8 +6041,8 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
     },
     "capability": {
       "create": "User.AaaScenarios.Create",
-      "delete": "User.AaaScenarios.Delete",
       "view": "User.AaaScenarios.Get",
+      "delete": "User.AaaScenarios.SoftDelete",
       "manage": "User.AaaScenarios.Update"
     },
     "citations": [
@@ -6109,8 +6125,8 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
     },
     "capability": {
       "create": "User.AaaTableAuditConfigs.Create",
-      "delete": "User.AaaTableAuditConfigs.Delete",
       "view": "User.AaaTableAuditConfigs.Get",
+      "delete": "User.AaaTableAuditConfigs.SoftDelete",
       "manage": "User.AaaTableAuditConfigs.Update"
     },
     "citations": [
@@ -6189,7 +6205,6 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
     },
     "capability": {
       "create": "User.AaaTableAudits.Create",
-      "delete": "User.AaaTableAudits.Delete",
       "view": "User.AaaTableAudits.Get",
       "manage": "User.AaaTableAudits.Update"
     },
@@ -6650,7 +6665,11 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
         "View"
       ]
     },
-    "capability": {},
+    "capability": {
+      "create": "User.FinPaymentAccounts.Create",
+      "view": "User.FinPaymentAccounts.Get",
+      "manage": "User.FinPaymentAccounts.Update"
+    },
     "citations": [
       {
         "source": "core",
@@ -6974,8 +6993,8 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
     },
     "capability": {
       "create": "User.PermitIssuers.Create",
-      "delete": "User.PermitIssuers.Delete",
       "view": "User.PermitIssuers.Get",
+      "delete": "User.PermitIssuers.SoftDelete",
       "manage": "User.PermitIssuers.Update"
     },
     "citations": [
@@ -7058,8 +7077,8 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
     },
     "capability": {
       "create": "User.PermitTypes.Create",
-      "delete": "User.PermitTypes.Delete",
       "view": "User.PermitTypes.Get",
+      "delete": "User.PermitTypes.SoftDelete",
       "manage": "User.PermitTypes.Update"
     },
     "citations": [
@@ -7380,8 +7399,8 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
     },
     "capability": {
       "create": "User.TransportBatches.Create",
-      "delete": "User.TransportBatches.Delete",
       "view": "User.TransportBatches.Get",
+      "delete": "User.TransportBatches.SoftDelete",
       "manage": "User.TransportBatches.Update"
     },
     "citations": [
@@ -7727,8 +7746,8 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
     },
     "capability": {
       "create": "User.TransportReqDeliveries.Create",
-      "delete": "User.TransportReqDeliveries.Delete",
       "view": "User.TransportReqDeliveries.Get",
+      "delete": "User.TransportReqDeliveries.SoftDelete",
       "manage": "User.TransportReqDeliveries.Update"
     },
     "citations": [
@@ -8101,8 +8120,8 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
     },
     "capability": {
       "create": "User.TransportReqRides.Create",
-      "delete": "User.TransportReqRides.Delete",
       "view": "User.TransportReqRides.Get",
+      "delete": "User.TransportReqRides.SoftDelete",
       "manage": "User.TransportReqRides.Update"
     },
     "citations": [
@@ -8276,7 +8295,12 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
         "View"
       ]
     },
-    "capability": {},
+    "capability": {
+      "create": "User.ServiceRequests.Create",
+      "view": "User.ServiceRequests.Get",
+      "delete": "User.ServiceRequests.SoftDelete",
+      "manage": "User.ServiceRequests.Update"
+    },
     "citations": [
       {
         "source": "core",
@@ -8446,7 +8470,12 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
         "View"
       ]
     },
-    "capability": {},
+    "capability": {
+      "create": "User.ServiceTransacts.Create",
+      "view": "User.ServiceTransacts.Get",
+      "delete": "User.ServiceTransacts.SoftDelete",
+      "manage": "User.ServiceTransacts.Update"
+    },
     "citations": [
       {
         "source": "core",
@@ -8688,8 +8717,8 @@ export const surfaceContracts: Record<string, SurfaceContract> = {
     },
     "capability": {
       "create": "User.TransportTransacts.Create",
-      "delete": "User.TransportTransacts.Delete",
       "view": "User.TransportTransacts.Get",
+      "delete": "User.TransportTransacts.SoftDelete",
       "manage": "User.TransportTransacts.Update"
     },
     "citations": [

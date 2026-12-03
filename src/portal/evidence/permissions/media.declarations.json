@@ -1,0 +1,2523 @@
+{
+ "source": "media",
+ "origin": "ssh frtms-dev:/opt/DEV/102-GDef-MediaMng/app",
+ "cellPorts": {
+  "aaa.acts": {
+   "create": {
+    "user": [
+     "User.AaaActs.Create"
+    ],
+    "app": [
+     "App.AaaActs.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.AaaActs.Get"
+    ],
+    "app": [
+     "App.AaaActs.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.AaaActs.Get"
+    ],
+    "app": [
+     "App.AaaActs.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.AaaActs.SoftDelete"
+    ],
+    "app": [
+     "App.AaaActs.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.AaaActs.Undelete"
+    ],
+    "app": [
+     "App.AaaActs.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.AaaActs.Update"
+    ],
+    "app": [
+     "App.AaaActs.Update"
+    ]
+   }
+  },
+  "aaa.allowed-act-permissions": {
+   "get": {
+    "user": [
+     "User.AaaAllowedActPermissions.Get"
+    ],
+    "app": [
+     "App.AaaAllowedActPermissions.Get"
+    ]
+   }
+  },
+  "aaa.app-clients": {
+   "create": {
+    "user": [
+     "User.AaaAppClients.Create"
+    ],
+    "app": [
+     "App.AaaAppClients.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.AaaAppClients.Get"
+    ],
+    "app": [
+     "App.AaaAppClients.Get"
+    ]
+   },
+   "guardGet": {
+    "user": [],
+    "app": []
+   },
+   "hardGet": {
+    "user": [
+     "User.AaaAppClients.Get"
+    ],
+    "app": [
+     "App.AaaAppClients.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.AaaAppClients.SoftDelete"
+    ],
+    "app": [
+     "App.AaaAppClients.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.AaaAppClients.Undelete"
+    ],
+    "app": [
+     "App.AaaAppClients.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.AaaAppClients.Update"
+    ],
+    "app": [
+     "App.AaaAppClients.Update"
+    ]
+   }
+  },
+  "aaa.app-permission-check": {
+   "get": {
+    "user": [
+     "User.AaaAppPermissionCheck.Get"
+    ],
+    "app": [
+     "App.AaaAppPermissionCheck.Get"
+    ]
+   },
+   "guardGet": {
+    "user": [],
+    "app": []
+   }
+  },
+  "aaa.app-permissions": {
+   "create": {
+    "user": [
+     "User.AaaAppPermissions.Create"
+    ],
+    "app": [
+     "App.AaaAppPermissions.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.AaaAppPermissions.Get"
+    ],
+    "app": [
+     "App.AaaAppPermissions.Get"
+    ]
+   },
+   "hardDelete": {
+    "user": [
+     "User.AaaAppPermissions.HardDelete"
+    ],
+    "app": [
+     "App.AaaAppPermissions.HardDelete"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.AaaAppPermissions.Get"
+    ],
+    "app": [
+     "App.AaaAppPermissions.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.AaaAppPermissions.SoftDelete"
+    ],
+    "app": [
+     "App.AaaAppPermissions.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.AaaAppPermissions.Undelete"
+    ],
+    "app": [
+     "App.AaaAppPermissions.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.AaaAppPermissions.Update"
+    ],
+    "app": [
+     "App.AaaAppPermissions.Update"
+    ]
+   }
+  },
+  "aaa.app-type-permissions": {
+   "create": {
+    "user": [
+     "User.AaaAppTypePermissions.Create"
+    ],
+    "app": [
+     "App.AaaAppTypePermissions.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.AaaAppTypePermissions.Get"
+    ],
+    "app": [
+     "App.AaaAppTypePermissions.Get"
+    ]
+   },
+   "hardDelete": {
+    "user": [
+     "User.AaaAppTypePermissions.HardDelete"
+    ],
+    "app": [
+     "App.AaaAppTypePermissions.HardDelete"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.AaaAppTypePermissions.Get"
+    ],
+    "app": [
+     "App.AaaAppTypePermissions.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.AaaAppTypePermissions.SoftDelete"
+    ],
+    "app": [
+     "App.AaaAppTypePermissions.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.AaaAppTypePermissions.Undelete"
+    ],
+    "app": [
+     "App.AaaAppTypePermissions.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.AaaAppTypePermissions.Update"
+    ],
+    "app": [
+     "App.AaaAppTypePermissions.Update"
+    ]
+   }
+  },
+  "aaa.app-types": {
+   "create": {
+    "user": [
+     "User.AaaAppTypes.Create"
+    ],
+    "app": [
+     "App.AaaAppTypes.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.AaaAppTypes.Get"
+    ],
+    "app": [
+     "App.AaaAppTypes.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.AaaAppTypes.Get"
+    ],
+    "app": [
+     "App.AaaAppTypes.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.AaaAppTypes.SoftDelete"
+    ],
+    "app": [
+     "App.AaaAppTypes.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.AaaAppTypes.Undelete"
+    ],
+    "app": [
+     "App.AaaAppTypes.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.AaaAppTypes.Update"
+    ],
+    "app": [
+     "App.AaaAppTypes.Update"
+    ]
+   }
+  },
+  "aaa.entity-profile": {
+   "create": {
+    "user": [
+     "User.AaaEntityProfile.Create"
+    ],
+    "app": [
+     "App.AaaEntityProfile.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.AaaEntityProfile.Get"
+    ],
+    "app": [
+     "App.AaaEntityProfile.Get"
+    ]
+   },
+   "guardGet": {
+    "user": [],
+    "app": []
+   },
+   "hardGet": {
+    "user": [
+     "User.AaaEntityProfile.Get"
+    ],
+    "app": [
+     "App.AaaEntityProfile.Get"
+    ]
+   }
+  },
+  "aaa.entity-role-permissions": {
+   "create": {
+    "user": [
+     "User.AaaEntityRolePermissions.Create"
+    ],
+    "app": [
+     "App.AaaEntityRolePermissions.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.AaaEntityRolePermissions.Get"
+    ],
+    "app": [
+     "App.AaaEntityRolePermissions.Get"
+    ]
+   },
+   "hardDelete": {
+    "user": [
+     "User.AaaEntityRolePermissions.HardDelete"
+    ],
+    "app": [
+     "App.AaaEntityRolePermissions.HardDelete"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.AaaEntityRolePermissions.Get"
+    ],
+    "app": [
+     "App.AaaEntityRolePermissions.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.AaaEntityRolePermissions.SoftDelete"
+    ],
+    "app": [
+     "App.AaaEntityRolePermissions.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.AaaEntityRolePermissions.Undelete"
+    ],
+    "app": [
+     "App.AaaEntityRolePermissions.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.AaaEntityRolePermissions.Update"
+    ],
+    "app": [
+     "App.AaaEntityRolePermissions.Update"
+    ]
+   }
+  },
+  "aaa.entity-roles": {
+   "create": {
+    "user": [
+     "User.AaaEntityRoles.Create"
+    ],
+    "app": [
+     "App.AaaEntityRoles.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.AaaEntityRoles.Get"
+    ],
+    "app": [
+     "App.AaaEntityRoles.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.AaaEntityRoles.Get"
+    ],
+    "app": [
+     "App.AaaEntityRoles.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.AaaEntityRoles.SoftDelete"
+    ],
+    "app": [
+     "App.AaaEntityRoles.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.AaaEntityRoles.Undelete"
+    ],
+    "app": [
+     "App.AaaEntityRoles.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.AaaEntityRoles.Update"
+    ],
+    "app": [
+     "App.AaaEntityRoles.Update"
+    ]
+   }
+  },
+  "aaa.entity-scenarios": {
+   "create": {
+    "user": [
+     "User.AaaEntityScenarios.Create"
+    ],
+    "app": [
+     "App.AaaEntityScenarios.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.AaaEntityScenarios.Get"
+    ],
+    "app": [
+     "App.AaaEntityScenarios.Get"
+    ]
+   },
+   "guardGet": {
+    "user": [],
+    "app": []
+   },
+   "hardGet": {
+    "user": [
+     "User.AaaEntityScenarios.Get"
+    ],
+    "app": [
+     "App.AaaEntityScenarios.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.AaaEntityScenarios.SoftDelete"
+    ],
+    "app": [
+     "App.AaaEntityScenarios.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.AaaEntityScenarios.Undelete"
+    ],
+    "app": [
+     "App.AaaEntityScenarios.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.AaaEntityScenarios.Update"
+    ],
+    "app": [
+     "App.AaaEntityScenarios.Update"
+    ]
+   }
+  },
+  "aaa.identified-user-profile": {
+   "get": {
+    "user": [
+     "User.AaaIdentifiedUserProfile.Get"
+    ],
+    "app": [
+     "App.AaaIdentifiedUserProfile.Get"
+    ]
+   }
+  },
+  "aaa.permissions": {
+   "create": {
+    "user": [
+     "User.AaaPermissions.Create"
+    ],
+    "app": [
+     "App.AaaPermissions.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.AaaPermissions.Get"
+    ],
+    "app": [
+     "App.AaaPermissions.Get"
+    ]
+   },
+   "hardDelete": {
+    "user": [
+     "User.AaaPermissions.HardDelete"
+    ],
+    "app": [
+     "App.AaaPermissions.HardDelete"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.AaaPermissions.Get"
+    ],
+    "app": [
+     "App.AaaPermissions.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.AaaPermissions.SoftDelete"
+    ],
+    "app": [
+     "App.AaaPermissions.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.AaaPermissions.Undelete"
+    ],
+    "app": [
+     "App.AaaPermissions.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.AaaPermissions.Update"
+    ],
+    "app": [
+     "App.AaaPermissions.Update"
+    ]
+   }
+  },
+  "aaa.scenario-data-map": {
+   "create": {
+    "user": [
+     "User.AaaScenarioDataMap.Create"
+    ],
+    "app": [
+     "App.AaaScenarioDataMap.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.AaaScenarioDataMap.Get"
+    ],
+    "app": [
+     "App.AaaScenarioDataMap.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.AaaScenarioDataMap.Get"
+    ],
+    "app": [
+     "App.AaaScenarioDataMap.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.AaaScenarioDataMap.SoftDelete"
+    ],
+    "app": [
+     "App.AaaScenarioDataMap.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.AaaScenarioDataMap.Undelete"
+    ],
+    "app": [
+     "App.AaaScenarioDataMap.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.AaaScenarioDataMap.Update"
+    ],
+    "app": [
+     "App.AaaScenarioDataMap.Update"
+    ]
+   }
+  },
+  "aaa.scenario-details": {
+   "get": {
+    "user": [
+     "User.AaaScenarioDetails.Get"
+    ],
+    "app": [
+     "App.AaaScenarioDetails.Get"
+    ]
+   },
+   "guardGet": {
+    "user": [],
+    "app": []
+   }
+  },
+  "aaa.scenarios": {
+   "create": {
+    "user": [
+     "User.AaaScenarios.Create"
+    ],
+    "app": [
+     "App.AaaScenarios.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.AaaScenarios.Get"
+    ],
+    "app": [
+     "App.AaaScenarios.Get"
+    ]
+   },
+   "guardGet": {
+    "user": [],
+    "app": []
+   },
+   "hardGet": {
+    "user": [
+     "User.AaaScenarios.Get"
+    ],
+    "app": [
+     "App.AaaScenarios.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.AaaScenarios.SoftDelete"
+    ],
+    "app": [
+     "App.AaaScenarios.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.AaaScenarios.Undelete"
+    ],
+    "app": [
+     "App.AaaScenarios.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.AaaScenarios.Update"
+    ],
+    "app": [
+     "App.AaaScenarios.Update"
+    ]
+   }
+  },
+  "aaa.table-audit-configs": {
+   "create": {
+    "user": [
+     "User.AaaTableAuditConfigs.Create"
+    ],
+    "app": [
+     "App.AaaTableAuditConfigs.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.AaaTableAuditConfigs.Get"
+    ],
+    "app": [
+     "App.AaaTableAuditConfigs.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.AaaTableAuditConfigs.Get"
+    ],
+    "app": [
+     "App.AaaTableAuditConfigs.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.AaaTableAuditConfigs.SoftDelete"
+    ],
+    "app": [
+     "App.AaaTableAuditConfigs.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.AaaTableAuditConfigs.Undelete"
+    ],
+    "app": [
+     "App.AaaTableAuditConfigs.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.AaaTableAuditConfigs.Update"
+    ],
+    "app": [
+     "App.AaaTableAuditConfigs.Update"
+    ]
+   }
+  },
+  "aaa.table-audits": {
+   "create": {
+    "user": [
+     "User.AaaTableAudits.Create"
+    ],
+    "app": [
+     "App.AaaTableAudits.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.AaaTableAudits.Get"
+    ],
+    "app": [
+     "App.AaaTableAudits.Get"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.AaaTableAudits.Update"
+    ],
+    "app": [
+     "App.AaaTableAudits.Update"
+    ]
+   }
+  },
+  "aaa.user-app-settings": {
+   "create": {
+    "user": [
+     "User.AaaUserAppSettings.Create"
+    ],
+    "app": [
+     "App.AaaUserAppSettings.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.AaaUserAppSettings.Get"
+    ],
+    "app": [
+     "App.AaaUserAppSettings.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.AaaUserAppSettings.Get"
+    ],
+    "app": [
+     "App.AaaUserAppSettings.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.AaaUserAppSettings.SoftDelete"
+    ],
+    "app": [
+     "App.AaaUserAppSettings.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.AaaUserAppSettings.Undelete"
+    ],
+    "app": [
+     "App.AaaUserAppSettings.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.AaaUserAppSettings.Update"
+    ],
+    "app": [
+     "App.AaaUserAppSettings.Update"
+    ]
+   }
+  },
+  "aaa.user-entity-profile-check": {
+   "get": {
+    "user": [
+     "User.AaaUserEntityProfileCheck.Get"
+    ],
+    "app": [
+     "App.AaaUserEntityProfileCheck.Get"
+    ]
+   }
+  },
+  "aaa.user-entity-role-check": {
+   "get": {
+    "user": [
+     "User.AaaUserEntityRoleCheck.Get"
+    ],
+    "app": [
+     "App.AaaUserEntityRoleCheck.Get"
+    ]
+   },
+   "guardGet": {
+    "user": [],
+    "app": []
+   }
+  },
+  "aaa.user-entity-roles": {
+   "create": {
+    "user": [
+     "User.AaaUserEntityRoles.Create"
+    ],
+    "app": [
+     "App.AaaUserEntityRoles.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.AaaUserEntityRoles.Get"
+    ],
+    "app": [
+     "App.AaaUserEntityRoles.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.AaaUserEntityRoles.Get"
+    ],
+    "app": [
+     "App.AaaUserEntityRoles.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.AaaUserEntityRoles.SoftDelete"
+    ],
+    "app": [
+     "App.AaaUserEntityRoles.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.AaaUserEntityRoles.Undelete"
+    ],
+    "app": [
+     "App.AaaUserEntityRoles.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.AaaUserEntityRoles.Update"
+    ],
+    "app": [
+     "App.AaaUserEntityRoles.Update"
+    ]
+   }
+  },
+  "aaa.user-info": {
+   "create": {
+    "user": [
+     "User.AaaUserInfo.Create"
+    ],
+    "app": [
+     "App.AaaUserInfo.Create"
+    ]
+   },
+   "createWithGuid": {
+    "user": [
+     "User.AaaUserInfo.Create"
+    ],
+    "app": [
+     "App.AaaUserInfo.Create",
+     "App.AaaUserInfo.OverrideGUId"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.AaaUserInfo.Get"
+    ],
+    "app": [
+     "App.AaaUserInfo.Get"
+    ]
+   },
+   "guardGet": {
+    "user": [],
+    "app": []
+   },
+   "hardGet": {
+    "user": [
+     "User.AaaUserInfo.Get"
+    ],
+    "app": [
+     "App.AaaUserInfo.Get"
+    ]
+   }
+  },
+  "aaa.user-permission-check": {
+   "get": {
+    "user": [
+     "User.AaaUserPermissionCheck.Get"
+    ],
+    "app": [
+     "App.AaaUserPermissionCheck.Get"
+    ]
+   },
+   "guardGet": {
+    "user": [],
+    "app": []
+   }
+  },
+  "aaa.user-profile": {
+   "get": {
+    "user": [
+     "User.AaaUserProfile.Get"
+    ],
+    "app": [
+     "App.AaaUserProfile.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.AaaUserProfile.Get"
+    ],
+    "app": [
+     "App.AaaUserProfile.Get"
+    ]
+   }
+  },
+  "app-configs": {
+   "create": {
+    "user": [
+     "User.AppConfigs.Create"
+    ],
+    "app": [
+     "App.AppConfigs.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.AppConfigs.Get"
+    ],
+    "app": [
+     "App.AppConfigs.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.AppConfigs.Get"
+    ],
+    "app": [
+     "App.AppConfigs.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.AppConfigs.SoftDelete"
+    ],
+    "app": [
+     "App.AppConfigs.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.AppConfigs.Undelete"
+    ],
+    "app": [
+     "App.AppConfigs.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.AppConfigs.Update"
+    ],
+    "app": [
+     "App.AppConfigs.Update"
+    ]
+   }
+  },
+  "convert-queue": {
+   "create": {
+    "user": [
+     "User.ConvertQueue.Create"
+    ],
+    "app": [
+     "App.ConvertQueue.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.ConvertQueue.Get"
+    ],
+    "app": [
+     "App.ConvertQueue.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.ConvertQueue.Get"
+    ],
+    "app": [
+     "App.ConvertQueue.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.ConvertQueue.SoftDelete"
+    ],
+    "app": [
+     "App.ConvertQueue.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.ConvertQueue.Undelete"
+    ],
+    "app": [
+     "App.ConvertQueue.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.ConvertQueue.Update"
+    ],
+    "app": [
+     "App.ConvertQueue.Update"
+    ]
+   }
+  },
+  "data-convert-sessions": {
+   "create": {
+    "user": [
+     "User.DataConvertSessions.Create"
+    ],
+    "app": [
+     "App.DataConvertSessions.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.DataConvertSessions.Get"
+    ],
+    "app": [
+     "App.DataConvertSessions.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.DataConvertSessions.Get"
+    ],
+    "app": [
+     "App.DataConvertSessions.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.DataConvertSessions.SoftDelete"
+    ],
+    "app": [
+     "App.DataConvertSessions.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.DataConvertSessions.Undelete"
+    ],
+    "app": [
+     "App.DataConvertSessions.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.DataConvertSessions.Update"
+    ],
+    "app": [
+     "App.DataConvertSessions.Update"
+    ]
+   }
+  },
+  "enum.activity-classes": {
+   "get": {
+    "user": [
+     "User.EnumActivityClasses.Get"
+    ],
+    "app": [
+     "App.EnumActivityClasses.Get"
+    ]
+   }
+  },
+  "enum.actors-sorts": {
+   "get": {
+    "user": [
+     "User.EnumActorsSorts.Get"
+    ],
+    "app": [
+     "App.EnumActorsSorts.Get"
+    ]
+   }
+  },
+  "enum.actors": {
+   "get": {
+    "user": [
+     "User.EnumActors.Get"
+    ],
+    "app": [
+     "App.EnumActors.Get"
+    ]
+   }
+  },
+  "enum.bridge-down-modes": {
+   "get": {
+    "user": [
+     "User.EnumBridgeDownModes.Get"
+    ],
+    "app": [
+     "App.EnumBridgeDownModes.Get"
+    ]
+   }
+  },
+  "event-logs": {
+   "create": {
+    "user": [
+     "User.EventLogs.Create"
+    ],
+    "app": [
+     "App.EventLogs.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.EventLogs.Get"
+    ],
+    "app": [
+     "App.EventLogs.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.EventLogs.Get"
+    ],
+    "app": [
+     "App.EventLogs.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.EventLogs.SoftDelete"
+    ],
+    "app": [
+     "App.EventLogs.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.EventLogs.Undelete"
+    ],
+    "app": [
+     "App.EventLogs.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.EventLogs.Update"
+    ],
+    "app": [
+     "App.EventLogs.Update"
+    ]
+   }
+  },
+  "media-access-with-media-file": {
+   "get": {
+    "user": [
+     "User.MediaAccessWithMediaFile.Get"
+    ],
+    "app": [
+     "App.MediaAccessWithMediaFile.Get"
+    ]
+   }
+  },
+  "media-accesses": {
+   "bulkSoftDelete": {
+    "user": [
+     "User.MediaAccesses.SoftDelete",
+     "User.MediaAccesses.BulkUpdate"
+    ],
+    "app": [
+     "App.MediaAccesses.SoftDelete",
+     "App.MediaAccesses.BulkUpdate"
+    ]
+   },
+   "create": {
+    "user": [
+     "User.MediaAccesses.Create"
+    ],
+    "app": [
+     "App.MediaAccesses.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.MediaAccesses.Get"
+    ],
+    "app": [
+     "App.MediaAccesses.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.MediaAccesses.Get"
+    ],
+    "app": [
+     "App.MediaAccesses.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.MediaAccesses.SoftDelete"
+    ],
+    "app": [
+     "App.MediaAccesses.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.MediaAccesses.Undelete"
+    ],
+    "app": [
+     "App.MediaAccesses.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.MediaAccesses.Update"
+    ],
+    "app": [
+     "App.MediaAccesses.Update"
+    ]
+   }
+  },
+  "media-files": {
+   "create": {
+    "user": [
+     "User.MediaFiles.Create"
+    ],
+    "app": [
+     "App.MediaFiles.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.MediaFiles.Get"
+    ],
+    "app": [
+     "App.MediaFiles.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.MediaFiles.Get"
+    ],
+    "app": [
+     "App.MediaFiles.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.MediaFiles.SoftDelete"
+    ],
+    "app": [
+     "App.MediaFiles.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.MediaFiles.Undelete"
+    ],
+    "app": [
+     "App.MediaFiles.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.MediaFiles.Update"
+    ],
+    "app": [
+     "App.MediaFiles.Update"
+    ]
+   }
+  },
+  "media": {
+   "create": {
+    "user": [
+     "User.Media.Create"
+    ],
+    "app": [
+     "App.Media.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.Media.Get"
+    ],
+    "app": [
+     "App.Media.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.Media.Get"
+    ],
+    "app": [
+     "App.Media.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.Media.SoftDelete"
+    ],
+    "app": [
+     "App.Media.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.Media.Undelete"
+    ],
+    "app": [
+     "App.Media.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.Media.Update"
+    ],
+    "app": [
+     "App.Media.Update"
+    ]
+   }
+  },
+  "templates": {
+   "create": {
+    "user": [
+     "User.Templates.Create"
+    ],
+    "app": [
+     "App.Templates.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.Templates.Get"
+    ],
+    "app": [
+     "App.Templates.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.Templates.Get"
+    ],
+    "app": [
+     "App.Templates.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.Templates.SoftDelete"
+    ],
+    "app": [
+     "App.Templates.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.Templates.Undelete"
+    ],
+    "app": [
+     "App.Templates.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.Templates.Update"
+    ],
+    "app": [
+     "App.Templates.Update"
+    ]
+   }
+  },
+  "upload-token-default-template": {
+   "get": {
+    "user": [
+     "User.UploadTokenDefaultTemplate.Get"
+    ],
+    "app": [
+     "App.UploadTokenDefaultTemplate.Get"
+    ]
+   }
+  },
+  "upload-tokens": {
+   "create": {
+    "user": [
+     "User.UploadTokens.Create"
+    ],
+    "app": [
+     "App.UploadTokens.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.UploadTokens.Get"
+    ],
+    "app": [
+     "App.UploadTokens.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.UploadTokens.Get"
+    ],
+    "app": [
+     "App.UploadTokens.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.UploadTokens.SoftDelete"
+    ],
+    "app": [
+     "App.UploadTokens.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.UploadTokens.Undelete"
+    ],
+    "app": [
+     "App.UploadTokens.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.UploadTokens.Update"
+    ],
+    "app": [
+     "App.UploadTokens.Update"
+    ]
+   }
+  }
+ },
+ "endpoints": [
+  {
+   "endpoint": "aaa.actor.playmates/Get",
+   "kind": "recipe",
+   "recipe": "aaa.actor.playmates.get",
+   "channel": "basic",
+   "checkUser": [
+    false
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "aaa.acts/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "aaa.acts/Set",
+   "kind": "recipe",
+   "recipe": "aaa.acts.set",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "aaa.allowed-act-permissions/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "aaa.app-type-permissions/Assign",
+   "kind": "recipe",
+   "recipe": "aaa.app-type-permissions.assign",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "aaa.app-type-permissions/Set",
+   "kind": "recipe",
+   "recipe": "aaa.app-type-permissions.set",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "aaa.app-type-permissions/Unassign",
+   "kind": "recipe",
+   "recipe": "aaa.app-type-permissions.unassign",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "aaa.entity-profile/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "aaa.entity-role-permissions/Assign",
+   "kind": "recipe",
+   "recipe": "aaa.entity-role-permissions.assign",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "aaa.entity-role-permissions/Assign-unassign",
+   "kind": "recipe",
+   "recipe": "aaa.entity-role-permissions.assign-unassign",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "aaa.entity-role-permissions/Set",
+   "kind": "recipe",
+   "recipe": "aaa.entity-role-permissions.set",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "aaa.entity-role-permissions/Unassign",
+   "kind": "recipe",
+   "recipe": "aaa.entity-role-permissions.unassign",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "aaa.entity-roles/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "aaa.entity-roles/Set",
+   "kind": "recipe",
+   "recipe": "aaa.entity-roles.set",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "aaa.entity-scenarios/assign",
+   "kind": "recipe",
+   "recipe": "aaa.entity-scenarios.assign",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "aaa.entity-scenarios/subscribe",
+   "kind": "recipe",
+   "recipe": "aaa.entity-scenarios.subscribe",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "aaa.identified-user-profile/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "aaa.scenarios/create-full",
+   "kind": "recipe",
+   "recipe": "aaa.scenarios.create-full",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "aaa.scenarios/onboard",
+   "kind": "recipe",
+   "recipe": "aaa.scenarios.onboard",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "aaa.scenarios/Set",
+   "kind": "recipe",
+   "recipe": "aaa.scenarios.set",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "aaa.user-app-settings/Get",
+   "kind": "recipe",
+   "recipe": "aaa.user-app-settings.get",
+   "channel": "basic",
+   "checkUser": [
+    false
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "aaa.user-app-settings/Set",
+   "kind": "recipe",
+   "recipe": "aaa.user-app-settings.set",
+   "channel": "basic",
+   "checkUser": [
+    false
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "aaa.user-entity-profile-check/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    false
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "aaa.user-entity-roles/Create",
+   "kind": "recipe",
+   "recipe": "aaa.user-entity-roles.create",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "aaa.user-entity-roles/Delete",
+   "kind": "recipe",
+   "recipe": "aaa.user-entity-roles.delete",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "aaa.user-entity-roles/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "aaa.user-entity-roles/Set",
+   "kind": "recipe",
+   "recipe": "aaa.user-entity-roles.set",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "aaa.user-info/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "aaa.user-profile/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "convert-queue/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "data-convert-sessions/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "delete/Perform",
+   "kind": "recipe",
+   "recipe": "delete.perform",
+   "channel": "basic",
+   "checkUser": [
+    false
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "download/GetURL",
+   "kind": "recipe",
+   "recipe": "download.get-url",
+   "channel": "basic",
+   "checkUser": [
+    false
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "enum.activity-classes/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "enum.actors-sorts/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "enum.actors/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "enum.bridge-down-modes/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "info/Get",
+   "kind": "recipe",
+   "recipe": "api-info.get",
+   "channel": "basic",
+   "checkUser": [
+    false
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "templates/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "upload/GetOneTimeToken",
+   "kind": "recipe",
+   "recipe": "upload.get-one-time-token",
+   "channel": "basic",
+   "checkUser": [
+    false
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "upload/PromoteStagedObject",
+   "kind": "recipe",
+   "recipe": "upload.promote-staged-object",
+   "channel": "basic",
+   "checkUser": [
+    false
+   ],
+   "checkApp": [
+    true
+   ]
+  }
+ ],
+ "recipes": [
+  {
+   "recipe": "aaa.actor.playmates.get",
+   "endpoint": "aaa.actor.playmates/Get",
+   "apiId": "299170001",
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {}
+  },
+  {
+   "recipe": "aaa.acts.set",
+   "endpoint": "aaa.acts/Set",
+   "apiId": "299130001",
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {
+    "aaa.acts": [
+     "create",
+     "get",
+     "softDelete",
+     "update"
+    ],
+    "enum.actors": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "aaa.app-type-permissions.assign",
+   "endpoint": "aaa.app-type-permissions/Assign",
+   "apiId": "299180001",
+   "userPermissions": [
+    "User.AaaAppTypePermissions.Get",
+    "User.AaaAppTypePermissions.Create"
+   ],
+   "appPermissions": [
+    "App.AaaAppTypePermissions.Get",
+    "App.AaaAppTypePermissions.Create"
+   ],
+   "ports": {
+    "aaa.app-permissions": [
+     "get"
+    ],
+    "aaa.app-type-permissions": [
+     "create",
+     "get",
+     "softDelete"
+    ],
+    "aaa.app-types": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "aaa.app-type-permissions.set",
+   "endpoint": "aaa.app-type-permissions/Set",
+   "apiId": null,
+   "userPermissions": [
+    "User.AaaAppTypePermissions.Get",
+    "User.AaaAppTypePermissions.Update",
+    "User.AaaAppTypePermissions.Create"
+   ],
+   "appPermissions": [
+    "App.AaaAppTypePermissions.Get",
+    "App.AaaAppTypePermissions.Update",
+    "App.AaaAppTypePermissions.Create"
+   ],
+   "ports": {
+    "aaa.app-type-permissions": [
+     "create",
+     "get",
+     "update"
+    ]
+   }
+  },
+  {
+   "recipe": "aaa.app-type-permissions.unassign",
+   "endpoint": "aaa.app-type-permissions/Unassign",
+   "apiId": "299190001",
+   "userPermissions": [
+    "User.AaaAppTypePermissions.Get",
+    "User.AaaAppTypePermissions.SoftDelete"
+   ],
+   "appPermissions": [
+    "App.AaaAppTypePermissions.Get",
+    "App.AaaAppTypePermissions.SoftDelete"
+   ],
+   "ports": {
+    "aaa.app-permissions": [
+     "get"
+    ],
+    "aaa.app-type-permissions": [
+     "get",
+     "softDelete"
+    ],
+    "aaa.app-types": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "aaa.entity-role-permissions.assign",
+   "endpoint": "aaa.entity-role-permissions/Assign",
+   "apiId": "299020001",
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {
+    "aaa.entity-role-permissions": [
+     "create",
+     "hardGet",
+     "undelete",
+     "update"
+    ],
+    "aaa.entity-roles": [
+     "get"
+    ],
+    "aaa.permissions": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "aaa.entity-role-permissions.assign-unassign",
+   "endpoint": "aaa.entity-role-permissions/Assign-unassign",
+   "apiId": "299080001",
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {
+    "aaa.entity-role-permissions": [
+     "create",
+     "get",
+     "hardGet",
+     "softDelete",
+     "undelete",
+     "update"
+    ],
+    "aaa.entity-roles": [
+     "get"
+    ],
+    "aaa.permissions": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "aaa.entity-role-permissions.set",
+   "endpoint": "aaa.entity-role-permissions/Set",
+   "apiId": null,
+   "userPermissions": [
+    "User.AaaEntityRolePermissions.Get",
+    "User.AaaEntityRolePermissions.Update",
+    "User.AaaEntityRolePermissions.Create"
+   ],
+   "appPermissions": [
+    "App.AaaEntityRolePermissions.Get",
+    "App.AaaEntityRolePermissions.Update",
+    "App.AaaEntityRolePermissions.Create"
+   ],
+   "ports": {
+    "aaa.entity-role-permissions": [
+     "create",
+     "get",
+     "update"
+    ]
+   }
+  },
+  {
+   "recipe": "aaa.entity-role-permissions.unassign",
+   "endpoint": "aaa.entity-role-permissions/Unassign",
+   "apiId": "299030001",
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {
+    "aaa.entity-role-permissions": [
+     "get",
+     "softDelete"
+    ],
+    "aaa.permissions": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "aaa.entity-roles.create-defaults",
+   "endpoint": null,
+   "apiId": null,
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {
+    "aaa.entity-roles": [
+     "create",
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "aaa.entity-roles.set",
+   "endpoint": "aaa.entity-roles/Set",
+   "apiId": "299090001",
+   "userPermissions": [
+    "User.AaaEntityRoles.Get",
+    "User.AaaEntityRoles.Update",
+    "User.AaaEntityRoles.Create"
+   ],
+   "appPermissions": [
+    "App.AaaEntityRoles.Get",
+    "App.AaaEntityRoles.Update",
+    "App.AaaEntityRoles.Create"
+   ],
+   "ports": {
+    "aaa.entity-roles": [
+     "create",
+     "get",
+     "update"
+    ],
+    "aaa.user-entity-roles": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "aaa.entity-scenarios.assign",
+   "endpoint": "aaa.entity-scenarios/Assign",
+   "apiId": "299060001",
+   "userPermissions": [
+    "User.AaaEntityScenarios.Get",
+    "User.AaaEntityScenarios.Create"
+   ],
+   "appPermissions": [
+    "App.AaaEntityScenarios.Get",
+    "App.AaaEntityScenarios.Create"
+   ],
+   "ports": {
+    "aaa.entity-profile": [
+     "get"
+    ],
+    "aaa.entity-scenarios": [
+     "create",
+     "hardGet",
+     "undelete",
+     "update"
+    ],
+    "aaa.scenarios": [
+     "get"
+    ],
+    "enum.actors": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "aaa.entity-scenarios.subscribe",
+   "endpoint": "aaa.entity-scenarios/Subscribe",
+   "apiId": "299120001",
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {
+    "aaa.entity-profile": [
+     "get"
+    ],
+    "aaa.entity-scenarios": [
+     "create",
+     "hardGet",
+     "undelete",
+     "update"
+    ],
+    "aaa.scenarios": [
+     "get"
+    ],
+    "enum.actors": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "aaa.scenarios.create-full",
+   "endpoint": "aaa.scenarios/Create-full",
+   "apiId": "299100001",
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {
+    "aaa.entity-profile": [
+     "get"
+    ],
+    "aaa.entity-scenarios": [
+     "create",
+     "get"
+    ],
+    "aaa.scenario-data-map": [
+     "create",
+     "get",
+     "update"
+    ],
+    "aaa.scenarios": [
+     "create",
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "aaa.scenarios.onboard",
+   "endpoint": "aaa.scenarios/Onboard",
+   "apiId": "299110001",
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {
+    "aaa.entity-profile": [
+     "get"
+    ],
+    "aaa.entity-scenarios": [
+     "create",
+     "hardGet",
+     "undelete",
+     "update"
+    ],
+    "aaa.scenario-data-map": [
+     "create",
+     "get"
+    ],
+    "aaa.scenarios": [
+     "create",
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "aaa.scenarios.set",
+   "endpoint": "aaa.scenarios/Set",
+   "apiId": "299050001",
+   "userPermissions": [
+    "User.AaaScenarios.Get",
+    "User.AaaScenarios.Update",
+    "User.AaaScenarios.Create"
+   ],
+   "appPermissions": [
+    "App.AaaScenarios.Get",
+    "App.AaaScenarios.Update",
+    "App.AaaScenarios.Create"
+   ],
+   "ports": {
+    "aaa.entity-profile": [
+     "get"
+    ],
+    "aaa.entity-scenarios": [
+     "get"
+    ],
+    "aaa.scenarios": [
+     "create",
+     "get",
+     "softDelete",
+     "update"
+    ],
+    "enum.activity-classes": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "aaa.user-app-settings.get",
+   "endpoint": "aaa.user-app-settings/Get",
+   "apiId": "299150001",
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {
+    "aaa.user-app-settings": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "aaa.user-app-settings.set",
+   "endpoint": "aaa.user-app-settings/Set",
+   "apiId": "299160001",
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {
+    "aaa.user-app-settings": [
+     "create",
+     "get",
+     "update"
+    ]
+   }
+  },
+  {
+   "recipe": "aaa.user-entity-roles.create",
+   "endpoint": "aaa.user-entity-roles/Create",
+   "apiId": "299010001",
+   "userPermissions": [
+    "User.AaaUserEntityRoles.Get",
+    "User.AaaUserEntityRoles.Create"
+   ],
+   "appPermissions": [
+    "App.AaaUserEntityRoles.Get",
+    "App.AaaUserEntityRoles.Create"
+   ],
+   "ports": {
+    "aaa.entity-roles": [
+     "get"
+    ],
+    "aaa.user-entity-roles": [
+     "create",
+     "hardGet",
+     "undelete",
+     "update"
+    ],
+    "aaa.user-info": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "aaa.user-entity-roles.delete",
+   "endpoint": "aaa.user-entity-roles/Delete",
+   "apiId": "299040001",
+   "userPermissions": [
+    "User.AaaUserEntityRoles.Get",
+    "User.AaaUserEntityRoles.SoftDelete"
+   ],
+   "appPermissions": [
+    "App.AaaUserEntityRoles.Get",
+    "App.AaaUserEntityRoles.SoftDelete"
+   ],
+   "ports": {
+    "aaa.user-entity-roles": [
+     "delete",
+     "get",
+     "softDelete"
+    ]
+   }
+  },
+  {
+   "recipe": "aaa.user-entity-roles.set",
+   "endpoint": "aaa.user-entity-roles/Set",
+   "apiId": null,
+   "userPermissions": [
+    "User.AaaUserEntityRoles.Get",
+    "User.AaaUserEntityRoles.Create"
+   ],
+   "appPermissions": [
+    "App.AaaUserEntityRoles.Get",
+    "App.AaaUserEntityRoles.Create"
+   ],
+   "ports": {
+    "aaa.entity-roles": [
+     "get"
+    ],
+    "aaa.user-entity-roles": [
+     "create",
+     "hardGet",
+     "undelete",
+     "update"
+    ],
+    "aaa.user-info": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "delete.perform",
+   "endpoint": "delete/Perform",
+   "apiId": "200530001",
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {
+    "media": [
+     "get",
+     "softDelete"
+    ],
+    "media-accesses": [
+     "bulkSoftDelete"
+    ],
+    "media-files": [
+     "get",
+     "softDelete"
+    ]
+   }
+  },
+  {
+   "recipe": "download.get-url",
+   "endpoint": "download/GetURL",
+   "apiId": "200550001",
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {
+    "media": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "download.perform",
+   "endpoint": "download/Perform",
+   "apiId": "200540001",
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {
+    "media": [
+     "get"
+    ],
+    "media-access-with-media-file": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "upload.get-one-time-token",
+   "endpoint": "upload/GetOneTimeToken",
+   "apiId": "200500001",
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {
+    "templates": [
+     "get"
+    ],
+    "upload-tokens": [
+     "create"
+    ]
+   }
+  },
+  {
+   "recipe": "upload.perform",
+   "endpoint": "upload/Perform",
+   "apiId": "200520001",
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {
+    "media": [
+     "create"
+    ],
+    "media-files": [
+     "create"
+    ],
+    "upload-token-default-template": [
+     "get"
+    ],
+    "upload-tokens": [
+     "update"
+    ]
+   }
+  },
+  {
+   "recipe": "upload.promote-staged-object",
+   "endpoint": "upload/PromoteStagedObject",
+   "apiId": "200510001",
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {
+    "media": [
+     "create"
+    ],
+    "media-files": [
+     "create"
+    ],
+    "templates": [
+     "get"
+    ]
+   }
+  }
+ ],
+ "legalityBypass": []
+}

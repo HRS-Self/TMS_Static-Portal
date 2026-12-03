@@ -1,0 +1,9323 @@
+{
+ "source": "core",
+ "origin": "ssh frtms-dev:/opt/DEV/401-HexaCore-API/app",
+ "cellPorts": {
+  "aaa.acts": {
+   "create": {
+    "user": [
+     "User.AaaActs.Create"
+    ],
+    "app": [
+     "App.AaaActs.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.AaaActs.Get"
+    ],
+    "app": [
+     "App.AaaActs.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.AaaActs.Get"
+    ],
+    "app": [
+     "App.AaaActs.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.AaaActs.SoftDelete"
+    ],
+    "app": [
+     "App.AaaActs.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.AaaActs.Undelete"
+    ],
+    "app": [
+     "App.AaaActs.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.AaaActs.Update"
+    ],
+    "app": [
+     "App.AaaActs.Update"
+    ]
+   }
+  },
+  "aaa.allowed-act-permissions": {
+   "get": {
+    "user": [
+     "User.AaaAllowedActPermissions.Get"
+    ],
+    "app": [
+     "App.AaaAllowedActPermissions.Get"
+    ]
+   }
+  },
+  "aaa.app-clients": {
+   "create": {
+    "user": [
+     "User.AaaAppClients.Create"
+    ],
+    "app": [
+     "App.AaaAppClients.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.AaaAppClients.Get"
+    ],
+    "app": [
+     "App.AaaAppClients.Get"
+    ]
+   },
+   "guardGet": {
+    "user": [],
+    "app": []
+   },
+   "hardGet": {
+    "user": [
+     "User.AaaAppClients.Get"
+    ],
+    "app": [
+     "App.AaaAppClients.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.AaaAppClients.SoftDelete"
+    ],
+    "app": [
+     "App.AaaAppClients.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.AaaAppClients.Undelete"
+    ],
+    "app": [
+     "App.AaaAppClients.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.AaaAppClients.Update"
+    ],
+    "app": [
+     "App.AaaAppClients.Update"
+    ]
+   }
+  },
+  "aaa.app-permission-check": {
+   "get": {
+    "user": [
+     "User.AaaAppPermissionCheck.Get"
+    ],
+    "app": [
+     "App.AaaAppPermissionCheck.Get"
+    ]
+   },
+   "guardGet": {
+    "user": [],
+    "app": []
+   }
+  },
+  "aaa.app-permissions": {
+   "create": {
+    "user": [
+     "User.AaaAppPermissions.Create"
+    ],
+    "app": [
+     "App.AaaAppPermissions.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.AaaAppPermissions.Get"
+    ],
+    "app": [
+     "App.AaaAppPermissions.Get"
+    ]
+   },
+   "hardDelete": {
+    "user": [
+     "User.AaaAppPermissions.HardDelete"
+    ],
+    "app": [
+     "App.AaaAppPermissions.HardDelete"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.AaaAppPermissions.Get"
+    ],
+    "app": [
+     "App.AaaAppPermissions.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.AaaAppPermissions.SoftDelete"
+    ],
+    "app": [
+     "App.AaaAppPermissions.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.AaaAppPermissions.Undelete"
+    ],
+    "app": [
+     "App.AaaAppPermissions.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.AaaAppPermissions.Update"
+    ],
+    "app": [
+     "App.AaaAppPermissions.Update"
+    ]
+   }
+  },
+  "aaa.app-type-permissions": {
+   "create": {
+    "user": [
+     "User.AaaAppTypePermissions.Create"
+    ],
+    "app": [
+     "App.AaaAppTypePermissions.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.AaaAppTypePermissions.Get"
+    ],
+    "app": [
+     "App.AaaAppTypePermissions.Get"
+    ]
+   },
+   "hardDelete": {
+    "user": [
+     "User.AaaAppTypePermissions.HardDelete"
+    ],
+    "app": [
+     "App.AaaAppTypePermissions.HardDelete"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.AaaAppTypePermissions.Get"
+    ],
+    "app": [
+     "App.AaaAppTypePermissions.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.AaaAppTypePermissions.SoftDelete"
+    ],
+    "app": [
+     "App.AaaAppTypePermissions.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.AaaAppTypePermissions.Undelete"
+    ],
+    "app": [
+     "App.AaaAppTypePermissions.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.AaaAppTypePermissions.Update"
+    ],
+    "app": [
+     "App.AaaAppTypePermissions.Update"
+    ]
+   }
+  },
+  "aaa.app-types": {
+   "create": {
+    "user": [
+     "User.AaaAppTypes.Create"
+    ],
+    "app": [
+     "App.AaaAppTypes.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.AaaAppTypes.Get"
+    ],
+    "app": [
+     "App.AaaAppTypes.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.AaaAppTypes.Get"
+    ],
+    "app": [
+     "App.AaaAppTypes.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.AaaAppTypes.SoftDelete"
+    ],
+    "app": [
+     "App.AaaAppTypes.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.AaaAppTypes.Undelete"
+    ],
+    "app": [
+     "App.AaaAppTypes.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.AaaAppTypes.Update"
+    ],
+    "app": [
+     "App.AaaAppTypes.Update"
+    ]
+   }
+  },
+  "aaa.entity-profile": {
+   "create": {
+    "user": [
+     "User.AaaEntityProfile.Create"
+    ],
+    "app": [
+     "App.AaaEntityProfile.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.AaaEntityProfile.Get"
+    ],
+    "app": [
+     "App.AaaEntityProfile.Get"
+    ]
+   },
+   "guardGet": {
+    "user": [],
+    "app": []
+   },
+   "hardGet": {
+    "user": [
+     "User.AaaEntityProfile.Get"
+    ],
+    "app": [
+     "App.AaaEntityProfile.Get"
+    ]
+   }
+  },
+  "aaa.entity-role-permissions": {
+   "create": {
+    "user": [
+     "User.AaaEntityRolePermissions.Create"
+    ],
+    "app": [
+     "App.AaaEntityRolePermissions.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.AaaEntityRolePermissions.Get"
+    ],
+    "app": [
+     "App.AaaEntityRolePermissions.Get"
+    ]
+   },
+   "hardDelete": {
+    "user": [
+     "User.AaaEntityRolePermissions.HardDelete"
+    ],
+    "app": [
+     "App.AaaEntityRolePermissions.HardDelete"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.AaaEntityRolePermissions.Get"
+    ],
+    "app": [
+     "App.AaaEntityRolePermissions.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.AaaEntityRolePermissions.SoftDelete"
+    ],
+    "app": [
+     "App.AaaEntityRolePermissions.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.AaaEntityRolePermissions.Undelete"
+    ],
+    "app": [
+     "App.AaaEntityRolePermissions.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.AaaEntityRolePermissions.Update"
+    ],
+    "app": [
+     "App.AaaEntityRolePermissions.Update"
+    ]
+   }
+  },
+  "aaa.entity-roles": {
+   "create": {
+    "user": [
+     "User.AaaEntityRoles.Create"
+    ],
+    "app": [
+     "App.AaaEntityRoles.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.AaaEntityRoles.Get"
+    ],
+    "app": [
+     "App.AaaEntityRoles.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.AaaEntityRoles.Get"
+    ],
+    "app": [
+     "App.AaaEntityRoles.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.AaaEntityRoles.SoftDelete"
+    ],
+    "app": [
+     "App.AaaEntityRoles.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.AaaEntityRoles.Undelete"
+    ],
+    "app": [
+     "App.AaaEntityRoles.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.AaaEntityRoles.Update"
+    ],
+    "app": [
+     "App.AaaEntityRoles.Update"
+    ]
+   }
+  },
+  "aaa.entity-scenarios": {
+   "create": {
+    "user": [
+     "User.AaaEntityScenarios.Create"
+    ],
+    "app": [
+     "App.AaaEntityScenarios.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.AaaEntityScenarios.Get"
+    ],
+    "app": [
+     "App.AaaEntityScenarios.Get"
+    ]
+   },
+   "guardGet": {
+    "user": [],
+    "app": []
+   },
+   "hardGet": {
+    "user": [
+     "User.AaaEntityScenarios.Get"
+    ],
+    "app": [
+     "App.AaaEntityScenarios.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.AaaEntityScenarios.SoftDelete"
+    ],
+    "app": [
+     "App.AaaEntityScenarios.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.AaaEntityScenarios.Undelete"
+    ],
+    "app": [
+     "App.AaaEntityScenarios.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.AaaEntityScenarios.Update"
+    ],
+    "app": [
+     "App.AaaEntityScenarios.Update"
+    ]
+   }
+  },
+  "aaa.identified-user-profile": {
+   "get": {
+    "user": [
+     "User.AaaIdentifiedUserProfile.Get"
+    ],
+    "app": [
+     "App.AaaIdentifiedUserProfile.Get"
+    ]
+   }
+  },
+  "aaa.permissions": {
+   "create": {
+    "user": [
+     "User.AaaPermissions.Create"
+    ],
+    "app": [
+     "App.AaaPermissions.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.AaaPermissions.Get"
+    ],
+    "app": [
+     "App.AaaPermissions.Get"
+    ]
+   },
+   "hardDelete": {
+    "user": [
+     "User.AaaPermissions.HardDelete"
+    ],
+    "app": [
+     "App.AaaPermissions.HardDelete"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.AaaPermissions.Get"
+    ],
+    "app": [
+     "App.AaaPermissions.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.AaaPermissions.SoftDelete"
+    ],
+    "app": [
+     "App.AaaPermissions.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.AaaPermissions.Undelete"
+    ],
+    "app": [
+     "App.AaaPermissions.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.AaaPermissions.Update"
+    ],
+    "app": [
+     "App.AaaPermissions.Update"
+    ]
+   }
+  },
+  "aaa.scenario-data-map": {
+   "create": {
+    "user": [
+     "User.AaaScenarioDataMap.Create"
+    ],
+    "app": [
+     "App.AaaScenarioDataMap.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.AaaScenarioDataMap.Get"
+    ],
+    "app": [
+     "App.AaaScenarioDataMap.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.AaaScenarioDataMap.Get"
+    ],
+    "app": [
+     "App.AaaScenarioDataMap.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.AaaScenarioDataMap.SoftDelete"
+    ],
+    "app": [
+     "App.AaaScenarioDataMap.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.AaaScenarioDataMap.Undelete"
+    ],
+    "app": [
+     "App.AaaScenarioDataMap.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.AaaScenarioDataMap.Update"
+    ],
+    "app": [
+     "App.AaaScenarioDataMap.Update"
+    ]
+   }
+  },
+  "aaa.scenario-details": {
+   "get": {
+    "user": [
+     "User.AaaScenarioDetails.Get"
+    ],
+    "app": [
+     "App.AaaScenarioDetails.Get"
+    ]
+   },
+   "guardGet": {
+    "user": [],
+    "app": []
+   }
+  },
+  "aaa.scenarios": {
+   "create": {
+    "user": [
+     "User.AaaScenarios.Create"
+    ],
+    "app": [
+     "App.AaaScenarios.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.AaaScenarios.Get"
+    ],
+    "app": [
+     "App.AaaScenarios.Get"
+    ]
+   },
+   "guardGet": {
+    "user": [],
+    "app": []
+   },
+   "hardGet": {
+    "user": [
+     "User.AaaScenarios.Get"
+    ],
+    "app": [
+     "App.AaaScenarios.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.AaaScenarios.SoftDelete"
+    ],
+    "app": [
+     "App.AaaScenarios.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.AaaScenarios.Undelete"
+    ],
+    "app": [
+     "App.AaaScenarios.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.AaaScenarios.Update"
+    ],
+    "app": [
+     "App.AaaScenarios.Update"
+    ]
+   }
+  },
+  "aaa.table-audit-configs": {
+   "create": {
+    "user": [
+     "User.AaaTableAuditConfigs.Create"
+    ],
+    "app": [
+     "App.AaaTableAuditConfigs.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.AaaTableAuditConfigs.Get"
+    ],
+    "app": [
+     "App.AaaTableAuditConfigs.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.AaaTableAuditConfigs.Get"
+    ],
+    "app": [
+     "App.AaaTableAuditConfigs.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.AaaTableAuditConfigs.SoftDelete"
+    ],
+    "app": [
+     "App.AaaTableAuditConfigs.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.AaaTableAuditConfigs.Undelete"
+    ],
+    "app": [
+     "App.AaaTableAuditConfigs.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.AaaTableAuditConfigs.Update"
+    ],
+    "app": [
+     "App.AaaTableAuditConfigs.Update"
+    ]
+   }
+  },
+  "aaa.table-audits": {
+   "create": {
+    "user": [
+     "User.AaaTableAudits.Create"
+    ],
+    "app": [
+     "App.AaaTableAudits.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.AaaTableAudits.Get"
+    ],
+    "app": [
+     "App.AaaTableAudits.Get"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.AaaTableAudits.Update"
+    ],
+    "app": [
+     "App.AaaTableAudits.Update"
+    ]
+   }
+  },
+  "aaa.user-app-settings": {
+   "create": {
+    "user": [
+     "User.AaaUserAppSettings.Create"
+    ],
+    "app": [
+     "App.AaaUserAppSettings.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.AaaUserAppSettings.Get"
+    ],
+    "app": [
+     "App.AaaUserAppSettings.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.AaaUserAppSettings.Get"
+    ],
+    "app": [
+     "App.AaaUserAppSettings.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.AaaUserAppSettings.SoftDelete"
+    ],
+    "app": [
+     "App.AaaUserAppSettings.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.AaaUserAppSettings.Undelete"
+    ],
+    "app": [
+     "App.AaaUserAppSettings.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.AaaUserAppSettings.Update"
+    ],
+    "app": [
+     "App.AaaUserAppSettings.Update"
+    ]
+   }
+  },
+  "aaa.user-entity-profile-check": {
+   "get": {
+    "user": [
+     "User.AaaUserEntityProfileCheck.Get"
+    ],
+    "app": [
+     "App.AaaUserEntityProfileCheck.Get"
+    ]
+   }
+  },
+  "aaa.user-entity-role-check": {
+   "get": {
+    "user": [
+     "User.AaaUserEntityRoleCheck.Get"
+    ],
+    "app": [
+     "App.AaaUserEntityRoleCheck.Get"
+    ]
+   },
+   "guardGet": {
+    "user": [],
+    "app": []
+   }
+  },
+  "aaa.user-entity-roles": {
+   "create": {
+    "user": [
+     "User.AaaUserEntityRoles.Create"
+    ],
+    "app": [
+     "App.AaaUserEntityRoles.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.AaaUserEntityRoles.Get"
+    ],
+    "app": [
+     "App.AaaUserEntityRoles.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.AaaUserEntityRoles.Get"
+    ],
+    "app": [
+     "App.AaaUserEntityRoles.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.AaaUserEntityRoles.SoftDelete"
+    ],
+    "app": [
+     "App.AaaUserEntityRoles.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.AaaUserEntityRoles.Undelete"
+    ],
+    "app": [
+     "App.AaaUserEntityRoles.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.AaaUserEntityRoles.Update"
+    ],
+    "app": [
+     "App.AaaUserEntityRoles.Update"
+    ]
+   }
+  },
+  "aaa.user-info": {
+   "create": {
+    "user": [
+     "User.AaaUserInfo.Create"
+    ],
+    "app": [
+     "App.AaaUserInfo.Create"
+    ]
+   },
+   "createWithGuid": {
+    "user": [
+     "User.AaaUserInfo.Create"
+    ],
+    "app": [
+     "App.AaaUserInfo.Create",
+     "App.AaaUserInfo.OverrideGUId"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.AaaUserInfo.Get"
+    ],
+    "app": [
+     "App.AaaUserInfo.Get"
+    ]
+   },
+   "guardGet": {
+    "user": [],
+    "app": []
+   },
+   "hardGet": {
+    "user": [
+     "User.AaaUserInfo.Get"
+    ],
+    "app": [
+     "App.AaaUserInfo.Get"
+    ]
+   }
+  },
+  "aaa.user-permission-check": {
+   "get": {
+    "user": [
+     "User.AaaUserPermissionCheck.Get"
+    ],
+    "app": [
+     "App.AaaUserPermissionCheck.Get"
+    ]
+   },
+   "guardGet": {
+    "user": [],
+    "app": []
+   }
+  },
+  "aaa.user-profile": {
+   "create": {
+    "user": [
+     "User.AaaUserProfile.Create"
+    ],
+    "app": [
+     "App.AaaUserProfile.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.AaaUserProfile.Get"
+    ],
+    "app": [
+     "App.AaaUserProfile.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.AaaUserProfile.Get"
+    ],
+    "app": [
+     "App.AaaUserProfile.Get"
+    ]
+   }
+  },
+  "actor-services": {
+   "create": {
+    "user": [
+     "User.ActorServices.Create"
+    ],
+    "app": [
+     "App.ActorServices.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.ActorServices.Get"
+    ],
+    "app": [
+     "App.ActorServices.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.ActorServices.Get"
+    ],
+    "app": [
+     "App.ActorServices.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.ActorServices.SoftDelete"
+    ],
+    "app": [
+     "App.ActorServices.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.ActorServices.Undelete"
+    ],
+    "app": [
+     "App.ActorServices.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.ActorServices.Update"
+    ],
+    "app": [
+     "App.ActorServices.Update"
+    ]
+   }
+  },
+  "app-configs": {
+   "create": {
+    "user": [
+     "User.AppConfigs.Create"
+    ],
+    "app": [
+     "App.AppConfigs.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.AppConfigs.Get"
+    ],
+    "app": [
+     "App.AppConfigs.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.AppConfigs.Get"
+    ],
+    "app": [
+     "App.AppConfigs.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.AppConfigs.SoftDelete"
+    ],
+    "app": [
+     "App.AppConfigs.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.AppConfigs.Undelete"
+    ],
+    "app": [
+     "App.AppConfigs.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.AppConfigs.Update"
+    ],
+    "app": [
+     "App.AppConfigs.Update"
+    ]
+   }
+  },
+  "cfg.action-config-bases": {
+   "create": {
+    "user": [
+     "User.CfgActionConfigBases.Create"
+    ],
+    "app": [
+     "App.CfgActionConfigBases.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.CfgActionConfigBases.Get"
+    ],
+    "app": [
+     "App.CfgActionConfigBases.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.CfgActionConfigBases.Get"
+    ],
+    "app": [
+     "App.CfgActionConfigBases.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.CfgActionConfigBases.SoftDelete"
+    ],
+    "app": [
+     "App.CfgActionConfigBases.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.CfgActionConfigBases.Undelete"
+    ],
+    "app": [
+     "App.CfgActionConfigBases.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.CfgActionConfigBases.Update"
+    ],
+    "app": [
+     "App.CfgActionConfigBases.Update"
+    ]
+   }
+  },
+  "cfg.actor-configs-shared": {
+   "get": {
+    "user": [
+     "User.CfgActorConfigsShared.Get"
+    ],
+    "app": [
+     "App.CfgActorConfigsShared.Get"
+    ]
+   }
+  },
+  "cfg.actor-configs": {
+   "create": {
+    "user": [
+     "User.CfgActorConfigs.Create"
+    ],
+    "app": [
+     "App.CfgActorConfigs.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.CfgActorConfigs.Get"
+    ],
+    "app": [
+     "App.CfgActorConfigs.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.CfgActorConfigs.Get"
+    ],
+    "app": [
+     "App.CfgActorConfigs.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.CfgActorConfigs.SoftDelete"
+    ],
+    "app": [
+     "App.CfgActorConfigs.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.CfgActorConfigs.Undelete"
+    ],
+    "app": [
+     "App.CfgActorConfigs.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.CfgActorConfigs.Update"
+    ],
+    "app": [
+     "App.CfgActorConfigs.Update"
+    ]
+   }
+  },
+  "cfg.global-configs": {
+   "create": {
+    "user": [
+     "User.CfgGlobalConfigs.Create"
+    ],
+    "app": [
+     "App.CfgGlobalConfigs.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.CfgGlobalConfigs.Get"
+    ],
+    "app": [
+     "App.CfgGlobalConfigs.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.CfgGlobalConfigs.Get"
+    ],
+    "app": [
+     "App.CfgGlobalConfigs.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.CfgGlobalConfigs.SoftDelete"
+    ],
+    "app": [
+     "App.CfgGlobalConfigs.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.CfgGlobalConfigs.Undelete"
+    ],
+    "app": [
+     "App.CfgGlobalConfigs.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.CfgGlobalConfigs.Update"
+    ],
+    "app": [
+     "App.CfgGlobalConfigs.Update"
+    ]
+   }
+  },
+  "cvodrivers": {
+   "get": {
+    "user": [
+     "User.Cvodrivers.Get"
+    ],
+    "app": [
+     "App.Cvodrivers.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.Cvodrivers.Get"
+    ],
+    "app": [
+     "App.Cvodrivers.Get"
+    ]
+   }
+  },
+  "cvos": {
+   "get": {
+    "user": [
+     "User.Cvos.Get"
+    ],
+    "app": [
+     "App.Cvos.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.Cvos.Get"
+    ],
+    "app": [
+     "App.Cvos.Get"
+    ]
+   }
+  },
+  "cvovehicles": {
+   "get": {
+    "user": [
+     "User.Cvovehicles.Get"
+    ],
+    "app": [
+     "App.Cvovehicles.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.Cvovehicles.Get"
+    ],
+    "app": [
+     "App.Cvovehicles.Get"
+    ]
+   }
+  },
+  "distributor-cvos-detail": {
+   "get": {
+    "user": [
+     "User.DistributorCvosDetail.Get"
+    ],
+    "app": [
+     "App.DistributorCvosDetail.Get"
+    ]
+   }
+  },
+  "distributor-cvos": {
+   "get": {
+    "user": [
+     "User.DistributorCvos.Get"
+    ],
+    "app": [
+     "App.DistributorCvos.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.DistributorCvos.Get"
+    ],
+    "app": [
+     "App.DistributorCvos.Get"
+    ]
+   }
+  },
+  "distributor-drivers": {
+   "get": {
+    "user": [
+     "User.DistributorDrivers.Get"
+    ],
+    "app": [
+     "App.DistributorDrivers.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.DistributorDrivers.Get"
+    ],
+    "app": [
+     "App.DistributorDrivers.Get"
+    ]
+   }
+  },
+  "distributors": {
+   "create": {
+    "user": [
+     "User.Distributors.Create"
+    ],
+    "app": [
+     "App.Distributors.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.Distributors.Get"
+    ],
+    "app": [
+     "App.Distributors.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.Distributors.Get"
+    ],
+    "app": [
+     "App.Distributors.Get"
+    ]
+   }
+  },
+  "driver-permit-vehicle-types": {
+   "get": {
+    "user": [
+     "User.DriverPermitVehicleTypes.Get"
+    ],
+    "app": [
+     "App.DriverPermitVehicleTypes.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.DriverPermitVehicleTypes.Get"
+    ],
+    "app": [
+     "App.DriverPermitVehicleTypes.Get"
+    ]
+   }
+  },
+  "drivers": {
+   "get": {
+    "user": [
+     "User.Drivers.Get"
+    ],
+    "app": [
+     "App.Drivers.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.Drivers.Get"
+    ],
+    "app": [
+     "App.Drivers.Get"
+    ]
+   }
+  },
+  "enum.activity-classes": {
+   "get": {
+    "user": [
+     "User.EnumActivityClasses.Get"
+    ],
+    "app": [
+     "App.EnumActivityClasses.Get"
+    ]
+   }
+  },
+  "enum.actors-sorts": {
+   "get": {
+    "user": [
+     "User.EnumActorsSorts.Get"
+    ],
+    "app": [
+     "App.EnumActorsSorts.Get"
+    ]
+   }
+  },
+  "enum.actors": {
+   "get": {
+    "user": [
+     "User.EnumActors.Get"
+    ],
+    "app": [
+     "App.EnumActors.Get"
+    ]
+   }
+  },
+  "enum.bridge-down-modes": {
+   "get": {
+    "user": [
+     "User.EnumBridgeDownModes.Get"
+    ],
+    "app": [
+     "App.EnumBridgeDownModes.Get"
+    ]
+   }
+  },
+  "enum.calculate-methods": {
+   "get": {
+    "user": [
+     "User.EnumCalculateMethods.Get"
+    ],
+    "app": [
+     "App.EnumCalculateMethods.Get"
+    ]
+   }
+  },
+  "enum.calculation-types": {
+   "get": {
+    "user": [
+     "User.EnumCalculationTypes.Get"
+    ],
+    "app": [
+     "App.EnumCalculationTypes.Get"
+    ]
+   }
+  },
+  "enum.calculation-units": {
+   "get": {
+    "user": [
+     "User.EnumCalculationUnits.Get"
+    ],
+    "app": [
+     "App.EnumCalculationUnits.Get"
+    ]
+   }
+  },
+  "enum.contact-channels": {
+   "get": {
+    "user": [
+     "User.EnumContactChannels.Get"
+    ],
+    "app": [
+     "App.EnumContactChannels.Get"
+    ]
+   }
+  },
+  "enum.customer-identified-how": {
+   "get": {
+    "user": [
+     "User.EnumCustomerIdentifiedHow.Get"
+    ],
+    "app": [
+     "App.EnumCustomerIdentifiedHow.Get"
+    ]
+   }
+  },
+  "enum.event-types": {
+   "get": {
+    "user": [
+     "User.EnumEventTypes.Get"
+    ],
+    "app": [
+     "App.EnumEventTypes.Get"
+    ]
+   }
+  },
+  "enum.fin-hold-statuses": {
+   "get": {
+    "user": [
+     "User.EnumFinHoldStatuses.Get"
+    ],
+    "app": [
+     "App.EnumFinHoldStatuses.Get"
+    ]
+   }
+  },
+  "enum.fin-payment-providers": {
+   "get": {
+    "user": [
+     "User.EnumFinPaymentProviders.Get"
+    ],
+    "app": [
+     "App.EnumFinPaymentProviders.Get"
+    ]
+   }
+  },
+  "enum.fin-transaction-methods": {
+   "get": {
+    "user": [
+     "User.EnumFinTransactionMethods.Get"
+    ],
+    "app": [
+     "App.EnumFinTransactionMethods.Get"
+    ]
+   }
+  },
+  "enum.permit-conditions": {
+   "get": {
+    "user": [
+     "User.EnumPermitConditions.Get"
+    ],
+    "app": [
+     "App.EnumPermitConditions.Get"
+    ]
+   }
+  },
+  "enum.request-statuses": {
+   "get": {
+    "user": [
+     "User.EnumRequestStatuses.Get"
+    ],
+    "app": [
+     "App.EnumRequestStatuses.Get"
+    ]
+   }
+  },
+  "enum.request-types": {
+   "get": {
+    "user": [
+     "User.EnumRequestTypes.Get"
+    ],
+    "app": [
+     "App.EnumRequestTypes.Get"
+    ]
+   }
+  },
+  "enum.requester-level": {
+   "get": {
+    "user": [
+     "User.EnumRequesterLevel.Get"
+    ],
+    "app": [
+     "App.EnumRequesterLevel.Get"
+    ]
+   }
+  },
+  "enum.scenario-data-map-checking-types": {
+   "get": {
+    "user": [
+     "User.EnumScenarioDataMapCheckingTypes.Get"
+    ],
+    "app": [
+     "App.EnumScenarioDataMapCheckingTypes.Get"
+    ]
+   }
+  },
+  "enum.service-categories": {
+   "get": {
+    "user": [
+     "User.EnumServiceCategories.Get"
+    ],
+    "app": [
+     "App.EnumServiceCategories.Get"
+    ]
+   }
+  },
+  "enum.service-classes": {
+   "get": {
+    "user": [
+     "User.EnumServiceClasses.Get"
+    ],
+    "app": [
+     "App.EnumServiceClasses.Get"
+    ]
+   }
+  },
+  "enum.service-delivery-failure-actions": {
+   "get": {
+    "user": [
+     "User.EnumServiceDeliveryFailureActions.Get"
+    ],
+    "app": [
+     "App.EnumServiceDeliveryFailureActions.Get"
+    ]
+   }
+  },
+  "enum.service-point-price-adjustment-types": {
+   "get": {
+    "user": [
+     "User.EnumServicePointPriceAdjustmentTypes.Get"
+    ],
+    "app": [
+     "App.EnumServicePointPriceAdjustmentTypes.Get"
+    ]
+   }
+  },
+  "enum.service-providers": {
+   "get": {
+    "user": [
+     "User.EnumServiceProviders.Get"
+    ],
+    "app": [
+     "App.EnumServiceProviders.Get"
+    ]
+   }
+  },
+  "enum.service-request-statuses": {
+   "get": {
+    "user": [
+     "User.EnumServiceRequestStatuses.Get"
+    ],
+    "app": [
+     "App.EnumServiceRequestStatuses.Get"
+    ]
+   }
+  },
+  "enum.service-transact-item-statuses": {
+   "get": {
+    "user": [
+     "User.EnumServiceTransactItemStatuses.Get"
+    ],
+    "app": [
+     "App.EnumServiceTransactItemStatuses.Get"
+    ]
+   }
+  },
+  "enum.service-types": {
+   "get": {
+    "user": [
+     "User.EnumServiceTypes.Get"
+    ],
+    "app": [
+     "App.EnumServiceTypes.Get"
+    ]
+   }
+  },
+  "enum.transport-categories": {
+   "get": {
+    "user": [
+     "User.EnumTransportCategories.Get"
+    ],
+    "app": [
+     "App.EnumTransportCategories.Get"
+    ]
+   }
+  },
+  "enum.transport-request-statuses": {
+   "get": {
+    "user": [
+     "User.EnumTransportRequestStatuses.Get"
+    ],
+    "app": [
+     "App.EnumTransportRequestStatuses.Get"
+    ]
+   }
+  },
+  "enum.transport-transact-item-statuses": {
+   "get": {
+    "user": [
+     "User.EnumTransportTransactItemStatuses.Get"
+    ],
+    "app": [
+     "App.EnumTransportTransactItemStatuses.Get"
+    ]
+   }
+  },
+  "enum.transport-transact-offer-statuses": {
+   "get": {
+    "user": [
+     "User.EnumTransportTransactOfferStatuses.Get"
+    ],
+    "app": [
+     "App.EnumTransportTransactOfferStatuses.Get"
+    ]
+   }
+  },
+  "enum.transport-transact-offer-types": {
+   "get": {
+    "user": [
+     "User.EnumTransportTransactOfferTypes.Get"
+    ],
+    "app": [
+     "App.EnumTransportTransactOfferTypes.Get"
+    ]
+   }
+  },
+  "enum.transport-transact-statuses": {
+   "get": {
+    "user": [
+     "User.EnumTransportTransactStatuses.Get"
+    ],
+    "app": [
+     "App.EnumTransportTransactStatuses.Get"
+    ]
+   }
+  },
+  "enum.vehicle-types": {
+   "get": {
+    "user": [
+     "User.EnumVehicleTypes.Get"
+    ],
+    "app": [
+     "App.EnumVehicleTypes.Get"
+    ]
+   }
+  },
+  "features": {
+   "get": {
+    "user": [
+     "User.Features.Get"
+    ],
+    "app": [
+     "App.Features.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.Features.Get"
+    ],
+    "app": [
+     "App.Features.Get"
+    ]
+   }
+  },
+  "fin.account-hold-transactions": {
+   "create": {
+    "user": [
+     "User.FinAccountHoldTransactions.Create"
+    ],
+    "app": [
+     "App.FinAccountHoldTransactions.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.FinAccountHoldTransactions.Get"
+    ],
+    "app": [
+     "App.FinAccountHoldTransactions.Get"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.FinAccountHoldTransactions.Update"
+    ],
+    "app": [
+     "App.FinAccountHoldTransactions.Update"
+    ]
+   }
+  },
+  "fin.account-transaction-details": {
+   "create": {
+    "user": [
+     "User.FinAccountTransactionDetails.Create"
+    ],
+    "app": [
+     "App.FinAccountTransactionDetails.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.FinAccountTransactionDetails.Get"
+    ],
+    "app": [
+     "App.FinAccountTransactionDetails.Get"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.FinAccountTransactionDetails.Update"
+    ],
+    "app": [
+     "App.FinAccountTransactionDetails.Update"
+    ]
+   }
+  },
+  "fin.account-transactions": {
+   "create": {
+    "user": [
+     "User.FinAccountTransactions.Create"
+    ],
+    "app": [
+     "App.FinAccountTransactions.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.FinAccountTransactions.Get"
+    ],
+    "app": [
+     "App.FinAccountTransactions.Get"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.FinAccountTransactions.Update"
+    ],
+    "app": [
+     "App.FinAccountTransactions.Update"
+    ]
+   }
+  },
+  "fin.guest-transaction-details": {
+   "create": {
+    "user": [
+     "User.FinGuestTransactionDetails.Create"
+    ],
+    "app": [
+     "App.FinGuestTransactionDetails.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.FinGuestTransactionDetails.Get"
+    ],
+    "app": [
+     "App.FinGuestTransactionDetails.Get"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.FinGuestTransactionDetails.Update"
+    ],
+    "app": [
+     "App.FinGuestTransactionDetails.Update"
+    ]
+   }
+  },
+  "fin.guest-transactions": {
+   "create": {
+    "user": [
+     "User.FinGuestTransactions.Create"
+    ],
+    "app": [
+     "App.FinGuestTransactions.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.FinGuestTransactions.Get"
+    ],
+    "app": [
+     "App.FinGuestTransactions.Get"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.FinGuestTransactions.Update"
+    ],
+    "app": [
+     "App.FinGuestTransactions.Update"
+    ]
+   }
+  },
+  "fin.payment-accounts": {
+   "create": {
+    "user": [
+     "User.FinPaymentAccounts.Create"
+    ],
+    "app": [
+     "App.FinPaymentAccounts.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.FinPaymentAccounts.Get"
+    ],
+    "app": [
+     "App.FinPaymentAccounts.Get"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.FinPaymentAccounts.Update"
+    ],
+    "app": [
+     "App.FinPaymentAccounts.Update"
+    ]
+   }
+  },
+  "fin.provider-customers": {
+   "create": {
+    "user": [
+     "User.FinProviderCustomers.Create"
+    ],
+    "app": [
+     "App.FinProviderCustomers.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.FinProviderCustomers.Get"
+    ],
+    "app": [
+     "App.FinProviderCustomers.Get"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.FinProviderCustomers.Update"
+    ],
+    "app": [
+     "App.FinProviderCustomers.Update"
+    ]
+   }
+  },
+  "fin.restricted-payment-account-info": {
+   "create": {
+    "user": [
+     "User.FinRestrictedPaymentAccountInfo.Create"
+    ],
+    "app": [
+     "App.FinRestrictedPaymentAccountInfo.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.FinRestrictedPaymentAccountInfo.Get"
+    ],
+    "app": [
+     "App.FinRestrictedPaymentAccountInfo.Get"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.FinRestrictedPaymentAccountInfo.Update"
+    ],
+    "app": [
+     "App.FinRestrictedPaymentAccountInfo.Update"
+    ]
+   }
+  },
+  "fin.scenario-payment-accounts": {
+   "create": {
+    "user": [
+     "User.FinScenarioPaymentAccounts.Create"
+    ],
+    "app": [
+     "App.FinScenarioPaymentAccounts.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.FinScenarioPaymentAccounts.Get"
+    ],
+    "app": [
+     "App.FinScenarioPaymentAccounts.Get"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.FinScenarioPaymentAccounts.Update"
+    ],
+    "app": [
+     "App.FinScenarioPaymentAccounts.Update"
+    ]
+   }
+  },
+  "fin.stored-value-accounts": {
+   "create": {
+    "user": [
+     "User.FinStoredValueAccounts.Create"
+    ],
+    "app": [
+     "App.FinStoredValueAccounts.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.FinStoredValueAccounts.Get"
+    ],
+    "app": [
+     "App.FinStoredValueAccounts.Get"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.FinStoredValueAccounts.Update"
+    ],
+    "app": [
+     "App.FinStoredValueAccounts.Update"
+    ]
+   }
+  },
+  "hubdistributors": {
+   "get": {
+    "user": [
+     "User.Hubdistributors.Get"
+    ],
+    "app": [
+     "App.Hubdistributors.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.Hubdistributors.Get"
+    ],
+    "app": [
+     "App.Hubdistributors.Get"
+    ]
+   }
+  },
+  "hubs": {
+   "get": {
+    "user": [
+     "User.Hubs.Get"
+    ],
+    "app": [
+     "App.Hubs.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.Hubs.Get"
+    ],
+    "app": [
+     "App.Hubs.Get"
+    ]
+   }
+  },
+  "permit-issuers": {
+   "get": {
+    "user": [
+     "User.PermitIssuers.Get"
+    ],
+    "app": [
+     "App.PermitIssuers.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.PermitIssuers.Get"
+    ],
+    "app": [
+     "App.PermitIssuers.Get"
+    ]
+   }
+  },
+  "permit-status-verifications": {
+   "get": {
+    "user": [
+     "User.PermitStatusVerifications.Get"
+    ],
+    "app": [
+     "App.PermitStatusVerifications.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.PermitStatusVerifications.Get"
+    ],
+    "app": [
+     "App.PermitStatusVerifications.Get"
+    ]
+   }
+  },
+  "permit-statuses": {
+   "get": {
+    "user": [
+     "User.PermitStatuses.Get"
+    ],
+    "app": [
+     "App.PermitStatuses.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.PermitStatuses.Get"
+    ],
+    "app": [
+     "App.PermitStatuses.Get"
+    ]
+   }
+  },
+  "permit-types": {
+   "get": {
+    "user": [
+     "User.PermitTypes.Get"
+    ],
+    "app": [
+     "App.PermitTypes.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.PermitTypes.Get"
+    ],
+    "app": [
+     "App.PermitTypes.Get"
+    ]
+   }
+  },
+  "permits": {
+   "get": {
+    "user": [
+     "User.Permits.Get"
+    ],
+    "app": [
+     "App.Permits.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.Permits.Get"
+    ],
+    "app": [
+     "App.Permits.Get"
+    ]
+   }
+  },
+  "restricted-service-provider-account-info": {
+   "create": {
+    "user": [
+     "User.RestrictedServiceProviderAccountInfo.Create"
+    ],
+    "app": [
+     "App.RestrictedServiceProviderAccountInfo.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.RestrictedServiceProviderAccountInfo.Get"
+    ],
+    "app": [
+     "App.RestrictedServiceProviderAccountInfo.Get"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.RestrictedServiceProviderAccountInfo.Update"
+    ],
+    "app": [
+     "App.RestrictedServiceProviderAccountInfo.Update"
+    ]
+   }
+  },
+  "schedule-detail": {
+   "get": {
+    "user": [
+     "User.ScheduleDetail.Get"
+    ],
+    "app": [
+     "App.ScheduleDetail.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.ScheduleDetail.Get"
+    ],
+    "app": [
+     "App.ScheduleDetail.Get"
+    ]
+   }
+  },
+  "schedule": {
+   "get": {
+    "user": [
+     "User.Schedule.Get"
+    ],
+    "app": [
+     "App.Schedule.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.Schedule.Get"
+    ],
+    "app": [
+     "App.Schedule.Get"
+    ]
+   }
+  },
+  "sensitive-apicalls": {
+   "create": {
+    "user": [
+     "User.SensitiveApicalls.Create"
+    ],
+    "app": [
+     "App.SensitiveApicalls.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.SensitiveApicalls.Get"
+    ],
+    "app": [
+     "App.SensitiveApicalls.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.SensitiveApicalls.Get"
+    ],
+    "app": [
+     "App.SensitiveApicalls.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.SensitiveApicalls.SoftDelete"
+    ],
+    "app": [
+     "App.SensitiveApicalls.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.SensitiveApicalls.Undelete"
+    ],
+    "app": [
+     "App.SensitiveApicalls.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.SensitiveApicalls.Update"
+    ],
+    "app": [
+     "App.SensitiveApicalls.Update"
+    ]
+   }
+  },
+  "service-bases": {
+   "create": {
+    "user": [
+     "User.ServiceBases.Create"
+    ],
+    "app": [
+     "App.ServiceBases.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.ServiceBases.Get"
+    ],
+    "app": [
+     "App.ServiceBases.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.ServiceBases.Get"
+    ],
+    "app": [
+     "App.ServiceBases.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.ServiceBases.SoftDelete"
+    ],
+    "app": [
+     "App.ServiceBases.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.ServiceBases.Undelete"
+    ],
+    "app": [
+     "App.ServiceBases.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.ServiceBases.Update"
+    ],
+    "app": [
+     "App.ServiceBases.Update"
+    ]
+   }
+  },
+  "service-catalogue": {
+   "get": {
+    "user": [
+     "User.ServiceCatalogue.Get"
+    ],
+    "app": [
+     "App.ServiceCatalogue.Get"
+    ]
+   }
+  },
+  "service-point-price-premiums": {
+   "create": {
+    "user": [
+     "User.ServicePointPricePremiums.Create"
+    ],
+    "app": [
+     "App.ServicePointPricePremiums.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.ServicePointPricePremiums.Get"
+    ],
+    "app": [
+     "App.ServicePointPricePremiums.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.ServicePointPricePremiums.Get"
+    ],
+    "app": [
+     "App.ServicePointPricePremiums.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.ServicePointPricePremiums.SoftDelete"
+    ],
+    "app": [
+     "App.ServicePointPricePremiums.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.ServicePointPricePremiums.Undelete"
+    ],
+    "app": [
+     "App.ServicePointPricePremiums.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.ServicePointPricePremiums.Update"
+    ],
+    "app": [
+     "App.ServicePointPricePremiums.Update"
+    ]
+   }
+  },
+  "service-points": {
+   "create": {
+    "user": [
+     "User.ServicePoints.Create"
+    ],
+    "app": [
+     "App.ServicePoints.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.ServicePoints.Get"
+    ],
+    "app": [
+     "App.ServicePoints.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.ServicePoints.Get"
+    ],
+    "app": [
+     "App.ServicePoints.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.ServicePoints.SoftDelete"
+    ],
+    "app": [
+     "App.ServicePoints.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.ServicePoints.Undelete"
+    ],
+    "app": [
+     "App.ServicePoints.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.ServicePoints.Update"
+    ],
+    "app": [
+     "App.ServicePoints.Update"
+    ]
+   },
+   "updateSid": {
+    "user": [
+     "User.ServicePoints.Update"
+    ],
+    "app": [
+     "App.ServicePoints.Update",
+     "App.ServicePoints.OverrideIdentity"
+    ]
+   }
+  },
+  "service-provider-accounts": {
+   "create": {
+    "user": [
+     "User.ServiceProviderAccounts.Create"
+    ],
+    "app": [
+     "App.ServiceProviderAccounts.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.ServiceProviderAccounts.Get"
+    ],
+    "app": [
+     "App.ServiceProviderAccounts.Get"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.ServiceProviderAccounts.Update"
+    ],
+    "app": [
+     "App.ServiceProviderAccounts.Update"
+    ]
+   }
+  },
+  "service-request-addons": {
+   "create": {
+    "user": [
+     "User.ServiceRequestAddons.Create"
+    ],
+    "app": [
+     "App.ServiceRequestAddons.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.ServiceRequestAddons.Get"
+    ],
+    "app": [
+     "App.ServiceRequestAddons.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.ServiceRequestAddons.Get"
+    ],
+    "app": [
+     "App.ServiceRequestAddons.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.ServiceRequestAddons.SoftDelete"
+    ],
+    "app": [
+     "App.ServiceRequestAddons.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.ServiceRequestAddons.Undelete"
+    ],
+    "app": [
+     "App.ServiceRequestAddons.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.ServiceRequestAddons.Update"
+    ],
+    "app": [
+     "App.ServiceRequestAddons.Update"
+    ]
+   }
+  },
+  "service-requests": {
+   "create": {
+    "user": [
+     "User.ServiceRequests.Create"
+    ],
+    "app": [
+     "App.ServiceRequests.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.ServiceRequests.Get"
+    ],
+    "app": [
+     "App.ServiceRequests.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.ServiceRequests.Get"
+    ],
+    "app": [
+     "App.ServiceRequests.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.ServiceRequests.SoftDelete"
+    ],
+    "app": [
+     "App.ServiceRequests.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.ServiceRequests.Undelete"
+    ],
+    "app": [
+     "App.ServiceRequests.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.ServiceRequests.Update"
+    ],
+    "app": [
+     "App.ServiceRequests.Update"
+    ]
+   }
+  },
+  "service-transact-item-stages": {
+   "create": {
+    "user": [
+     "User.ServiceTransactItemStages.Create"
+    ],
+    "app": [
+     "App.ServiceTransactItemStages.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.ServiceTransactItemStages.Get"
+    ],
+    "app": [
+     "App.ServiceTransactItemStages.Get"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.ServiceTransactItemStages.Update"
+    ],
+    "app": [
+     "App.ServiceTransactItemStages.Update"
+    ]
+   }
+  },
+  "service-transact-items": {
+   "create": {
+    "user": [
+     "User.ServiceTransactItems.Create"
+    ],
+    "app": [
+     "App.ServiceTransactItems.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.ServiceTransactItems.Get"
+    ],
+    "app": [
+     "App.ServiceTransactItems.Get"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.ServiceTransactItems.Update"
+    ],
+    "app": [
+     "App.ServiceTransactItems.Update"
+    ]
+   }
+  },
+  "service-transacts": {
+   "create": {
+    "user": [
+     "User.ServiceTransacts.Create"
+    ],
+    "app": [
+     "App.ServiceTransacts.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.ServiceTransacts.Get"
+    ],
+    "app": [
+     "App.ServiceTransacts.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.ServiceTransacts.Get"
+    ],
+    "app": [
+     "App.ServiceTransacts.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.ServiceTransacts.SoftDelete"
+    ],
+    "app": [
+     "App.ServiceTransacts.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.ServiceTransacts.Undelete"
+    ],
+    "app": [
+     "App.ServiceTransacts.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.ServiceTransacts.Update"
+    ],
+    "app": [
+     "App.ServiceTransacts.Update"
+    ]
+   }
+  },
+  "transport-batch-items-detail": {
+   "get": {
+    "user": [
+     "User.TransportBatchItemsDetail.Get"
+    ],
+    "app": [
+     "App.TransportBatchItemsDetail.Get"
+    ]
+   }
+  },
+  "transport-batch-items": {
+   "create": {
+    "user": [
+     "User.TransportBatchItems.Create"
+    ],
+    "app": [
+     "App.TransportBatchItems.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.TransportBatchItems.Get"
+    ],
+    "app": [
+     "App.TransportBatchItems.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.TransportBatchItems.Get"
+    ],
+    "app": [
+     "App.TransportBatchItems.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.TransportBatchItems.SoftDelete"
+    ],
+    "app": [
+     "App.TransportBatchItems.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.TransportBatchItems.Undelete"
+    ],
+    "app": [
+     "App.TransportBatchItems.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.TransportBatchItems.Update"
+    ],
+    "app": [
+     "App.TransportBatchItems.Update"
+    ]
+   }
+  },
+  "transport-batches": {
+   "create": {
+    "user": [
+     "User.TransportBatches.Create"
+    ],
+    "app": [
+     "App.TransportBatches.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.TransportBatches.Get"
+    ],
+    "app": [
+     "App.TransportBatches.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.TransportBatches.Get"
+    ],
+    "app": [
+     "App.TransportBatches.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.TransportBatches.SoftDelete"
+    ],
+    "app": [
+     "App.TransportBatches.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.TransportBatches.Undelete"
+    ],
+    "app": [
+     "App.TransportBatches.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.TransportBatches.Update"
+    ],
+    "app": [
+     "App.TransportBatches.Update"
+    ]
+   }
+  },
+  "transport-contact-locations": {
+   "create": {
+    "user": [
+     "User.TransportContactLocations.Create"
+    ],
+    "app": [
+     "App.TransportContactLocations.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.TransportContactLocations.Get"
+    ],
+    "app": [
+     "App.TransportContactLocations.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.TransportContactLocations.Get"
+    ],
+    "app": [
+     "App.TransportContactLocations.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.TransportContactLocations.SoftDelete"
+    ],
+    "app": [
+     "App.TransportContactLocations.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.TransportContactLocations.Undelete"
+    ],
+    "app": [
+     "App.TransportContactLocations.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.TransportContactLocations.Update"
+    ],
+    "app": [
+     "App.TransportContactLocations.Update"
+    ]
+   }
+  },
+  "transport-contact-registry": {
+   "create": {
+    "user": [
+     "User.TransportContactRegistry.Create"
+    ],
+    "app": [
+     "App.TransportContactRegistry.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.TransportContactRegistry.Get"
+    ],
+    "app": [
+     "App.TransportContactRegistry.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.TransportContactRegistry.Get"
+    ],
+    "app": [
+     "App.TransportContactRegistry.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.TransportContactRegistry.SoftDelete"
+    ],
+    "app": [
+     "App.TransportContactRegistry.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.TransportContactRegistry.Undelete"
+    ],
+    "app": [
+     "App.TransportContactRegistry.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.TransportContactRegistry.Update"
+    ],
+    "app": [
+     "App.TransportContactRegistry.Update"
+    ]
+   }
+  },
+  "transport-customer-contact-locations": {
+   "create": {
+    "user": [
+     "User.TransportCustomerContactLocations.Create"
+    ],
+    "app": [
+     "App.TransportCustomerContactLocations.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.TransportCustomerContactLocations.Get"
+    ],
+    "app": [
+     "App.TransportCustomerContactLocations.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.TransportCustomerContactLocations.Get"
+    ],
+    "app": [
+     "App.TransportCustomerContactLocations.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.TransportCustomerContactLocations.SoftDelete"
+    ],
+    "app": [
+     "App.TransportCustomerContactLocations.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.TransportCustomerContactLocations.Undelete"
+    ],
+    "app": [
+     "App.TransportCustomerContactLocations.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.TransportCustomerContactLocations.Update"
+    ],
+    "app": [
+     "App.TransportCustomerContactLocations.Update"
+    ]
+   }
+  },
+  "transport-customer-contacts": {
+   "create": {
+    "user": [
+     "User.TransportCustomerContacts.Create"
+    ],
+    "app": [
+     "App.TransportCustomerContacts.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.TransportCustomerContacts.Get"
+    ],
+    "app": [
+     "App.TransportCustomerContacts.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.TransportCustomerContacts.Get"
+    ],
+    "app": [
+     "App.TransportCustomerContacts.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.TransportCustomerContacts.SoftDelete"
+    ],
+    "app": [
+     "App.TransportCustomerContacts.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.TransportCustomerContacts.Undelete"
+    ],
+    "app": [
+     "App.TransportCustomerContacts.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.TransportCustomerContacts.Update"
+    ],
+    "app": [
+     "App.TransportCustomerContacts.Update"
+    ]
+   }
+  },
+  "transport-customer-master-goods": {
+   "create": {
+    "user": [
+     "User.TransportCustomerMasterGoods.Create"
+    ],
+    "app": [
+     "App.TransportCustomerMasterGoods.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.TransportCustomerMasterGoods.Get"
+    ],
+    "app": [
+     "App.TransportCustomerMasterGoods.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.TransportCustomerMasterGoods.Get"
+    ],
+    "app": [
+     "App.TransportCustomerMasterGoods.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.TransportCustomerMasterGoods.SoftDelete"
+    ],
+    "app": [
+     "App.TransportCustomerMasterGoods.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.TransportCustomerMasterGoods.Undelete"
+    ],
+    "app": [
+     "App.TransportCustomerMasterGoods.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.TransportCustomerMasterGoods.Update"
+    ],
+    "app": [
+     "App.TransportCustomerMasterGoods.Update"
+    ]
+   }
+  },
+  "transport-customers": {
+   "create": {
+    "user": [
+     "User.TransportCustomers.Create"
+    ],
+    "app": [
+     "App.TransportCustomers.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.TransportCustomers.Get"
+    ],
+    "app": [
+     "App.TransportCustomers.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.TransportCustomers.Get"
+    ],
+    "app": [
+     "App.TransportCustomers.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.TransportCustomers.SoftDelete"
+    ],
+    "app": [
+     "App.TransportCustomers.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.TransportCustomers.Undelete"
+    ],
+    "app": [
+     "App.TransportCustomers.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.TransportCustomers.Update"
+    ],
+    "app": [
+     "App.TransportCustomers.Update"
+    ]
+   }
+  },
+  "transport-distributor-customers": {
+   "create": {
+    "user": [
+     "User.TransportDistributorCustomers.Create"
+    ],
+    "app": [
+     "App.TransportDistributorCustomers.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.TransportDistributorCustomers.Get"
+    ],
+    "app": [
+     "App.TransportDistributorCustomers.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.TransportDistributorCustomers.Get"
+    ],
+    "app": [
+     "App.TransportDistributorCustomers.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.TransportDistributorCustomers.SoftDelete"
+    ],
+    "app": [
+     "App.TransportDistributorCustomers.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.TransportDistributorCustomers.Undelete"
+    ],
+    "app": [
+     "App.TransportDistributorCustomers.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.TransportDistributorCustomers.Update"
+    ],
+    "app": [
+     "App.TransportDistributorCustomers.Update"
+    ]
+   }
+  },
+  "transport-fare-authorities": {
+   "create": {
+    "user": [
+     "User.TransportFareAuthorities.Create"
+    ],
+    "app": [
+     "App.TransportFareAuthorities.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.TransportFareAuthorities.Get"
+    ],
+    "app": [
+     "App.TransportFareAuthorities.Get"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.TransportFareAuthorities.Update"
+    ],
+    "app": [
+     "App.TransportFareAuthorities.Update"
+    ]
+   }
+  },
+  "transport-fare-authority-resolution": {
+   "get": {
+    "user": [
+     "User.TransportFareAuthorityResolution.Get"
+    ],
+    "app": [
+     "App.TransportFareAuthorityResolution.Get"
+    ]
+   }
+  },
+  "transport-fare-base-inclusions": {
+   "create": {
+    "user": [
+     "User.TransportFareBaseInclusions.Create"
+    ],
+    "app": [
+     "App.TransportFareBaseInclusions.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.TransportFareBaseInclusions.Get"
+    ],
+    "app": [
+     "App.TransportFareBaseInclusions.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.TransportFareBaseInclusions.Get"
+    ],
+    "app": [
+     "App.TransportFareBaseInclusions.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.TransportFareBaseInclusions.SoftDelete"
+    ],
+    "app": [
+     "App.TransportFareBaseInclusions.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.TransportFareBaseInclusions.Undelete"
+    ],
+    "app": [
+     "App.TransportFareBaseInclusions.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.TransportFareBaseInclusions.Update"
+    ],
+    "app": [
+     "App.TransportFareBaseInclusions.Update"
+    ]
+   }
+  },
+  "transport-fare-by-geo-fence": {
+   "create": {
+    "user": [
+     "User.TransportFareByGeoFence.Create"
+    ],
+    "app": [
+     "App.TransportFareByGeoFence.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.TransportFareByGeoFence.Get"
+    ],
+    "app": [
+     "App.TransportFareByGeoFence.Get"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.TransportFareByGeoFence.Update"
+    ],
+    "app": [
+     "App.TransportFareByGeoFence.Update"
+    ]
+   }
+  },
+  "transport-fare-by-zone": {
+   "create": {
+    "user": [
+     "User.TransportFareByZone.Create"
+    ],
+    "app": [
+     "App.TransportFareByZone.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.TransportFareByZone.Get"
+    ],
+    "app": [
+     "App.TransportFareByZone.Get"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.TransportFareByZone.Update"
+    ],
+    "app": [
+     "App.TransportFareByZone.Update"
+    ]
+   }
+  },
+  "transport-fare-calculations": {
+   "create": {
+    "user": [
+     "User.TransportFareCalculations.Create"
+    ],
+    "app": [
+     "App.TransportFareCalculations.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.TransportFareCalculations.Get"
+    ],
+    "app": [
+     "App.TransportFareCalculations.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.TransportFareCalculations.Get"
+    ],
+    "app": [
+     "App.TransportFareCalculations.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.TransportFareCalculations.SoftDelete"
+    ],
+    "app": [
+     "App.TransportFareCalculations.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.TransportFareCalculations.Undelete"
+    ],
+    "app": [
+     "App.TransportFareCalculations.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.TransportFareCalculations.Update"
+    ],
+    "app": [
+     "App.TransportFareCalculations.Update"
+    ]
+   }
+  },
+  "transport-geo-fence-bases": {
+   "create": {
+    "user": [
+     "User.TransportGeoFenceBases.Create"
+    ],
+    "app": [
+     "App.TransportGeoFenceBases.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.TransportGeoFenceBases.Get"
+    ],
+    "app": [
+     "App.TransportGeoFenceBases.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.TransportGeoFenceBases.Get"
+    ],
+    "app": [
+     "App.TransportGeoFenceBases.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.TransportGeoFenceBases.SoftDelete"
+    ],
+    "app": [
+     "App.TransportGeoFenceBases.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.TransportGeoFenceBases.Undelete"
+    ],
+    "app": [
+     "App.TransportGeoFenceBases.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.TransportGeoFenceBases.Update"
+    ],
+    "app": [
+     "App.TransportGeoFenceBases.Update"
+    ]
+   }
+  },
+  "transport-identified-contacts": {
+   "create": {
+    "user": [
+     "User.TransportIdentifiedContacts.Create"
+    ],
+    "app": [
+     "App.TransportIdentifiedContacts.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.TransportIdentifiedContacts.Get"
+    ],
+    "app": [
+     "App.TransportIdentifiedContacts.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.TransportIdentifiedContacts.Get"
+    ],
+    "app": [
+     "App.TransportIdentifiedContacts.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.TransportIdentifiedContacts.SoftDelete"
+    ],
+    "app": [
+     "App.TransportIdentifiedContacts.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.TransportIdentifiedContacts.Undelete"
+    ],
+    "app": [
+     "App.TransportIdentifiedContacts.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.TransportIdentifiedContacts.Update"
+    ],
+    "app": [
+     "App.TransportIdentifiedContacts.Update"
+    ]
+   }
+  },
+  "transport-locations": {
+   "create": {
+    "user": [
+     "User.TransportLocations.Create"
+    ],
+    "app": [
+     "App.TransportLocations.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.TransportLocations.Get"
+    ],
+    "app": [
+     "App.TransportLocations.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.TransportLocations.Get"
+    ],
+    "app": [
+     "App.TransportLocations.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.TransportLocations.SoftDelete"
+    ],
+    "app": [
+     "App.TransportLocations.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.TransportLocations.Undelete"
+    ],
+    "app": [
+     "App.TransportLocations.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.TransportLocations.Update"
+    ],
+    "app": [
+     "App.TransportLocations.Update"
+    ]
+   }
+  },
+  "transport-req-deliveries": {
+   "create": {
+    "user": [
+     "User.TransportReqDeliveries.Create"
+    ],
+    "app": [
+     "App.TransportReqDeliveries.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.TransportReqDeliveries.Get"
+    ],
+    "app": [
+     "App.TransportReqDeliveries.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.TransportReqDeliveries.Get"
+    ],
+    "app": [
+     "App.TransportReqDeliveries.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.TransportReqDeliveries.SoftDelete"
+    ],
+    "app": [
+     "App.TransportReqDeliveries.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.TransportReqDeliveries.Undelete"
+    ],
+    "app": [
+     "App.TransportReqDeliveries.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.TransportReqDeliveries.Update"
+    ],
+    "app": [
+     "App.TransportReqDeliveries.Update"
+    ]
+   }
+  },
+  "transport-req-delivery-addons": {
+   "create": {
+    "user": [
+     "User.TransportReqDeliveryAddons.Create"
+    ],
+    "app": [
+     "App.TransportReqDeliveryAddons.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.TransportReqDeliveryAddons.Get"
+    ],
+    "app": [
+     "App.TransportReqDeliveryAddons.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.TransportReqDeliveryAddons.Get"
+    ],
+    "app": [
+     "App.TransportReqDeliveryAddons.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.TransportReqDeliveryAddons.SoftDelete"
+    ],
+    "app": [
+     "App.TransportReqDeliveryAddons.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.TransportReqDeliveryAddons.Undelete"
+    ],
+    "app": [
+     "App.TransportReqDeliveryAddons.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.TransportReqDeliveryAddons.Update"
+    ],
+    "app": [
+     "App.TransportReqDeliveryAddons.Update"
+    ]
+   }
+  },
+  "transport-req-delivery-goods": {
+   "create": {
+    "user": [
+     "User.TransportReqDeliveryGoods.Create"
+    ],
+    "app": [
+     "App.TransportReqDeliveryGoods.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.TransportReqDeliveryGoods.Get"
+    ],
+    "app": [
+     "App.TransportReqDeliveryGoods.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.TransportReqDeliveryGoods.Get"
+    ],
+    "app": [
+     "App.TransportReqDeliveryGoods.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.TransportReqDeliveryGoods.SoftDelete"
+    ],
+    "app": [
+     "App.TransportReqDeliveryGoods.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.TransportReqDeliveryGoods.Undelete"
+    ],
+    "app": [
+     "App.TransportReqDeliveryGoods.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.TransportReqDeliveryGoods.Update"
+    ],
+    "app": [
+     "App.TransportReqDeliveryGoods.Update"
+    ]
+   }
+  },
+  "transport-req-ride-addons": {
+   "bulkSoftDelete": {
+    "user": [
+     "User.TransportReqRideAddons.SoftDelete",
+     "User.TransportReqRideAddons.BulkUpdate"
+    ],
+    "app": [
+     "App.TransportReqRideAddons.SoftDelete",
+     "App.TransportReqRideAddons.BulkUpdate"
+    ]
+   },
+   "create": {
+    "user": [
+     "User.TransportReqRideAddons.Create"
+    ],
+    "app": [
+     "App.TransportReqRideAddons.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.TransportReqRideAddons.Get"
+    ],
+    "app": [
+     "App.TransportReqRideAddons.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.TransportReqRideAddons.Get"
+    ],
+    "app": [
+     "App.TransportReqRideAddons.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.TransportReqRideAddons.SoftDelete"
+    ],
+    "app": [
+     "App.TransportReqRideAddons.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.TransportReqRideAddons.Undelete"
+    ],
+    "app": [
+     "App.TransportReqRideAddons.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.TransportReqRideAddons.Update"
+    ],
+    "app": [
+     "App.TransportReqRideAddons.Update"
+    ]
+   }
+  },
+  "transport-req-ride-passengers": {
+   "create": {
+    "user": [
+     "User.TransportReqRidePassengers.Create"
+    ],
+    "app": [
+     "App.TransportReqRidePassengers.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.TransportReqRidePassengers.Get"
+    ],
+    "app": [
+     "App.TransportReqRidePassengers.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.TransportReqRidePassengers.Get"
+    ],
+    "app": [
+     "App.TransportReqRidePassengers.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.TransportReqRidePassengers.SoftDelete"
+    ],
+    "app": [
+     "App.TransportReqRidePassengers.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.TransportReqRidePassengers.Undelete"
+    ],
+    "app": [
+     "App.TransportReqRidePassengers.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.TransportReqRidePassengers.Update"
+    ],
+    "app": [
+     "App.TransportReqRidePassengers.Update"
+    ]
+   }
+  },
+  "transport-req-rides": {
+   "create": {
+    "user": [
+     "User.TransportReqRides.Create"
+    ],
+    "app": [
+     "App.TransportReqRides.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.TransportReqRides.Get"
+    ],
+    "app": [
+     "App.TransportReqRides.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.TransportReqRides.Get"
+    ],
+    "app": [
+     "App.TransportReqRides.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.TransportReqRides.SoftDelete"
+    ],
+    "app": [
+     "App.TransportReqRides.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.TransportReqRides.Undelete"
+    ],
+    "app": [
+     "App.TransportReqRides.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.TransportReqRides.Update"
+    ],
+    "app": [
+     "App.TransportReqRides.Update"
+    ]
+   }
+  },
+  "transport-transact-item-stages": {
+   "create": {
+    "user": [
+     "User.TransportTransactItemStages.Create"
+    ],
+    "app": [
+     "App.TransportTransactItemStages.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.TransportTransactItemStages.Get"
+    ],
+    "app": [
+     "App.TransportTransactItemStages.Get"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.TransportTransactItemStages.Update"
+    ],
+    "app": [
+     "App.TransportTransactItemStages.Update"
+    ]
+   }
+  },
+  "transport-transact-items": {
+   "create": {
+    "user": [
+     "User.TransportTransactItems.Create"
+    ],
+    "app": [
+     "App.TransportTransactItems.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.TransportTransactItems.Get"
+    ],
+    "app": [
+     "App.TransportTransactItems.Get"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.TransportTransactItems.Update"
+    ],
+    "app": [
+     "App.TransportTransactItems.Update"
+    ]
+   }
+  },
+  "transport-transact-stages": {
+   "create": {
+    "user": [
+     "User.TransportTransactStages.Create"
+    ],
+    "app": [
+     "App.TransportTransactStages.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.TransportTransactStages.Get"
+    ],
+    "app": [
+     "App.TransportTransactStages.Get"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.TransportTransactStages.Update"
+    ],
+    "app": [
+     "App.TransportTransactStages.Update"
+    ]
+   }
+  },
+  "transport-transacts": {
+   "create": {
+    "user": [
+     "User.TransportTransacts.Create"
+    ],
+    "app": [
+     "App.TransportTransacts.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.TransportTransacts.Get"
+    ],
+    "app": [
+     "App.TransportTransacts.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.TransportTransacts.Get"
+    ],
+    "app": [
+     "App.TransportTransacts.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.TransportTransacts.SoftDelete"
+    ],
+    "app": [
+     "App.TransportTransacts.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.TransportTransacts.Undelete"
+    ],
+    "app": [
+     "App.TransportTransacts.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.TransportTransacts.Update"
+    ],
+    "app": [
+     "App.TransportTransacts.Update"
+    ]
+   }
+  },
+  "transport-zone-bases": {
+   "create": {
+    "user": [
+     "User.TransportZoneBases.Create"
+    ],
+    "app": [
+     "App.TransportZoneBases.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.TransportZoneBases.Get"
+    ],
+    "app": [
+     "App.TransportZoneBases.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.TransportZoneBases.Get"
+    ],
+    "app": [
+     "App.TransportZoneBases.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.TransportZoneBases.SoftDelete"
+    ],
+    "app": [
+     "App.TransportZoneBases.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.TransportZoneBases.Undelete"
+    ],
+    "app": [
+     "App.TransportZoneBases.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.TransportZoneBases.Update"
+    ],
+    "app": [
+     "App.TransportZoneBases.Update"
+    ]
+   }
+  },
+  "transport-zone-geofences": {
+   "create": {
+    "user": [
+     "User.TransportZoneGeofences.Create"
+    ],
+    "app": [
+     "App.TransportZoneGeofences.Create"
+    ]
+   },
+   "get": {
+    "user": [
+     "User.TransportZoneGeofences.Get"
+    ],
+    "app": [
+     "App.TransportZoneGeofences.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.TransportZoneGeofences.Get"
+    ],
+    "app": [
+     "App.TransportZoneGeofences.Get"
+    ]
+   },
+   "softDelete": {
+    "user": [
+     "User.TransportZoneGeofences.SoftDelete"
+    ],
+    "app": [
+     "App.TransportZoneGeofences.SoftDelete"
+    ]
+   },
+   "undelete": {
+    "user": [
+     "User.TransportZoneGeofences.Undelete"
+    ],
+    "app": [
+     "App.TransportZoneGeofences.Undelete"
+    ]
+   },
+   "update": {
+    "user": [
+     "User.TransportZoneGeofences.Update"
+    ],
+    "app": [
+     "App.TransportZoneGeofences.Update"
+    ]
+   }
+  },
+  "vehicle-drivers": {
+   "get": {
+    "user": [
+     "User.VehicleDrivers.Get"
+    ],
+    "app": [
+     "App.VehicleDrivers.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.VehicleDrivers.Get"
+    ],
+    "app": [
+     "App.VehicleDrivers.Get"
+    ]
+   }
+  },
+  "vehicle-features": {
+   "get": {
+    "user": [
+     "User.VehicleFeatures.Get"
+    ],
+    "app": [
+     "App.VehicleFeatures.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.VehicleFeatures.Get"
+    ],
+    "app": [
+     "App.VehicleFeatures.Get"
+    ]
+   }
+  },
+  "vehicle-profile": {
+   "get": {
+    "user": [
+     "User.VehicleProfile.Get"
+    ],
+    "app": [
+     "App.VehicleProfile.Get"
+    ]
+   },
+   "hardGet": {
+    "user": [
+     "User.VehicleProfile.Get"
+    ],
+    "app": [
+     "App.VehicleProfile.Get"
+    ]
+   }
+  }
+ },
+ "endpoints": [
+  {
+   "endpoint": "aaa.actor.playmates/Get",
+   "kind": "recipe",
+   "recipe": "aaa.actor.playmates.get",
+   "channel": "basic",
+   "checkUser": [
+    false
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "aaa.acts/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "aaa.acts/Set",
+   "kind": "recipe",
+   "recipe": "aaa.acts.set",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "aaa.allowed-act-permissions/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "aaa.app-type-permissions/Assign",
+   "kind": "recipe",
+   "recipe": "aaa.app-type-permissions.assign",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "aaa.app-type-permissions/Set",
+   "kind": "recipe",
+   "recipe": "aaa.app-type-permissions.set",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "aaa.app-type-permissions/Unassign",
+   "kind": "recipe",
+   "recipe": "aaa.app-type-permissions.unassign",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "aaa.entity-profile/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "aaa.entity-role-permissions/Assign",
+   "kind": "recipe",
+   "recipe": "aaa.entity-role-permissions.assign",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "aaa.entity-role-permissions/Assign-unassign",
+   "kind": "recipe",
+   "recipe": "aaa.entity-role-permissions.assign-unassign",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "aaa.entity-role-permissions/Set",
+   "kind": "recipe",
+   "recipe": "aaa.entity-role-permissions.set",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "aaa.entity-role-permissions/Unassign",
+   "kind": "recipe",
+   "recipe": "aaa.entity-role-permissions.unassign",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "aaa.entity-roles/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "aaa.entity-roles/Set",
+   "kind": "recipe",
+   "recipe": "aaa.entity-roles.set",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "aaa.entity-scenarios/assign",
+   "kind": "recipe",
+   "recipe": "aaa.entity-scenarios.assign",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "aaa.entity-scenarios/subscribe",
+   "kind": "recipe",
+   "recipe": "aaa.entity-scenarios.subscribe",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "aaa.identified-user-profile/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "aaa.scenarios/create-full",
+   "kind": "recipe",
+   "recipe": "aaa.scenarios.create-full",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "aaa.scenarios/onboard",
+   "kind": "recipe",
+   "recipe": "aaa.scenarios.onboard",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "aaa.scenarios/Set",
+   "kind": "recipe",
+   "recipe": "aaa.scenarios.set",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "aaa.user-app-settings/Get",
+   "kind": "recipe",
+   "recipe": "aaa.user-app-settings.get",
+   "channel": "basic",
+   "checkUser": [
+    false
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "aaa.user-app-settings/Set",
+   "kind": "recipe",
+   "recipe": "aaa.user-app-settings.set",
+   "channel": "basic",
+   "checkUser": [
+    false
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "aaa.user-entity-profile-check/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    false
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "aaa.user-entity-roles/Create",
+   "kind": "recipe",
+   "recipe": "aaa.user-entity-roles.create",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "aaa.user-entity-roles/Delete",
+   "kind": "recipe",
+   "recipe": "aaa.user-entity-roles.delete",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "aaa.user-entity-roles/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "aaa.user-entity-roles/Set",
+   "kind": "recipe",
+   "recipe": "aaa.user-entity-roles.set",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "aaa.user-info/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "actor-services/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "actor-services/Set",
+   "kind": "recipe",
+   "recipe": "actor-services.set",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "add-on-fare-amount/Get",
+   "kind": "recipe",
+   "recipe": "add-on-fare-amount.get",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "app-configs/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    false
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "app-configs/Set",
+   "kind": "recipe",
+   "recipe": "app-configs.set",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "cfg.action-config-bases/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "cfg.action-config-bases/Set",
+   "kind": "recipe",
+   "recipe": "cfg.action-config-bases.set",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "cfg.actor-configs/Set",
+   "kind": "recipe",
+   "recipe": "cfg.actor-configs.set",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "cfg.configs/Resolve",
+   "kind": "recipe",
+   "recipe": "cfg.configs.resolve",
+   "channel": "basic",
+   "checkUser": [
+    false
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "cfg.global-configs/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "cfg.global-configs/Set",
+   "kind": "recipe",
+   "recipe": "cfg.global-configs.set",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "cvodrivers/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "cvos/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "cvovehicles/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "distributor-cvos-detail/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "distributor-cvos/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "distributor-drivers/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "distributors/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "driver-permit-vehicle-types/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "drivers/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "enum.activity-classes/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "enum.actors-sorts/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "enum.actors/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "enum.bridge-down-modes/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "enum.calculate-methods/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "enum.calculation-types/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "enum.calculation-units/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "enum.contact-channels/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "enum.customer-identified-how/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "enum.event-types/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "enum.fin-hold-statuses/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "enum.fin-payment-providers/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "enum.fin-transaction-methods/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "enum.permit-conditions/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "enum.request-statuses/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "enum.request-types/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "enum.requester-level/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "enum.scenario-data-map-checking-types/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "enum.service-categories/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "enum.service-classes/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "enum.service-delivery-failure-actions/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "enum.service-point-price-adjustment-types/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "enum.service-providers/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "enum.service-request-statuses/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "enum.service-transact-item-statuses/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "enum.service-types/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "enum.transport-categories/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "enum.transport-request-statuses/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "enum.transport-transact-item-statuses/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "enum.transport-transact-offer-statuses/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "enum.transport-transact-offer-types/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "enum.transport-transact-statuses/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "enum.vehicle-types/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "features/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "fin-payment-account/Create",
+   "kind": "recipe",
+   "recipe": "fin-payment-account.create",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "fin-payment/CheckStatus",
+   "kind": "recipe",
+   "recipe": "fin-payment.check-status",
+   "channel": "basic",
+   "checkUser": [
+    false
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "fin-payment/Diagnose",
+   "kind": "recipe",
+   "recipe": "fin-payment.diagnose",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "fin-payment/RefundGuest",
+   "kind": "recipe",
+   "recipe": "fin-payment.refund-guest",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "fin-payment/RefundToCard",
+   "kind": "recipe",
+   "recipe": "fin-payment.refund-to-card",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "fin-payment/ReverseTopup",
+   "kind": "recipe",
+   "recipe": "fin-payment.reverse-topup",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "fin-stored-value-account/create",
+   "kind": "recipe",
+   "recipe": "fin-stored-value-account.create",
+   "channel": "basic",
+   "checkUser": [
+    false
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "fin-stored-value-account/Freeze",
+   "kind": "recipe",
+   "recipe": "fin-stored-value-account.freeze",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "fin-stored-value-account/GetMyBalance",
+   "kind": "recipe",
+   "recipe": "fin-stored-value-account.get-my-balance",
+   "channel": "basic",
+   "checkUser": [
+    false
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "fin-stored-value-account/List",
+   "kind": "recipe",
+   "recipe": "fin-stored-value-account.list",
+   "channel": "basic",
+   "checkUser": [
+    false
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "fin-stored-value-account/Refund",
+   "kind": "recipe",
+   "recipe": "fin-stored-value-account.refund",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "fin-stored-value-account/TopUpEntity",
+   "kind": "recipe",
+   "recipe": "fin-stored-value-account.top-up-entity",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "fin-stored-value-account/TopUpMine",
+   "kind": "recipe",
+   "recipe": "fin-stored-value-account.top-up-mine",
+   "channel": "basic",
+   "checkUser": [
+    false
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "fin-stored-value-account/Unfreeze",
+   "kind": "recipe",
+   "recipe": "fin-stored-value-account.unfreeze",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "fin.account-hold-transactions/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "fin.account-transaction-details/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "fin.account-transactions/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "fin.guest-transaction-details/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "fin.guest-transactions/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "fin.payment-accounts/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "fin.provider-customers/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "fin.scenario-payment-accounts/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "fin.stored-value-accounts/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "hubdistributors/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "hubs/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "info/Get",
+   "kind": "recipe",
+   "recipe": "api-info.get",
+   "channel": "basic",
+   "checkUser": [
+    false
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "permit-issuers/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "permit-status-verifications/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "permit-statuses/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "permit-types/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "permits/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "req-fare-quote/calculate",
+   "kind": "recipe",
+   "recipe": "req-fare-quote.calculate",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "request-addons/Assign",
+   "kind": "recipe",
+   "recipe": "request-addons.assign",
+   "channel": "basic",
+   "checkUser": [
+    false
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "request-addons/Unassign",
+   "kind": "recipe",
+   "recipe": "request-addons.unassign",
+   "channel": "basic",
+   "checkUser": [
+    false
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "schedule-detail/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "schedule/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "sensitive-apicalls/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "sensitive-apicalls/Set",
+   "kind": "recipe",
+   "recipe": "sensitive-apicalls.set",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "service-bases/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    false
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "service-bases/Set",
+   "kind": "recipe",
+   "recipe": "service-bases.set",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "service-catalog/Get",
+   "kind": "recipe",
+   "recipe": "service-catalog.get",
+   "channel": "basic",
+   "checkUser": [
+    false
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "service-point-price-premiums/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "service-point-price-premiums/Set",
+   "kind": "recipe",
+   "recipe": "service-point-price-premiums.set",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "service-points/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "service-points/Set",
+   "kind": "recipe",
+   "recipe": "service-points.set",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "service-provider-accounts/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "service-provider-accounts/Set",
+   "kind": "recipe",
+   "recipe": "service-provider-accounts.set",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "service-provider-accounts/SetCredentials",
+   "kind": "recipe",
+   "recipe": "service-provider-accounts.set-credentials",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "service-request-addons/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "service-request/ConfirmSettlement",
+   "kind": "recipe",
+   "recipe": "service-request.confirm-settlement",
+   "channel": "basic",
+   "checkUser": [
+    false
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "service-request/DeliveryStatus",
+   "kind": "recipe",
+   "recipe": "service-request.delivery-status",
+   "channel": "basic",
+   "checkUser": [
+    false
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "service-request/Submit",
+   "kind": "recipe",
+   "recipe": "service-request.submit",
+   "channel": "basic",
+   "checkUser": [
+    false
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "service-requests/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "service-transact-item-stages/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "service-transact-items/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "service-transacts/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "transport-batch-items-detail/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "transport-batch-items/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "transport-batch-items/Set",
+   "kind": "recipe",
+   "recipe": "transport-batch-items.set",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "transport-batches/Finalize",
+   "kind": "recipe",
+   "recipe": "transport-batches.finalize",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "transport-batches/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "transport-batches/Set",
+   "kind": "recipe",
+   "recipe": "transport-batches.set",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "transport-batches/Upsert",
+   "kind": "recipe",
+   "recipe": "transport-batches.upsert",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "transport-contact-locations/Assign",
+   "kind": "recipe",
+   "recipe": "transport-contact-locations.assign",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "transport-contact-locations/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "transport-contact-locations/Set",
+   "kind": "recipe",
+   "recipe": "transport-contact-locations.set",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "transport-contact-registry/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "transport-contact-registry/Register",
+   "kind": "recipe",
+   "recipe": "transport-contact-registry.register",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "transport-contact-registry/Set",
+   "kind": "recipe",
+   "recipe": "transport-contact-registry.set",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "transport-customer-contact-locations/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "transport-customer-contact-locations/Set",
+   "kind": "recipe",
+   "recipe": "transport-customer-contact-locations.set",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "transport-customer-contacts/Assign",
+   "kind": "recipe",
+   "recipe": "transport-customer-contacts.assign",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "transport-customer-contacts/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "transport-customer-contacts/Set",
+   "kind": "recipe",
+   "recipe": "transport-customer-contacts.set",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "transport-customer-master-goods/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "transport-customer-master-goods/Set",
+   "kind": "recipe",
+   "recipe": "transport-customer-master-goods.set",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "transport-customers/Create",
+   "kind": "recipe",
+   "recipe": "transport-customers.create",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "transport-customers/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "transport-customers/Set",
+   "kind": "recipe",
+   "recipe": "transport-customers.set",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "transport-distributor-customers/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "transport-distributor-customers/Set",
+   "kind": "recipe",
+   "recipe": "transport-distributor-customers.set",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "transport-fare-authorities/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "transport-fare-authorities/Set",
+   "kind": "recipe",
+   "recipe": "transport-fare-authorities.set",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "transport-fare-authority-resolution/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "transport-fare-base-inclusions/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "transport-fare-base-inclusions/Set",
+   "kind": "recipe",
+   "recipe": "transport-fare-base-inclusions.set",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "transport-fare-by-geo-fence/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "transport-fare-by-geo-fence/Set",
+   "kind": "recipe",
+   "recipe": "transport-fare-by-geo-fence.set",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "transport-fare-by-zone/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "transport-fare-by-zone/Set",
+   "kind": "recipe",
+   "recipe": "transport-fare-by-zone.set",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "transport-fare-calculate/calculation",
+   "kind": "recipe",
+   "recipe": "transport-fare-calculate.calculation",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "transport-fare-calculations/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "transport-fare-calculations/Set",
+   "kind": "recipe",
+   "recipe": "transport-fare-calculations.set",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "transport-fare-zone/Resolve",
+   "kind": "recipe",
+   "recipe": "transport-fare-zone.resolve",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "transport-geo-fence-bases/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "transport-geo-fence-bases/Set",
+   "kind": "recipe",
+   "recipe": "transport-geo-fence-bases.set",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "transport-identified-contacts/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "transport-identified-contacts/Set",
+   "kind": "recipe",
+   "recipe": "transport-identified-contacts.set",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "transport-locations/FindOrCreate",
+   "kind": "recipe",
+   "recipe": "transport-locations.find-or-create",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "transport-locations/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "transport-locations/Register",
+   "kind": "recipe",
+   "recipe": "transport-locations.register",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "transport-locations/Set",
+   "kind": "recipe",
+   "recipe": "transport-locations.set",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "transport-req-deliveries/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "transport-req-deliveries/Set",
+   "kind": "recipe",
+   "recipe": "transport-req-deliveries.set",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "transport-req-delivery-addons/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "transport-req-delivery-addons/Set",
+   "kind": "recipe",
+   "recipe": "transport-req-delivery-addons.set",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "transport-req-delivery-goods/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "transport-req-delivery-goods/Set",
+   "kind": "recipe",
+   "recipe": "transport-req-delivery-goods.set",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "transport-req-ride-addons/Assign",
+   "kind": "recipe",
+   "recipe": "transport-req-ride-addons.assign",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "transport-req-ride-addons/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "transport-req-ride-addons/Set",
+   "kind": "recipe",
+   "recipe": "transport-req-ride-addons.set",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "transport-req-ride-base-fare/Calculate",
+   "kind": "recipe",
+   "recipe": "transport-req-ride-base-fare.calculate",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "transport-req-ride-batch/Create",
+   "kind": "recipe",
+   "recipe": "transport-req-ride-batch.create",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "transport-req-ride-batch/Upsert",
+   "kind": "recipe",
+   "recipe": "transport-req-ride-batch.upsert",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "transport-req-ride-passengers/Assign",
+   "kind": "recipe",
+   "recipe": "transport-req-ride-passengers.assign",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "transport-req-ride-passengers/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "transport-req-ride-passengers/Set",
+   "kind": "recipe",
+   "recipe": "transport-req-ride-passengers.set",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "transport-req-ride-passengers/Unassign",
+   "kind": "recipe",
+   "recipe": "transport-req-ride-passengers.unassign",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "transport-req-rides/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "transport-req-rides/Register",
+   "kind": "recipe",
+   "recipe": "transport-req-rides.register",
+   "channel": "basic",
+   "checkUser": [
+    false
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "transport-req-rides/Set",
+   "kind": "recipe",
+   "recipe": "transport-req-rides.set",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "transport-tracking/Lookup",
+   "kind": "recipe",
+   "recipe": "transport-tracking.lookup",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "transport-transact-item-stages/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "transport-transact-item-stages/Set",
+   "kind": "recipe",
+   "recipe": "transport-transact-item-stages.set",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "transport-transact-items/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "transport-transact-items/Set",
+   "kind": "recipe",
+   "recipe": "transport-transact-items.set",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "transport-transact-stages/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "transport-transact-stages/Set",
+   "kind": "recipe",
+   "recipe": "transport-transact-stages.set",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "transport-transacts/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "transport-transacts/Set",
+   "kind": "recipe",
+   "recipe": "transport-transacts.set",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "transport-zone-bases/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "transport-zone-bases/Set",
+   "kind": "recipe",
+   "recipe": "transport-zone-bases.set",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "transport-zone-geofences/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "transport-zone-geofences/Set",
+   "kind": "recipe",
+   "recipe": "transport-zone-geofences.set",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "user-customer/register",
+   "kind": "recipe",
+   "recipe": "user-customer.register",
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "vehicle-drivers/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "vehicle-features/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  },
+  {
+   "endpoint": "vehicle-map-demo/Get",
+   "kind": "recipe",
+   "recipe": "vehicle-map-demo.get",
+   "channel": "basic",
+   "checkUser": [
+    false
+   ],
+   "checkApp": [
+    false
+   ]
+  },
+  {
+   "endpoint": "vehicle-profile/Get",
+   "kind": "cell",
+   "recipe": null,
+   "channel": "basic",
+   "checkUser": [
+    true
+   ],
+   "checkApp": [
+    true
+   ]
+  }
+ ],
+ "recipes": [
+  {
+   "recipe": "aaa.actor.playmates.get",
+   "endpoint": "aaa.actor.playmates/Get",
+   "apiId": "299170001",
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {}
+  },
+  {
+   "recipe": "aaa.acts.set",
+   "endpoint": "aaa.acts/Set",
+   "apiId": "299130001",
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {
+    "aaa.acts": [
+     "create",
+     "get",
+     "softDelete",
+     "update"
+    ],
+    "enum.actors": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "aaa.app-type-permissions.assign",
+   "endpoint": "aaa.app-type-permissions/Assign",
+   "apiId": "299180001",
+   "userPermissions": [
+    "User.AaaAppTypePermissions.Get",
+    "User.AaaAppTypePermissions.Create"
+   ],
+   "appPermissions": [
+    "App.AaaAppTypePermissions.Get",
+    "App.AaaAppTypePermissions.Create"
+   ],
+   "ports": {
+    "aaa.app-permissions": [
+     "get"
+    ],
+    "aaa.app-type-permissions": [
+     "create",
+     "get",
+     "softDelete"
+    ],
+    "aaa.app-types": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "aaa.app-type-permissions.set",
+   "endpoint": "aaa.app-type-permissions/Set",
+   "apiId": null,
+   "userPermissions": [
+    "User.AaaAppTypePermissions.Get",
+    "User.AaaAppTypePermissions.Update",
+    "User.AaaAppTypePermissions.Create"
+   ],
+   "appPermissions": [
+    "App.AaaAppTypePermissions.Get",
+    "App.AaaAppTypePermissions.Update",
+    "App.AaaAppTypePermissions.Create"
+   ],
+   "ports": {
+    "aaa.app-type-permissions": [
+     "create",
+     "get",
+     "update"
+    ]
+   }
+  },
+  {
+   "recipe": "aaa.app-type-permissions.unassign",
+   "endpoint": "aaa.app-type-permissions/Unassign",
+   "apiId": "299190001",
+   "userPermissions": [
+    "User.AaaAppTypePermissions.Get",
+    "User.AaaAppTypePermissions.SoftDelete"
+   ],
+   "appPermissions": [
+    "App.AaaAppTypePermissions.Get",
+    "App.AaaAppTypePermissions.SoftDelete"
+   ],
+   "ports": {
+    "aaa.app-permissions": [
+     "get"
+    ],
+    "aaa.app-type-permissions": [
+     "get",
+     "softDelete"
+    ],
+    "aaa.app-types": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "aaa.entity-role-permissions.assign",
+   "endpoint": "aaa.entity-role-permissions/Assign",
+   "apiId": "299020001",
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {
+    "aaa.entity-role-permissions": [
+     "create",
+     "hardGet",
+     "undelete",
+     "update"
+    ],
+    "aaa.entity-roles": [
+     "get"
+    ],
+    "aaa.permissions": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "aaa.entity-role-permissions.assign-unassign",
+   "endpoint": "aaa.entity-role-permissions/Assign-unassign",
+   "apiId": "299080001",
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {
+    "aaa.entity-role-permissions": [
+     "create",
+     "get",
+     "hardGet",
+     "softDelete",
+     "undelete",
+     "update"
+    ],
+    "aaa.entity-roles": [
+     "get"
+    ],
+    "aaa.permissions": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "aaa.entity-role-permissions.set",
+   "endpoint": "aaa.entity-role-permissions/Set",
+   "apiId": null,
+   "userPermissions": [
+    "User.AaaEntityRolePermissions.Get",
+    "User.AaaEntityRolePermissions.Update",
+    "User.AaaEntityRolePermissions.Create"
+   ],
+   "appPermissions": [
+    "App.AaaEntityRolePermissions.Get",
+    "App.AaaEntityRolePermissions.Update",
+    "App.AaaEntityRolePermissions.Create"
+   ],
+   "ports": {
+    "aaa.entity-role-permissions": [
+     "create",
+     "get",
+     "update"
+    ]
+   }
+  },
+  {
+   "recipe": "aaa.entity-role-permissions.unassign",
+   "endpoint": "aaa.entity-role-permissions/Unassign",
+   "apiId": "299030001",
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {
+    "aaa.entity-role-permissions": [
+     "get",
+     "softDelete"
+    ],
+    "aaa.permissions": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "aaa.entity-roles.create-defaults",
+   "endpoint": null,
+   "apiId": null,
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {
+    "aaa.entity-roles": [
+     "create",
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "aaa.entity-roles.set",
+   "endpoint": "aaa.entity-roles/Set",
+   "apiId": "299090001",
+   "userPermissions": [
+    "User.AaaEntityRoles.Get",
+    "User.AaaEntityRoles.Update",
+    "User.AaaEntityRoles.Create"
+   ],
+   "appPermissions": [
+    "App.AaaEntityRoles.Get",
+    "App.AaaEntityRoles.Update",
+    "App.AaaEntityRoles.Create"
+   ],
+   "ports": {
+    "aaa.entity-roles": [
+     "create",
+     "get",
+     "update"
+    ],
+    "aaa.user-entity-roles": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "aaa.entity-scenarios.assign",
+   "endpoint": "aaa.entity-scenarios/Assign",
+   "apiId": "299060001",
+   "userPermissions": [
+    "User.AaaEntityScenarios.Get",
+    "User.AaaEntityScenarios.Create"
+   ],
+   "appPermissions": [
+    "App.AaaEntityScenarios.Get",
+    "App.AaaEntityScenarios.Create"
+   ],
+   "ports": {
+    "aaa.entity-profile": [
+     "get"
+    ],
+    "aaa.entity-scenarios": [
+     "create",
+     "hardGet",
+     "undelete",
+     "update"
+    ],
+    "aaa.scenarios": [
+     "get"
+    ],
+    "enum.actors": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "aaa.entity-scenarios.subscribe",
+   "endpoint": "aaa.entity-scenarios/Subscribe",
+   "apiId": "299120001",
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {
+    "aaa.entity-profile": [
+     "get"
+    ],
+    "aaa.entity-scenarios": [
+     "create",
+     "hardGet",
+     "undelete",
+     "update"
+    ],
+    "aaa.scenarios": [
+     "get"
+    ],
+    "enum.actors": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "aaa.scenarios.create-full",
+   "endpoint": "aaa.scenarios/Create-full",
+   "apiId": "299100001",
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {
+    "aaa.entity-profile": [
+     "get"
+    ],
+    "aaa.entity-scenarios": [
+     "create",
+     "get"
+    ],
+    "aaa.scenario-data-map": [
+     "create",
+     "get",
+     "update"
+    ],
+    "aaa.scenarios": [
+     "create",
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "aaa.scenarios.onboard",
+   "endpoint": "aaa.scenarios/Onboard",
+   "apiId": "299110001",
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {
+    "aaa.entity-profile": [
+     "get"
+    ],
+    "aaa.entity-scenarios": [
+     "create",
+     "hardGet",
+     "undelete",
+     "update"
+    ],
+    "aaa.scenario-data-map": [
+     "create",
+     "get"
+    ],
+    "aaa.scenarios": [
+     "create",
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "aaa.scenarios.set",
+   "endpoint": "aaa.scenarios/Set",
+   "apiId": "299050001",
+   "userPermissions": [
+    "User.AaaScenarios.Get",
+    "User.AaaScenarios.Update",
+    "User.AaaScenarios.Create"
+   ],
+   "appPermissions": [
+    "App.AaaScenarios.Get",
+    "App.AaaScenarios.Update",
+    "App.AaaScenarios.Create"
+   ],
+   "ports": {
+    "aaa.entity-profile": [
+     "get"
+    ],
+    "aaa.entity-scenarios": [
+     "get"
+    ],
+    "aaa.scenarios": [
+     "create",
+     "get",
+     "softDelete",
+     "update"
+    ],
+    "enum.activity-classes": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "aaa.user-app-settings.get",
+   "endpoint": "aaa.user-app-settings/Get",
+   "apiId": "299150001",
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {
+    "aaa.user-app-settings": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "aaa.user-app-settings.set",
+   "endpoint": "aaa.user-app-settings/Set",
+   "apiId": "299160001",
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {
+    "aaa.user-app-settings": [
+     "create",
+     "get",
+     "update"
+    ]
+   }
+  },
+  {
+   "recipe": "aaa.user-entity-roles.create",
+   "endpoint": "aaa.user-entity-roles/Create",
+   "apiId": "299010001",
+   "userPermissions": [
+    "User.AaaUserEntityRoles.Get",
+    "User.AaaUserEntityRoles.Create"
+   ],
+   "appPermissions": [
+    "App.AaaUserEntityRoles.Get",
+    "App.AaaUserEntityRoles.Create"
+   ],
+   "ports": {
+    "aaa.entity-roles": [
+     "get"
+    ],
+    "aaa.user-entity-roles": [
+     "create",
+     "hardGet",
+     "undelete",
+     "update"
+    ],
+    "aaa.user-info": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "aaa.user-entity-roles.delete",
+   "endpoint": "aaa.user-entity-roles/Delete",
+   "apiId": "299040001",
+   "userPermissions": [
+    "User.AaaUserEntityRoles.Get",
+    "User.AaaUserEntityRoles.SoftDelete"
+   ],
+   "appPermissions": [
+    "App.AaaUserEntityRoles.Get",
+    "App.AaaUserEntityRoles.SoftDelete"
+   ],
+   "ports": {
+    "aaa.user-entity-roles": [
+     "delete",
+     "get",
+     "softDelete"
+    ]
+   }
+  },
+  {
+   "recipe": "aaa.user-entity-roles.set",
+   "endpoint": "aaa.user-entity-roles/Set",
+   "apiId": null,
+   "userPermissions": [
+    "User.AaaUserEntityRoles.Get",
+    "User.AaaUserEntityRoles.Create"
+   ],
+   "appPermissions": [
+    "App.AaaUserEntityRoles.Get",
+    "App.AaaUserEntityRoles.Create"
+   ],
+   "ports": {
+    "aaa.entity-roles": [
+     "get"
+    ],
+    "aaa.user-entity-roles": [
+     "create",
+     "hardGet",
+     "undelete",
+     "update"
+    ],
+    "aaa.user-info": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "actor-services.set",
+   "endpoint": "actor-services/Set",
+   "apiId": null,
+   "userPermissions": [
+    "User.ActorServices.Get",
+    "User.ActorServices.Update",
+    "User.ActorServices.Create"
+   ],
+   "appPermissions": [
+    "App.ActorServices.Get",
+    "App.ActorServices.Update",
+    "App.ActorServices.Create"
+   ],
+   "ports": {
+    "actor-services": [
+     "create",
+     "get",
+     "update"
+    ]
+   }
+  },
+  {
+   "recipe": "add-on-fare-amount.get",
+   "endpoint": "add-on-fare-amount/Get",
+   "apiId": "200390001",
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {
+    "service-bases": [
+     "get"
+    ],
+    "transport-fare-calculations": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "app-configs.set",
+   "endpoint": "app-configs/Set",
+   "apiId": null,
+   "userPermissions": [
+    "User.AppConfigs.Get",
+    "User.AppConfigs.Update",
+    "User.AppConfigs.Create"
+   ],
+   "appPermissions": [
+    "App.AppConfigs.Get",
+    "App.AppConfigs.Update",
+    "App.AppConfigs.Create"
+   ],
+   "ports": {
+    "app-configs": [
+     "create",
+     "get",
+     "update"
+    ]
+   }
+  },
+  {
+   "recipe": "cfg.action-config-bases.set",
+   "endpoint": "cfg.action-config-bases/Set",
+   "apiId": null,
+   "userPermissions": [
+    "User.CfgActionConfigBases.Get",
+    "User.CfgActionConfigBases.Update",
+    "User.CfgActionConfigBases.Create"
+   ],
+   "appPermissions": [
+    "App.CfgActionConfigBases.Get",
+    "App.CfgActionConfigBases.Update",
+    "App.CfgActionConfigBases.Create"
+   ],
+   "ports": {
+    "cfg.action-config-bases": [
+     "create",
+     "get",
+     "update"
+    ]
+   }
+  },
+  {
+   "recipe": "cfg.actor-configs.set",
+   "endpoint": "cfg.actor-configs/Set",
+   "apiId": "297020001",
+   "userPermissions": [
+    "User.CfgActorConfigs.Get",
+    "User.CfgActorConfigs.Update",
+    "User.CfgActorConfigs.Create"
+   ],
+   "appPermissions": [
+    "App.CfgActorConfigs.Get",
+    "App.CfgActorConfigs.Update",
+    "App.CfgActorConfigs.Create"
+   ],
+   "ports": {
+    "cfg.action-config-bases": [
+     "get"
+    ],
+    "cfg.actor-configs": [
+     "create",
+     "get",
+     "softDelete",
+     "update"
+    ]
+   }
+  },
+  {
+   "recipe": "cfg.configs.resolve",
+   "endpoint": "cfg.configs/Resolve",
+   "apiId": "297030011",
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {}
+  },
+  {
+   "recipe": "cfg.global-configs.set",
+   "endpoint": "cfg.global-configs/Set",
+   "apiId": "297010001",
+   "userPermissions": [
+    "User.CfgGlobalConfigs.Get",
+    "User.CfgGlobalConfigs.Update",
+    "User.CfgGlobalConfigs.Create"
+   ],
+   "appPermissions": [
+    "App.CfgGlobalConfigs.Get",
+    "App.CfgGlobalConfigs.Update",
+    "App.CfgGlobalConfigs.Create"
+   ],
+   "ports": {
+    "cfg.action-config-bases": [
+     "get"
+    ],
+    "cfg.global-configs": [
+     "create",
+     "get",
+     "softDelete",
+     "update"
+    ]
+   }
+  },
+  {
+   "recipe": "driver-activity-sessions.start",
+   "endpoint": "driver-activity-sessions/Start",
+   "apiId": "200360001",
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {}
+  },
+  {
+   "recipe": "fin-payment-account.create",
+   "endpoint": "fin-payment-account/Create",
+   "apiId": "200780001",
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {}
+  },
+  {
+   "recipe": "fin-payment.check-status",
+   "endpoint": "fin-payment/CheckStatus",
+   "apiId": "200770001",
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {}
+  },
+  {
+   "recipe": "fin-payment.diagnose",
+   "endpoint": "fin-payment/Diagnose",
+   "apiId": "200790001",
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {}
+  },
+  {
+   "recipe": "fin-payment.refund-guest",
+   "endpoint": "fin-payment/RefundGuest",
+   "apiId": "200820001",
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {}
+  },
+  {
+   "recipe": "fin-payment.refund-to-card",
+   "endpoint": "fin-payment/RefundToCard",
+   "apiId": "200810001",
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {}
+  },
+  {
+   "recipe": "fin-payment.reverse-topup",
+   "endpoint": "fin-payment/ReverseTopup",
+   "apiId": "200800001",
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {}
+  },
+  {
+   "recipe": "fin-stored-value-account.create",
+   "endpoint": "fin-stored-value-account/Create",
+   "apiId": "200630001",
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {
+    "aaa.entity-profile": [
+     "get"
+    ],
+    "aaa.user-info": [
+     "get"
+    ],
+    "aaa.user-permission-check": [
+     "get"
+    ],
+    "fin.scenario-payment-accounts": [
+     "get"
+    ],
+    "fin.stored-value-accounts": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "fin-stored-value-account.freeze",
+   "endpoint": "fin-stored-value-account/Freeze",
+   "apiId": "200720001",
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {
+    "fin.stored-value-accounts": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "fin-stored-value-account.get-my-balance",
+   "endpoint": "fin-stored-value-account/GetMyBalance",
+   "apiId": "200640001",
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {
+    "fin.stored-value-accounts": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "fin-stored-value-account.list",
+   "endpoint": "fin-stored-value-account/List",
+   "apiId": "200890001",
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {
+    "aaa.entity-profile": [
+     "get"
+    ],
+    "aaa.user-info": [
+     "get"
+    ],
+    "aaa.user-permission-check": [
+     "get"
+    ],
+    "fin.stored-value-accounts": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "fin-stored-value-account.refund",
+   "endpoint": "fin-stored-value-account/Refund",
+   "apiId": "200740001",
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {
+    "fin.stored-value-accounts": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "fin-stored-value-account.top-up-entity",
+   "endpoint": "fin-stored-value-account/TopUpEntity",
+   "apiId": "200710001",
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {
+    "fin.scenario-payment-accounts": [
+     "get"
+    ],
+    "fin.stored-value-accounts": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "fin-stored-value-account.top-up-mine",
+   "endpoint": "fin-stored-value-account/TopUpMine",
+   "apiId": "200700001",
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {
+    "fin.scenario-payment-accounts": [
+     "get"
+    ],
+    "fin.stored-value-accounts": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "fin-stored-value-account.unfreeze",
+   "endpoint": "fin-stored-value-account/Unfreeze",
+   "apiId": "200730001",
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {
+    "fin.stored-value-accounts": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "hub-tokens.get",
+   "endpoint": "hub-tokens/Get",
+   "apiId": "200370001",
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {}
+  },
+  {
+   "recipe": "req-fare-quote.calculate",
+   "endpoint": "req-fare-quote/Calculate",
+   "apiId": "200420001",
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {
+    "distributors": [
+     "get"
+    ],
+    "service-bases": [
+     "get"
+    ],
+    "transport-fare-authority-resolution": [
+     "get"
+    ],
+    "transport-fare-calculations": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "request-addons.assign",
+   "endpoint": "request-addons/Assign",
+   "apiId": "200650001",
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {
+    "actor-services": [
+     "get"
+    ],
+    "cvos": [
+     "get"
+    ],
+    "distributors": [
+     "get"
+    ],
+    "hubs": [
+     "get"
+    ],
+    "service-bases": [
+     "get"
+    ],
+    "service-point-price-premiums": [
+     "get"
+    ],
+    "service-points": [
+     "get"
+    ],
+    "service-request-addons": [
+     "create",
+     "get",
+     "hardGet",
+     "undelete",
+     "update"
+    ],
+    "service-requests": [
+     "get"
+    ],
+    "transport-customers": [
+     "get"
+    ],
+    "transport-fare-authority-resolution": [
+     "get"
+    ],
+    "transport-fare-calculations": [
+     "get"
+    ],
+    "transport-req-deliveries": [
+     "get"
+    ],
+    "transport-req-delivery-addons": [
+     "create",
+     "get",
+     "hardGet",
+     "undelete",
+     "update"
+    ],
+    "transport-req-ride-addons": [
+     "create",
+     "get",
+     "hardGet",
+     "undelete",
+     "update"
+    ],
+    "transport-req-rides": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "request-addons.unassign",
+   "endpoint": "request-addons/Unassign",
+   "apiId": "200660001",
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {
+    "service-request-addons": [
+     "hardGet",
+     "softDelete"
+    ],
+    "transport-req-delivery-addons": [
+     "hardGet",
+     "softDelete"
+    ],
+    "transport-req-ride-addons": [
+     "hardGet",
+     "softDelete"
+    ]
+   }
+  },
+  {
+   "recipe": "sensitive-apicalls.set",
+   "endpoint": "sensitive-apicalls/Set",
+   "apiId": null,
+   "userPermissions": [
+    "User.SensitiveApicalls.Get",
+    "User.SensitiveApicalls.Update",
+    "User.SensitiveApicalls.Create"
+   ],
+   "appPermissions": [
+    "App.SensitiveApicalls.Get",
+    "App.SensitiveApicalls.Update",
+    "App.SensitiveApicalls.Create"
+   ],
+   "ports": {
+    "sensitive-apicalls": [
+     "create",
+     "get",
+     "update"
+    ]
+   }
+  },
+  {
+   "recipe": "service-bases.set",
+   "endpoint": "service-bases/Set",
+   "apiId": null,
+   "userPermissions": [
+    "User.ServiceBases.Get",
+    "User.ServiceBases.Update",
+    "User.ServiceBases.Create"
+   ],
+   "appPermissions": [
+    "App.ServiceBases.Get",
+    "App.ServiceBases.Update",
+    "App.ServiceBases.Create"
+   ],
+   "ports": {
+    "service-bases": [
+     "create",
+     "get",
+     "update"
+    ]
+   }
+  },
+  {
+   "recipe": "service-catalog.get",
+   "endpoint": "service-catalog/Get",
+   "apiId": "200830001",
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {
+    "aaa.entity-profile": [
+     "get"
+    ],
+    "aaa.user-permission-check": [
+     "get"
+    ],
+    "cvos": [
+     "get"
+    ],
+    "distributors": [
+     "get"
+    ],
+    "hubs": [
+     "get"
+    ],
+    "service-bases": [
+     "get"
+    ],
+    "service-catalogue": [
+     "get"
+    ],
+    "service-point-price-premiums": [
+     "get"
+    ],
+    "transport-fare-authority-resolution": [
+     "get"
+    ],
+    "transport-fare-calculations": [
+     "get"
+    ],
+    "transport-geo-fence-bases": [
+     "get"
+    ],
+    "vehicle-profile": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "service-point-price-premiums.set",
+   "endpoint": "service-point-price-premiums/Set",
+   "apiId": null,
+   "userPermissions": [
+    "User.ServicePointPricePremiums.Get",
+    "User.ServicePointPricePremiums.Update",
+    "User.ServicePointPricePremiums.Create"
+   ],
+   "appPermissions": [
+    "App.ServicePointPricePremiums.Get",
+    "App.ServicePointPricePremiums.Update",
+    "App.ServicePointPricePremiums.Create"
+   ],
+   "ports": {
+    "service-point-price-premiums": [
+     "create",
+     "get",
+     "update"
+    ]
+   }
+  },
+  {
+   "recipe": "service-points.set",
+   "endpoint": "service-points/Set",
+   "apiId": "200870001",
+   "userPermissions": [
+    "User.ServicePoints.Get",
+    "User.ServicePoints.Update",
+    "User.ServicePoints.Create"
+   ],
+   "appPermissions": [
+    "App.ServicePoints.Get",
+    "App.ServicePoints.Update",
+    "App.ServicePoints.Create"
+   ],
+   "ports": {
+    "aaa.entity-profile": [
+     "get"
+    ],
+    "actor-services": [
+     "get"
+    ],
+    "service-points": [
+     "create",
+     "get",
+     "update",
+     "updateSid"
+    ]
+   }
+  },
+  {
+   "recipe": "service-provider-accounts.set",
+   "endpoint": "service-provider-accounts/Set",
+   "apiId": null,
+   "userPermissions": [
+    "User.ServiceProviderAccounts.Get",
+    "User.ServiceProviderAccounts.Update",
+    "User.ServiceProviderAccounts.Create"
+   ],
+   "appPermissions": [
+    "App.ServiceProviderAccounts.Get",
+    "App.ServiceProviderAccounts.Update",
+    "App.ServiceProviderAccounts.Create"
+   ],
+   "ports": {
+    "service-provider-accounts": [
+     "create",
+     "get",
+     "update"
+    ]
+   }
+  },
+  {
+   "recipe": "service-provider-accounts.set-credentials",
+   "endpoint": "service-provider-accounts/SetCredentials",
+   "apiId": "200860001",
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {
+    "restricted-service-provider-account-info": [
+     "create",
+     "get",
+     "update"
+    ],
+    "service-provider-accounts": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "service-request.confirm-settlement",
+   "endpoint": "service-request/ConfirmSettlement",
+   "apiId": "200690001",
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {
+    "actor-services": [
+     "get"
+    ],
+    "restricted-service-provider-account-info": [
+     "get"
+    ],
+    "service-points": [
+     "get"
+    ],
+    "service-provider-accounts": [
+     "get"
+    ],
+    "service-request-addons": [
+     "get"
+    ],
+    "service-requests": [
+     "get"
+    ],
+    "service-transact-item-stages": [
+     "create",
+     "get"
+    ],
+    "service-transact-items": [
+     "get",
+     "update"
+    ],
+    "service-transacts": [
+     "get"
+    ],
+    "transport-customers": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "service-request.create",
+   "endpoint": null,
+   "apiId": null,
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {
+    "cvos": [
+     "get"
+    ],
+    "distributors": [
+     "get"
+    ],
+    "hubs": [
+     "get"
+    ],
+    "service-requests": [
+     "create"
+    ],
+    "transport-customers": [
+     "create",
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "service-request.delivery-status",
+   "endpoint": "service-request/DeliveryStatus",
+   "apiId": "200850001",
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {
+    "actor-services": [
+     "get"
+    ],
+    "restricted-service-provider-account-info": [
+     "get"
+    ],
+    "service-points": [
+     "get"
+    ],
+    "service-provider-accounts": [
+     "get"
+    ],
+    "service-request-addons": [
+     "get"
+    ],
+    "service-transact-item-stages": [
+     "get"
+    ],
+    "service-transact-items": [
+     "get"
+    ],
+    "service-transacts": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "service-request.submit",
+   "endpoint": "service-request/Submit",
+   "apiId": "200680001",
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {
+    "aaa.user-permission-check": [
+     "get"
+    ],
+    "actor-services": [
+     "get"
+    ],
+    "cvos": [
+     "get"
+    ],
+    "distributors": [
+     "get"
+    ],
+    "hubs": [
+     "get"
+    ],
+    "service-bases": [
+     "get"
+    ],
+    "service-point-price-premiums": [
+     "get"
+    ],
+    "service-points": [
+     "get"
+    ],
+    "service-request-addons": [
+     "get"
+    ],
+    "service-requests": [
+     "get"
+    ],
+    "service-transact-item-stages": [
+     "create"
+    ],
+    "service-transact-items": [
+     "create",
+     "get",
+     "update"
+    ],
+    "service-transacts": [
+     "create",
+     "get"
+    ],
+    "transport-customers": [
+     "create",
+     "get"
+    ],
+    "transport-fare-authority-resolution": [
+     "get"
+    ],
+    "transport-fare-calculations": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "transport-batch-items.set",
+   "endpoint": "transport-batch-items/Set",
+   "apiId": null,
+   "userPermissions": [
+    "User.TransportBatchItems.Get",
+    "User.TransportBatchItems.Update",
+    "User.TransportBatchItems.Create"
+   ],
+   "appPermissions": [
+    "App.TransportBatchItems.Get",
+    "App.TransportBatchItems.Update",
+    "App.TransportBatchItems.Create"
+   ],
+   "ports": {
+    "transport-batch-items": [
+     "create",
+     "get",
+     "update"
+    ]
+   }
+  },
+  {
+   "recipe": "transport-batches.finalize",
+   "endpoint": "transport-batches/Finalize",
+   "apiId": "200540001",
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {
+    "distributors": [
+     "get"
+    ],
+    "transport-batch-items-detail": [
+     "get"
+    ],
+    "transport-batches": [
+     "get",
+     "update"
+    ],
+    "transport-req-deliveries": [
+     "update"
+    ],
+    "transport-req-rides": [
+     "update"
+    ]
+   }
+  },
+  {
+   "recipe": "transport-batches.set",
+   "endpoint": "transport-batches/Set",
+   "apiId": null,
+   "userPermissions": [
+    "User.TransportBatches.Get",
+    "User.TransportBatches.Update",
+    "User.TransportBatches.Create"
+   ],
+   "appPermissions": [
+    "App.TransportBatches.Get",
+    "App.TransportBatches.Update",
+    "App.TransportBatches.Create"
+   ],
+   "ports": {
+    "transport-batches": [
+     "create",
+     "get",
+     "update"
+    ]
+   }
+  },
+  {
+   "recipe": "transport-batches.upsert",
+   "endpoint": "transport-batches/Upsert",
+   "apiId": "200580001",
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {
+    "distributors": [
+     "get"
+    ],
+    "transport-batches": [
+     "create",
+     "get",
+     "update"
+    ]
+   }
+  },
+  {
+   "recipe": "transport-contact-locations.assign",
+   "endpoint": "transport-contact-locations/Assign",
+   "apiId": "200450001",
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {
+    "transport-contact-locations": [
+     "create",
+     "get",
+     "hardGet",
+     "undelete",
+     "update"
+    ],
+    "transport-contact-registry": [
+     "get"
+    ],
+    "transport-locations": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "transport-contact-locations.set",
+   "endpoint": "transport-contact-locations/Set",
+   "apiId": null,
+   "userPermissions": [
+    "User.TransportContactLocations.Get",
+    "User.TransportContactLocations.Update",
+    "User.TransportContactLocations.Create"
+   ],
+   "appPermissions": [
+    "App.TransportContactLocations.Get",
+    "App.TransportContactLocations.Update",
+    "App.TransportContactLocations.Create"
+   ],
+   "ports": {
+    "transport-contact-locations": [
+     "create",
+     "get",
+     "update"
+    ]
+   }
+  },
+  {
+   "recipe": "transport-contact-registry.register",
+   "endpoint": "transport-contact-registry/Register",
+   "apiId": "200570001",
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {
+    "aaa": [
+     "entity-profile",
+     "user-info",
+     "user-profile"
+    ],
+    "aaa.entity-profile": [
+     "get"
+    ],
+    "aaa.user-info": [
+     "get"
+    ],
+    "aaa.user-profile": [
+     "get"
+    ],
+    "transport-contact-registry": [
+     "create",
+     "get",
+     "softDelete"
+    ],
+    "transport-customers": [
+     "get"
+    ],
+    "transport-locations": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "transport-contact-registry.set",
+   "endpoint": "transport-contact-registry/Set",
+   "apiId": null,
+   "userPermissions": [
+    "User.TransportContactRegistry.Get",
+    "User.TransportContactRegistry.Update",
+    "User.TransportContactRegistry.Create"
+   ],
+   "appPermissions": [
+    "App.TransportContactRegistry.Get",
+    "App.TransportContactRegistry.Update",
+    "App.TransportContactRegistry.Create"
+   ],
+   "ports": {
+    "transport-contact-registry": [
+     "create",
+     "get",
+     "update"
+    ]
+   }
+  },
+  {
+   "recipe": "transport-customer-contact-locations.register",
+   "endpoint": null,
+   "apiId": null,
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {
+    "transport-customer-contact-locations": [
+     "create",
+     "hardGet",
+     "undelete"
+    ],
+    "transport-customer-contacts": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "transport-customer-contact-locations.set",
+   "endpoint": "transport-customer-contact-locations/Set",
+   "apiId": null,
+   "userPermissions": [
+    "User.TransportCustomerContactLocations.Get",
+    "User.TransportCustomerContactLocations.Update",
+    "User.TransportCustomerContactLocations.Create"
+   ],
+   "appPermissions": [
+    "App.TransportCustomerContactLocations.Get",
+    "App.TransportCustomerContactLocations.Update",
+    "App.TransportCustomerContactLocations.Create"
+   ],
+   "ports": {
+    "transport-customer-contact-locations": [
+     "create",
+     "get",
+     "update"
+    ]
+   }
+  },
+  {
+   "recipe": "transport-customer-contacts.assign",
+   "endpoint": "transport-customer-contacts/Assign",
+   "apiId": "200490001",
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {
+    "transport-contact-registry": [
+     "get"
+    ],
+    "transport-customer-contacts": [
+     "create",
+     "get",
+     "hardGet",
+     "undelete",
+     "update"
+    ],
+    "transport-customers": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "transport-customer-contacts.register",
+   "endpoint": null,
+   "apiId": null,
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {
+    "transport-contact-locations": [
+     "get"
+    ],
+    "transport-contact-registry": [
+     "create",
+     "get"
+    ],
+    "transport-customer-contact-locations": [
+     "get"
+    ],
+    "transport-customer-contacts": [
+     "get"
+    ],
+    "transport-locations": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "transport-customer-contacts.set",
+   "endpoint": "transport-customer-contacts/Set",
+   "apiId": null,
+   "userPermissions": [
+    "User.TransportCustomerContacts.Get",
+    "User.TransportCustomerContacts.Update",
+    "User.TransportCustomerContacts.Create"
+   ],
+   "appPermissions": [
+    "App.TransportCustomerContacts.Get",
+    "App.TransportCustomerContacts.Update",
+    "App.TransportCustomerContacts.Create"
+   ],
+   "ports": {
+    "transport-customer-contacts": [
+     "create",
+     "get",
+     "update"
+    ]
+   }
+  },
+  {
+   "recipe": "transport-customer-master-goods.set",
+   "endpoint": "transport-customer-master-goods/Set",
+   "apiId": null,
+   "userPermissions": [
+    "User.TransportCustomerMasterGoods.Get",
+    "User.TransportCustomerMasterGoods.Update",
+    "User.TransportCustomerMasterGoods.Create"
+   ],
+   "appPermissions": [
+    "App.TransportCustomerMasterGoods.Get",
+    "App.TransportCustomerMasterGoods.Update",
+    "App.TransportCustomerMasterGoods.Create"
+   ],
+   "ports": {
+    "transport-customer-master-goods": [
+     "create",
+     "get",
+     "update"
+    ]
+   }
+  },
+  {
+   "recipe": "transport-customers.create",
+   "endpoint": "transport-customers/Create",
+   "apiId": "200430001",
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {
+    "aaa.entity-profile": [
+     "get"
+    ],
+    "aaa.user-info": [
+     "get"
+    ],
+    "transport-customers": [
+     "create",
+     "get",
+     "hardGet",
+     "undelete",
+     "update"
+    ]
+   }
+  },
+  {
+   "recipe": "transport-customers.onboard",
+   "endpoint": null,
+   "apiId": null,
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {
+    "aaa.entity-profile": [
+     "get"
+    ],
+    "aaa.user-info": [
+     "create",
+     "get"
+    ],
+    "aaa.user-profile": [
+     "create",
+     "get"
+    ],
+    "transport-contact-locations": [
+     "get"
+    ],
+    "transport-contact-registry": [
+     "get"
+    ],
+    "transport-customer-contact-locations": [
+     "get"
+    ],
+    "transport-customer-contacts": [
+     "get"
+    ],
+    "transport-customers": [
+     "get"
+    ],
+    "transport-distributor-customers": [
+     "create",
+     "hardGet",
+     "undelete"
+    ],
+    "transport-identified-contacts": [
+     "create",
+     "get"
+    ],
+    "transport-locations": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "transport-customers.set",
+   "endpoint": "transport-customers/Set",
+   "apiId": null,
+   "userPermissions": [
+    "User.TransportCustomers.Get",
+    "User.TransportCustomers.Update",
+    "User.TransportCustomers.Create"
+   ],
+   "appPermissions": [
+    "App.TransportCustomers.Get",
+    "App.TransportCustomers.Update",
+    "App.TransportCustomers.Create"
+   ],
+   "ports": {
+    "transport-customers": [
+     "create",
+     "get",
+     "update"
+    ]
+   }
+  },
+  {
+   "recipe": "transport-distributor-customers.set",
+   "endpoint": "transport-distributor-customers/Set",
+   "apiId": null,
+   "userPermissions": [
+    "User.TransportDistributorCustomers.Get",
+    "User.TransportDistributorCustomers.Update",
+    "User.TransportDistributorCustomers.Create"
+   ],
+   "appPermissions": [
+    "App.TransportDistributorCustomers.Get",
+    "App.TransportDistributorCustomers.Update",
+    "App.TransportDistributorCustomers.Create"
+   ],
+   "ports": {
+    "transport-distributor-customers": [
+     "create",
+     "get",
+     "update"
+    ]
+   }
+  },
+  {
+   "recipe": "transport-fare-authorities.set",
+   "endpoint": "transport-fare-authorities/Set",
+   "apiId": null,
+   "userPermissions": [
+    "User.TransportFareAuthorities.Get",
+    "User.TransportFareAuthorities.Update",
+    "User.TransportFareAuthorities.Create"
+   ],
+   "appPermissions": [
+    "App.TransportFareAuthorities.Get",
+    "App.TransportFareAuthorities.Update",
+    "App.TransportFareAuthorities.Create"
+   ],
+   "ports": {
+    "transport-fare-authorities": [
+     "create",
+     "get",
+     "update"
+    ]
+   }
+  },
+  {
+   "recipe": "transport-fare-base-inclusions.set",
+   "endpoint": "transport-fare-base-inclusions/Set",
+   "apiId": null,
+   "userPermissions": [
+    "User.TransportFareBaseInclusions.Get",
+    "User.TransportFareBaseInclusions.Update",
+    "User.TransportFareBaseInclusions.Create"
+   ],
+   "appPermissions": [
+    "App.TransportFareBaseInclusions.Get",
+    "App.TransportFareBaseInclusions.Update",
+    "App.TransportFareBaseInclusions.Create"
+   ],
+   "ports": {
+    "transport-fare-base-inclusions": [
+     "create",
+     "get",
+     "update"
+    ]
+   }
+  },
+  {
+   "recipe": "transport-fare-by-geo-fence.set",
+   "endpoint": "transport-fare-by-geo-fence/Set",
+   "apiId": null,
+   "userPermissions": [
+    "User.TransportFareByGeoFence.Get",
+    "User.TransportFareByGeoFence.Update",
+    "User.TransportFareByGeoFence.Create"
+   ],
+   "appPermissions": [
+    "App.TransportFareByGeoFence.Get",
+    "App.TransportFareByGeoFence.Update",
+    "App.TransportFareByGeoFence.Create"
+   ],
+   "ports": {
+    "transport-fare-by-geo-fence": [
+     "create",
+     "get",
+     "update"
+    ]
+   }
+  },
+  {
+   "recipe": "transport-fare-by-zone.set",
+   "endpoint": "transport-fare-by-zone/Set",
+   "apiId": null,
+   "userPermissions": [
+    "User.TransportFareByZone.Get",
+    "User.TransportFareByZone.Update",
+    "User.TransportFareByZone.Create"
+   ],
+   "appPermissions": [
+    "App.TransportFareByZone.Get",
+    "App.TransportFareByZone.Update",
+    "App.TransportFareByZone.Create"
+   ],
+   "ports": {
+    "transport-fare-by-zone": [
+     "create",
+     "get",
+     "update"
+    ]
+   }
+  },
+  {
+   "recipe": "transport-fare-calculate.calculation",
+   "endpoint": "transport-fare-calculate/Calculation",
+   "apiId": "200410001",
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {
+    "distributors": [
+     "get"
+    ],
+    "transport-fare-calculations": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "transport-fare-calculations.set",
+   "endpoint": "transport-fare-calculations/Set",
+   "apiId": null,
+   "userPermissions": [
+    "User.TransportFareCalculations.Get",
+    "User.TransportFareCalculations.Update",
+    "User.TransportFareCalculations.Create"
+   ],
+   "appPermissions": [
+    "App.TransportFareCalculations.Get",
+    "App.TransportFareCalculations.Update",
+    "App.TransportFareCalculations.Create"
+   ],
+   "ports": {
+    "transport-fare-calculations": [
+     "create",
+     "get",
+     "update"
+    ]
+   }
+  },
+  {
+   "recipe": "transport-fare-zone.resolve",
+   "endpoint": "transport-fare-zone/Resolve",
+   "apiId": "200400001",
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {
+    "aaa.entity-profile": [
+     "get"
+    ],
+    "distributors": [
+     "get"
+    ],
+    "transport-fare-authorities": [
+     "get"
+    ],
+    "transport-fare-by-geo-fence": [
+     "get"
+    ],
+    "transport-fare-by-zone": [
+     "get"
+    ],
+    "transport-fare-calculations": [
+     "get"
+    ],
+    "transport-geo-fence-bases": [
+     "create",
+     "get"
+    ],
+    "transport-zone-geofences": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "transport-geo-fence-bases.set",
+   "endpoint": "transport-geo-fence-bases/Set",
+   "apiId": null,
+   "userPermissions": [
+    "User.TransportGeoFenceBases.Get",
+    "User.TransportGeoFenceBases.Update",
+    "User.TransportGeoFenceBases.Create"
+   ],
+   "appPermissions": [
+    "App.TransportGeoFenceBases.Get",
+    "App.TransportGeoFenceBases.Update",
+    "App.TransportGeoFenceBases.Create"
+   ],
+   "ports": {
+    "transport-geo-fence-bases": [
+     "create",
+     "get",
+     "update"
+    ]
+   }
+  },
+  {
+   "recipe": "transport-identified-contacts.set",
+   "endpoint": "transport-identified-contacts/Set",
+   "apiId": null,
+   "userPermissions": [
+    "User.TransportIdentifiedContacts.Get",
+    "User.TransportIdentifiedContacts.Update",
+    "User.TransportIdentifiedContacts.Create"
+   ],
+   "appPermissions": [
+    "App.TransportIdentifiedContacts.Get",
+    "App.TransportIdentifiedContacts.Update",
+    "App.TransportIdentifiedContacts.Create"
+   ],
+   "ports": {
+    "transport-identified-contacts": [
+     "create",
+     "get",
+     "update"
+    ]
+   }
+  },
+  {
+   "recipe": "transport-locations.find-or-create",
+   "endpoint": "transport-locations/FindOrCreate",
+   "apiId": "200480001",
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {
+    "transport-locations": [
+     "create",
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "transport-locations.register",
+   "endpoint": "transport-locations/Register",
+   "apiId": "200520001",
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {}
+  },
+  {
+   "recipe": "transport-locations.set",
+   "endpoint": "transport-locations/Set",
+   "apiId": null,
+   "userPermissions": [
+    "User.TransportLocations.Get",
+    "User.TransportLocations.Update",
+    "User.TransportLocations.Create"
+   ],
+   "appPermissions": [
+    "App.TransportLocations.Get",
+    "App.TransportLocations.Update",
+    "App.TransportLocations.Create"
+   ],
+   "ports": {
+    "transport-locations": [
+     "create",
+     "get",
+     "update"
+    ]
+   }
+  },
+  {
+   "recipe": "transport-req-deliveries.set",
+   "endpoint": "transport-req-deliveries/Set",
+   "apiId": null,
+   "userPermissions": [
+    "User.TransportReqDeliveries.Get",
+    "User.TransportReqDeliveries.Update",
+    "User.TransportReqDeliveries.Create"
+   ],
+   "appPermissions": [
+    "App.TransportReqDeliveries.Get",
+    "App.TransportReqDeliveries.Update",
+    "App.TransportReqDeliveries.Create"
+   ],
+   "ports": {
+    "transport-req-deliveries": [
+     "create",
+     "get",
+     "update"
+    ]
+   }
+  },
+  {
+   "recipe": "transport-req-delivery-addons.set",
+   "endpoint": "transport-req-delivery-addons/Set",
+   "apiId": null,
+   "userPermissions": [
+    "User.TransportReqDeliveryAddons.Get",
+    "User.TransportReqDeliveryAddons.Update",
+    "User.TransportReqDeliveryAddons.Create"
+   ],
+   "appPermissions": [
+    "App.TransportReqDeliveryAddons.Get",
+    "App.TransportReqDeliveryAddons.Update",
+    "App.TransportReqDeliveryAddons.Create"
+   ],
+   "ports": {
+    "transport-req-delivery-addons": [
+     "create",
+     "get",
+     "update"
+    ]
+   }
+  },
+  {
+   "recipe": "transport-req-delivery-goods.set",
+   "endpoint": "transport-req-delivery-goods/Set",
+   "apiId": null,
+   "userPermissions": [
+    "User.TransportReqDeliveryGoods.Get",
+    "User.TransportReqDeliveryGoods.Update",
+    "User.TransportReqDeliveryGoods.Create"
+   ],
+   "appPermissions": [
+    "App.TransportReqDeliveryGoods.Get",
+    "App.TransportReqDeliveryGoods.Update",
+    "App.TransportReqDeliveryGoods.Create"
+   ],
+   "ports": {
+    "transport-req-delivery-goods": [
+     "create",
+     "get",
+     "update"
+    ]
+   }
+  },
+  {
+   "recipe": "transport-req-ride-addons.assign",
+   "endpoint": "transport-req-ride-addons/Assign",
+   "apiId": "200530001",
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {
+    "service-bases": [
+     "get"
+    ],
+    "transport-fare-calculations": [
+     "get"
+    ],
+    "transport-req-ride-addons": [
+     "create",
+     "get",
+     "hardGet",
+     "undelete",
+     "update"
+    ],
+    "transport-req-rides": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "transport-req-ride-addons.set",
+   "endpoint": "transport-req-ride-addons/Set",
+   "apiId": null,
+   "userPermissions": [
+    "User.TransportReqRideAddons.Get",
+    "User.TransportReqRideAddons.Update",
+    "User.TransportReqRideAddons.Create"
+   ],
+   "appPermissions": [
+    "App.TransportReqRideAddons.Get",
+    "App.TransportReqRideAddons.Update",
+    "App.TransportReqRideAddons.Create"
+   ],
+   "ports": {
+    "transport-req-ride-addons": [
+     "create",
+     "get",
+     "update"
+    ]
+   }
+  },
+  {
+   "recipe": "transport-req-ride-base-fare.calculate",
+   "endpoint": "transport-req-ride-base-fare/Calculate",
+   "apiId": "200510001",
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {
+    "distributors": [
+     "get"
+    ],
+    "service-bases": [
+     "get"
+    ],
+    "transport-fare-authority-resolution": [
+     "get"
+    ],
+    "transport-fare-calculations": [
+     "get"
+    ],
+    "transport-req-rides": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "transport-req-ride-batch.create",
+   "endpoint": "transport-req-ride-batch/Create",
+   "apiId": "200750001",
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {
+    "cvos": [
+     "get"
+    ],
+    "distributors": [
+     "get"
+    ],
+    "service-bases": [
+     "get"
+    ],
+    "transport-batch-items": [
+     "create",
+     "get"
+    ],
+    "transport-batches": [
+     "create",
+     "get"
+    ],
+    "transport-contact-locations": [
+     "get"
+    ],
+    "transport-customers": [
+     "get"
+    ],
+    "transport-fare-authority-resolution": [
+     "get"
+    ],
+    "transport-fare-base-inclusions": [
+     "get"
+    ],
+    "transport-locations": [
+     "get"
+    ],
+    "transport-req-ride-addons": [
+     "create",
+     "get",
+     "hardGet",
+     "softDelete",
+     "undelete",
+     "update"
+    ],
+    "transport-req-rides": [
+     "create",
+     "get",
+     "update"
+    ]
+   }
+  },
+  {
+   "recipe": "transport-req-ride-batch.upsert",
+   "endpoint": "transport-req-ride-batch/Upsert",
+   "apiId": "200470001",
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {
+    "cvos": [
+     "get"
+    ],
+    "distributors": [
+     "get"
+    ],
+    "transport-customers": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "transport-req-ride-passengers.assign",
+   "endpoint": "transport-req-ride-passengers/Assign",
+   "apiId": "200460001",
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {
+    "transport-customer-contacts": [
+     "get"
+    ],
+    "transport-req-ride-passengers": [
+     "create",
+     "get",
+     "hardGet",
+     "undelete",
+     "update"
+    ],
+    "transport-req-rides": [
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "transport-req-ride-passengers.set",
+   "endpoint": "transport-req-ride-passengers/Set",
+   "apiId": null,
+   "userPermissions": [
+    "User.TransportReqRidePassengers.Get",
+    "User.TransportReqRidePassengers.Update",
+    "User.TransportReqRidePassengers.Create"
+   ],
+   "appPermissions": [
+    "App.TransportReqRidePassengers.Get",
+    "App.TransportReqRidePassengers.Update",
+    "App.TransportReqRidePassengers.Create"
+   ],
+   "ports": {
+    "transport-req-ride-passengers": [
+     "create",
+     "get",
+     "update"
+    ]
+   }
+  },
+  {
+   "recipe": "transport-req-ride-passengers.unassign",
+   "endpoint": "transport-req-ride-passengers/Unassign",
+   "apiId": "200500001",
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {
+    "transport-req-ride-passengers": [
+     "get",
+     "softDelete"
+    ],
+    "transport-req-rides": [
+     "get",
+     "update"
+    ]
+   }
+  },
+  {
+   "recipe": "transport-req-rides.register",
+   "endpoint": "transport-req-rides/Register",
+   "apiId": "200840001",
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {
+    "aaa.entity-profile": [
+     "create",
+     "get"
+    ],
+    "aaa.user-info": [
+     "createWithGuid",
+     "get"
+    ],
+    "distributors": [
+     "get"
+    ],
+    "transport-contact-locations": [
+     "create",
+     "get",
+     "hardGet",
+     "undelete",
+     "update"
+    ],
+    "transport-contact-registry": [
+     "create",
+     "get",
+     "hardGet"
+    ],
+    "transport-customer-contacts": [
+     "create",
+     "get",
+     "hardGet",
+     "undelete",
+     "update"
+    ],
+    "transport-customers": [
+     "create",
+     "get"
+    ],
+    "transport-distributor-customers": [
+     "create",
+     "get"
+    ],
+    "transport-locations": [
+     "create",
+     "get"
+    ],
+    "transport-req-rides": [
+     "create"
+    ]
+   }
+  },
+  {
+   "recipe": "transport-req-rides.set",
+   "endpoint": "transport-req-rides/Set",
+   "apiId": null,
+   "userPermissions": [
+    "User.TransportReqRides.Get",
+    "User.TransportReqRides.Update",
+    "User.TransportReqRides.Create"
+   ],
+   "appPermissions": [
+    "App.TransportReqRides.Get",
+    "App.TransportReqRides.Update",
+    "App.TransportReqRides.Create"
+   ],
+   "ports": {
+    "transport-req-rides": [
+     "create",
+     "get",
+     "update"
+    ]
+   }
+  },
+  {
+   "recipe": "transport-tracking.lookup",
+   "endpoint": "transport-tracking/Lookup",
+   "apiId": "200620001",
+   "userPermissions": [
+    "User.TransportTransacts.Get",
+    "User.TransportBatches.Get"
+   ],
+   "appPermissions": [
+    "App.TransportTransacts.Get",
+    "App.TransportBatches.Get"
+   ],
+   "ports": {}
+  },
+  {
+   "recipe": "transport-transact-item-stages.set",
+   "endpoint": "transport-transact-item-stages/Set",
+   "apiId": null,
+   "userPermissions": [
+    "User.TransportTransactItemStages.Get",
+    "User.TransportTransactItemStages.Update",
+    "User.TransportTransactItemStages.Create"
+   ],
+   "appPermissions": [
+    "App.TransportTransactItemStages.Get",
+    "App.TransportTransactItemStages.Update",
+    "App.TransportTransactItemStages.Create"
+   ],
+   "ports": {
+    "transport-transact-item-stages": [
+     "create",
+     "get",
+     "update"
+    ]
+   }
+  },
+  {
+   "recipe": "transport-transact-items.set",
+   "endpoint": "transport-transact-items/Set",
+   "apiId": null,
+   "userPermissions": [
+    "User.TransportTransactItems.Get",
+    "User.TransportTransactItems.Update",
+    "User.TransportTransactItems.Create"
+   ],
+   "appPermissions": [
+    "App.TransportTransactItems.Get",
+    "App.TransportTransactItems.Update",
+    "App.TransportTransactItems.Create"
+   ],
+   "ports": {
+    "transport-transact-items": [
+     "create",
+     "get",
+     "update"
+    ]
+   }
+  },
+  {
+   "recipe": "transport-transact-stages.set",
+   "endpoint": "transport-transact-stages/Set",
+   "apiId": null,
+   "userPermissions": [
+    "User.TransportTransactStages.Get",
+    "User.TransportTransactStages.Update",
+    "User.TransportTransactStages.Create"
+   ],
+   "appPermissions": [
+    "App.TransportTransactStages.Get",
+    "App.TransportTransactStages.Update",
+    "App.TransportTransactStages.Create"
+   ],
+   "ports": {
+    "transport-transact-stages": [
+     "create",
+     "get",
+     "update"
+    ]
+   }
+  },
+  {
+   "recipe": "transport-transacts.set",
+   "endpoint": "transport-transacts/Set",
+   "apiId": null,
+   "userPermissions": [
+    "User.TransportTransacts.Get",
+    "User.TransportTransacts.Update",
+    "User.TransportTransacts.Create"
+   ],
+   "appPermissions": [
+    "App.TransportTransacts.Get",
+    "App.TransportTransacts.Update",
+    "App.TransportTransacts.Create"
+   ],
+   "ports": {
+    "transport-transacts": [
+     "create",
+     "get",
+     "update"
+    ]
+   }
+  },
+  {
+   "recipe": "transport-zone-bases.set",
+   "endpoint": "transport-zone-bases/Set",
+   "apiId": null,
+   "userPermissions": [
+    "User.TransportZoneBases.Get",
+    "User.TransportZoneBases.Update",
+    "User.TransportZoneBases.Create"
+   ],
+   "appPermissions": [
+    "App.TransportZoneBases.Get",
+    "App.TransportZoneBases.Update",
+    "App.TransportZoneBases.Create"
+   ],
+   "ports": {
+    "transport-zone-bases": [
+     "create",
+     "get",
+     "update"
+    ]
+   }
+  },
+  {
+   "recipe": "transport-zone-geofences.set",
+   "endpoint": "transport-zone-geofences/Set",
+   "apiId": null,
+   "userPermissions": [
+    "User.TransportZoneGeofences.Get",
+    "User.TransportZoneGeofences.Update",
+    "User.TransportZoneGeofences.Create"
+   ],
+   "appPermissions": [
+    "App.TransportZoneGeofences.Get",
+    "App.TransportZoneGeofences.Update",
+    "App.TransportZoneGeofences.Create"
+   ],
+   "ports": {
+    "transport-zone-geofences": [
+     "create",
+     "get",
+     "update"
+    ]
+   }
+  },
+  {
+   "recipe": "user-customer.register",
+   "endpoint": "user-customer/Register",
+   "apiId": "200550001",
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {
+    "aaa.user-info": [
+     "create",
+     "createWithGuid",
+     "get"
+    ],
+    "aaa.user-profile": [
+     "create"
+    ],
+    "transport-customers": [
+     "create",
+     "get"
+    ]
+   }
+  },
+  {
+   "recipe": "vehicle-map-demo.get",
+   "endpoint": "vehicle-map-demo/Get",
+   "apiId": "200760001",
+   "userPermissions": null,
+   "appPermissions": null,
+   "ports": {}
+  }
+ ],
+ "legalityBypass": [
+  {
+   "recipe": "fin-payment.check-status",
+   "cells": [
+    "FinPaymentAccounts",
+    "FinRestrictedPaymentAccountInfo",
+    "FinScenarioPaymentAccounts",
+    "FinStoredValueAccounts"
+   ],
+   "apiId": "200770001",
+   "title": "fin-payment/CheckStatus"
+  },
+  {
+   "recipe": "fin-payment.refund-guest",
+   "cells": [
+    "FinAccountHoldTransactions",
+    "FinAccountTransactionDetails",
+    "FinAccountTransactions",
+    "FinGuestTransactionDetails",
+    "FinGuestTransactions",
+    "FinPaymentAccounts",
+    "FinRestrictedPaymentAccountInfo",
+    "FinScenarioPaymentAccounts",
+    "FinStoredValueAccounts"
+   ],
+   "apiId": "200820001",
+   "title": "fin-payment/RefundGuest"
+  },
+  {
+   "recipe": "fin-payment.refund-to-card",
+   "cells": [
+    "FinAccountHoldTransactions",
+    "FinAccountTransactionDetails",
+    "FinAccountTransactions",
+    "FinGuestTransactionDetails",
+    "FinGuestTransactions",
+    "FinPaymentAccounts",
+    "FinRestrictedPaymentAccountInfo",
+    "FinScenarioPaymentAccounts",
+    "FinStoredValueAccounts"
+   ],
+   "apiId": "200810001",
+   "title": "fin-payment/RefundToCard"
+  },
+  {
+   "recipe": "fin-payment.reverse-topup",
+   "cells": [
+    "FinAccountHoldTransactions",
+    "FinAccountTransactionDetails",
+    "FinAccountTransactions",
+    "FinGuestTransactionDetails",
+    "FinGuestTransactions",
+    "FinPaymentAccounts",
+    "FinRestrictedPaymentAccountInfo",
+    "FinScenarioPaymentAccounts",
+    "FinStoredValueAccounts"
+   ],
+   "apiId": "200800001",
+   "title": "fin-payment/ReverseTopup"
+  },
+  {
+   "recipe": "fin-stored-value-account.create",
+   "cells": [
+    "AaaEntityProfile",
+    "AaaUserInfo",
+    "FinPaymentAccounts",
+    "FinScenarioPaymentAccounts",
+    "FinStoredValueAccounts"
+   ],
+   "apiId": "200630001",
+   "title": "fin-stored-value-account/Create"
+  },
+  {
+   "recipe": "fin-stored-value-account.list",
+   "cells": [
+    "AaaEntityProfile",
+    "FinStoredValueAccounts"
+   ],
+   "apiId": "200890001",
+   "title": "fin-stored-value-account/List"
+  },
+  {
+   "recipe": "fin-stored-value-account.top-up-entity",
+   "cells": [
+    "FinPaymentAccounts",
+    "FinRestrictedPaymentAccountInfo",
+    "FinScenarioPaymentAccounts",
+    "FinStoredValueAccounts"
+   ],
+   "apiId": "200710001",
+   "title": "fin-stored-value-account/TopUpEntity"
+  },
+  {
+   "recipe": "fin-stored-value-account.top-up-mine",
+   "cells": [
+    "FinPaymentAccounts",
+    "FinRestrictedPaymentAccountInfo",
+    "FinScenarioPaymentAccounts",
+    "FinStoredValueAccounts"
+   ],
+   "apiId": "200700001",
+   "title": "fin-stored-value-account/TopUpMine"
+  },
+  {
+   "recipe": "request-addons.assign",
+   "cells": [
+    "ActorServices",
+    "Cvos",
+    "Distributors",
+    "Hubs",
+    "ServicePointPricePremiums",
+    "ServicePoints",
+    "TransportCustomers",
+    "TransportFareAuthorityResolution",
+    "TransportFareCalculations"
+   ],
+   "apiId": "200650001",
+   "title": "request-addons/Assign"
+  },
+  {
+   "recipe": "service-request.confirm-settlement",
+   "cells": [
+    "ActorServices",
+    "FinAccountHoldTransactions",
+    "FinAccountTransactions",
+    "FinPaymentAccounts",
+    "FinStoredValueAccounts",
+    "RestrictedServiceProviderAccountInfo",
+    "ServicePoints",
+    "ServiceProviderAccounts"
+   ],
+   "apiId": "200690001",
+   "title": "service-request/ConfirmSettlement"
+  },
+  {
+   "recipe": "service-request.delivery-status",
+   "cells": [
+    "ActorServices",
+    "RestrictedServiceProviderAccountInfo",
+    "ServicePoints",
+    "ServiceProviderAccounts"
+   ],
+   "apiId": "200850001",
+   "title": "service-request/DeliveryStatus"
+  },
+  {
+   "recipe": "service-request.submit",
+   "cells": [
+    "ActorServices",
+    "Cvos",
+    "Distributors",
+    "FinAccountHoldTransactions",
+    "FinAccountTransactions",
+    "FinPaymentAccounts",
+    "FinScenarioPaymentAccounts",
+    "FinStoredValueAccounts",
+    "Hubs",
+    "RestrictedServiceProviderAccountInfo",
+    "ServicePointPricePremiums",
+    "ServicePoints",
+    "ServiceProviderAccounts",
+    "TransportFareAuthorityResolution",
+    "TransportFareCalculations"
+   ],
+   "apiId": "200680001",
+   "title": "service-request/Submit"
+  },
+  {
+   "recipe": "transport-contact-locations.assign",
+   "cells": [
+    "TransportContactLocations",
+    "TransportContactRegistry"
+   ],
+   "apiId": "200450001",
+   "title": "transport-contact-locations/Assign"
+  },
+  {
+   "recipe": "transport-contact-registry.register",
+   "cells": [
+    "AaaEntityProfile",
+    "AaaUserInfo",
+    "AaaUserProfile",
+    "TransportContactLocations",
+    "TransportContactRegistry"
+   ],
+   "apiId": "200570001",
+   "title": "transport-contact-registry/Register"
+  },
+  {
+   "recipe": "transport-customer-contacts.assign",
+   "cells": [
+    "TransportContactLocations",
+    "TransportContactRegistry"
+   ],
+   "apiId": "200490001",
+   "title": "transport-customer-contacts/Assign"
+  },
+  {
+   "recipe": "transport-locations.register",
+   "cells": [
+    "TransportContactLocations",
+    "TransportContactRegistry"
+   ],
+   "apiId": "200520001",
+   "title": "transport-locations/Register"
+  },
+  {
+   "recipe": "transport-req-ride-batch.create",
+   "cells": [
+    "TransportContactLocations",
+    "TransportContactRegistry"
+   ],
+   "apiId": "200750001",
+   "title": "transport-req-ride-batch/Create"
+  },
+  {
+   "recipe": "transport-req-ride-batch.upsert",
+   "cells": [
+    "TransportContactLocations",
+    "TransportContactRegistry"
+   ],
+   "apiId": "200470001",
+   "title": "transport-req-ride-batch/Upsert"
+  }
+ ]
+}
