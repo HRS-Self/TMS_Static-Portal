@@ -25,7 +25,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.AaaEntityProfile.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -35,7 +35,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.AaaEntityProfile.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -45,7 +45,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.AaaEntityProfile.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)",
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API",
     "visibilityScope": "system-admin"
    },
    {
@@ -56,7 +56,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.AaaEntityScenarios.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -66,7 +66,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.EntityNotificationSettings.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -76,7 +76,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.FinProviderCustomers.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -86,7 +86,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.FinStoredValueAccounts.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -96,7 +96,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.FinStoredValueAccounts.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)",
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API",
     "visibilityScope": "system-admin"
    },
    {
@@ -107,7 +107,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.NotificationQueue.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -117,7 +117,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.RequestBases.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -127,7 +127,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.ServiceProviderAccounts.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -137,7 +137,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.TransportContactRegistry.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -147,7 +147,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.FinAccountTransactionDetails.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -157,7 +157,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.NotificationRetryLog.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -167,7 +167,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.TransportContactLocations.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "header",
@@ -230,7 +230,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.AaaUserInfo.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -240,7 +240,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.AaaUserInfo.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -250,7 +250,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.AaaUserAppSettings.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -260,7 +260,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.AaaUserProfile.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -270,7 +270,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.AaaUserProfile.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)",
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API",
     "visibilityScope": "system-admin"
    },
    {
@@ -281,7 +281,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.FinProviderCustomers.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -291,7 +291,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.FinStoredValueAccounts.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -301,7 +301,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.FinStoredValueAccounts.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)",
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API",
     "visibilityScope": "system-admin"
    },
    {
@@ -312,7 +312,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.NotificationQueue.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -322,7 +322,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.RequestBases.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -332,7 +332,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.TransportContactRegistry.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -342,7 +342,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.UserNotificationSettings.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -352,7 +352,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.FinAccountTransactionDetails.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -362,7 +362,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.NotificationRetryLog.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -372,7 +372,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.TransportContactLocations.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "row",
@@ -381,7 +381,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.AaaUserInfo.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    }
   ]
  },
@@ -397,7 +397,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.CfgActionConfigBases.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -407,7 +407,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.CfgActionConfigBases.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -417,7 +417,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.CfgGlobalConfigs.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "header",
@@ -472,7 +472,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.AppConfigs.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "header",
@@ -527,7 +527,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.Features.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "header",
@@ -582,7 +582,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.NotificationTemplateSettings.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "header",
@@ -637,7 +637,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.Schedule.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -647,7 +647,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.Schedule.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -657,7 +657,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.ScheduleDetail.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "row",
@@ -666,7 +666,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.Schedule.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "action",
@@ -694,7 +694,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.ServiceBases.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "header",
@@ -749,7 +749,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.TransportGeoFenceBases.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -759,7 +759,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.TransportGeoFenceBases.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -769,7 +769,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.TransportZoneGeofences.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "header",
@@ -843,7 +843,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.TransportLocations.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "header",
@@ -927,7 +927,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.TransportZoneBases.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -937,7 +937,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.TransportZoneBases.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -947,7 +947,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.TransportZoneGeofences.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "header",
@@ -1002,7 +1002,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.TransportCustomers.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -1012,7 +1012,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.TransportCustomers.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -1022,7 +1022,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.ActorServices.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -1032,7 +1032,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.CfgActorConfigs.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -1042,7 +1042,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.TransportCustomerContacts.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -1052,7 +1052,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.TransportCustomerMasterGoods.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -1062,7 +1062,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.TransportDistributorCustomers.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "header",
@@ -1159,7 +1159,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.Cvos.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -1169,7 +1169,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.Cvos.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -1179,7 +1179,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.ActorServices.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -1189,7 +1189,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.CfgActorConfigs.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -1199,7 +1199,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.Cvodrivers.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -1209,7 +1209,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.Cvodrivers.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)",
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API",
     "visibilityScope": "system-admin"
    },
    {
@@ -1220,7 +1220,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.Cvovehicles.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -1230,7 +1230,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.Cvovehicles.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)",
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API",
     "visibilityScope": "system-admin"
    },
    {
@@ -1241,7 +1241,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.DistributorCvos.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -1251,7 +1251,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.DistributorCvos.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)",
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API",
     "visibilityScope": "system-admin"
    },
    {
@@ -1262,7 +1262,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.DriverPermitVehicleTypes.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -1272,7 +1272,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.PermitStatuses.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -1282,7 +1282,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.CfgActorConfigs.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -1292,7 +1292,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.Permits.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "header",
@@ -1342,7 +1342,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.Distributors.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -1352,7 +1352,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.Distributors.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -1362,7 +1362,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.ActorServices.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -1372,7 +1372,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.CfgActorConfigs.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -1382,7 +1382,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.DistributorCvos.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -1392,7 +1392,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.DistributorCvos.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)",
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API",
     "visibilityScope": "system-admin"
    },
    {
@@ -1403,7 +1403,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.DistributorDrivers.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -1413,7 +1413,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.DistributorDrivers.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)",
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API",
     "visibilityScope": "system-admin"
    },
    {
@@ -1424,7 +1424,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.Hubdistributors.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -1434,7 +1434,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.Hubdistributors.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)",
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API",
     "visibilityScope": "system-admin"
    },
    {
@@ -1445,7 +1445,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.TransportDistributorCustomers.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -1455,7 +1455,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.DriverPermitVehicleTypes.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -1465,7 +1465,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.PermitStatuses.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -1475,7 +1475,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.CfgActorConfigs.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -1485,7 +1485,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.Permits.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "header",
@@ -1540,7 +1540,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.Drivers.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -1550,7 +1550,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.Drivers.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -1560,7 +1560,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.ActorServices.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -1570,7 +1570,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.CfgActorConfigs.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -1580,7 +1580,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.Cvodrivers.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -1590,7 +1590,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.Cvodrivers.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)",
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API",
     "visibilityScope": "system-admin"
    },
    {
@@ -1601,7 +1601,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.DistributorDrivers.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -1611,7 +1611,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.DistributorDrivers.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)",
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API",
     "visibilityScope": "system-admin"
    },
    {
@@ -1622,7 +1622,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.VehicleDrivers.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -1632,7 +1632,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.VehicleDrivers.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)",
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API",
     "visibilityScope": "system-admin"
    },
    {
@@ -1643,7 +1643,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.DriverPermitVehicleTypes.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -1653,7 +1653,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.PermitStatuses.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -1663,7 +1663,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.Permits.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "header",
@@ -1713,7 +1713,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.Hubs.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -1723,7 +1723,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.Hubs.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -1733,7 +1733,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.ActorServices.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -1743,7 +1743,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.CfgActorConfigs.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -1753,7 +1753,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.Hubdistributors.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -1763,7 +1763,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.Hubdistributors.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)",
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API",
     "visibilityScope": "system-admin"
    },
    {
@@ -1774,7 +1774,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.DriverPermitVehicleTypes.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -1784,7 +1784,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.PermitStatuses.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -1794,7 +1794,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.Permits.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "header",
@@ -1849,7 +1849,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.RequestStatuses.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -1859,7 +1859,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.RequestStatuses.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -1869,7 +1869,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.RequestStatuses.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)",
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API",
     "visibilityScope": "system-admin"
    },
    {
@@ -1880,7 +1880,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.PermitStatusVerifications.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "header",
@@ -2024,7 +2024,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.TransportFareAuthorities.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -2034,7 +2034,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.TransportFareAuthorities.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -2044,7 +2044,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.TransportFareBaseInclusions.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -2054,7 +2054,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.TransportFareCalculations.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -2064,7 +2064,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.TransportFareByGeoFence.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -2074,7 +2074,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.TransportFareByZone.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "header",
@@ -2129,7 +2129,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.VehicleProfile.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -2139,7 +2139,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.VehicleProfile.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -2149,7 +2149,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.VehicleProfile.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)",
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API",
     "visibilityScope": "system-admin"
    },
    {
@@ -2160,7 +2160,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.ActorServices.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -2170,7 +2170,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.CfgActorConfigs.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -2180,7 +2180,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.Cvovehicles.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -2190,7 +2190,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.Cvovehicles.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)",
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API",
     "visibilityScope": "system-admin"
    },
    {
@@ -2201,7 +2201,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.VehicleDrivers.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -2211,7 +2211,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.VehicleDrivers.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)",
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API",
     "visibilityScope": "system-admin"
    },
    {
@@ -2222,7 +2222,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.VehicleFeatures.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -2232,7 +2232,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.VehicleFeatures.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)",
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API",
     "visibilityScope": "system-admin"
    },
    {
@@ -2243,7 +2243,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.DriverPermitVehicleTypes.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -2253,7 +2253,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.PermitStatuses.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -2263,7 +2263,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.ServicePoints.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -2273,7 +2273,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.Permits.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "header",
@@ -2371,7 +2371,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.AaaEntityRoles.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -2381,7 +2381,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.AaaEntityRoles.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -2391,7 +2391,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.AaaEntityRolePermissions.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -2401,7 +2401,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.AaaUserEntityRoles.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "header",
@@ -2459,7 +2459,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.AaaPermissions.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -2469,7 +2469,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.AaaPermissions.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -2479,7 +2479,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.AaaEntityRolePermissions.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "row",
@@ -2488,7 +2488,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.AaaPermissions.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    }
   ]
  },
@@ -2504,7 +2504,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.AaaScenarios.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -2514,7 +2514,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.AaaScenarios.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -2524,7 +2524,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.AaaEntityScenarios.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -2534,7 +2534,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.AaaScenarioDataMap.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -2544,7 +2544,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.FinScenarioPaymentAccounts.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "header",
@@ -2648,7 +2648,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.AaaTableAuditConfigs.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -2658,7 +2658,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.AaaTableAuditConfigs.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "row",
@@ -2667,7 +2667,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.AaaTableAuditConfigs.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    }
   ]
  },
@@ -2683,7 +2683,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.AaaTableAudits.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -2693,7 +2693,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.AaaTableAudits.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "row",
@@ -2702,7 +2702,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.AaaTableAudits.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    }
   ]
  },
@@ -2718,7 +2718,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.FinPaymentAccounts.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -2728,7 +2728,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.FinPaymentAccounts.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -2738,7 +2738,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.FinPaymentAccounts.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)",
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API",
     "visibilityScope": "system-admin"
    },
    {
@@ -2749,7 +2749,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.FinAccountTransactions.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -2759,7 +2759,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.FinGuestTransactionDetails.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -2769,7 +2769,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.FinGuestTransactions.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -2779,7 +2779,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.FinProviderCustomers.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -2789,7 +2789,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.FinScenarioPaymentAccounts.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -2799,7 +2799,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.FinStoredValueAccounts.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -2809,7 +2809,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.FinStoredValueAccounts.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)",
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API",
     "visibilityScope": "system-admin"
    },
    {
@@ -2820,7 +2820,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.FinAccountHoldTransactions.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -2830,7 +2830,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.FinAccountTransactionDetails.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "row",
@@ -2839,7 +2839,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.FinPaymentAccounts.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    }
   ]
  },
@@ -2855,7 +2855,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.PermitIssuers.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -2865,7 +2865,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.PermitIssuers.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -2875,7 +2875,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.ActorServices.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -2885,7 +2885,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.CfgActorConfigs.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -2895,7 +2895,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.PermitTypeIssuers.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -2905,7 +2905,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.DriverPermitVehicleTypes.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -2915,7 +2915,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.PermitStatuses.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -2925,7 +2925,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.Permits.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "header",
@@ -2980,7 +2980,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.PermitTypes.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "header",
@@ -3035,7 +3035,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.TransportBatches.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -3045,7 +3045,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.TransportBatches.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -3055,7 +3055,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.TransportBatchItems.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -3065,7 +3065,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.TransportTransacts.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -3075,7 +3075,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.TransportReqDeliveries.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -3085,7 +3085,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.TransportReqRides.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "header",
@@ -3211,7 +3211,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.TransportReqDeliveries.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -3221,7 +3221,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.TransportReqDeliveries.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -3231,7 +3231,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.TransportReqDeliveries.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)",
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API",
     "visibilityScope": "system-admin"
    },
    {
@@ -3242,7 +3242,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.TransportBatchItems.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -3252,7 +3252,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.TransportReqDeliveryAddons.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -3262,7 +3262,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.TransportReqDeliveryGoods.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -3272,7 +3272,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.TransportBatches.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "header",
@@ -3343,7 +3343,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.TransportReqRides.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -3353,7 +3353,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.TransportReqRides.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -3363,7 +3363,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.TransportReqRides.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)",
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API",
     "visibilityScope": "system-admin"
    },
    {
@@ -3374,7 +3374,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.TransportBatchItems.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -3384,7 +3384,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.TransportReqRideAddons.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -3394,7 +3394,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.TransportReqRidePassengers.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -3404,7 +3404,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.TransportBatches.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "header",
@@ -3527,7 +3527,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.ServiceRequests.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -3537,7 +3537,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.ServiceRequests.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -3547,7 +3547,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.ServiceRequestAddons.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "row",
@@ -3556,7 +3556,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.ServiceRequests.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    }
   ]
  },
@@ -3572,7 +3572,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.ServiceTransacts.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -3582,7 +3582,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.ServiceTransacts.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -3592,7 +3592,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.ServiceTransactItems.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -3602,7 +3602,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.ServiceTransactItemStages.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "row",
@@ -3611,7 +3611,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.ServiceTransacts.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "action",
@@ -3646,7 +3646,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.TransportTransacts.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -3656,7 +3656,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.TransportTransacts.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -3666,7 +3666,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.FinAccountTransactions.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -3676,7 +3676,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.TransportTransactItems.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -3686,7 +3686,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.TransportTransactStages.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "tab",
@@ -3696,7 +3696,7 @@ export const permissionMap: Record<string, SurfacePermissions> = {
     "codes": [
      "User.TransportTransactItemStages.Get"
     ],
-    "enforcement": "not enforced on read (DataGateway FetchData checks no user code; AALVA row scope only)"
+    "enforcement": "app level only (DataGateway FetchData: the portal client, not the user) + AALVA row scope; the user code is checked only on the cell API"
    },
    {
     "element": "header",
