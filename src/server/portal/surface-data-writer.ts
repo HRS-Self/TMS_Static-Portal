@@ -3,6 +3,7 @@ import 'server-only';
 import { getEnv } from '@/src/config/env.server';
 import type { SurfaceWriterConfig } from '@/src/portal/surfaces/types';
 import type { AuthSession, BackendName } from '@/src/server/auth/types';
+import { resolveApiPath } from '@/src/server/backend/api-registry';
 import { serverRequest } from '@/src/server/backend/http';
 import { buildBackendRequestHeaders } from '@/src/server/backend/request-headers';
 import { logger } from '@/src/server/logger';
@@ -59,7 +60,8 @@ export async function executeSurfaceWriter<TResponse>(input: {
 
   return serverRequest<TResponse>({
     backendName: input.writer.backend,
-    url: buildWriterUrl(input.writer.backend, input.writer.path),
+    // resolved by the endpoint's API id (boot registry), not by the derived path alone
+    url: buildWriterUrl(input.writer.backend, await resolveApiPath(input.writer.backend, input.writer.path)),
     method: input.writer.method,
     headers,
     body: input.body,
