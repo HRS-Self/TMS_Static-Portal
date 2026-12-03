@@ -23,12 +23,14 @@ const CHIP_CLASS =
 export const scenarioLabel = (sc: { scenarioTitle: string; isClient: boolean }): string => (sc.isClient ? "Main Account" : sc.scenarioTitle);
 
 /**
- * One company row: the scenario dropdown beside Select (preselected when there is only one); Select stays disabled
- * until a scenario is chosen. No scenario: no dropdown, Select disabled (a session is one scenario of one entity).
+ * One company row: the scenario dropdown beside Select, preselected with the only scenario (then not expandable) or
+ * the company's own ("Main Account"); Select stays disabled until a scenario is chosen. No scenario: no dropdown, Select disabled (a session is one scenario of one entity).
  */
 function CompanyRow({ choice, returnUrl, formRef }: { choice: CompanyChoice; returnUrl: string; formRef?: React.Ref<HTMLFormElement> }) {
+  // preselected: the only scenario, else the one the company owns ("Main Account"), else none
   const only = choice.scenarios.length === 1 ? choice.scenarios[0] : undefined;
-  const [picked, setPicked] = useState<string>(only ? String(only.scenarioId) : "");
+  const initial = only ?? choice.scenarios.find((x) => x.isClient);
+  const [picked, setPicked] = useState<string>(initial ? String(initial.scenarioId) : "");
   const scenario = choice.scenarios.find((x) => String(x.scenarioId) === picked);
   return (
     <form
@@ -59,6 +61,7 @@ function CompanyRow({ choice, returnUrl, formRef }: { choice: CompanyChoice; ret
             name={`scenario-${choice.entityRecordKey}`}
             placeholder="Choose a scenario"
             value={picked}
+            enabled={!only}
             options={choice.scenarios.map((x) => ({ id: String(x.scenarioId), title: scenarioLabel(x) }))}
             onChange={(value: string) => setPicked(String(value))}
           />
