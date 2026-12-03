@@ -32,7 +32,17 @@ export async function hydrateSurfaceCapabilities(
   const codeUrisFor = async (backend: BackendName): Promise<Set<string>> => {
     let set = codeUrisByBackend.get(backend);
     if (!set) {
-      set = await getOrRefreshBackendPermissionCodeUris(session, backend);
+      // unresolved permissions are permissive in the UI (the backend is the real gate): a backend whose permission
+      // source fails must not fail the session (DEV: `aaa.user-permission-check` exists on no backend)
+      try {
+        set = await getOrRefreshBackendPermissionCodeUris(session, backend);
+      } catch (error) {
+        logger.warn('Backend permission codes unavailable; UI capabilities permissive for this backend', {
+          backend,
+          reason: error instanceof Error ? error.message : String(error),
+        });
+        set = new Set<string>();
+      }
       codeUrisByBackend.set(backend, set);
     }
     return set;
