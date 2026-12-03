@@ -13,7 +13,7 @@ export type PortalChromHeaderRuntimeState = {
   currentUserName?: string;
   currentUserInitials?: string;
   /** All company choices (cached at login) — feed the header switcher; id = entityId string. */
-  entityChoices?: Array<{ entityRecordKey: string; entityTitle: string; scenarios: Array<{ scenarioId: number; scenarioTitle: string }> }>;
+  entityChoices?: Array<{ entityRecordKey: string; entityTitle: string; scenarios: Array<{ scenarioId: number; scenarioTitle: string; isClient: boolean }> }>;
 };
 
 type PortalChromHeaderProps = ComponentProps<typeof TMSHeader>;
@@ -30,7 +30,7 @@ export function buildPortalChromHeaderProps({
   // selector options keyed by entityId so onCompanySelectorChange yields the id to select
   // the header switcher is one flat list: one option per company in each of its scenarios
   const companySelectorOptions = (entityChoices ?? []).flatMap((choice) => (choice.scenarios.length
-    ? choice.scenarios.map((sc) => ({ id: `${choice.entityRecordKey}:${sc.scenarioId}`, title: choice.scenarios.length > 1 ? `${choice.entityTitle} · ${sc.scenarioTitle}` : choice.entityTitle }))
+    ? choice.scenarios.map((sc) => ({ id: `${choice.entityRecordKey}:${sc.scenarioId}`, title: `${choice.entityTitle} · ${sc.isClient ? "Main Account" : sc.scenarioTitle}` }))
     : [{ id: `${choice.entityRecordKey}:`, title: choice.entityTitle }]));
 
   return {

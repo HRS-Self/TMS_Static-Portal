@@ -19,10 +19,12 @@ export const companyChoiceKey = (c: { entityRecordKey: string; scenarioId?: numb
 const CHIP_CLASS =
   "tms-governed-surface-muted tms-governed-radius-control tms-governed-padding-sm tms-governed-type-caption tms-governed-font-label tms-governed-text-secondary uppercase";
 
+/** A scenario's label in the picker: "Main Account" for the scenario the company owns (its client), else its title. */
+export const scenarioLabel = (sc: { scenarioTitle: string; isClient: boolean }): string => (sc.isClient ? "Main Account" : sc.scenarioTitle);
+
 /**
- * One company row. One scenario: bound as is. Several: a scenario dropdown beside Select, which stays disabled until
- * a scenario is chosen. None: Select is disabled (a session is bound to one scenario of one entity). "Main Account"
- * when the company is the chosen scenario's client.
+ * One company row: the scenario dropdown beside Select (preselected when there is only one); Select stays disabled
+ * until a scenario is chosen. No scenario: no dropdown, Select disabled (a session is one scenario of one entity).
  */
 function CompanyRow({ choice, returnUrl, formRef }: { choice: CompanyChoice; returnUrl: string; formRef?: React.Ref<HTMLFormElement> }) {
   const only = choice.scenarios.length === 1 ? choice.scenarios[0] : undefined;
@@ -40,13 +42,8 @@ function CompanyRow({ choice, returnUrl, formRef }: { choice: CompanyChoice; ret
       <input type="hidden" name="returnUrl" value={returnUrl} />
 
       <div className="min-w-0">
-        <div className="flex items-center tms-governed-gap-sm">
-          <span className="tms-governed-type-body tms-governed-font-title tms-governed-text-primary truncate">{choice.entityTitle}</span>
-          {scenario?.isClient ? <span className={CHIP_CLASS}>Main Account</span> : null}
-        </div>
-        {only ? (
-          <div className="tms-governed-stack-sm tms-governed-type-caption tms-governed-text-secondary">{only.scenarioTitle}</div>
-        ) : choice.scenarios.length === 0 ? (
+        <div className="tms-governed-type-body tms-governed-font-title tms-governed-text-primary truncate">{choice.entityTitle}</div>
+        {choice.scenarios.length === 0 ? (
           <div className="tms-governed-stack-sm tms-governed-type-caption tms-governed-text-secondary">Not enrolled in any scenario</div>
         ) : null}
         <div className="flex flex-wrap tms-governed-gap-sm tms-governed-stack-sm">
@@ -57,12 +54,12 @@ function CompanyRow({ choice, returnUrl, formRef }: { choice: CompanyChoice; ret
       </div>
 
       <div className="flex items-center tms-governed-gap-sm">
-        {choice.scenarios.length > 1 ? (
+        {choice.scenarios.length > 0 ? (
           <TMSSelect
             name={`scenario-${choice.entityRecordKey}`}
             placeholder="Choose a scenario"
             value={picked}
-            options={choice.scenarios.map((x) => ({ id: String(x.scenarioId), title: x.scenarioTitle }))}
+            options={choice.scenarios.map((x) => ({ id: String(x.scenarioId), title: scenarioLabel(x) }))}
             onChange={(value: string) => setPicked(String(value))}
           />
         ) : null}
