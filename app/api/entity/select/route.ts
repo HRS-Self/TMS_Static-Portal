@@ -7,7 +7,8 @@ import {
   getOptionalSession,
 } from '@/src/server/auth/session';
 import type { AuthSession } from '@/src/server/auth/types';
-import { listEntityScenarios, scenarioSessionFields } from '@/src/server/entity/entity-scenarios';
+import { listEntityChoices } from '@/src/server/entity/entity-choices';
+import { scenarioSessionFields } from '@/src/server/entity/entity-scenarios';
 import { logger } from '@/src/server/logger';
 import { warmBackendPermissionCache } from '@/src/server/permissions/backend-permissions';
 import { hydrateSurfaceCapabilities } from '@/src/server/permissions/surface-capabilities';
@@ -36,15 +37,25 @@ function parseSources(raw: string | null): Array<'core' | 'gd' | 'notification'>
 }
 
 /**
- * One scenario of one entity (DOMAIN-VISION §3.6): bind the requested enrolment of the entity, or its only one.
- * A scenario the entity is not enrolled in binds nothing (and so no SYSTEM ADMIN).
+ * One scenario of one entity (DOMAIN-VISION §3.6), the entity named by its RecordKey only. The choice must be one of
+ * the user's own (the backends' company list): title, sources, scenario and acts come from there, never from the URL.
+ * Without a scenario id the entity's only scenario is bound; an unknown entity or scenario binds nothing.
  */
-async function bindScenario(session: AuthSession, entityId: number, scenarioIdRaw: string | null) {
-  const scenarios = await listEntityScenarios(session, entityId);
+async function bindChoice(session: AuthSession, entityRecordKey: string, scenarioIdRaw: string | null) {
+  const company = (await listEntityChoices(session)).find((c) => c.entityRecordKey === entityRecordKey);
+  if (!company) return null;
   const wanted = scenarioIdRaw ? Number.parseInt(scenarioIdRaw, 10) : NaN;
-  const chosen = Number.isNaN(wanted) ? (scenarios.length === 1 ? scenarios[0] : undefined) : scenarios.find((x) => x.scenarioId === wanted);
-  logger.debug('Bind session scenario', { entityId, requested: Number.isNaN(wanted) ? null : wanted, enrolments: scenarios.length, bound: chosen?.scenarioId ?? null });
-  return scenarioSessionFields(chosen);
+  const scenario = Number.isNaN(wanted) ? (company.scenarios.length === 1 ? company.scenarios[0] : undefined) : company.scenarios.find((x) => x.scenarioId === wanted);
+  logger.debug('Bind session scenario', { requested: Number.isNaN(wanted) ? null : wanted, scenarios: company.scenarios.length, bound: scenario?.scenarioId ?? null });
+  // a session is bound to one scenario: a company with scenarios needs one of them
+  if (company.scenarios.length && !scenario) return null;
+  return {
+    entityRecordKey: company.entityRecordKey,
+    entityTitle: company.entityTitle,
+    entityBackends: company.sources,
+    entityChoices: undefined,
+    ...scenarioSessionFields(scenario),
+  };
 }
 
 export async function GET(request: NextRequest) {
@@ -54,27 +65,18 @@ export async function GET(request: NextRequest) {
     return NextResponse.redirect(new URL(buildIdpLoginUrl('/entity')), 302);
   }
 
-  const entityIdRaw = request.nextUrl.searchParams.get('entityId');
-  const entityTitleRaw = request.nextUrl.searchParams.get('entityTitle') ?? '';
-  const sourcesRaw = request.nextUrl.searchParams.get('sources');
+  const entityRecordKey = request.nextUrl.searchParams.get('entityRecordKey') ?? '';
   const returnUrl = request.nextUrl.searchParams.get('returnUrl') ?? '/entity';
-
-  const entityId = entityIdRaw ? Number.parseInt(entityIdRaw, 10) : NaN;
-  const sources = parseSources(sourcesRaw);
 
   const safeReturnUrl =
     returnUrl.startsWith('/') && !returnUrl.startsWith('//')
       ? returnUrl
       : '/entity';
 
-  logger.debug('Entity select GET inputs', {
-    hasEntityId: Boolean(entityIdRaw),
-    hasEntityTitle: Boolean(entityTitleRaw),
-    sourcesCount: sources.length,
-    safeReturnUrl,
-  });
+  logger.debug('Entity select GET inputs', { hasEntityKey: Boolean(entityRecordKey), safeReturnUrl });
 
-  if (Number.isNaN(entityId) || !entityTitleRaw) {
+  const bound = entityRecordKey ? await bindChoice(session, entityRecordKey, request.nextUrl.searchParams.get('scenarioId')) : null;
+  if (!bound) {
     logger.debug('Decision: invalid entity selection => redirect', {
       safeReturnUrl,
     });
@@ -82,17 +84,11 @@ export async function GET(request: NextRequest) {
     return NextResponse.redirect(new URL(safeReturnUrl, appBaseUrl), 302);
   }
 
-  const sessionWithEntity = {
-    ...session,
-    entityId,
-    entityTitle: entityTitleRaw,
-    entityBackends: sources,
-    ...(await bindScenario(session, entityId, request.nextUrl.searchParams.get('scenarioId'))),
-  };
+  const sessionWithEntity = { ...session, ...bound };
 
   const backendPermissionIds = await warmBackendPermissionCache(
     sessionWithEntity,
-    sources,
+    bound.entityBackends,
   );
 
   const sessionWithPermissions = {
@@ -123,9 +119,7 @@ export async function POST(request: NextRequest) {
   logger.debug('Entity select POST', { hasSession: Boolean(session) });
 
   const form = await request.formData();
-  const entityIdRaw = form.get('entityId');
-  const entityTitleRaw = form.get('entityTitle');
-  const sourcesRaw = form.get('sources');
+  const entityRecordKeyRaw = form.get('entityRecordKey');
   const returnUrlRaw = form.get('returnUrl');
   const scenarioIdRaw = form.get('scenarioId');
 
@@ -133,18 +127,15 @@ export async function POST(request: NextRequest) {
     return NextResponse.redirect(new URL(buildIdpLoginUrl('/entity')), 302);
   }
 
-  const entityId =
-    typeof entityIdRaw === 'string' ? Number.parseInt(entityIdRaw, 10) : NaN;
-  const entityTitle = typeof entityTitleRaw === 'string' ? entityTitleRaw : '';
-
-  const sources = typeof sourcesRaw === 'string' ? parseSources(sourcesRaw) : [];
+  const entityRecordKey = typeof entityRecordKeyRaw === 'string' ? entityRecordKeyRaw : '';
   const returnUrl = typeof returnUrlRaw === 'string' ? returnUrlRaw : '';
   const safeReturnUrl =
     returnUrl.startsWith('/') && !returnUrl.startsWith('//')
       ? returnUrl
       : '/entity';
 
-  if (Number.isNaN(entityId) || !entityTitle) {
+  const bound = entityRecordKey ? await bindChoice(session, entityRecordKey, typeof scenarioIdRaw === 'string' ? scenarioIdRaw : null) : null;
+  if (!bound) {
     logger.debug('Decision: invalid entity selection => redirect', {
       destination: safeReturnUrl,
     });
@@ -152,17 +143,11 @@ export async function POST(request: NextRequest) {
     return NextResponse.redirect(new URL(safeReturnUrl, appBaseUrl), 302);
   }
 
-  const sessionWithEntity = {
-    ...session,
-    entityId,
-    entityTitle,
-    entityBackends: sources,
-    ...(await bindScenario(session, entityId, typeof scenarioIdRaw === 'string' ? scenarioIdRaw : null)),
-  };
+  const sessionWithEntity = { ...session, ...bound };
 
   const backendPermissionIds = await warmBackendPermissionCache(
     sessionWithEntity,
-    sources,
+    bound.entityBackends,
   );
 
   const sessionWithPermissions = {

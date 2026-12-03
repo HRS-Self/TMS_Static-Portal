@@ -3,7 +3,15 @@
 
 /** Shape returned by `{IDP}/api/idprequest/resolvetoken`. */
 export type IdpResolveTokenResponse = {
-      token: string;
+      /** echoed by older IdP builds only; the access key is the token the IdP posted to the callback */
+      token?: string;
+      result?: unknown;
+      message?: string;
+      issuedTo?: string;
+      issuedAt?: string;
+      expiry?: string;
+      IsEmailVerified?: boolean;
+      IsPhoneVerified?: boolean;
       user: {
             RecordKey: string;
             Firstname: string;
@@ -33,17 +41,17 @@ export type AuthSession = {
       lastName: string;
       idpToken: string;
       expiry: string;
-      /** Single session entity id — GD-master, replicated to Core/NTF with the SAME id; sent as x-entity-id to all backends. */
-      entityId?: number;
       /** Display title for the active entity (from the primary backend). */
       entityTitle?: string;
-      /** Cross-backend entity identity key. */
+      /** The session entity's RecordKey: its only cross-backend identity, sent as x-entity-guid on every entity-scoped
+       *  call. Entity ids are backend-local and are never used (Hamid, 2026-12-02). */
       entityRecordKey?: string;
       /** Which backends have this entity active. */
       entityBackends?: BackendName[];
       /** Company choices resolved at login — one per (entity, scenario) enrolment; drives the selector modal + header switcher. */
-      entityChoices?: Array<{ entityId: number; entityTitle: string; sources: BackendName[]; scenarioId?: number; scenarioTitle?: string; activityClass?: number | null }>;
-      /** The session's one scenario of its one entity (DOMAIN-VISION §3.6); sent as x-scenario-id on every call. */
+      entityChoices?: Array<{ entityRecordKey: string; entityTitle: string; sources: BackendName[]; scenarios: Array<{ scenarioId: number; scenarioTitle: string; activityClass: number | null; acts: number[]; isClient: boolean }> }>;
+      /** The session's one scenario of its one entity (DOMAIN-VISION §3.6): the federal backend's scenario id, sent as
+       *  x-scenario-id to that backend only (scenario ids, too, differ per backend and there is no scenario GUID header). */
       scenarioId?: number;
       scenarioTitle?: string;
       /** The scenario's activity class (0 = system administration). */

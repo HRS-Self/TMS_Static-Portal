@@ -65,26 +65,35 @@ export async function POST(request: NextRequest) {
       userRecordKey: resolved.user.RecordKey,
     });
 
+    // The backends' access key (x-access-key) is the token the IdP posted here, which resolvetoken just confirmed. The
+    // current IdP reply no longer echoes it (fields: result, message, issuedTo, issuedAt, expiry, …, user); an older
+    // reply did, as `token`. Without a key every backend call fails ("Authenticated user was not resolved"): refuse.
+    const accessKey = resolved.token || token;
+    if (!accessKey) {
+      logger.error('IDP callback: no access key after resolvetoken; redirecting back to IDP');
+      return NextResponse.redirect(new URL(buildIdpLoginUrl(returnUrl)), 302);
+    }
+
     const session: AuthSession = {
       userRecordKey: resolved.user.RecordKey,
       userId: 0,
       firstName: resolved.user.Firstname,
       lastName: resolved.user.Lastname,
-      idpToken: resolved.token,
+      idpToken: accessKey,
       expiry,
     };
 
     const previousSession = await readPortalSession();
     const canCarryEntity =
       previousSession?.userRecordKey === session.userRecordKey &&
-      typeof previousSession?.entityId === 'number' &&
-      previousSession.entityId > 0 &&
+      typeof previousSession?.entityRecordKey === 'string' &&
+      previousSession.entityRecordKey !== '' &&
       typeof previousSession.entityTitle === 'string';
 
     const sessionWithEntity: AuthSession = canCarryEntity
       ? {
           ...session,
-          entityId: previousSession.entityId,
+          entityRecordKey: previousSession.entityRecordKey,
           entityBackends: previousSession.entityBackends,
           entityTitle: previousSession.entityTitle,
           // the same scenario of the same entity (re-login keeps the binding)
@@ -98,7 +107,7 @@ export async function POST(request: NextRequest) {
 
     logger.debug('IDP callback entity carryover', {
       canCarryEntity,
-      carriedEntityId: sessionWithEntity.entityId ?? null,
+      carriedEntity: Boolean(sessionWithEntity.entityRecordKey),
     });
 
     const backendPermissionIds = canCarryEntity

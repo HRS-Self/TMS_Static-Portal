@@ -1,19 +1,76 @@
 "use client";
 
-import { TMSButton, TMSModal } from "@conitdev/tms-ui-kit";
-import { useEffect, useRef } from "react";
+import { TMSButton, TMSModal, TMSSelect } from "@conitdev/tms-ui-kit";
+import { useEffect, useRef, useState } from "react";
 
+
+/** One company (by its RecordKey) and the scenarios it takes part in; the session binds one scenario of it. */
 export type CompanyChoice = {
-  entityId: number;
+  /** the entity's RecordKey: its only cross-backend identity */
+  entityRecordKey: string;
   entityTitle: string;
   sources: string[];
-  /** the enrolment the choice binds: one scenario of one entity */
-  scenarioId?: number;
-  scenarioTitle?: string;
+  scenarios: Array<{ scenarioId: number; scenarioTitle: string; isClient: boolean }>;
 };
 
-/** A choice's selection key (entity and scenario); the header switcher and the modal pass it back. */
-export const companyChoiceKey = (c: { entityId: number; scenarioId?: number }): string => `${c.entityId}:${c.scenarioId ?? ""}`;
+/** The header switcher's key for one company in one scenario. */
+export const companyChoiceKey = (c: { entityRecordKey: string; scenarioId?: number }): string => `${c.entityRecordKey}:${c.scenarioId ?? ""}`;
+
+const CHIP_CLASS =
+  "tms-governed-surface-muted tms-governed-radius-control tms-governed-padding-sm tms-governed-type-caption tms-governed-font-label tms-governed-text-secondary uppercase";
+
+/**
+ * One company row. One scenario: bound as is. Several: a scenario dropdown beside Select, which stays disabled until
+ * a scenario is chosen. None: Select is disabled (a session is bound to one scenario of one entity). "Main Account"
+ * when the company is the chosen scenario's client.
+ */
+function CompanyRow({ choice, returnUrl, formRef }: { choice: CompanyChoice; returnUrl: string; formRef?: React.Ref<HTMLFormElement> }) {
+  const only = choice.scenarios.length === 1 ? choice.scenarios[0] : undefined;
+  const [picked, setPicked] = useState<string>(only ? String(only.scenarioId) : "");
+  const scenario = choice.scenarios.find((x) => String(x.scenarioId) === picked);
+  return (
+    <form
+      ref={formRef}
+      action="/api/entity/select"
+      method="post"
+      className="flex items-center justify-between tms-governed-gap-md tms-governed-surface-page tms-governed-radius-control tms-governed-padding-md"
+    >
+      <input type="hidden" name="entityRecordKey" value={choice.entityRecordKey} />
+      <input type="hidden" name="scenarioId" value={picked} />
+      <input type="hidden" name="returnUrl" value={returnUrl} />
+
+      <div className="min-w-0">
+        <div className="flex items-center tms-governed-gap-sm">
+          <span className="tms-governed-type-body tms-governed-font-title tms-governed-text-primary truncate">{choice.entityTitle}</span>
+          {scenario?.isClient ? <span className={CHIP_CLASS}>Main Account</span> : null}
+        </div>
+        {only ? (
+          <div className="tms-governed-stack-sm tms-governed-type-caption tms-governed-text-secondary">{only.scenarioTitle}</div>
+        ) : choice.scenarios.length === 0 ? (
+          <div className="tms-governed-stack-sm tms-governed-type-caption tms-governed-text-secondary">Not enrolled in any scenario</div>
+        ) : null}
+        <div className="flex flex-wrap tms-governed-gap-sm tms-governed-stack-sm">
+          {choice.sources.map((source) => (
+            <span key={source} className={CHIP_CLASS}>{source}</span>
+          ))}
+        </div>
+      </div>
+
+      <div className="flex items-center tms-governed-gap-sm">
+        {choice.scenarios.length > 1 ? (
+          <TMSSelect
+            name={`scenario-${choice.entityRecordKey}`}
+            placeholder="Choose a scenario"
+            value={picked}
+            options={choice.scenarios.map((x) => ({ id: String(x.scenarioId), title: x.scenarioTitle }))}
+            onChange={(value: string) => setPicked(String(value))}
+          />
+        ) : null}
+        <TMSButton type="submit" variant="containedPrimary" label="Select" disabled={!scenario} />
+      </div>
+    </form>
+  );
+}
 
 type CompanySelectorModalProps = {
   choices: CompanyChoice[];
@@ -31,12 +88,13 @@ const CARD_CLASS =
  * Blocking company-context selector — a MODAL (not a page), composed from kit primitives only
  * (TMSModal + TMSButton + governed tokens). Rendered by the root layout when the session has no
  * active entity. Exactly one choice auto-submits; more than one shows the picker; zero shows the
- * "not assigned" message. Selecting posts to /api/entity/select, which sets session.entityId.
+ * "not assigned" message. Selecting posts to /api/entity/select, which binds the session to that entity (by its
+ * RecordKey) and scenario.
  */
 export function CompanySelectorModal({ choices, returnUrl, onClose }: CompanySelectorModalProps) {
   const autoFormRef = useRef<HTMLFormElement>(null);
   // auto-select only the blocking first-login gate (no onClose); never auto-submit a manual switch
-  const single = choices.length === 1 && !onClose;
+  const single = choices.length === 1 && choices[0].scenarios.length === 1 && !onClose;
 
   useEffect(() => {
     if (single) autoFormRef.current?.submit();
@@ -58,40 +116,7 @@ export function CompanySelectorModal({ choices, returnUrl, onClose }: CompanySel
           </p>
         ) : (
           choices.map((choice) => (
-            <form
-              key={companyChoiceKey(choice)}
-              ref={single ? autoFormRef : undefined}
-              action="/api/entity/select"
-              method="post"
-              className="flex items-center justify-between tms-governed-gap-md tms-governed-surface-page tms-governed-radius-control tms-governed-padding-md"
-            >
-              <input type="hidden" name="entityId" value={String(choice.entityId)} />
-              {choice.scenarioId != null ? <input type="hidden" name="scenarioId" value={String(choice.scenarioId)} /> : null}
-              <input type="hidden" name="entityTitle" value={choice.entityTitle} />
-              <input type="hidden" name="sources" value={JSON.stringify(choice.sources)} />
-              <input type="hidden" name="returnUrl" value={returnUrl} />
-
-              <div className="min-w-0">
-                <div className="tms-governed-type-body tms-governed-font-title tms-governed-text-primary truncate">
-                  {choice.entityTitle}
-                </div>
-                <div className="tms-governed-stack-sm tms-governed-type-caption tms-governed-text-secondary">
-                  Entity ID: {choice.entityId}{choice.scenarioTitle ? ` · ${choice.scenarioTitle}` : ""}
-                </div>
-                <div className="flex flex-wrap tms-governed-gap-sm tms-governed-stack-sm">
-                  {choice.sources.map((source) => (
-                    <span
-                      key={source}
-                      className="tms-governed-surface-muted tms-governed-radius-control tms-governed-padding-sm tms-governed-type-caption tms-governed-font-label tms-governed-text-secondary uppercase"
-                    >
-                      {source}
-                    </span>
-                  ))}
-                </div>
-              </div>
-
-              <TMSButton type="submit" variant="containedPrimary" label="Select" />
-            </form>
+            <CompanyRow key={choice.entityRecordKey} choice={choice} returnUrl={returnUrl} formRef={single ? autoFormRef : undefined} />
           ))
         )}
       </div>

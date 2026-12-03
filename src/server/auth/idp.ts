@@ -195,6 +195,11 @@ export async function resolveIdpToken(
     }
 
     const data = (await response.json()) as Partial<IdpResolveTokenResponse>;
+    // names only, never values: the reply's shape (it changed once: the key is no longer echoed as `token`)
+    logger.debug("IDP resolvetoken reply shape", {
+      replyFields: Object.keys(data ?? {}),
+      replyUserFields: Object.keys((data as { user?: object })?.user ?? {}),
+    });
 
     if (!data?.user?.RecordKey) {
       logger.warn("IDP resolvetoken returned payload without RecordKey");

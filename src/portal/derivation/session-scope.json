@@ -10,6 +10,7 @@
     "table": "H_AAA_Scenarios",
     "key": "Id",
     "classCol": "ActivityClassENUM",
+    "clientCol": "ClientEntityId",
     "labelCol": "Description"
   },
   "systemAct": 0,

@@ -59,7 +59,7 @@ export class BackendHttpAdapter implements BackendAdapter {
                               {
                                     session: {
                                           ...context.session,
-                                          entityId: undefined,
+                                          entityRecordKey: undefined,
                                           entityTitle: undefined,
                                     },
                               },

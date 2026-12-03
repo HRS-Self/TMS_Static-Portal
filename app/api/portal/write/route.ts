@@ -18,7 +18,7 @@ const BUTTON_CAPABILITY: Record<string, 'canCreate' | 'canUpdate' | 'canDelete'>
  * Generic Write Channel route. The browser posts { surfaceId, buttonId, payload };
  * the route resolves the per-surface SurfaceWriterConfig (generated from the S4 write
  * contracts), projects the surface capability, and forwards to the domain backend's
- * /Set via executeSurfaceWriter (x-access-key + x-entity-id). Reads go through
+ * /Set via executeSurfaceWriter (x-access-key + x-entity-guid). Reads go through
  * DataGateway; writes go through domain APIs.
  */
 export async function POST(request: NextRequest) {

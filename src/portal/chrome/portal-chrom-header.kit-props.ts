@@ -7,20 +7,20 @@ import type { ComponentProps } from "react";
 
 export type PortalChromHeaderRuntimeState = {
   isMobile: boolean;
-  currentEntityId?: number;
+  currentEntityKey?: string;
   currentScenarioId?: number;
   currentEntityTitle?: string;
   currentUserName?: string;
   currentUserInitials?: string;
   /** All company choices (cached at login) — feed the header switcher; id = entityId string. */
-  entityChoices?: Array<{ entityId: number; entityTitle: string; scenarioId?: number; scenarioTitle?: string }>;
+  entityChoices?: Array<{ entityRecordKey: string; entityTitle: string; scenarios: Array<{ scenarioId: number; scenarioTitle: string }> }>;
 };
 
 type PortalChromHeaderProps = ComponentProps<typeof TMSHeader>;
 
 export function buildPortalChromHeaderProps({
   isMobile,
-  currentEntityId,
+  currentEntityKey,
   currentScenarioId,
   currentEntityTitle,
   currentUserName,
@@ -28,11 +28,10 @@ export function buildPortalChromHeaderProps({
   entityChoices,
 }: PortalChromHeaderRuntimeState): PortalChromHeaderProps {
   // selector options keyed by entityId so onCompanySelectorChange yields the id to select
-  const companySelectorOptions = (entityChoices ?? []).map((choice) => ({
-    // one option per (entity, scenario): the key carries both
-    id: `${choice.entityId}:${choice.scenarioId ?? ""}`,
-    title: choice.scenarioTitle ? `${choice.entityTitle} · ${choice.scenarioTitle}` : choice.entityTitle,
-  }));
+  // the header switcher is one flat list: one option per company in each of its scenarios
+  const companySelectorOptions = (entityChoices ?? []).flatMap((choice) => (choice.scenarios.length
+    ? choice.scenarios.map((sc) => ({ id: `${choice.entityRecordKey}:${sc.scenarioId}`, title: choice.scenarios.length > 1 ? `${choice.entityTitle} · ${sc.scenarioTitle}` : choice.entityTitle }))
+    : [{ id: `${choice.entityRecordKey}:`, title: choice.entityTitle }]));
 
   return {
     id: "portal-header",
@@ -83,7 +82,7 @@ export function buildPortalChromHeaderProps({
     companySelectorTitle: "Company",
     companySelectorPlaceholder: "Active company",
     companySelectorName: "portal-company-context",
-    companySelectorValue: currentEntityId != null ? `${currentEntityId}:${currentScenarioId ?? ""}` : "",
+    companySelectorValue: currentEntityKey ? `${currentEntityKey}:${currentScenarioId ?? ""}` : "",
     companySelectorOptions,
     helpButtonProps: { message: "Help" },
     notificationButtonProps: { message: "Notifications" },

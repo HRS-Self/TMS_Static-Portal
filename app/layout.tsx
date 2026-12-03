@@ -46,7 +46,7 @@ export default async function RootLayout({ children }: RootLayoutProps) {
             />
           ) : null}
           <PortalShell
-            currentEntityId={session?.entityId}
+            currentEntityKey={session?.entityRecordKey}
             currentScenarioId={session?.scenarioId}
             currentEntityTitle={session?.entityTitle}
             currentUserName={currentUserName}

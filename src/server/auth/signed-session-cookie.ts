@@ -210,9 +210,17 @@ export function unsealSession(sealed: string | undefined): AuthSession | null {
             lastName: typeof rest.lastName === 'string' ? rest.lastName : '',
             idpToken: rest.idpToken,
             expiry: rest.expiry,
-            entityId: (() => {
-                  const v = (rest as Record<string, unknown>)['entityId'];
-                  return typeof v === 'number' && v > 0 ? v : undefined;
+            // the one scenario of the one entity, and what it grants (dropped before: the binding did not survive)
+            ...(() => {
+                  const r = rest as Record<string, unknown>;
+                  const n = (v: unknown) => (typeof v === 'number' ? v : undefined);
+                  return {
+                        scenarioId: n(r['scenarioId']),
+                        scenarioTitle: typeof r['scenarioTitle'] === 'string' ? (r['scenarioTitle'] as string) : undefined,
+                        activityClass: n(r['activityClass']),
+                        scenarioActs: Array.isArray(r['scenarioActs']) ? (r['scenarioActs'] as unknown[]).filter((x): x is number => typeof x === 'number') : undefined,
+                        isSystemAdmin: r['isSystemAdmin'] === true,
+                  };
             })(),
             entityTitle:
                   typeof rest.entityTitle === 'string'

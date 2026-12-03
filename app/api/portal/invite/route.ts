@@ -89,7 +89,7 @@ export async function POST(request: NextRequest) {
 
   const payload = {
     RequesterUserId: session.userId,
-    RequesterEntityId: session.entityId,
+    // the requester's entity reaches the backend as x-entity-guid (entity ids are backend-local; never sent)
     RequestType: requestType,
     MetaData: JSON.stringify({
       kind,

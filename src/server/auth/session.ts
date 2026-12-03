@@ -96,7 +96,7 @@ export function applyPortalSessionCookie(
 ): void {
   logger.debug("Apply portal session cookie", {
     maxAgeSeconds,
-    hasEntityId: Boolean(session.entityId),
+    hasEntityId: Boolean(session.entityRecordKey),
   });
   const { sessionCookieName } = getEnv();
   const resolvedMaxAgeSeconds = (() => {
@@ -129,7 +129,7 @@ export function clearPortalSessionCookiesOnResponse(
 
 export async function setPortalSession(session: AuthSession): Promise<void> {
   const cookieStore = await cookies();
-  logger.debug("Set portal session", { hasEntityId: Boolean(session.entityId) });
+  logger.debug("Set portal session", { hasEntityId: Boolean(session.entityRecordKey) });
   const { sessionCookieName } = getEnv();
   const resolvedMaxAgeSeconds = (() => {
     const expiryMs = parseExpiry(session.expiry);

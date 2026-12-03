@@ -6,8 +6,13 @@ export type BackendContext = {
 
 export type BackendUserEntityDto = {
   userId?: number;
+  /** backend-local; never used by the portal (ids differ per backend) */
   entityId?: number;
   entityTitle: string;
+  /** the entity's RecordKey: the one cross-backend identity, sent as x-entity-guid */
+  entityRecordKey?: string;
+  /** the scenarios the entity is enrolled in here, with the acts its enrolment permits (backend-local scenario ids) */
+  scenarios?: Array<{ scenarioId: number; permittedActs: number[] }>;
 };
 
 export type BackendProfileDto = {

@@ -9,7 +9,7 @@ import type {
 import { serverRequest } from '@/src/server/backend/http';
 import {
       buildBackendRequestHeaders,
-      getEntityId,
+      getEntityKey,
 } from '@/src/server/backend/request-headers';
 import { logger } from '@/src/server/logger';
 import {
@@ -79,11 +79,11 @@ async function fetchBackendPermissionGrantFromGateway(
       session: AuthSession,
       backend: BackendName,
 ): Promise<BackendPermissionGrant> {
-      const entityId = getEntityId(session);
+      const entityKey = getEntityKey(session);
 
-      if (typeof entityId !== 'number') {
+      if (!entityKey) {
             throw new Error(
-                  `Cannot fetch ${backend} permissions without entity id`,
+                  `Cannot fetch ${backend} permissions without an entity (RecordKey)`,
             );
       }
 
@@ -186,12 +186,12 @@ export async function getOrRefreshBackendPermissionCodeUris(
       session: AuthSession,
       backend: BackendName,
 ): Promise<Set<string>> {
-      const entityId = getEntityId(session);
+      const entityKey = getEntityKey(session);
 
-      if (typeof entityId !== 'number') {
+      if (!entityKey) {
             logger.debug('Skip backend permission cache lookup', {
                   backend,
-                  hasEntityId: false,
+                  hasEntityKey: false,
             });
             return new Set<string>();
       }
@@ -210,7 +210,7 @@ export async function getOrRefreshBackendPermissionCodeUris(
             if (resolved) {
                   logger.debug('Resolved backend permission code URIs from session ids', {
                         backend,
-                        entityId,
+                        hasEntityKey: true,
                         permissionIdsCount: sessionPermissionIds.length,
                   });
                   return resolved;
@@ -218,7 +218,7 @@ export async function getOrRefreshBackendPermissionCodeUris(
 
             logger.debug('Backend permission registry missing session permission ids', {
                   backend,
-                  entityId,
+                  hasEntityKey: true,
                   permissionIdsCount: sessionPermissionIds.length,
             });
       }
@@ -244,14 +244,14 @@ export async function warmBackendPermissionCache(
       if (!uniqueBackends.length) {
             logger.debug('Skip backend permission cache warm', {
                   reason: 'no_backends',
-                  entityId: session.entityId ?? null,
+                  hasEntityKey: Boolean(session.entityRecordKey),
             });
             return nextPermissionIds;
       }
 
       logger.debug('Warm backend permission cache', {
             backends: uniqueBackends,
-            entityId: session.entityId ?? null,
+            hasEntityKey: Boolean(session.entityRecordKey),
       });
 
       const settled = await Promise.allSettled(

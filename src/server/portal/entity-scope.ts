@@ -7,11 +7,11 @@ import { listEntityChoices } from '@/src/server/entity/entity-choices';
 import { logger } from '@/src/server/logger';
 
 export function hasActiveEntity(
-  session: Pick<AuthSession, 'entityId' | 'entityTitle' | 'entityBackends'>,
+  session: Pick<AuthSession, 'entityRecordKey' | 'entityTitle' | 'entityBackends'>,
 ): boolean {
   return Boolean(
-    typeof session.entityId === 'number' &&
-      session.entityId > 0 &&
+    typeof session.entityRecordKey === 'string' &&
+      session.entityRecordKey.trim() !== '' &&
       session.entityTitle &&
       session.entityBackends?.length,
   );
@@ -26,7 +26,7 @@ export async function ensureEntityScope(
   logger.debug('Ensure entity scope', {
     returnUrl,
     needsEntity,
-    hasEntityId: Boolean(session.entityId),
+    hasEntityKey: Boolean(session.entityRecordKey),
     hasEntityTitle: Boolean(session.entityTitle),
     hasEntityBackends: Boolean(session.entityBackends?.length),
   });
@@ -42,13 +42,13 @@ export async function ensureEntityScope(
     choicesCount: choices.length,
   });
 
-  if (choices.length === 1) {
+  if (choices.length === 1 && choices[0].scenarios.length <= 1) {
     const only = choices[0];
     const params = new URLSearchParams();
-    params.set('entityId', String(only.entityId));
+    params.set('entityRecordKey', only.entityRecordKey);
     params.set('entityTitle', only.entityTitle);
     params.set('sources', JSON.stringify(only.sources));
-    if (only.scenarioId != null) params.set('scenarioId', String(only.scenarioId));
+    if (only.scenarios.length === 1) params.set('scenarioId', String(only.scenarios[0].scenarioId));
     params.set('returnUrl', returnUrl);
     redirect(`/api/entity/select?${params.toString()}`);
   }

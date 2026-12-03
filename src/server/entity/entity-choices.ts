@@ -2,25 +2,27 @@ import 'server-only';
 
 import type { AuthSession } from '@/src/server/auth/types';
 import { getBackends } from '@/src/server/backend';
-import { listEntityScenarios } from '@/src/server/entity/entity-scenarios';
+import sessionScope from '@/src/portal/derivation/session-scope.json';
+import { describeScenarios, type EntityScenario } from '@/src/server/entity/entity-scenarios';
 import { logger } from '@/src/server/logger';
 
 export type EntityChoice = {
-      /** Entity ID — GD-master, replicated to Core/NTF with the SAME id. */
-      entityId: number;
+      /** The entity's RecordKey: its only cross-backend identity (ids differ per backend and are never used). */
+      entityRecordKey: string;
       /** Display title for the entity. */
       entityTitle: string;
       /** Which backends report this entity for the user. */
       sources: Array<'core' | 'gd' | 'notification'>;
       /** The enrolment this choice binds (one scenario of one entity); absent when the entity has none. */
-      scenarioId?: number;
-      scenarioTitle?: string;
-      activityClass?: number | null;
+      /** the scenarios the company takes part in (the federal backend's ids); the session binds one of them */
+      scenarios: EntityScenario[];
 };
+
+type RawEntity = { entityRecordKey?: string; entityTitle?: string; localEntityId?: number; scenarios: Array<{ scenarioId: number; permittedActs: number[] }> };
 
 function normalizeEntities(
       input: unknown,
-): Array<{ entityId?: number; entityTitle?: string }> {
+): RawEntity[] {
       const isArray = Array.isArray(input);
       logger.debug('Normalize backend entities', { isArray });
       if (!isArray) return [];
@@ -30,17 +32,17 @@ function normalizeEntities(
                         typeof item === 'object' && item !== null,
             )
             .map((item) => {
-                  const entityId = item['entityId'];
+                  const rk = item['entityRecordKey'];
+                  const localId = item['entityId'];
                   const entityTitle = item['entityTitle'];
+                  const scenarios = Array.isArray(item['scenarios']) ? (item['scenarios'] as unknown[]) : [];
                   return {
-                        entityId:
-                              typeof entityId === 'number'
-                                    ? entityId
-                                    : undefined,
-                        entityTitle:
-                              typeof entityTitle === 'string'
-                                    ? entityTitle
-                                    : undefined,
+                        entityRecordKey: typeof rk === 'string' && rk.trim() ? rk : undefined,
+                        entityTitle: typeof entityTitle === 'string' ? entityTitle : undefined,
+                        localEntityId: typeof localId === 'number' ? localId : undefined,
+                        scenarios: scenarios
+                              .filter((x): x is Record<string, unknown> => typeof x === 'object' && x !== null && typeof (x as Record<string, unknown>)['scenarioId'] === 'number')
+                              .map((x) => ({ scenarioId: x['scenarioId'] as number, permittedActs: Array.isArray(x['permittedActs']) ? (x['permittedActs'] as unknown[]).filter((a): a is number => typeof a === 'number') : [] })),
                   };
             });
 }
@@ -49,25 +51,28 @@ type BackendName = 'core' | 'gd' | 'notification';
 
 type BackendEntitySet = {
       backendName: BackendName;
-      entities: Array<{ entityId?: number; entityTitle?: string }>;
+      entities: RawEntity[];
 };
 
+type GroupedEntity = { entityRecordKey: string; entityTitle: string; sources: BackendName[]; scenarios: RawEntity['scenarios']; federalEntityId?: number };
+
 /**
- * Group the per-backend entity lists into selectable choices by `entityId`. Entities are
- * GD-master, replicated to Core/NTF under the SAME id, so the id is the cross-backend identity
- * key — no ResolveKey round-trip (the legacy resolvekey path is retired). A choice's `sources`
- * records which backends reported it; the GD title wins for display when present.
+ * Group the per-backend entity lists by the entity's RecordKey, its only cross-backend identity (entity ids differ per
+ * backend; Hamid, 2026-12-02). A choice's `sources` records which backends reported it; the GD title wins for display.
+ * The scenarios are the federal backend's (its scenario ids are the ones the session sends).
  */
-function groupByEntityId(sets: BackendEntitySet[]): EntityChoice[] {
-      const byId = new Map<number, EntityChoice>();
+function groupByRecordKey(sets: BackendEntitySet[]): GroupedEntity[] {
+      const byId = new Map<string, GroupedEntity>();
+      const federal: BackendName = sessionScope.backend === 'ntf' ? 'notification' : (sessionScope.backend as BackendName);
 
       for (const set of sets) {
             for (const entity of set.entities) {
-                  if (typeof entity.entityId !== 'number' || entity.entityId <= 0) {
+                  if (!entity.entityRecordKey) {
+                        logger.warn('Entity without RecordKey skipped', { backendName: set.backendName });
                         continue;
                   }
                   const title = (entity.entityTitle ?? '').trim();
-                  const existing = byId.get(entity.entityId);
+                  const existing = byId.get(entity.entityRecordKey);
                   if (existing) {
                         if (!existing.sources.includes(set.backendName)) {
                               existing.sources.push(set.backendName);
@@ -75,11 +80,14 @@ function groupByEntityId(sets: BackendEntitySet[]): EntityChoice[] {
                         if (title && (set.backendName === 'gd' || !existing.entityTitle)) {
                               existing.entityTitle = title;
                         }
+                        if (set.backendName === federal) { existing.scenarios = entity.scenarios; existing.federalEntityId = entity.localEntityId; }
                   } else {
-                        byId.set(entity.entityId, {
-                              entityId: entity.entityId,
+                        byId.set(entity.entityRecordKey, {
+                              entityRecordKey: entity.entityRecordKey,
                               entityTitle: title,
                               sources: [set.backendName],
+                              scenarios: set.backendName === federal ? entity.scenarios : [],
+                              federalEntityId: set.backendName === federal ? entity.localEntityId : undefined,
                         });
                   }
             }
@@ -95,7 +103,7 @@ export async function listEntityChoices(
 ): Promise<EntityChoice[]> {
       logger.debug('List entity choices across backends', {
             userRecordKey: session.userRecordKey,
-            hasEntityId: Boolean(session.entityId),
+            hasEntityKey: Boolean(session.entityRecordKey),
       });
       const backends = getBackends();
 
@@ -138,20 +146,19 @@ export async function listEntityChoices(
       }));
 
       // one choice per (entity, scenario) enrolment: a session is bound to one scenario of one entity
-      const entities = groupByEntityId(sets);
+      const entities = groupByRecordKey(sets);
+      // one choice per company; its scenarios to pick from (a session is bound to one scenario of one entity)
       const choices: EntityChoice[] = [];
       for (const e of entities) {
-            const scenarios = await listEntityScenarios(session, e.entityId);
-            if (!scenarios.length) { choices.push(e); continue; }
-            for (const sc of scenarios) choices.push({ ...e, scenarioId: sc.scenarioId, scenarioTitle: sc.scenarioTitle, activityClass: sc.activityClass });
+            const scenarios: EntityScenario[] = e.scenarios.length ? await describeScenarios(session, e.entityRecordKey, e.scenarios, e.federalEntityId) : [];
+            choices.push({ entityRecordKey: e.entityRecordKey, entityTitle: e.entityTitle, sources: e.sources, scenarios });
       }
 
       logger.info('Entity choices grouped', {
             choices: choices.map((choice) => ({
-                  entityId: choice.entityId,
                   entityTitle: choice.entityTitle,
                   sources: choice.sources,
-                  scenarioId: choice.scenarioId ?? null,
+                  scenarios: choice.scenarios.map((x) => x.scenarioId),
             })),
       });
 

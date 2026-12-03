@@ -46,14 +46,14 @@ export async function GET(request: NextRequest) {
   const previousSession = await readPortalSession();
   const canCarryEntity =
     previousSession?.userRecordKey === devRecordKey &&
-    typeof previousSession?.entityId === 'number' &&
-    previousSession.entityId > 0 &&
+    typeof previousSession?.entityRecordKey === 'string' &&
+    previousSession.entityRecordKey !== '' &&
     typeof previousSession.entityTitle === 'string';
 
   const sessionWithEntity: AuthSession = canCarryEntity
     ? {
         ...session,
-        entityId: previousSession.entityId,
+        entityRecordKey: previousSession.entityRecordKey,
         entityBackends: previousSession.entityBackends,
         entityTitle: previousSession.entityTitle,
       }
@@ -61,7 +61,7 @@ export async function GET(request: NextRequest) {
 
   logger.debug('Dev bypass entity carryover', {
     canCarryEntity,
-    carriedEntityId: sessionWithEntity.entityId ?? null,
+    carriedEntity: Boolean(sessionWithEntity.entityRecordKey),
   });
 
   const backendPermissionIds = canCarryEntity

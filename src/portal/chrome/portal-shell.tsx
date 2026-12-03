@@ -16,7 +16,7 @@ import { PortalSearchbar } from "@/src/portal/chrome/portal-searchbar";
 
 type PortalShellProps = {
   children: ReactNode;
-  currentEntityId?: number;
+  currentEntityKey?: string;
   currentScenarioId?: number;
   currentEntityTitle?: string;
   currentUserName?: string;
@@ -29,7 +29,7 @@ type PortalShellProps = {
 
 export function PortalShell({
   children,
-  currentEntityId,
+  currentEntityKey,
   currentScenarioId,
   currentEntityTitle,
   currentUserName,
@@ -65,7 +65,7 @@ export function PortalShell({
     return () => {
       cancelled = true;
     };
-  }, [currentEntityId]);
+  }, [currentEntityKey]);
 
   // Map to the header's notification shape ({ id, text, date, reeded }); body has no slot in the
   // header dropdown (kept in trayItems for a future full inbox page).
@@ -74,16 +74,15 @@ export function PortalShell({
   );
 
   // Selecting a company (header switcher OR modal) runs the SAME flow as first login: GET
-  // /api/entity/select → sets session.entityId → server redirect → full reload re-renders the app.
+  // /api/entity/select → binds the session's entity (RecordKey) and scenario → server redirect → full reload.
   const selectEntity = (key: string) => {
-    const choice = entityChoices.find((c) => companyChoiceKey(c) === key);
+    const choice = entityChoices.find((c) => c.scenarios.some((sc) => companyChoiceKey({ entityRecordKey: c.entityRecordKey, scenarioId: sc.scenarioId }) === key) || companyChoiceKey(c) === key);
     if (!choice) return;
+    const scenarioId = key.slice(key.lastIndexOf(":") + 1);
     const params = new URLSearchParams({
-      entityId: String(choice.entityId),
-      entityTitle: choice.entityTitle,
-      sources: JSON.stringify(choice.sources),
+      entityRecordKey: choice.entityRecordKey,
       returnUrl: pathname || "/dashboard",
-      ...(choice.scenarioId != null ? { scenarioId: String(choice.scenarioId) } : {}),
+      ...(scenarioId ? { scenarioId } : {}),
     });
     window.location.assign(`/api/entity/select?${params.toString()}`);
   };
@@ -118,14 +117,14 @@ export function PortalShell({
     () =>
       buildPortalChromHeaderProps({
         isMobile,
-        currentEntityId,
+        currentEntityKey,
         currentScenarioId,
         currentEntityTitle,
         currentUserName,
         currentUserInitials,
         entityChoices,
       }),
-    [currentEntityId, currentScenarioId, currentEntityTitle, currentUserInitials, currentUserName, entityChoices, isMobile],
+    [currentEntityKey, currentScenarioId, currentEntityTitle, currentUserInitials, currentUserName, entityChoices, isMobile],
   );
 
   const sidebarProps = useMemo(

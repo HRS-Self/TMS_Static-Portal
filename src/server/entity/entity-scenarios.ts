@@ -7,9 +7,8 @@ import { logger } from '@/src/server/logger';
 import { toBackendName } from '@/src/server/portal/surface-list-loader';
 
 /**
- * One scenario of one entity per session (DOMAIN-VISION §3.6). An entity's enrolments are its rows of the enrolment
- * table in the federal backend; each names a scenario and an act the entity holds there. Where to read them is
- * generated (S6 `session-scope.json`), not written here.
+ * One scenario of one entity per session (DOMAIN-VISION §3.6). Where the scenario table lives (the federal backend)
+ * and its class / label columns are generated (S6 `session-scope.json`), not written here.
  */
 export type EntityScenario = {
   scenarioId: number;
@@ -17,48 +16,50 @@ export type EntityScenario = {
   activityClass: number | null;
   /** the acts the entity holds in this scenario (act 0 = the scenario's administrator, DOMAIN-VISION §3.4) */
   acts: number[];
+  /** the entity is this scenario's client (tenant): the "Main Account" */
+  isClient: boolean;
 };
 
 type Row = Record<string, unknown>;
 const num = (v: unknown): number | null => (typeof v === 'number' ? v : typeof v === 'string' && v.trim() !== '' && !Number.isNaN(Number(v)) ? Number(v) : null);
 
-export async function listEntityScenarios(session: AuthSession, entityId: number): Promise<EntityScenario[]> {
+/**
+ * The entity's scenarios as the federal backend's company list reports them (`aaa.user-entity-profile-check`:
+ * scenarios with the acts each enrolment permits), with each scenario's title and activity class read from the
+ * scenario table there. The entity is named by its RecordKey (x-entity-guid); scenario ids are the federal backend's.
+ */
+export async function describeScenarios(
+  session: AuthSession,
+  entityRecordKey: string,
+  scenarios: Array<{ scenarioId: number; permittedActs: number[] }>,
+  /** the entity's id in the federal backend, compared there with the scenario's client column — never sent */
+  federalEntityId?: number,
+): Promise<EntityScenario[]> {
   const s = sessionScope;
   const backend = toBackendName(s.backend);
-  // the enrolment read runs as the entity (x-entity-id), with no scenario yet: AALVA then covers all its scenarios
-  const asEntity: AuthSession = { ...session, entityId, scenarioId: undefined };
-  try {
-    const enr = await fetchBackendGatewayList<Row>(asEntity, backend, {
-      dataSourceType: 'table', dataSourceValue: s.enrolment.table,
-      filter: { [s.enrolment.entityCol]: { eq: entityId } }, page: 1, size: 200,
-    });
-    const acts = new Map<number, Set<number>>();
-    for (const r of enr.list) {
-      const sc = num(r[s.enrolment.scenarioCol]);
-      const act = num(r[s.enrolment.actCol]);
-      if (sc == null || act == null) continue;
-      (acts.get(sc) ?? acts.set(sc, new Set()).get(sc)!).add(act);
-    }
-    const out: EntityScenario[] = [];
-    for (const [scenarioId, set] of acts) {
-      const sc = await fetchBackendGatewayList<Row>(asEntity, backend, {
+  const asEntity: AuthSession = { ...session, entityRecordKey, scenarioId: undefined };
+  const out: EntityScenario[] = [];
+  for (const sc of scenarios) {
+    let row: Row | undefined;
+    try {
+      const res = await fetchBackendGatewayList<Row>(asEntity, backend, {
         dataSourceType: 'table', dataSourceValue: s.scenario.table,
-        filter: { [s.scenario.key]: { eq: scenarioId } }, page: 1, size: 1,
+        filter: { [s.scenario.key]: { eq: sc.scenarioId } }, page: 1, size: 1,
       });
-      const row = sc.list[0];
-      const label = row && s.scenario.labelCol ? row[s.scenario.labelCol] : null;
-      out.push({
-        scenarioId,
-        scenarioTitle: typeof label === 'string' && label.trim() ? label.trim() : `Scenario ${scenarioId}`,
-        activityClass: row ? num(row[s.scenario.classCol]) : null,
-        acts: [...set].sort((a, b) => a - b),
-      });
+      row = res.list[0];
+    } catch (error) {
+      logger.warn('Scenario read failed', { scenarioId: sc.scenarioId, reason: error instanceof Error ? error.message : String(error) });
     }
-    return out.sort((a, b) => a.scenarioId - b.scenarioId);
-  } catch (error) {
-    logger.warn('Entity scenarios read failed', { entityId, reason: error instanceof Error ? error.message : String(error) });
-    return [];
+    const label = row && s.scenario.labelCol ? row[s.scenario.labelCol] : null;
+    out.push({
+      scenarioId: sc.scenarioId,
+      scenarioTitle: typeof label === 'string' && label.trim() ? label.trim() : `Scenario ${sc.scenarioId}`,
+      activityClass: row ? num(row[s.scenario.classCol]) : null,
+      acts: [...new Set(sc.permittedActs)].sort((a, b) => a - b),
+      isClient: Boolean(row && s.scenario.clientCol && federalEntityId != null && num(row[s.scenario.clientCol]) === federalEntityId),
+    });
   }
+  return out.sort((a, b) => a.scenarioId - b.scenarioId);
 }
 
 /** SYSTEM ADMIN: act 0 in a scenario of activity class 0 (DOMAIN-VISION §3.4 "Act 0", §3.5). */

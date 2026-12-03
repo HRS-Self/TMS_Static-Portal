@@ -268,7 +268,7 @@ export async function fetchBackendGatewayList<T extends Record<string, unknown>>
     dataSourceValue: resolved.dataSourceValue,
     page: resolved.page,
     size: resolved.size,
-    entityId: session.entityId ?? null,
+    hasEntityKey: Boolean(session.entityRecordKey),
     userId: session.userId ?? null,
   });
 
