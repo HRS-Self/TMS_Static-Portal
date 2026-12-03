@@ -497,6 +497,13 @@
     "kind": "read"
   },
   {
+    "id": 401200890001,
+    "url": "/api/v5-m1/fin-stored-value-account/List",
+    "resource": "fin-stored-value-account",
+    "action": "List",
+    "kind": "write"
+  },
+  {
     "id": 401200740001,
     "url": "/api/v5-m1/fin-stored-value-account/Refund",
     "resource": "fin-stored-value-account",
@@ -679,6 +686,20 @@
     "kind": "read"
   },
   {
+    "id": 401101200101,
+    "url": "/api/v5-m1/sensitive-apicalls/Get",
+    "resource": "sensitive-apicalls",
+    "action": "Get",
+    "kind": "read"
+  },
+  {
+    "id": 401101200501,
+    "url": "/api/v5-m1/sensitive-apicalls/Set",
+    "resource": "sensitive-apicalls",
+    "action": "Set",
+    "kind": "write"
+  },
+  {
     "id": 401100250101,
     "url": "/api/v5-m1/service-bases/Get",
     "resource": "service-bases",
@@ -700,6 +721,20 @@
     "kind": "read"
   },
   {
+    "id": 401101180101,
+    "url": "/api/v5-m1/service-point-price-premiums/Get",
+    "resource": "service-point-price-premiums",
+    "action": "Get",
+    "kind": "read"
+  },
+  {
+    "id": 401101180501,
+    "url": "/api/v5-m1/service-point-price-premiums/Set",
+    "resource": "service-point-price-premiums",
+    "action": "Set",
+    "kind": "write"
+  },
+  {
     "id": 401101120101,
     "url": "/api/v5-m1/service-points/Get",
     "resource": "service-points",
@@ -707,7 +742,7 @@
     "kind": "read"
   },
   {
-    "id": 401101120501,
+    "id": 401200870001,
     "url": "/api/v5-m1/service-points/Set",
     "resource": "service-points",
     "action": "Set",
@@ -878,6 +913,20 @@
     "id": 401100380501,
     "url": "/api/v5-m1/transport-contact-registry/Set",
     "resource": "transport-contact-registry",
+    "action": "Set",
+    "kind": "write"
+  },
+  {
+    "id": 401101190101,
+    "url": "/api/v5-m1/transport-customer-contact-locations/Get",
+    "resource": "transport-customer-contact-locations",
+    "action": "Get",
+    "kind": "read"
+  },
+  {
+    "id": 401101190501,
+    "url": "/api/v5-m1/transport-customer-contact-locations/Set",
+    "resource": "transport-customer-contact-locations",
     "action": "Set",
     "kind": "write"
   },
@@ -1053,6 +1102,20 @@
     "id": 401100560501,
     "url": "/api/v5-m1/transport-geo-fence-bases/Set",
     "resource": "transport-geo-fence-bases",
+    "action": "Set",
+    "kind": "write"
+  },
+  {
+    "id": 401101210101,
+    "url": "/api/v5-m1/transport-identified-contacts/Get",
+    "resource": "transport-identified-contacts",
+    "action": "Get",
+    "kind": "read"
+  },
+  {
+    "id": 401101210501,
+    "url": "/api/v5-m1/transport-identified-contacts/Set",
+    "resource": "transport-identified-contacts",
     "action": "Set",
     "kind": "write"
   },

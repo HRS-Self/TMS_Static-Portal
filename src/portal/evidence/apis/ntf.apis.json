@@ -91,13 +91,6 @@
     "kind": "read"
   },
   {
-    "id": 301100150501,
-    "url": "/api/v5-m1/aaa.entity-roles/Set",
-    "resource": "aaa.entity-roles",
-    "action": "Set",
-    "kind": "write"
-  },
-  {
     "id": 301299090001,
     "url": "/api/v5-m1/aaa.entity-roles/Set",
     "resource": "aaa.entity-roles",

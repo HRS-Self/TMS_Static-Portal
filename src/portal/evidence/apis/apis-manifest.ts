@@ -18,18 +18,18 @@ export const apiManifest: ApiSourceManifest[] = [
     "source": "core",
     "baseUrl": "https://tmsapidev.fidaride.com/",
     "client": "413-11",
-    "sha256": "772c4d4ffd34fe4bee62765b2ab095564f36e4ab07ea7872558cce016ada7c8a",
+    "sha256": "1c5bc5adebdad45d96bdf46326562356a9f54bf0520029170882be2814c18cd2",
     "capturedAt": "2026-06-23",
-    "endpointCount": 192,
+    "endpointCount": 201,
     "status": "ok"
   },
   {
     "source": "ntf",
     "baseUrl": "https://ntfapidev.fidaride.com/",
     "client": "413-11",
-    "sha256": "794ba89c9b65e67123eb203647e667a3244685c6110fe16bbd820bbd0dd0219e",
+    "sha256": "96cb58cd3780b3e6182c448cf827c07e95b842fc729b5be3396fc3eb26379c27",
     "capturedAt": "2026-06-23",
-    "endpointCount": 56,
+    "endpointCount": 55,
     "status": "ok"
   }
 ];
